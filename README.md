@@ -57,4 +57,46 @@ You can review an example of a G-BA assessment below to have a better idea of th
 
 The German pilot started with the G-BA’s published decisions and written reasons. AI agents extracted clinical evidence and costs, checked study references and drafted English summaries. A separate review compared findings with the original documents. Automated checks covered source files, page references, ratings and treatment costs.
 
+```mermaid
+flowchart TD
+    A["📄 Official HTA documents"]
+
+    B["🤖 Agent 1<br/>Source collection"]
+
+    C["🤖 Agent 2<br/>Clinical extraction"]
+    D["🤖 Agent 3<br/>Economic extraction"]
+    E["🤖 Agent 4<br/>Independent extraction<br/>and source review"]
+    F["🤖 Agent 5<br/>Trial publication<br/>cross-check"]
+
+    G["🤖 Agent 6<br/>Evidence reconciliation"]
+
+    H["🤖 Agent 7<br/>Decision rationale writing"]
+
+    I["🤖 Agent 8<br/>Independent quality review"]
+
+    J["⚙️ Automated validation"]
+
+    K["👤 Human oversight and<br/>publication approval"]
+
+    L["📂 Published JSON assessment"]
+
+    A --> B
+    B --> C & D & E & F
+    C & D & E & F --> G
+    G --> H
+    H -->|Completed draft| I
+    A -.->|Original source documents| I
+    I --> J --> K --> L
+
+    classDef agent fill:#dbeafe,stroke:#3b82f6,color:#1e3a8a
+    classDef software fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
+    classDef human fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef output fill:#dcfce7,stroke:#16a34a,color:#14532d
+
+    class B,C,D,E,F,G,H,I agent
+    class J software
+    class K human
+    class L output
+```
+
 The maintainer approved the published summaries. Independent human verification of each claim is pending. See the [agent workflow](https://github.com/SardinianShepherd/open-hta-assessments/blob/main/docs/workflow.md) and [source notes](https://github.com/SardinianShepherd/open-hta-assessments/blob/main/docs/source-inconsistencies.md).
