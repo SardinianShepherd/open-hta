@@ -12,20 +12,14 @@ A free, open-source repository of health technology assessments (HTAs) and reimb
 
 ## Coverage and roadmap
 
-The [scope file](data/scope.csv) lists 861 procedures by **decision year**. This snapshot covers 498 of them (57.8%). A year is complete when every procedure listed for that year has a reviewed draft. The public directory may change after the snapshot.
+The repository’s aim is to cover all 27 EU countries and the UK from 2020 onwards. Data collection will proceed in the following phases as we continue to improve our agentic workflow.
 
-| Decision year | In scope | JSON files | Patient groups | Endpoint findings | Historical only | Status |
-|---|---:|---:|---:|---:|---:|---|
-| [2026](data/DE/2026/) | 130 | 130 | 176 | 1,762 | 1 | Complete |
-| [2025](data/DE/2025/) | 132 | 132 | 207 | 2,288 | 5 | Complete |
-| [2024](data/DE/2024/) | 115 | 115 | 160 | 2,322 | 9 | Complete |
-| [2023](data/DE/2023/) | 121 | 121 | 175 | 2,406 | 9 | Complete |
-| 2022 | 130 | 0 | — | — | — | Next |
-| 2021 | 145 | 0 | — | — | — | Planned |
-| 2020 | 88 | 0 | — | — | — | Planned |
-| **Total** | **861** | **498** | **718** | **8,778** | **24** | **363 remaining** |
-
-The next extraction starts with `2022-B01`. Priorities for verification include source discrepancies, later amendments and studies for which only an abstract was available. Generic and biosimilar eligibility remains unknown when a dated administrative source was unavailable.
+| Country | Phase | Status | Published assessments | Years covered |
+| --- | --- | --- | ---: | --- |
+| Germany | Pilot | Published | [498](data/index.json) | 2023–2026 |
+| France | I | Planned | 0 | |
+| UK, Spain, Italy | II | Planned | 0 | |
+| Remaining 23 EU countries | III | Planned | 0 | |
 
 ## Format
 
@@ -61,10 +55,48 @@ You can review an example of a G-BA assessment below to have a better idea of th
 
 ## How it was built
 
-1. **Freeze the sources.** For each procedure, collect the German decision, written reasons and relevant amendments. Preserve PDF page numbers, document URLs and hashes. Match main trial reports separately.
-2. **Identify formal rulings.** Establish who was assessed, which comparisons applied, and the exact German ruling. A trial subgroup gets a separate record within the assessment only if the G-BA gave it a separate ruling.
-3. **Extract evidence in parallel.** Clinical analysts record the submitted and evaluated evidence. Trial report analysts match studies, analysis populations and cutoffs. The economic analyst records the official cost options. A coordinator reconciles these inputs by procedure, group and trial.
-4. **Explain the decision.** Link each finding to its analysis and sources. Derive one of five standard tags from the G-BA’s judgement. Use neutral headings and explain the effect on benefit and certainty in plain language.
-5. **Compile and challenge the draft.** Python checks structure, citations, numerical consistency and relationships. A different reviewer works from the source documents, checks the merged draft and records its SHA-256. A correction requires a fresh review of the changed draft.
+The German pilot started with the G-BA’s published decisions, written reasons and relevant amendments. For each procedure, the coordinator identified the patient groups that received separate rulings. AI agents worked in parallel to extract the clinical evidence submitted and evaluated, check the main trial publications and record treatment costs. The coordinator matched the results to each ruling and summarised how the G-BA weighed the benefits, harms and uncertainties.
 
-The [methodology](docs/methodology.md) explains the evidence choices. [Agent instructions](AGENTS.md) define the handoffs. The [replication guide](docs/replication.md) gives commands for a single case or a batch of ten.
+```mermaid
+flowchart TD
+    A["📄 G-BA decisions, written reasons,<br/>amendments and trial reports"]
+
+    B["🤖 Coordinator<br/>Identify formal patient groups"]
+
+    C["🤖 Clinical analysts<br/>Submitted and evaluated evidence"]
+    D["🤖 Economic analyst<br/>Treatment costs and comparators"]
+    F["🤖 Trial report analysts<br/>Study populations and results"]
+
+    G["🤖 Coordinator<br/>Reconcile evidence and explain each ruling"]
+
+    J["⚙️ Compile JSON and validate<br/>numbers, citations and links"]
+
+    I["🤖 Independent reviewer<br/>Verify the draft against the sources"]
+
+    L["📂 AI-reviewed JSON assessment"]
+    K["👤 Human source verification pending"]
+
+    A --> B
+    B --> C & D & F
+    C & D & F --> G
+    G --> J
+    J -->|Checks passed| I
+    A -.->|Original source documents| I
+    I -->|Corrections needed| G
+    I -->|Review passed| L
+    L --> K
+
+    classDef agent fill:#dbeafe,stroke:#3b82f6,color:#1e3a8a
+    classDef software fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
+    classDef human fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef output fill:#dcfce7,stroke:#16a34a,color:#14532d
+
+    class B,C,D,F,G,I agent
+    class J software
+    class K human
+    class L output
+```
+
+Automated checks covered source files, page references, ratings and treatment costs. An independent AI reviewer checked each draft against the original documents. Any correction required a new review. The 498 assessments are research drafts awaiting human verification.
+
+See the [methodology](docs/methodology.md), [agent instructions](AGENTS.md) and [replication guide](docs/replication.md) to repeat the workflow.
