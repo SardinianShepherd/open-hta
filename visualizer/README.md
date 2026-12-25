@@ -1,8 +1,12 @@
 # Open HTA assessment library
 
+[**Download the assessment library (ZIP)**](https://github.com/SardinianShepherd/open-hta/raw/refs/heads/main/visualizer/Open-HTA.zip)
+
+Extract the ZIP and open `Open-HTA.html` in a recent browser. The file includes all 857 assessments from 2020–2026. You can search, read and download individual records offline. The external source documents require an internet connection.
+
 Search German G-BA assessments by **indication**, **brand name**, **molecule** or **decision year**. All fields also accepts a procedure ID such as `D-1287`. Try `Zynyz anal canal` to combine a brand and an indication. The year filter uses the date of the G-BA decision, which can differ from the procedure start year.
 
-Choose an assessment and, when applicable, a patient group. The five tabs show the decision and rationale, clinical evidence, safety and patient-reported outcomes, economics, and source documents. The arrows move between matching assessments. Copy the URL to share a search or a specific group and tab. **Download JSON** saves the original assessment.
+Choose an assessment and, when applicable, a patient group. The five tabs show the decision and rationale, clinical evidence, safety and patient-reported outcomes, economics, and source documents. The arrows move between matching assessments. On a hosted copy, share a search or a specific group and tab by copying the URL. **Download JSON** saves the original assessment.
 
 The assessments are research drafts. Check the linked G-BA documents before relying on a finding.
 
@@ -15,11 +19,15 @@ From the repository root, run `python -m http.server 8000 --bind 127.0.0.1` and 
 After the dataset and [data index](../data/index.json) have been updated, run the following from the repository root.
 
 ```sh
-python visualizer/build.py
+python visualizer/build.py --offline visualizer/Open-HTA.zip
 python visualizer/build.py --check
 ```
 
-Commit the refreshed `visualizer/catalogue.json` with the dataset change. The builder checks record IDs, file hashes and unique procedure IDs. It uses only the Python standard library and leaves the source assessments untouched.
+Commit the refreshed `visualizer/catalogue.json` and `visualizer/Open-HTA.zip` with the dataset change. The builder checks record IDs, file hashes and unique procedure IDs. It uses only the Python standard library and leaves the source assessments untouched.
+
+## GitHub Pages
+
+To host the interactive library, a repository administrator can open **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/ (root)**, and save. The root `index.html` loads the viewer and catalogue directly. No build service or API keys are needed.
 
 ## Use offline
 

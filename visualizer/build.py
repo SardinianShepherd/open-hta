@@ -4,6 +4,7 @@ import base64
 import gzip
 import hashlib
 import json
+import zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -48,12 +49,19 @@ def offline(file, data):
     for name in ['ui', 'assessment', 'library']:
         html = html.replace(f'<script src="visualizer/{name}.js" defer></script>', '')
         scripts.append((HERE / f'{name}.js').read_text(encoding='utf-8'))
-    file.write_text(html.replace('</body>', '<script>' + ';\n'.join(scripts) + '</script></body>'), encoding='utf-8')
+    bundled = html.replace('</body>', '<script>' + ';\n'.join(scripts) + '</script></body>')
+    if file.suffix.lower() == '.zip':
+        with zipfile.ZipFile(file, 'w') as archive:
+            entry = zipfile.ZipInfo('Open-HTA.html')
+            entry.external_attr = 0o100644 << 16
+            archive.writestr(entry, bundled, compress_type=zipfile.ZIP_DEFLATED)
+    else:
+        file.write_bytes(bundled.encode('utf-8'))
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--offline', type=Path, help='Also build a standalone HTML file')
+    parser.add_argument('--offline', type=Path, help='Also build standalone HTML or a .zip containing it')
     parser.add_argument('--check', action='store_true', help='Check the search index without writing')
     args = parser.parse_args()
     data = list(catalogue())
