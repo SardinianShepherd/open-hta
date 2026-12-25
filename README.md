@@ -16,7 +16,7 @@ The repository’s aim is to cover all 27 EU countries and the UK from 2020 onwa
 
 | Country | Phase | Status | Published assessments | Years covered |
 | --- | --- | --- | ---: | --- |
-| Germany | Pilot | Published | [498](data/index.json) | 2023–2026 |
+| Germany | Pilot | Published | [498](https://github.com/SardinianShepherd/open-hta-assessments/blob/main/docs/assessments.md) | 2023–2026 |
 | France | I | Planned | 0 | |
 | UK, Spain, Italy | II | Planned | 0 | |
 | Remaining 23 EU countries | III | Planned | 0 | |
@@ -55,32 +55,37 @@ You can review an example of a G-BA assessment below to have a better idea of th
 
 ## How it was built
 
-The German pilot started with the G-BA’s published decisions, written reasons and relevant amendments. For each procedure, the coordinator identified the patient groups that received separate rulings. AI agents worked in parallel to extract the clinical evidence submitted and evaluated, check the main trial publications and record treatment costs. The coordinator matched the results to each ruling and summarised how the G-BA weighed the benefits, harms and uncertainties.
+The German pilot started with the G-BA’s published decisions and written reasons. AI agents extracted Economic and clinical evidence, checked study references and drafted English summaries. A separate review compared findings with the original documents. Automated checks covered source files, page references, ratings and treatment costs.
 
 ```mermaid
 flowchart TD
     A["📄 G-BA decisions, written reasons,<br/>amendments and trial reports"]
 
-    B["🤖 Coordinator<br/>Identify formal patient groups"]
+    B["🤖 Coordinator<br/>Identify each formally assessed patient group"]
 
-    C["🤖 Clinical analysts<br/>Submitted and evaluated evidence"]
-    D["🤖 Economic analyst<br/>Treatment costs and comparators"]
-    F["🤖 Trial report analysts<br/>Study populations and results"]
+    C["🤖 Clinical analysts<br/>Compare submitted and evaluated evidence"]
+    D["🤖 Economic analyst<br/>Check treatment costs and comparators"]
+    F["🤖 Publication analysts<br/>Match trials, populations and cutoffs"]
 
-    G["🤖 Coordinator<br/>Reconcile evidence and explain each ruling"]
+    G["🤖 Coordinator<br/>Reconcile evidence for each patient group"]
 
-    J["⚙️ Compile JSON and validate<br/>numbers, citations and links"]
+    H["🤖 Coordinator<br/>Tag endpoint findings and summarise the ruling"]
 
-    I["🤖 Independent reviewer<br/>Verify the draft against the sources"]
+    J["⚙️ Automated checks<br/>Validate JSON, numbers and citations"]
+
+    I["🤖 Independent reviewer<br/>Check the draft against the original sources"]
 
     L["📂 AI-reviewed JSON assessment"]
+
     K["👤 Human source verification pending"]
 
     A --> B
     B --> C & D & F
     C & D & F --> G
-    G --> J
+    G --> H
+    H --> J
     J -->|Checks passed| I
+    J -->|Check failed| G
     A -.->|Original source documents| I
     I -->|Corrections needed| G
     I -->|Review passed| L
@@ -91,12 +96,10 @@ flowchart TD
     classDef human fill:#fef3c7,stroke:#d97706,color:#78350f
     classDef output fill:#dcfce7,stroke:#16a34a,color:#14532d
 
-    class B,C,D,F,G,I agent
+    class B,C,D,F,G,H,I agent
     class J software
     class K human
     class L output
 ```
 
-Automated checks covered source files, page references, ratings and treatment costs. An independent AI reviewer checked each draft against the original documents. Any correction required a new review. The 498 assessments are research drafts awaiting human verification.
-
-See the [methodology](docs/methodology.md), [agent instructions](AGENTS.md) and [replication guide](docs/replication.md) to repeat the workflow.
+The maintainer approved the published summaries. Independent human verification of each claim is pending. See the [agent workflow](https://github.com/SardinianShepherd/open-hta-assessments/blob/main/docs/workflow.md) and [source notes](https://github.com/SardinianShepherd/open-hta-assessments/blob/main/docs/source-inconsistencies.md).
