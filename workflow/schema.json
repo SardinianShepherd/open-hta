@@ -206,6 +206,11 @@
                 "type": "string",
                 "format": "date"
               },
+              "decision_url": {
+                "type": "string",
+                "format": "uri",
+                "description": "G-BA resolution URL for the amendment when the scope row identifies this amendment."
+              },
               "effective_date": {
                 "type": [
                   "string",
@@ -727,6 +732,19 @@
         }
       }
     },
+    "analysisLink": {
+      "type": "object",
+      "required": ["analysis_id", "evidence_id", "analysis_path"],
+      "properties": {
+        "analysis_id": {"type": "string", "minLength": 1},
+        "evidence_id": {"type": "string", "minLength": 1},
+        "analysis_path": {
+          "type": "string",
+          "pattern": "^/(pivotal_trials|additional_evidence)/[0-9]+/endpoints/[0-9]+/analyses/[0-9]+$"
+        },
+        "source": {"type": "string", "minLength": 1}
+      }
+    },
     "finding": {
       "type": "object",
       "required": [
@@ -755,6 +773,27 @@
             "minLength": 1
           },
           "minItems": 0
+        },
+        "analysis_links": {
+          "description": "The owning evidence and exact location of each agency analysis in analysis_ids order.",
+          "type": "array",
+          "items": {"$ref": "#/$defs/analysisLink"},
+          "uniqueItems": true
+        },
+        "publication_links": {
+          "description": "Related trial-paper results for context. These analyses retain their original populations.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/analysisLink",
+            "required": ["source"],
+            "properties": {"source": {"pattern": "^publication[0-9]*$"}}
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "source_coverage": {
+          "description": "Single-document findings require a directly cited transfer or explicit absence of data.",
+          "enum": ["transfer_in_reasons_only", "no_data_in_decision_only"]
         },
         "status": {
           "type": "string",
@@ -978,6 +1017,18 @@
           "type": "string",
           "minLength": 1
         },
+        "applicable_group_ids": {
+          "description": "Groups for which this option applies in a shared comparator cost table.",
+          "type": "array",
+          "items": {"type": "string", "minLength": 1},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "unmatched_comparator_issue_id": {
+          "description": "Economic discrepancy identifying a printed option outside this group's comparator list.",
+          "type": "string",
+          "minLength": 1
+        },
         "amount": {
           "type": "number"
         },
@@ -1050,6 +1101,13 @@
             "options"
           ],
           "properties": {
+            "shared_group_ids": {
+              "description": "Groups that reproduce the same cost table and link to their own subset of options.",
+              "type": "array",
+              "items": {"type": "string", "minLength": 1},
+              "uniqueItems": true,
+              "minItems": 2
+            },
             "options": {
               "type": "array",
               "items": {

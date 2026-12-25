@@ -4,7 +4,7 @@ import re
 import jsonschema
 from sources import ROOT, read, write, digest, norm
 from tables import money
-from findings import finding_tag
+from findings import analysis_index, check_finding_links, finding_tag
 
 def resolve(obj,path):
     for part in path.lstrip('/').split('/'):
@@ -97,7 +97,7 @@ def qc(folder,d,ledger):
     verify(d['summary']['added_benefit']==(expected['extent'] if n==1 else 'see_patient_groups') and d['summary']['certainty']==(expected['certainty_grade'] if n==1 else None),'Overall rating')
     verify(d['summary']['review_flags']==len(d['publication_check']['review_flags']) and d['summary']['source_inconsistencies']==len(d['source_inconsistencies']),'Summary issue counts')
     verify(set(d['publication_check']['warning_ids'])=={w['id'] for w in d['source_inconsistencies'] if w['action']=='warning'},'Warning IDs')
-    by_id={};known=set();paper_codes=defaultdict(set)
+    by_id=analysis_index(d,verify);known=set();paper_codes=defaultdict(set)
     current_rules=m.get('endpoint_rules')
     verify(current_rules == 2, 'Prepare a new case under endpoint rules 2')
     for ev in d['pivotal_trials']+d['additional_evidence']:
@@ -114,8 +114,6 @@ def qc(folder,d,ledger):
             seen_agency=False
             for a in ep['analyses']:
                 aid=a['id']
-                verify(aid not in by_id,'Duplicate analysis '+aid)
-                by_id[aid]=(eid,ep['code'],a)
                 verify(a['data_cutoff'] or a.get('cutoff_note'),'Missing cutoff note '+aid)
                 if a['source'].startswith('publication'):
                     stats['paper_analyses']+=1
@@ -167,7 +165,7 @@ def qc(folder,d,ledger):
                         if v.get('measure')=='HR' and ci and None not in ci and p<(0.025 if v.get('p_sidedness')=='one-sided' else 0.05) and v.get('p_operator') in ['=','<','≤']:
                             warn(not (ci[0]<=1<=ci[1]),'Check HR interval and reported p-value '+aid)
     for k,vals in paper_codes.items():verify(len(vals)<=5,'Publication concept limit '+k)
-    for aid,(_,_,a) in by_id.items():
+    for aid,(_,_,a,_) in by_id.items():
         verify(set(a.get('input_analysis_ids',[]))<=by_id.keys(),'Missing input analysis '+aid)
     summary_pages=set()
     for grp in groups:
@@ -210,11 +208,7 @@ def qc(folder,d,ledger):
                     errors.append(gid+' '+str(err))
                 else:
                     verify(e.get('tag')==tag,f"Expected tag {tag} for {gid} {e['endpoint_code']}")
-            verify(e['evidence_id'] in links,'Unlinked evidence '+e['evidence_id'])
-            verify({'decision','reasons'}<={r['source'] for r in e['references']},'Missing interpretation reference '+e['endpoint_code'])
-            for aid in e['analysis_ids']:
-                eid,code,a=by_id.get(aid,(None,None,{}))
-                verify(eid==e['evidence_id'] and code==e['endpoint_code'] and gid in a.get('group_ids',[]),'Wrong group/endpoint/analysis '+aid)
+            check_finding_links(d,grp,e,by_id,verify)
         critique=grp['agency_critique']
         for para in critique['decision_rationale']:
             verify(set(para['endpoint_codes'])<={e['endpoint_code'] for e in findings},'Unlinked rationale '+gid)

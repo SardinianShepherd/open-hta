@@ -7,7 +7,7 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from findings import finding_tag
+from findings import analysis_index, check_finding_links, finding_tag
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
@@ -73,15 +73,114 @@ def scope():
     return rows
 
 
+def matches_scope(row, doc):
+    """Match a ruling or a cited amendment without replacing the initial decision."""
+    meta = doc['assessment']
+    if doc['sources']['procedure']['url'] != row['procedure_url']:
+        return False
+    expected = row['decision_date'], row['decision_url']
+    original = meta['decision_date'], meta['decision_url']
+    if original == expected:
+        return True
+
+    def supported(pair, source):
+        date, url = pair
+        match = re.fullmatch(r'https://www\.g-ba\.de/beschluesse/(\d+)/', url)
+        return match and source.get('url', '').startswith(
+            f'https://www.g-ba.de/downloads/39-261-{match[1]}/{date}_')
+
+    if original[0] >= expected[0] or not supported(original, doc['sources']['decision']):
+        return False
+    for change in meta['amendments']:
+        if (change['date'], change.get('decision_url')) != expected:
+            continue
+        for ref in change['references']:
+            src = doc['sources'].get(ref['source'], {})
+            if (re.fullmatch(r'amendment\d*', ref['source']) and supported(expected, src)
+                    and ref.get('pdf_pages') and all(1 <= n <= src.get('pages', 0) for n in ref['pdf_pages'])):
+                return True
+    return False
+
+
+def check_costs(doc, check):
+    groups = doc['patient_groups']
+    rows = doc['economic_evidence']
+    gids = [g['group_id'] for g in groups]
+    by_group = defaultdict(list)
+    for i, row in enumerate(rows):
+        by_group[row['group_id']].append(i)
+    check(list(by_group) == gids, 'group coverage')
+    check([i for indices in by_group.values() for i in indices] == list(range(len(rows))), 'cost order')
+    issues = {s['id']: s for s in doc['source_inconsistencies']}
+    shared = {}
+    for j, group in enumerate(groups):
+        gid = group['group_id']
+        indices = by_group[gid]
+        if len(indices) > 1:
+            check([rows[i].get('unit') for i in indices] ==
+                  ['per_patient_first_year', 'per_patient_per_year'], 'cost periods ' + gid)
+        linked = set()
+        gaps = set()
+        for k, comp in enumerate(group['agency_comparators']):
+            paths = comp['cost_paths']
+            linked.update(paths)
+            if paths and len(indices) > 1:
+                # Period-specific labels append a qualifier to the drug name.
+                for i in indices:
+                    prefix = f'/economic_evidence/{i}/comparator_cost/options/'
+                    options = rows[i]['comparator_cost']['options']
+                    matches = {prefix + str(n) for n, opt in enumerate(options)
+                               if opt['name'] == comp['name'] or opt['name'].startswith(comp['name'] + ', ')}
+                    check(matches and matches == {p for p in paths if p.startswith(prefix)},
+                          'comparator costs by period ' + gid)
+            if not paths:
+                check(comp.get('cost_gap'), 'missing cost link ' + gid)
+                gaps.add(f'/patient_groups/{j}/agency_comparators/{k}')
+        expected = set()
+        for i in indices:
+            row = rows[i]
+            table = row['comparator_cost']
+            members = tuple(table.get('shared_group_ids', []))
+            if members:
+                check(gid in members and len(members) > 1 and
+                      list(members) == [g for g in gids if g in members], 'shared cost groups')
+                signature = (row['unit'], row['currency'], row['price_date'], table['options'])
+                original, seen = shared.setdefault(members, (signature, set()))
+                check(original == signature and gid not in seen, 'shared cost table')
+                seen.add(gid)
+            for n, option in enumerate(table['options']):
+                path = f'/economic_evidence/{i}/comparator_cost/options/{n}'
+                if members:
+                    applies = set(option.get('applicable_group_ids', []))
+                    check(applies and applies <= set(members) and 'unmatched_comparator_issue_id' not in option,
+                          'shared cost applicability ' + path)
+                    if gid in applies:
+                        expected.add(path)
+                    continue
+                check('applicable_group_ids' not in option, 'missing shared cost table ' + path)
+                if 'unmatched_comparator_issue_id' in option:
+                    issue = issues.get(option['unmatched_comparator_issue_id'], {})
+                    fields = set(issue.get('field_paths', []))
+                    check(issue.get('category') == 'economic' and
+                          issue.get('action') == 'warning' and issue.get('handling') and
+                          issue.get('references') and path in fields and fields & gaps and
+                          all(option['name'].casefold() != c['name'].casefold()
+                              for c in group['agency_comparators']), 'unmatched cost ' + path)
+                else:
+                    expected.add(path)
+        check(linked == expected, 'comparator costs ' + gid)
+    # Every mirrored table must match and each option must be accounted for.
+    for members, (_, seen) in shared.items():
+        check(seen == set(members), 'shared cost coverage')
+
+
 def validate_record(row, doc):
     rid = row['record_id']
     def check(test, detail):
         require(test, rid + ' ' + detail)
     meta = doc['assessment']
     check(doc['record_id'] == rid == 'DE-GBA-' + meta['procedure'], 'identity')
-    check(meta['decision_date'] == row['decision_date'] and
-          meta['decision_url'] == row['decision_url'] and
-          doc['sources']['procedure']['url'] == row['procedure_url'], 'scope')
+    check(matches_scope(row, doc), 'scope')
     check(doc['product']['brand'].casefold() == row['medicine'].casefold(), 'brand')
     state = doc['publication_check']
     check(state['independent_ai_review'] == 'completed' and
@@ -92,33 +191,23 @@ def validate_record(row, doc):
     gids = [g['group_id'] for g in groups]
     check(gids == [f'{rid}-{n+1:02d}' for n in range(len(groups))], 'group identifiers')
     check(gids == doc['population_segmentation']['group_ids'] and
-          len(gids) == doc['summary']['patient_groups'] == doc['population_segmentation']['number_of_groups']
-          and gids == [e['group_id'] for e in doc['economic_evidence']], 'group coverage')
-    analyses = {}
-    for ev in doc['pivotal_trials'] + doc['additional_evidence']:
-        for endpoint in ev['endpoints']:
-            for a in endpoint['analyses']:
-                key = a['id']
-                check(key not in analyses, 'duplicate analysis ' + key)
-                check(a['source'] in doc['sources'], 'unregistered source ' + key)
-                if a['source'].startswith('publication'):
-                    check(not a.get('group_ids'), 'trial paper assigned to ruling ' + key)
-                else:
-                    check(a['group_ids'] and set(a['group_ids']) <= set(gids), 'group mismatch ' + key)
-                analyses[key] = (ev.get('trial_id', ev.get('evidence_id')), endpoint['code'], a)
-    for i, g in enumerate(groups):
+          len(gids) == doc['summary']['patient_groups'] == doc['population_segmentation']['number_of_groups'], 'group coverage')
+    check_costs(doc, check)
+    analyses = analysis_index(doc, check)
+    known = {e['trial_id'] for e in doc['pivotal_trials']} | {e['evidence_id'] for e in doc['additional_evidence']}
+    for key, (_, _, a, _) in analyses.items():
+        check(a['source'] in doc['sources'], 'unregistered source ' + key)
+        check(a['source_url'].split('#')[0] == doc['sources'][a['source']]['url'], 'analysis URL ' + key)
+        if a['source'].startswith('publication'):
+            check(not a.get('group_ids'), 'trial paper assigned to ruling ' + key)
+        else:
+            check(a['group_ids'] and set(a['group_ids']) <= set(gids), 'group mismatch ' + key)
+    for g in groups:
+        check(set(g['pivotal_trial_ids'] + g['additional_evidence_ids']) <= known, 'unknown group evidence')
         check(g['endpoint_assessments'] or g.get('evidence_gap', {}).get('references'), 'unsourced gap')
         for finding in g['endpoint_assessments']:
             check(finding['tag'] == finding_tag(finding), 'finding tag')
-            check({'decision', 'reasons'} <= {r['source'] for r in finding['references']}, 'finding sources')
-            for key in finding['analysis_ids']:
-                study, code, a = analyses[key]
-                check(study == finding['evidence_id'] and code == finding['endpoint_code'] and
-                      g['group_id'] in a.get('group_ids', []), 'finding links ' + key)
-        options = doc['economic_evidence'][i]['comparator_cost']['options']
-        linked = {p for c in g['agency_comparators'] for p in c['cost_paths']}
-        check(linked == {f'/economic_evidence/{i}/comparator_cost/options/{n}'
-                         for n in range(len(options))}, 'comparator costs')
+            check_finding_links(doc, g, finding, analyses, check)
 
 
 def entry(row, doc):
