@@ -77,8 +77,6 @@ flowchart TD
 
     L["📂 AI-reviewed JSON assessment"]
 
-    K["👤 Human source verification pending"]
-
     A --> B
     B --> C & D & F
     C & D & F --> G
@@ -89,16 +87,13 @@ flowchart TD
     A -.->|Original source documents| I
     I -->|Corrections needed| G
     I -->|Review passed| L
-    L --> K
 
     classDef agent fill:#dbeafe,stroke:#3b82f6,color:#1e3a8a
     classDef software fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    classDef human fill:#fef3c7,stroke:#d97706,color:#78350f
     classDef output fill:#dcfce7,stroke:#16a34a,color:#14532d
 
     class B,C,D,F,G,H,I agent
     class J software
-    class K human
     class L output
 ```
 
