@@ -1,0 +1,5001 @@
+{
+  "record_id": "DE-GBA-2021-09-01-D-713",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Forxiga",
+    "indication": "Adults with chronic kidney disease",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 2,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Forxiga",
+    "active_substance": "Dapagliflozin",
+    "active_substance_de": "Dapagliflozin",
+    "company": "AstraZeneca GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Chronic kidney disease",
+    "regimen": "Dapagliflozin added to optimised standard therapy",
+    "population": "Adults with chronic kidney disease",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "approved_wording_de": "Forxiga ist bei erwachsenen Patienten indiziert zur Behandlung der chronischen Niereninsuffizienz",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "authorisation_date": "2021-08-05",
+    "indication_extension_date": "2021-08-05"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-09-01-D-713",
+    "procedure_start": "2021-09-01",
+    "decision_date": "2022-02-17",
+    "decision_url": "https://www.g-ba.de/beschluesse/5282/",
+    "scope": "indication_extension",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults with chronic kidney disease",
+    "split_by_agency": true,
+    "number_of_groups": 2,
+    "group_ids": [
+      "DE-GBA-2021-09-01-D-713-01",
+      "DE-GBA-2021-09-01-D-713-02"
+    ],
+    "segmentation_criteria": [
+      "Symptomatic chronic heart failure as a comorbidity"
+    ],
+    "segmentation_rationale": "The patients in DAPA-CKD and in the DAPA-HF subpopulation with chronic kidney disease differed in age, albuminuria, kidney function and comorbidities, and the effects differed too. The G-BA therefore assessed patients with and without symptomatic heart failure separately.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2021-09-01-D-713-01",
+      "label": "a",
+      "short_label": "Without symptomatic heart failure",
+      "population": "Adults with chronic kidney disease without symptomatic chronic heart failure as a comorbidity",
+      "population_de": "Erwachsene mit chronischer Niereninsuffizienz ohne symptomatische, chronische Herzinsuffizienz als Komorbidität",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "This is a joint figure for groups a and b together and must not be added up. No separate calculation by heart failure status was available. The G-BA considers the figure an overestimate, with uncertainty mainly because all patients in stages 1, 2 and 5 of chronic kidney disease were included.",
+        "low": 2520200,
+        "high": 3409200,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Optimised standard therapy for chronic kidney disease, taking account of the underlying disease and common comorbidities (such as diabetes, high blood pressure, dyslipoproteinaemia and anaemia)",
+          "condition": "Treatment is chosen for each patient. It includes an ACE inhibitor or angiotensin receptor blocker unless contraindicated or not tolerated.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "DAPA-CKD",
+        "DECLARE-TIMI 58"
+      ],
+      "additional_evidence_ids": [
+        "META-01",
+        "META-02"
+      ],
+      "lead_trial_basis": "The G-BA used the whole DAPA-CKD trial, which compared dapagliflozin with placebo, each added to individual standard therapy. In this trial, 11% of patients had heart failure at entry. DECLARE-TIMI 58 was submitted but not used.",
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen beträchtlichen Zusatznutzen",
+        "extent": "considerable",
+        "certainty_grade": "hint",
+        "comparator": "Optimised standard therapy",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA found a hint of a considerable added benefit of dapagliflozin over optimised standard therapy. In the DAPA-CKD trial, fewer patients died, reached end-stage renal disease, were hospitalised or had serious adverse events than with placebo, each on top of standard therapy. The certainty is low because it is unclear whether standard therapy was fully optimised, patients with little albuminuria were not studied, and non-serious adverse events were not fully recorded.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "ALL_CAUSE_MORTALITY",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_DEATH"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Statistically significantly fewer patients died with dapagliflozin. The G-BA counts this as an advantage in mortality.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                14
+              ]
+            }
+          ],
+          "tag": "Favourable"
+        },
+        {
+          "endpoint_code": "ESRD",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_ESRD",
+            "GBA_a_EGFR15",
+            "GBA_a_DIALYSIS",
+            "GBA_a_TRANSPLANT"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Dapagliflozin had a statistically significant advantage in the combined endpoint and in its components sustained eGFR below 15 ml/min/1.73 m² and chronic dialysis. Kidney transplantation showed no significant difference, with very few events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12,
+                14
+              ]
+            }
+          ],
+          "tag": "Favourable"
+        },
+        {
+          "endpoint_code": "HOSPITALISATION_ALL_CAUSE",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_HOSP"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Statistically significantly fewer patients were hospitalised with dapagliflozin. The G-BA says this supports the overall result.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                14
+              ]
+            }
+          ],
+          "tag": "Favourable"
+        },
+        {
+          "endpoint_code": "RENAL_COMPOSITE",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_RENAL"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "The result was favourable, but it did not count towards the rating. The G-BA used only end-stage renal disease and showed the broader composite as additional information.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "tag": "No rating impact"
+        },
+        {
+          "endpoint_code": "EGFR_DECLINE_50",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_EGFR50"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "The result was favourable, but it did not count towards the rating. Views within the G-BA differ on whether this laboratory-based endpoint is relevant to patients, so it is shown only as additional information.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "tag": "No rating impact"
+        },
+        {
+          "endpoint_code": "RENAL_DEATH",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_RENALDEATH"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA considers a separate analysis of renal death unsuitable because of competing events such as cardiac deaths. It shows the figures only as additional information.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "CKD_STAGE_4",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_STAGE4"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The endpoint is relevant to patients, but the analysis covered only about 50% of the trial population. The G-BA therefore did not use it.",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            },
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ],
+              "role": "context_only",
+              "locator": "Renal outcomes in group a and the footnote defining progression to stage 4. This is not a reported numerical result."
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "MYOCARDIAL_INFARCTION",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_MI"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "There was no statistically significant difference between the arms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                14
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "STROKE",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_STROKE"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "There was no statistically significant difference between the arms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                14
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_VAS"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "The result was favourable, with fewer patients worsening by at least 15 points. It did not count towards the rating because the G-BA judged the difference to be no more than slight.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                14
+              ]
+            }
+          ],
+          "tag": "No rating impact"
+        },
+        {
+          "endpoint_code": "KDQOL36",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_KDQOL_PCS",
+            "GBA_a_KDQOL_MCS",
+            "GBA_a_KDQOL_BURDEN",
+            "GBA_a_KDQOL_SYMPTOMS",
+            "GBA_a_KDQOL_EFFECTS"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no differences in quality of life that are relevant to the benefit assessment. Only one of five subscales, the effects of kidney disease on daily life, showed a statistically significant advantage.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14,
+                19
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_SAE"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Statistically significantly fewer patients had serious adverse events with dapagliflozin. The advantage was seen only in patients aged 65 or younger, but the G-BA says this does not affect the overall conclusion.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "tag": "Favourable"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_STOP"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "There was no statistically significant difference between the arms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "SPECIFIC_AE",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_PNEUMONIA",
+            "GBA_a_METABOLIC"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Serious pneumonia and serious metabolism and nutrition disorders were both statistically significantly less frequent with dapagliflozin. The G-BA lists them as part of the advantage in side effects.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "tag": "Favourable"
+        },
+        {
+          "endpoint_code": "DIABETIC_KETOACIDOSIS",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_DKA"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "There was no statistically significant difference. Two patients in the placebo arm and none in the dapagliflozin arm had an event.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "GENITAL_URINARY_INFECTIONS",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_GU"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The data are not usable. Mainly non-serious infections are expected, and these were probably not fully recorded.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "DAPA-CKD",
+          "analysis_ids": [
+            "GBA_a_AE"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "reduces",
+          "agency_reason": "Adverse events of all severities were not recorded systematically, so side effects cannot be fully judged. The G-BA gives this as one reason for the low certainty.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "Advantage in all-cause mortality",
+          "Advantage in end-stage renal disease and all-cause hospitalisation",
+          "Advantage in serious adverse events, including serious pneumonia and serious metabolism and nutrition disorders"
+        ],
+        "limitations": [
+          "It is uncertain whether all options to optimise standard therapy were used when a change was needed.",
+          "No patients with a urinary albumin-to-creatinine ratio below 200 mg/g were included.",
+          "Adverse events of all severities were not recorded systematically, so side effects cannot be fully judged."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "All-cause mortality",
+            "text": "In DAPA-CKD, 101 of 2152 patients (4.7%) died with dapagliflozin and 146 of 2152 (6.8%) with placebo, each added to standard therapy. The hazard ratio was 0.69 (95% confidence interval 0.53 to 0.89). The G-BA counts this as an advantage.",
+            "endpoint_codes": [
+              "ALL_CAUSE_MORTALITY"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Kidney failure and hospitalisation",
+            "text": "End-stage renal disease occurred in 5.1% of patients with dapagliflozin and 7.5% with placebo (hazard ratio 0.64). Hospitalisation for any reason was also less frequent, at 26.3% against 30.9%. The G-BA counts both as advantages in morbidity. Heart attacks and strokes did not differ significantly.",
+            "endpoint_codes": [
+              "ESRD",
+              "HOSPITALISATION_ALL_CAUSE",
+              "MYOCARDIAL_INFARCTION",
+              "STROKE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Other kidney endpoints",
+            "text": "The G-BA did not base its rating on the broader kidney composite or on a sustained fall in estimated glomerular filtration rate (eGFR) of at least 50%, although both favoured dapagliflozin. Views within the G-BA differ on whether the eGFR endpoint matters directly to patients. Renal death alone was considered unsuitable because of competing causes of death. The analysis of progression to stage 4 kidney disease was not used because it covered only about 50% of the patients.",
+            "endpoint_codes": [
+              "RENAL_COMPOSITE",
+              "EGFR_DECLINE_50",
+              "RENAL_DEATH",
+              "CKD_STAGE_4"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Side effects",
+            "text": "Serious adverse events, not counting kidney and heart events, affected 25.6% of patients with dapagliflozin and 29.4% with placebo. Serious pneumonia and serious metabolism and nutrition disorders were also less frequent. Stopping treatment because of adverse events did not differ significantly. Data on genital and urinary tract infections were not usable, because non-serious events were not fully recorded.",
+            "endpoint_codes": [
+              "SAE",
+              "SPECIFIC_AE",
+              "AE_STOP",
+              "GENITAL_URINARY_INFECTIONS",
+              "AE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Certainty",
+            "text": "The G-BA rated the certainty as a hint. About 50% of patients had their kidney medication changed during the trial, but the reasons and the type of change were not reported. It is therefore unclear whether standard therapy was fully optimised. Patients with a urinary albumin-to-creatinine ratio below 200 mg/g were not included, and side effects could not be fully judged.",
+            "endpoint_codes": [
+              "AE"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Health status and quality of life",
+            "text": "Fewer patients had a clear worsening of health status on the EQ-5D visual analogue scale with dapagliflozin (24.3% against 27.6%). The G-BA judged this difference to be no more than slight. In the kidney disease quality of life questionnaire (KDQOL-36), only one of five subscales favoured dapagliflozin. The G-BA saw no relevant difference in quality of life.",
+            "endpoint_codes": [
+              "EQ_5D_VAS",
+              "KDQOL36"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13,
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              13,
+              14,
+              15
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-09-01-D-713-02",
+      "label": "b",
+      "short_label": "With symptomatic heart failure",
+      "population": "Adults with chronic kidney disease who also have symptomatic chronic heart failure as a comorbidity",
+      "population_de": "Erwachsene mit chronischer Niereninsuffizienz mit zusätzlich symptomatischer, chronischer Herzinsuffizienz als Komorbidität",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "This is a joint figure for groups a and b together and must not be added up. No separate calculation by heart failure status was available. The G-BA considers the figure an overestimate, with uncertainty mainly because all patients in stages 1, 2 and 5 of chronic kidney disease were included.",
+        "low": 2520200,
+        "high": 3409200,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Optimised standard therapy for chronic kidney disease, taking account of the underlying disease and common comorbidities (such as diabetes, high blood pressure, dyslipoproteinaemia and anaemia)",
+          "condition": "Treatment is chosen for each patient. It includes an ACE inhibitor or angiotensin receptor blocker unless contraindicated or not tolerated.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "DAPA-HF",
+        "DECLARE-TIMI 58"
+      ],
+      "additional_evidence_ids": [
+        "META-01",
+        "META-02"
+      ],
+      "lead_trial_basis": "The G-BA used only the DAPA-HF patients with chronic kidney disease (eGFR below 60 ml/min/1.73 m²), about 41% of the trial. All had symptomatic heart failure with reduced ejection fraction. DECLARE-TIMI 58 was submitted but not used.",
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen geringen Zusatznutzen",
+        "extent": "minor",
+        "certainty_grade": "hint",
+        "comparator": "Optimised standard therapy",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              18
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA found a hint of a minor added benefit of dapagliflozin over optimised standard therapy. In the DAPA-HF patients with chronic kidney disease, fewer were hospitalised or had serious adverse events than with placebo, each on top of standard therapy, while deaths and end-stage renal disease did not differ significantly. The certainty is low because details of treatment optimisation and albuminuria were missing and non-serious adverse events were not fully recorded.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "ALL_CAUSE_MORTALITY",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_DEATH"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "There was no statistically significant difference between the arms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                17
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "HOSPITALISATION_ALL_CAUSE",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_HOSP"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Statistically significantly fewer patients were hospitalised with dapagliflozin. This is one of the two advantages on which the G-BA bases the added benefit.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16,
+                17,
+                18
+              ]
+            }
+          ],
+          "tag": "Favourable"
+        },
+        {
+          "endpoint_code": "ESRD",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_ESRD",
+            "GBA_b_EGFR15",
+            "GBA_b_DIALYSIS",
+            "GBA_b_TRANSPLANT"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "Neither the combined endpoint nor its components showed a statistically significant difference.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                17
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "RENAL_COMPOSITE",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_RENAL"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "There was no statistically significant difference. The G-BA shows this broader composite only as additional information.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "EGFR_DECLINE_50",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_EGFR50"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "There was no statistically significant difference. Views within the G-BA differ on whether the endpoint is relevant to patients, but this does not affect the extent of added benefit.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "RENAL_DEATH",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_RENALDEATH"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA considers a separate analysis of renal death unsuitable because of competing events such as cardiac deaths. It shows the figures only as additional information.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "MYOCARDIAL_INFARCTION",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_MI"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "There was no statistically significant difference between the arms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16,
+                17
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "STROKE",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_STROKE"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "There was no statistically significant difference between the arms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16,
+                17
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_VAS"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "There was no statistically significant difference in the share of patients who improved by at least 15 points.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16,
+                17
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "KCCQ",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_KCCQ"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The company did not submit analyses for the subpopulation with chronic kidney disease. The G-BA can draw no conclusion on quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_SAE"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Statistically significantly fewer patients had serious adverse events with dapagliflozin. This is one of the two advantages on which the G-BA bases the added benefit.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16,
+                17,
+                18
+              ]
+            }
+          ],
+          "tag": "Favourable"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_STOP"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "There was no statistically significant difference between the arms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "SPECIFIC_AE",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_CHESTPAIN",
+            "GBA_b_RESPIRATORY"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Serious non-cardiac chest pain and serious respiratory, thoracic and mediastinal disorders were both statistically significantly less frequent with dapagliflozin. The G-BA lists them as part of the advantage in side effects.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                17,
+                18
+              ]
+            }
+          ],
+          "tag": "Favourable"
+        },
+        {
+          "endpoint_code": "DIABETIC_KETOACIDOSIS",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_DKA"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "There was no difference, because no events occurred in either arm.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                17,
+                18
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "GENITAL_URINARY_INFECTIONS",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_GU"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The data are not usable. Mainly non-serious infections are expected, and these were probably not fully recorded.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16,
+                17
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "DAPA-HF",
+          "analysis_ids": [
+            "GBA_b_AE"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "reduces",
+          "agency_reason": "Adverse events of all severities were not recorded systematically, so side effects cannot be fully judged. The G-BA gives this as one reason for the low certainty.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16,
+                17,
+                18
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "Advantage in all-cause hospitalisation",
+          "Advantage in serious adverse events, including serious non-cardiac chest pain and serious respiratory disorders"
+        ],
+        "limitations": [
+          "There was no detailed information on how standard therapy was optimised during the trial.",
+          "The share of patients with albuminuria is unknown because the urinary albumin-to-creatinine ratio was not measured.",
+          "Adverse events of all severities were not recorded systematically, so side effects cannot be fully judged.",
+          "No quality of life analyses were submitted for the subpopulation with chronic kidney disease."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "All-cause hospitalisation",
+            "text": "In the DAPA-HF subpopulation with chronic kidney disease, 367 of 960 patients (38.2%) were hospitalised with dapagliflozin and 440 of 962 (45.7%) with placebo, each added to standard therapy. The relative risk was 0.84 (95% confidence interval 0.75 to 0.93). The G-BA counts this as an advantage in morbidity.",
+            "endpoint_codes": [
+              "HOSPITALISATION_ALL_CAUSE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Side effects",
+            "text": "Serious adverse events, not counting kidney and heart events, affected 28.9% of patients with dapagliflozin and 33.5% with placebo. Serious non-cardiac chest pain and serious respiratory disorders were also less frequent. Stopping treatment because of adverse events did not differ significantly. Data on genital and urinary tract infections were not usable, because non-serious events were not fully recorded.",
+            "endpoint_codes": [
+              "SAE",
+              "SPECIFIC_AE",
+              "AE_STOP",
+              "GENITAL_URINARY_INFECTIONS",
+              "AE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  10,
+                  11
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Mortality and kidney failure",
+            "text": "Deaths from any cause did not differ significantly: 14.9% with dapagliflozin and 17.4% with placebo (hazard ratio 0.85, 95% confidence interval 0.68 to 1.07). End-stage renal disease was rare, at 1.4% and 0.8%, also without a significant difference. The broader kidney endpoints, heart attacks and strokes showed no significant difference either.",
+            "endpoint_codes": [
+              "ALL_CAUSE_MORTALITY",
+              "ESRD",
+              "RENAL_COMPOSITE",
+              "EGFR_DECLINE_50",
+              "MYOCARDIAL_INFARCTION",
+              "STROKE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16,
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Health status and quality of life",
+            "text": "Improvement in health status on the EQ-5D visual analogue scale did not differ significantly. The company did not submit the heart failure quality of life questionnaire (KCCQ) for the patients with chronic kidney disease, so the G-BA could draw no conclusion on quality of life.",
+            "endpoint_codes": [
+              "EQ_5D_VAS",
+              "KCCQ"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Certainty",
+            "text": "The G-BA rated the certainty as a hint. About 60% of the subpopulation had their kidney medication changed during the trial, but it is not known whether drugs were started, increased or reduced. The share of patients with albuminuria is unknown, and side effects could not be fully judged.",
+            "endpoint_codes": [
+              "AE"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  18
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              8,
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              16,
+              17,
+              18
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "DAPA-CKD",
+      "registry_id": "NCT03036150",
+      "role": "Pivotal trial for patient group a",
+      "design": {
+        "phase": null,
+        "randomised": true,
+        "masking": "double-blind",
+        "population": "Adults with chronic kidney disease and albuminuria, with or without type 2 diabetes",
+        "eligibility": "eGFR of 25 to 75 ml/min/1.73 m² and a urinary albumin-to-creatinine ratio of 200 to 5000 mg/g; ACE inhibitor or angiotensin receptor blocker at a stable, maximum tolerated dose for at least 4 weeks before entry",
+        "interventions": [
+          "Dapagliflozin 10 mg once daily plus individual standard therapy"
+        ],
+        "trial_control_arms": [
+          "Placebo plus individual standard therapy"
+        ],
+        "randomised_n": 4304,
+        "randomised_by_arm": [
+          {
+            "arm": "Dapagliflozin",
+            "n": 2152
+          },
+          {
+            "arm": "Placebo",
+            "n": 2152
+          }
+        ],
+        "treated_by_arm": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods and Results"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1056/nejmoa2024816",
+        "publication_title": "Dapagliflozin in Patients with Chronic Kidney Disease.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "CKD_CV_COMPOSITE"
+      ],
+      "secondary_endpoints": [
+        "RENAL_COMPOSITE",
+        "CV_DEATH_HHF",
+        "ALL_CAUSE_MORTALITY"
+      ],
+      "hierarchy_gap": "Only the abstract was available. It names the primary outcome but does not label the other outcomes as secondary or give their testing order.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "CKD_CV_COMPOSITE",
+          "label": "eGFR decline, ESRD, or renal or cardiovascular death",
+          "definition": "Sustained eGFR decline of at least 50%, end-stage kidney disease, or death from renal or cardiovascular causes",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_CKD_PRIMARY",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2024816",
+              "locator": "Abstract, Results",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff date.",
+              "population": "All randomised participants",
+              "measurement": "Patients with a primary outcome event",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "197/2152 (9.2%)",
+                  "events": 197,
+                  "n": 2152,
+                  "percent": 9.2
+                },
+                "comparator": {
+                  "text": "312/2152 (14.5%)",
+                  "events": 312,
+                  "n": 2152,
+                  "percent": 14.5
+                },
+                "effect": {
+                  "text": "HR 0.61 (95% CI 0.51 to 0.72), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.61,
+                  "ci95": [
+                    0.51,
+                    0.72
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "follow_up": "Median 2.4 years"
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "ALL_CAUSE_MORTALITY",
+          "label": "All-cause mortality",
+          "analyses": [
+            {
+              "id": "P_CKD_DEATH",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2024816",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff date.",
+              "population": "All randomised participants",
+              "measurement": "Deaths from any cause",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "101/2152 (4.7%)",
+                  "events": 101,
+                  "n": 2152,
+                  "percent": 4.7
+                },
+                "comparator": {
+                  "text": "146/2152 (6.8%)",
+                  "events": 146,
+                  "n": 2152,
+                  "percent": 6.8
+                },
+                "effect": {
+                  "text": "HR 0.69 (95% CI 0.53 to 0.88), p = 0.004",
+                  "measure": "HR",
+                  "estimate": 0.69,
+                  "ci95": [
+                    0.53,
+                    0.88
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.004
+                }
+              },
+              "follow_up": "Median 2.4 years"
+            },
+            {
+              "id": "GBA_a_DEATH",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    14
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with an event; time to first event",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "101/2152 (4.7%)",
+                  "events": 101,
+                  "n": 2152,
+                  "percent": 4.7
+                },
+                "comparator": {
+                  "text": "146/2152 (6.8%)",
+                  "events": 146,
+                  "n": 2152,
+                  "percent": 6.8
+                },
+                "effect": {
+                  "text": "HR 0.69 (95% CI 0.53 to 0.89), p = 0.003",
+                  "measure": "HR",
+                  "estimate": 0.69,
+                  "ci95": [
+                    0.53,
+                    0.89
+                  ],
+                  "absolute_difference": "2.1%",
+                  "p_operator": "=",
+                  "p_value": 0.003
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "CV_DEATH_HHF",
+          "label": "Cardiovascular death or hospitalisation for heart failure",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_CKD_CVHHF",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2024816",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff date.",
+              "population": "All randomised participants",
+              "measurement": "Time to death from cardiovascular causes or hospitalisation for heart failure",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "effect": {
+                  "text": "HR 0.71 (95% CI 0.55 to 0.92), p = 0.009",
+                  "measure": "HR",
+                  "estimate": 0.71,
+                  "ci95": [
+                    0.55,
+                    0.92
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.009
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "RENAL_COMPOSITE",
+          "label": "Kidney composite outcome (eGFR decline, ESRD or renal death)",
+          "definition": "Confirmed sustained eGFR decline of at least 50%, end-stage renal disease or renal death",
+          "source_term": "renale Morbidität (kombinierter Endpunkt)",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_CKD_RENAL",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2024816",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff date.",
+              "population": "All randomised participants",
+              "measurement": "Time to sustained eGFR decline of at least 50%, end-stage kidney disease or death from renal causes",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "effect": {
+                  "text": "HR 0.56 (95% CI 0.45 to 0.68), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.56,
+                  "ci95": [
+                    0.45,
+                    0.68
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_a_RENAL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with an event; time to first event",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "142/2152 (6.6%)",
+                  "events": 142,
+                  "n": 2152,
+                  "percent": 6.6
+                },
+                "comparator": {
+                  "text": "243/2152 (11.3%)",
+                  "events": 243,
+                  "n": 2152,
+                  "percent": 11.3
+                },
+                "effect": {
+                  "text": "HR 0.56 (95% CI 0.45 to 0.68), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.56,
+                  "ci95": [
+                    0.45,
+                    0.68
+                  ],
+                  "absolute_difference": "4.7%",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "EGFR_DECLINE_50",
+          "label": "Sustained eGFR decline of at least 50%",
+          "source_term": "bestätigt anhaltende Reduzierung der eGFR um ≥ 50 %",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_a_EGFR50",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with an event; time to first event",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "112/2152 (5.2%)",
+                  "events": 112,
+                  "n": 2152,
+                  "percent": 5.2
+                },
+                "comparator": {
+                  "text": "201/2152 (9.3%)",
+                  "events": 201,
+                  "n": 2152,
+                  "percent": 9.3
+                },
+                "effect": {
+                  "text": "HR 0.53 (95% CI 0.42 to 0.67), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.53,
+                  "ci95": [
+                    0.42,
+                    0.67
+                  ],
+                  "absolute_difference": "4.1%",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "RENAL_DEATH",
+          "label": "Renal death",
+          "source_term": "renaler Tod",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_a_RENALDEATH",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with an event; time to first event",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "2/2152 (0.1%)",
+                  "events": 2,
+                  "n": 2152,
+                  "percent": 0.1
+                },
+                "comparator": {
+                  "text": "6/2152 (0.3%)",
+                  "events": 6,
+                  "n": 2152,
+                  "percent": 0.3
+                },
+                "effect": {
+                  "text": "HR 0.34 (95% CI 0.07 to 1.7), p = 0.17",
+                  "measure": "HR",
+                  "estimate": 0.34,
+                  "ci95": [
+                    0.07,
+                    1.7
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.17
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "ESRD",
+          "label": "End-stage renal disease (ESRD)",
+          "definition": "Sustained eGFR below 15 ml/min/1.73 m², chronic dialysis or kidney transplantation",
+          "source_term": "ESRD",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_a_ESRD",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with an event; time to first event",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "109/2152 (5.1%)",
+                  "events": 109,
+                  "n": 2152,
+                  "percent": 5.1
+                },
+                "comparator": {
+                  "text": "161/2152 (7.5%)",
+                  "events": 161,
+                  "n": 2152,
+                  "percent": 7.5
+                },
+                "effect": {
+                  "text": "HR 0.64 (95% CI 0.51 to 0.82), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.64,
+                  "ci95": [
+                    0.51,
+                    0.82
+                  ],
+                  "absolute_difference": "2.4%",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_a_EGFR15",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Component: confirmed sustained eGFR below 15 ml/min/1.73 m²",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "84/2152 (3.9%)",
+                  "events": 84,
+                  "n": 2152,
+                  "percent": 3.9
+                },
+                "comparator": {
+                  "text": "120/2152 (5.6%)",
+                  "events": 120,
+                  "n": 2152,
+                  "percent": 5.6
+                },
+                "effect": {
+                  "text": "HR 0.67 (95% CI 0.51 to 0.88), p = 0.004",
+                  "measure": "HR",
+                  "estimate": 0.67,
+                  "ci95": [
+                    0.51,
+                    0.88
+                  ],
+                  "absolute_difference": "1.7%",
+                  "p_operator": "=",
+                  "p_value": 0.004
+                }
+              }
+            },
+            {
+              "id": "GBA_a_DIALYSIS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Component: chronic dialysis",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "68/2152 (3.2%)",
+                  "events": 68,
+                  "n": 2152,
+                  "percent": 3.2
+                },
+                "comparator": {
+                  "text": "99/2152 (4.6%)",
+                  "events": 99,
+                  "n": 2152,
+                  "percent": 4.6
+                },
+                "effect": {
+                  "text": "HR 0.66 (95% CI 0.49 to 0.9), p = 0.008",
+                  "measure": "HR",
+                  "estimate": 0.66,
+                  "ci95": [
+                    0.49,
+                    0.9
+                  ],
+                  "absolute_difference": "1.4%",
+                  "p_operator": "=",
+                  "p_value": 0.008
+                }
+              }
+            },
+            {
+              "id": "GBA_a_TRANSPLANT",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Component: kidney transplantation",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "3/2152 (0.1%)",
+                  "events": 3,
+                  "n": 2152,
+                  "percent": 0.1
+                },
+                "comparator": {
+                  "text": "8/2152 (0.4%)",
+                  "events": 8,
+                  "n": 2152,
+                  "percent": 0.4
+                },
+                "effect": {
+                  "text": "HR 0.35 (95% CI 0.09 to 1.32), p = 0.105",
+                  "measure": "HR",
+                  "estimate": 0.35,
+                  "ci95": [
+                    0.09,
+                    1.32
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.105
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "CKD_STAGE_4",
+          "label": "Progression to CKD stage 4",
+          "source_term": "Erreichung des CKD-Stadium 4",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_a_STAGE4",
+              "source": "reasons",
+              "source_url": "https://www.g-ba.de/downloads/40-268-8265/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_TrG.pdf#page=12",
+              "locator": "Reasons p. 12",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                },
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with an eGFR of at least 40 ml/min/1.73 m² at randomisation who progressed to CKD stage 4",
+              "status": "unusable",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": null,
+              "gap_reason": "The analysis included only about 50% of the trial population, so it allows no statement on the whole trial population."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "HOSPITALISATION_ALL_CAUSE",
+          "label": "All-cause hospitalisation",
+          "source_term": "Gesamthospitalisierungen",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_a_HOSP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with an event; time to first event",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "567/2152 (26.3%)",
+                  "events": 567,
+                  "n": 2152,
+                  "percent": 26.3
+                },
+                "comparator": {
+                  "text": "664/2152 (30.9%)",
+                  "events": 664,
+                  "n": 2152,
+                  "percent": 30.9
+                },
+                "effect": {
+                  "text": "HR 0.83 (95% CI 0.74 to 0.93), p = 0.001",
+                  "measure": "HR",
+                  "estimate": 0.83,
+                  "ci95": [
+                    0.74,
+                    0.93
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MYOCARDIAL_INFARCTION",
+          "label": "Myocardial infarction",
+          "source_term": "Myokardinfarkte",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_a_MI",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with an event; time to first event (fatal or non-fatal)",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "40/2152 (1.9%)",
+                  "events": 40,
+                  "n": 2152,
+                  "percent": 1.9
+                },
+                "comparator": {
+                  "text": "37/2152 (1.7%)",
+                  "events": 37,
+                  "n": 2152,
+                  "percent": 1.7
+                },
+                "effect": {
+                  "text": "HR 1.07 (95% CI 0.69 to 1.68), p = 0.761",
+                  "measure": "HR",
+                  "estimate": 1.07,
+                  "ci95": [
+                    0.69,
+                    1.68
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.761
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "STROKE",
+          "label": "Stroke",
+          "source_term": "Schlaganfälle",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_a_STROKE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with an event; time to first event (fatal or non-fatal)",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "43/2152 (2%)",
+                  "events": 43,
+                  "n": 2152,
+                  "percent": 2.0
+                },
+                "comparator": {
+                  "text": "43/2152 (2%)",
+                  "events": 43,
+                  "n": 2152,
+                  "percent": 2.0
+                },
+                "effect": {
+                  "text": "HR 0.99 (95% CI 0.65 to 1.51), p = 0.967",
+                  "measure": "HR",
+                  "estimate": 0.99,
+                  "ci95": [
+                    0.65,
+                    1.51
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.967
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "analyses": [
+            {
+              "id": "GBA_a_VAS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 6",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients whose score worsened by at least 15 points (scale 0 to 100)",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "523/2152 (24.3%)",
+                  "events": 523,
+                  "n": 2152,
+                  "percent": 24.3
+                },
+                "comparator": {
+                  "text": "595/2152 (27.6%)",
+                  "events": 595,
+                  "n": 2152,
+                  "percent": 27.6
+                },
+                "effect": {
+                  "text": "RR 0.88 (95% CI 0.79 to 0.97), p = 0.012",
+                  "measure": "RR",
+                  "estimate": 0.88,
+                  "ci95": [
+                    0.79,
+                    0.97
+                  ],
+                  "absolute_difference": "3.3%",
+                  "p_operator": "=",
+                  "p_value": 0.012
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "KDQOL36",
+          "label": "Kidney disease-specific quality of life (KDQOL-36)",
+          "instrument": "KDQOL-36",
+          "source_term": "KDQOL-36",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_a_KDQOL_PCS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with an event: physical component score (PCS)",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "509/2152 (23.7%)",
+                  "events": 509,
+                  "n": 2152,
+                  "percent": 23.7
+                },
+                "comparator": {
+                  "text": "535/2152 (24.9%)",
+                  "events": 535,
+                  "n": 2152,
+                  "percent": 24.9
+                },
+                "effect": {
+                  "text": "RR 0.95 (95% CI 0.86 to 1.06), p = 0.355",
+                  "measure": "RR",
+                  "estimate": 0.95,
+                  "ci95": [
+                    0.86,
+                    1.06
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.355
+                }
+              }
+            },
+            {
+              "id": "GBA_a_KDQOL_MCS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with an event: mental component score (MCS)",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "538/2152 (25%)",
+                  "events": 538,
+                  "n": 2152,
+                  "percent": 25.0
+                },
+                "comparator": {
+                  "text": "564/2152 (26.2%)",
+                  "events": 564,
+                  "n": 2152,
+                  "percent": 26.2
+                },
+                "effect": {
+                  "text": "RR 0.95 (95% CI 0.86 to 1.06), p = 0.364",
+                  "measure": "RR",
+                  "estimate": 0.95,
+                  "ci95": [
+                    0.86,
+                    1.06
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.364
+                }
+              }
+            },
+            {
+              "id": "GBA_a_KDQOL_BURDEN",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with an event: burden of kidney disease",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "613/2152 (28.5%)",
+                  "events": 613,
+                  "n": 2152,
+                  "percent": 28.5
+                },
+                "comparator": {
+                  "text": "598/2152 (27.8%)",
+                  "events": 598,
+                  "n": 2152,
+                  "percent": 27.8
+                },
+                "effect": {
+                  "text": "RR 1.03 (95% CI 0.93 to 1.13), p = 0.611",
+                  "measure": "RR",
+                  "estimate": 1.03,
+                  "ci95": [
+                    0.93,
+                    1.13
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.611
+                }
+              }
+            },
+            {
+              "id": "GBA_a_KDQOL_SYMPTOMS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with an event: symptoms and problems of kidney disease",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "307/2152 (14.3%)",
+                  "events": 307,
+                  "n": 2152,
+                  "percent": 14.3
+                },
+                "comparator": {
+                  "text": "352/2152 (16.4%)",
+                  "events": 352,
+                  "n": 2152,
+                  "percent": 16.4
+                },
+                "effect": {
+                  "text": "RR 0.87 (95% CI 0.76 to 1), p = 0.057",
+                  "measure": "RR",
+                  "estimate": 0.87,
+                  "ci95": [
+                    0.76,
+                    1.0
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.057
+                }
+              }
+            },
+            {
+              "id": "GBA_a_KDQOL_EFFECTS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with an event: effects of kidney disease on daily life",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "367/2152 (17.1%)",
+                  "events": 367,
+                  "n": 2152,
+                  "percent": 17.1
+                },
+                "comparator": {
+                  "text": "422/2152 (19.6%)",
+                  "events": 422,
+                  "n": 2152,
+                  "percent": 19.6
+                },
+                "effect": {
+                  "text": "RR 0.87 (95% CI 0.77 to 0.99), p = 0.03",
+                  "measure": "RR",
+                  "estimate": 0.87,
+                  "ci95": [
+                    0.77,
+                    0.99
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.03
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "GBA_a_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with any adverse event",
+              "status": "unavailable",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": null,
+              "gap_reason": "Not recorded as an endpoint. Non-serious adverse events were collected only if they led to stopping treatment or a dose change, or were on the company's predefined list."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "GBA_a_SAE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 7",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with a serious adverse event, excluding disease-related events (kidney and urinary disorders, cardiac disorders)",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "550/2149 (25.6%)",
+                  "events": 550,
+                  "n": 2149,
+                  "percent": 25.6
+                },
+                "comparator": {
+                  "text": "631/2149 (29.4%)",
+                  "events": 631,
+                  "n": 2149,
+                  "percent": 29.4
+                },
+                "effect": {
+                  "text": "RR 0.87 (95% CI 0.79 to 0.96), p = 0.006",
+                  "measure": "RR",
+                  "estimate": 0.87,
+                  "ci95": [
+                    0.79,
+                    0.96
+                  ],
+                  "absolute_difference": "3.8%",
+                  "p_operator": "=",
+                  "p_value": 0.006
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "GBA_a_STOP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 7",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients who stopped treatment because of adverse events, excluding disease-related events (kidney and urinary disorders, cardiac disorders)",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "99/2149 (4.6%)",
+                  "events": 99,
+                  "n": 2149,
+                  "percent": 4.6
+                },
+                "comparator": {
+                  "text": "93/2149 (4.3%)",
+                  "events": 93,
+                  "n": 2149,
+                  "percent": 4.3
+                },
+                "effect": {
+                  "text": "RR 1.07 (95% CI 0.81 to 1.4), p = 0.658",
+                  "measure": "RR",
+                  "estimate": 1.07,
+                  "ci95": [
+                    0.81,
+                    1.4
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.658
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SPECIFIC_AE",
+          "label": "Specific adverse events",
+          "analyses": [
+            {
+              "id": "GBA_a_PNEUMONIA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Serious pneumonia",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "44/2149 (2%)",
+                  "events": 44,
+                  "n": 2149,
+                  "percent": 2.0
+                },
+                "comparator": {
+                  "text": "70/2149 (3.3%)",
+                  "events": 70,
+                  "n": 2149,
+                  "percent": 3.3
+                },
+                "effect": {
+                  "text": "RR 0.63 (95% CI 0.43 to 0.91), p = 0.014",
+                  "measure": "RR",
+                  "estimate": 0.63,
+                  "ci95": [
+                    0.43,
+                    0.91
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.014
+                }
+              }
+            },
+            {
+              "id": "GBA_a_METABOLIC",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Serious metabolism and nutrition disorders",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "49/2149 (2.3%)",
+                  "events": 49,
+                  "n": 2149,
+                  "percent": 2.3
+                },
+                "comparator": {
+                  "text": "84/2149 (3.9%)",
+                  "events": 84,
+                  "n": 2149,
+                  "percent": 3.9
+                },
+                "effect": {
+                  "text": "RR 0.58 (95% CI 0.41 to 0.83), p = 0.002",
+                  "measure": "RR",
+                  "estimate": 0.58,
+                  "ci95": [
+                    0.41,
+                    0.83
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.002
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "DIABETIC_KETOACIDOSIS",
+          "label": "Diabetic ketoacidosis",
+          "source_term": "Diabetische Ketoacidosen",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_a_DKA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 7",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with probable or definite ketoacidosis, adjudicated by an endpoint committee",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "0/2149 (0%)",
+                  "events": 0,
+                  "n": 2149,
+                  "percent": 0
+                },
+                "comparator": {
+                  "text": "2/2149 (0.1%)",
+                  "events": 2,
+                  "n": 2149,
+                  "percent": 0.1
+                },
+                "effect": {
+                  "text": "RR 0.2 (95% CI 0.01 to 4.16), p = 0.212",
+                  "measure": "RR",
+                  "estimate": 0.2,
+                  "ci95": [
+                    0.01,
+                    4.16
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.212
+                }
+              },
+              "note": "A correction factor of 0.5 was used because one arm had no events."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "GENITAL_URINARY_INFECTIONS",
+          "label": "Genital and urinary tract infections",
+          "source_term": "Genitalinfektionen; Harnwegsinfektionen",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_a_GU",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-CKD trial population",
+              "measurement": "Patients with a genital or urinary tract infection",
+              "status": "unusable",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": null,
+              "gap_reason": "Non-serious genital and urinary tract infections were probably not fully recorded, because they were not listed as events of special interest in the study protocols."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "trial_id": "DAPA-HF",
+      "registry_id": "NCT03036124",
+      "role": "Pivotal trial for patient group b; the G-BA used the subpopulation with chronic kidney disease",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "double-blind",
+        "population": "Patients with symptomatic heart failure (New York Heart Association class II to IV) with reduced ejection fraction, with or without type 2 diabetes",
+        "eligibility": "Left ventricular ejection fraction of 40% or less and unchanged, optimised standard heart failure therapy for at least 4 weeks before entry. The subpopulation used by the G-BA had an eGFR below 60 ml/min/1.73 m², about 41% of the trial.",
+        "interventions": [
+          "Dapagliflozin 10 mg once daily plus standard heart failure therapy"
+        ],
+        "trial_control_arms": [
+          "Placebo plus standard heart failure therapy"
+        ],
+        "randomised_n": 4744,
+        "randomised_by_arm": [
+          {
+            "arm": "Dapagliflozin",
+            "n": 2373
+          },
+          {
+            "arm": "Placebo",
+            "n": 2371
+          }
+        ],
+        "treated_by_arm": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          },
+          {
+            "source": "publication2",
+            "locator": "Abstract, Methods and Results"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1056/nejmoa1911303",
+        "publication_title": "Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "CV_DEATH_WORSENING_HF"
+      ],
+      "secondary_endpoints": [
+        "ALL_CAUSE_MORTALITY"
+      ],
+      "hierarchy_gap": "Only the abstract was available. It names the primary outcome but does not label the other outcomes as secondary or give their testing order.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "CV_DEATH_WORSENING_HF",
+          "label": "Cardiovascular death or worsening heart failure",
+          "definition": "Hospitalisation or an urgent visit resulting in intravenous therapy for heart failure, or cardiovascular death",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_HF_PRIMARY",
+              "source": "publication2",
+              "source_url": "https://doi.org/10.1056/nejmoa1911303",
+              "locator": "Abstract, Results",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff date.",
+              "population": "All randomised patients (whole trial, with and without chronic kidney disease)",
+              "measurement": "Patients with a primary outcome event",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "386/2373 (16.3%)",
+                  "events": 386,
+                  "n": 2373,
+                  "percent": 16.3
+                },
+                "comparator": {
+                  "text": "502/2371 (21.2%)",
+                  "events": 502,
+                  "n": 2371,
+                  "percent": 21.2
+                },
+                "effect": {
+                  "text": "HR 0.74 (95% CI 0.65 to 0.85), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.74,
+                  "ci95": [
+                    0.65,
+                    0.85
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "follow_up": "Median 18.2 months"
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "ALL_CAUSE_MORTALITY",
+          "label": "All-cause mortality",
+          "analyses": [
+            {
+              "id": "P_HF_DEATH",
+              "source": "publication2",
+              "source_url": "https://doi.org/10.1056/nejmoa1911303",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff date.",
+              "population": "All randomised patients (whole trial, with and without chronic kidney disease)",
+              "measurement": "Deaths from any cause",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "276/2373 (11.6%)",
+                  "events": 276,
+                  "n": 2373,
+                  "percent": 11.6
+                },
+                "comparator": {
+                  "text": "329/2371 (13.9%)",
+                  "events": 329,
+                  "n": 2371,
+                  "percent": 13.9
+                },
+                "effect": {
+                  "text": "HR 0.83 (95% CI 0.71 to 0.97)",
+                  "measure": "HR",
+                  "estimate": 0.83,
+                  "ci95": [
+                    0.71,
+                    0.97
+                  ]
+                }
+              },
+              "follow_up": "Median 18.2 months"
+            },
+            {
+              "id": "GBA_b_DEATH",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Patients with an event; time to first event",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "143/962 (14.9%)",
+                  "events": 143,
+                  "n": 962,
+                  "percent": 14.9
+                },
+                "comparator": {
+                  "text": "168/964 (17.4%)",
+                  "events": 168,
+                  "n": 964,
+                  "percent": 17.4
+                },
+                "effect": {
+                  "text": "HR 0.85 (95% CI 0.68 to 1.07), p = 0.162",
+                  "measure": "HR",
+                  "estimate": 0.85,
+                  "ci95": [
+                    0.68,
+                    1.07
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.162
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "RENAL_COMPOSITE",
+          "label": "Kidney composite outcome (eGFR decline, ESRD or renal death)",
+          "definition": "Confirmed sustained eGFR decline of at least 50%, end-stage renal disease or renal death",
+          "source_term": "renale Morbidität (kombinierter Endpunkt)",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_b_RENAL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Patients with an event; time to first event",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "18/962 (1.9%)",
+                  "events": 18,
+                  "n": 962,
+                  "percent": 1.9
+                },
+                "comparator": {
+                  "text": "19/964 (2%)",
+                  "events": 19,
+                  "n": 964,
+                  "percent": 2.0
+                },
+                "effect": {
+                  "text": "HR 0.96 (95% CI 0.5 to 1.82), p = 0.893",
+                  "measure": "HR",
+                  "estimate": 0.96,
+                  "ci95": [
+                    0.5,
+                    1.82
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.893
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "EGFR_DECLINE_50",
+          "label": "Sustained eGFR decline of at least 50%",
+          "source_term": "bestätigt anhaltende Reduzierung der eGFR um ≥ 50 %",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_b_EGFR50",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Patients with an event; time to first event",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "7/962 (0.7%)",
+                  "events": 7,
+                  "n": 962,
+                  "percent": 0.7
+                },
+                "comparator": {
+                  "text": "10/964 (1%)",
+                  "events": 10,
+                  "n": 964,
+                  "percent": 1.0
+                },
+                "effect": {
+                  "text": "HR 0.7 (95% CI 0.27 to 1.85), p = 0.476",
+                  "measure": "HR",
+                  "estimate": 0.7,
+                  "ci95": [
+                    0.27,
+                    1.85
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.476
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "RENAL_DEATH",
+          "label": "Renal death",
+          "source_term": "renaler Tod",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_b_RENALDEATH",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Patients with an event; time to first event",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "0/962 (0%)",
+                  "events": 0,
+                  "n": 962,
+                  "percent": 0
+                },
+                "comparator": {
+                  "text": "1/964 (0.1%)",
+                  "events": 1,
+                  "n": 964,
+                  "percent": 0.1
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": null,
+                  "text": "HR not calculated"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "ESRD",
+          "label": "End-stage renal disease (ESRD)",
+          "definition": "Sustained eGFR below 15 ml/min/1.73 m², chronic dialysis or kidney transplantation",
+          "source_term": "ESRD",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_b_ESRD",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Patients with an event; time to first event",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "13/962 (1.4%)",
+                  "events": 13,
+                  "n": 962,
+                  "percent": 1.4
+                },
+                "comparator": {
+                  "text": "8/964 (0.8%)",
+                  "events": 8,
+                  "n": 964,
+                  "percent": 0.8
+                },
+                "effect": {
+                  "text": "HR 1.64 (95% CI 0.68 to 3.97), p = 0.264",
+                  "measure": "HR",
+                  "estimate": 1.64,
+                  "ci95": [
+                    0.68,
+                    3.97
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.264
+                }
+              }
+            },
+            {
+              "id": "GBA_b_EGFR15",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Component: confirmed sustained eGFR below 15 ml/min/1.73 m²",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "1/962 (0.1%)",
+                  "events": 1,
+                  "n": 962,
+                  "percent": 0.1
+                },
+                "comparator": {
+                  "text": "0/964 (0%)",
+                  "events": 0,
+                  "n": 964,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": null,
+                  "text": "HR not calculated"
+                }
+              }
+            },
+            {
+              "id": "GBA_b_DIALYSIS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Component: chronic dialysis",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "13/962 (1.4%)",
+                  "events": 13,
+                  "n": 962,
+                  "percent": 1.4
+                },
+                "comparator": {
+                  "text": "8/964 (0.8%)",
+                  "events": 8,
+                  "n": 964,
+                  "percent": 0.8
+                },
+                "effect": {
+                  "text": "HR 1.64 (95% CI 0.68 to 3.96), p = 0.265",
+                  "measure": "HR",
+                  "estimate": 1.64,
+                  "ci95": [
+                    0.68,
+                    3.96
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.265
+                }
+              }
+            },
+            {
+              "id": "GBA_b_TRANSPLANT",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Component: kidney transplantation",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "0/962 (0%)",
+                  "events": 0,
+                  "n": 962,
+                  "percent": 0
+                },
+                "comparator": {
+                  "text": "0/964 (0%)",
+                  "events": 0,
+                  "n": 964,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": null,
+                  "text": "No estimate printed; no events in either arm"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "HOSPITALISATION_ALL_CAUSE",
+          "label": "All-cause hospitalisation",
+          "source_term": "Gesamthospitalisierungen",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_b_HOSP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=9",
+              "locator": "Decision p. 9, 10",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Patients with at least one hospitalisation",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "367/960 (38.2%)",
+                  "events": 367,
+                  "n": 960,
+                  "percent": 38.2
+                },
+                "comparator": {
+                  "text": "440/962 (45.7%)",
+                  "events": 440,
+                  "n": 962,
+                  "percent": 45.7
+                },
+                "effect": {
+                  "text": "RR 0.84 (95% CI 0.75 to 0.93), p < 0.001",
+                  "measure": "RR",
+                  "estimate": 0.84,
+                  "ci95": [
+                    0.75,
+                    0.93
+                  ],
+                  "absolute_difference": "7.5%",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MYOCARDIAL_INFARCTION",
+          "label": "Myocardial infarction",
+          "source_term": "Myokardinfarkte",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_b_MI",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Patients with an event; time to first event (fatal or non-fatal)",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "22/962 (2.3%)",
+                  "events": 22,
+                  "n": 962,
+                  "percent": 2.3
+                },
+                "comparator": {
+                  "text": "21/964 (2.2%)",
+                  "events": 21,
+                  "n": 964,
+                  "percent": 2.2
+                },
+                "effect": {
+                  "text": "HR 1.06 (95% CI 0.58 to 1.93), p = 0.842",
+                  "measure": "HR",
+                  "estimate": 1.06,
+                  "ci95": [
+                    0.58,
+                    1.93
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.842
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "STROKE",
+          "label": "Stroke",
+          "source_term": "Schlaganfälle",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_b_STROKE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Patients with an event; time to first event (fatal or non-fatal)",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "22/962 (2.3%)",
+                  "events": 22,
+                  "n": 962,
+                  "percent": 2.3
+                },
+                "comparator": {
+                  "text": "23/964 (2.4%)",
+                  "events": 23,
+                  "n": 964,
+                  "percent": 2.4
+                },
+                "effect": {
+                  "text": "HR 0.95 (95% CI 0.53 to 1.7), p = 0.86",
+                  "measure": "HR",
+                  "estimate": 0.95,
+                  "ci95": [
+                    0.53,
+                    1.7
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.86
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "analyses": [
+            {
+              "id": "GBA_b_VAS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=9",
+              "locator": "Decision p. 9, 11",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9,
+                    11
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Patients whose score improved by at least 15 points (scale 0 to 100)",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "241/845 (28.5%)",
+                  "events": 241,
+                  "n": 845,
+                  "percent": 28.5
+                },
+                "comparator": {
+                  "text": "218/835 (26.1%)",
+                  "events": 218,
+                  "n": 835,
+                  "percent": 26.1
+                },
+                "effect": {
+                  "text": "RR 1.09 (95% CI 0.93 to 1.28), p = 0.267",
+                  "measure": "RR",
+                  "estimate": 1.09,
+                  "ci95": [
+                    0.93,
+                    1.28
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.267
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "KCCQ",
+          "label": "Heart failure-specific quality of life (KCCQ)",
+          "instrument": "Kansas City Cardiomyopathy Questionnaire",
+          "source_term": "KCCQ",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_b_KCCQ",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=10",
+              "locator": "Decision p. 10",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Kansas City Cardiomyopathy Questionnaire",
+              "status": "unavailable",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": null,
+              "gap_reason": "The company did not submit KCCQ analyses for the subpopulation with chronic kidney disease."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "GBA_b_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=10",
+              "locator": "Decision p. 10, 11",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Patients with any adverse event",
+              "status": "unavailable",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": null,
+              "gap_reason": "Not recorded as an endpoint. Non-serious adverse events were collected only if they led to stopping treatment or a dose change, or were on the company's predefined list."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "GBA_b_SAE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=10",
+              "locator": "Decision p. 10, 11",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Patients with a serious adverse event, excluding disease-related events (kidney and urinary disorders, cardiac disorders)",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "277/960 (28.9%)",
+                  "events": 277,
+                  "n": 960,
+                  "percent": 28.9
+                },
+                "comparator": {
+                  "text": "322/962 (33.5%)",
+                  "events": 322,
+                  "n": 962,
+                  "percent": 33.5
+                },
+                "effect": {
+                  "text": "RR 0.86 (95% CI 0.75 to 0.99), p = 0.029",
+                  "measure": "RR",
+                  "estimate": 0.86,
+                  "ci95": [
+                    0.75,
+                    0.99
+                  ],
+                  "absolute_difference": "4.6%",
+                  "p_operator": "=",
+                  "p_value": 0.029
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "GBA_b_STOP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=10",
+              "locator": "Decision p. 10, 11",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Patients who stopped treatment because of adverse events, excluding disease-related events (kidney and urinary disorders, cardiac disorders)",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "36/960 (3.8%)",
+                  "events": 36,
+                  "n": 960,
+                  "percent": 3.8
+                },
+                "comparator": {
+                  "text": "30/962 (3.1%)",
+                  "events": 30,
+                  "n": 962,
+                  "percent": 3.1
+                },
+                "effect": {
+                  "text": "RR 1.2 (95% CI 0.75 to 1.94), p = 0.447",
+                  "measure": "RR",
+                  "estimate": 1.2,
+                  "ci95": [
+                    0.75,
+                    1.94
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.447
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SPECIFIC_AE",
+          "label": "Specific adverse events",
+          "analyses": [
+            {
+              "id": "GBA_b_CHESTPAIN",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=10",
+              "locator": "Decision p. 10",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    17
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Serious non-cardiac chest pain",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "1/960 (0.1%)",
+                  "events": 1,
+                  "n": 960,
+                  "percent": 0.1
+                },
+                "comparator": {
+                  "text": "10/962 (1%)",
+                  "events": 10,
+                  "n": 962,
+                  "percent": 1.0
+                },
+                "effect": {
+                  "text": "RR 0.1 (95% CI 0.01 to 0.78), p = 0.007",
+                  "measure": "RR",
+                  "estimate": 0.1,
+                  "ci95": [
+                    0.01,
+                    0.78
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.007
+                }
+              }
+            },
+            {
+              "id": "GBA_b_RESPIRATORY",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=10",
+              "locator": "Decision p. 10, 11",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    17
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Serious respiratory, thoracic and mediastinal disorders",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "22/960 (2.3%)",
+                  "events": 22,
+                  "n": 960,
+                  "percent": 2.3
+                },
+                "comparator": {
+                  "text": "53/962 (5.5%)",
+                  "events": 53,
+                  "n": 962,
+                  "percent": 5.5
+                },
+                "effect": {
+                  "text": "RR 0.42 (95% CI 0.26 to 0.68), p < 0.001",
+                  "measure": "RR",
+                  "estimate": 0.42,
+                  "ci95": [
+                    0.26,
+                    0.68
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "DIABETIC_KETOACIDOSIS",
+          "label": "Diabetic ketoacidosis",
+          "source_term": "Diabetische Ketoacidosen",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_b_DKA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=10",
+              "locator": "Decision p. 10, 11",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    17
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Patients with probable or definite ketoacidosis, adjudicated by an endpoint committee",
+              "status": "reported",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": {
+                "intervention": {
+                  "text": "0/960 (0%)",
+                  "events": 0,
+                  "n": 960,
+                  "percent": 0
+                },
+                "comparator": {
+                  "text": "0/962 (0%)",
+                  "events": 0,
+                  "n": 962,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": null,
+                  "text": "No estimate printed; no events in either arm"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "GENITAL_URINARY_INFECTIONS",
+          "label": "Genital and urinary tract infections",
+          "source_term": "Genitalinfektionen; Harnwegsinfektionen",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_b_GU",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf#page=10",
+              "locator": "Decision p. 10",
+              "group_ids": [
+                "DE-GBA-2021-09-01-D-713-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16,
+                    17
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA documents give no data cutoff date.",
+              "population": "DAPA-HF subpopulation with chronic kidney disease (eGFR below 60 ml/min/1.73 m²)",
+              "measurement": "Patients with a genital or urinary tract infection",
+              "status": "unusable",
+              "intervention": "Dapagliflozin plus optimised standard therapy",
+              "comparator": "Placebo plus optimised standard therapy",
+              "data": null,
+              "gap_reason": "Non-serious genital and urinary tract infections were probably not fully recorded, because they were not listed as events of special interest in the study protocols."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "trial_id": "DECLARE-TIMI 58",
+      "registry_id": null,
+      "role": "Submitted as part of a meta-analysis; not used by the G-BA",
+      "design": {
+        "phase": null,
+        "randomised": true,
+        "masking": "double-blind",
+        "population": "Patients with type 2 diabetes and high cardiovascular risk",
+        "eligibility": "The subpopulation with chronic kidney disease had an eGFR below 60 ml/min/1.73 m² and/or a raised urinary albumin-to-creatinine ratio. It made up 34% of the trial.",
+        "interventions": [
+          "Dapagliflozin"
+        ],
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": null,
+        "randomised_by_arm": [],
+        "treated_by_arm": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "verification_access": null
+      },
+      "paper_gap": "No paper was extracted because the G-BA did not use this trial.",
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "hierarchy_gap": "The G-BA documents do not describe the endpoints of this excluded trial.",
+      "endpoints": [],
+      "exclusion_reason": "It was doubtful whether the appropriate comparator was adequately implemented in the subpopulation with chronic kidney disease: SGLT2 inhibitors were not allowed in the control arm and liraglutide was hardly used. About 80% of these patients had an eGFR above 60 ml/min/1.73 m². The G-BA expected no relevant findings beyond DAPA-CKD and DAPA-HF."
+    }
+  ],
+  "additional_evidence": [
+    {
+      "evidence_id": "META-01",
+      "type": "meta_analysis",
+      "type_detail": "meta-analysis of individual patient data",
+      "question": "Supportive evidence on dapagliflozin in chronic kidney disease",
+      "population": "DAPA-CKD and the subpopulations with chronic kidney disease in DAPA-HF and DECLARE-TIMI 58",
+      "period": null,
+      "intervention": "Dapagliflozin",
+      "comparator": "Placebo",
+      "methodology": {
+        "method": "Meta-analysis of individual patient data from three randomised trials",
+        "common_comparator": null,
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "contributing_studies": [
+        {
+          "trial_id": "DAPA-CKD",
+          "role": "Whole trial",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "DAPA-HF",
+          "role": "Subpopulation with chronic kidney disease",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "DECLARE-TIMI 58",
+          "role": "Subpopulation with chronic kidney disease",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "gba_acceptance": {
+        "status": "rejected",
+        "reason": "DAPA-CKD and DAPA-HF differ in age, albuminuria, kidney function, comorbidities and results. The G-BA therefore did not derive the added benefit from a joint analysis and formed two patient groups. DECLARE-TIMI 58 was not used at all.",
+        "limitations": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "group_ids": [
+        "DE-GBA-2021-09-01-D-713-01",
+        "DE-GBA-2021-09-01-D-713-02"
+      ],
+      "endpoints": []
+    },
+    {
+      "evidence_id": "META-02",
+      "type": "meta_analysis",
+      "type_detail": "meta-analysis including renal safety trials",
+      "question": "Additional evidence on dapagliflozin in patients with kidney disease and type 2 diabetes",
+      "population": "Patients with kidney disease and type 2 diabetes in the renal safety trials",
+      "period": null,
+      "intervention": "Dapagliflozin",
+      "comparator": "Not stated in the G-BA documents",
+      "methodology": {
+        "method": "Further meta-analysis with the renal safety trials; no further details given",
+        "common_comparator": null,
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "contributing_studies": [
+        {
+          "trial_id": "DELIGHT",
+          "role": "Renal safety trial",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "DERIVE",
+          "role": "Renal safety trial",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "MB102029",
+          "role": "Renal safety trial",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "gba_acceptance": {
+        "status": "rejected",
+        "reason": "The appropriate comparator was not implemented in the renal safety trials, so the G-BA considered them not relevant.",
+        "limitations": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "group_ids": [
+        "DE-GBA-2021-09-01-D-713-01",
+        "DE-GBA-2021-09-01-D-713-02"
+      ],
+      "endpoints": []
+    }
+  ],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-09-01-D-713-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-02-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Dapagliflozin",
+            "amount": 584.56,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Optimised standard therapy",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Optimised standard therapy",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Optimised standard therapy is given in addition to dapagliflozin."
+    },
+    {
+      "group_id": "DE-GBA-2021-09-01-D-713-02",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-02-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Dapagliflozin",
+            "amount": 584.56,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Optimised standard therapy",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Optimised standard therapy",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Optimised standard therapy is given in addition to dapagliflozin."
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2021-09-01-D-713-S01",
+      "level": 1,
+      "category": "clinical",
+      "action": "audit",
+      "issue": "At the end of the section on DAPA-HF, the reasons say that DAPA-CKD is used for the assessment.",
+      "note": "The sentence repeats the wording from the DAPA-CKD section. The rest of the text and the decision show that DAPA-HF was used for group b.",
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            9,
+            17
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "field_paths": [
+        "/patient_groups/1/pivotal_trial_ids",
+        "/pivotal_trials/1/trial_id"
+      ],
+      "handling": "DAPA-HF is recorded as the trial for group b."
+    },
+    {
+      "id": "DE-GBA-2021-09-01-D-713-S02",
+      "level": 1,
+      "category": "clinical",
+      "action": "audit",
+      "issue": "The footnotes to the results tables for group a define progression to CKD stage 4, but no such result is printed in the tables.",
+      "note": "The reasons explain that this analysis was not used.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ],
+      "field_paths": [
+        "/patient_groups/0/endpoint_assessments/6"
+      ],
+      "handling": "The endpoint is recorded as not usable, without figures."
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/734/",
+      "sha256": "a698d9de33f9be0b1f8cbfb2ce2cee229fcef9f7b8813eb33c89892771ee97f3"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5282/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_BAnz.pdf",
+      "sha256": "78dbcc12dd6816926cb06628dd34558c624fd38afa06d3541817eba61ee00005",
+      "pages": 13
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8265/2022-02-17_AM-RL-XII_Dapagliflozin_D-713_TrG.pdf",
+      "sha256": "4dd4ebd0cb67f4e838e7ee97fcb5625ab72d7f044654ae80ce7bb212c798be76",
+      "pages": 25
+    },
+    "publication": {
+      "url": "https://doi.org/10.1056/nejmoa2024816",
+      "sha256": "41c310896a4c47a164b5b973fc02187bd251bc5027a5aa3f727630d2d12c754b",
+      "sha256_scope": "Europe PMC indexed abstract only, exact UTF-8 abstractText field. The original extraction file was not supplied.",
+      "abstract_lookup_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1056/nejmoa2024816&format=json&resultType=core",
+      "abstract_id": "MED:32970396",
+      "trial_ids": [
+        "DAPA-CKD"
+      ]
+    },
+    "publication2": {
+      "url": "https://doi.org/10.1056/nejmoa1911303",
+      "sha256": "384869422647c1f3042d248d34d02a09ffe753952f4d064554b84befc0541953",
+      "sha256_scope": "Europe PMC indexed abstract only, exact UTF-8 abstractText field. The original extraction file was not supplied.",
+      "abstract_lookup_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1056/nejmoa1911303&format=json&resultType=core",
+      "abstract_id": "MED:31535829",
+      "trial_ids": [
+        "DAPA-HF"
+      ]
+    }
+  }
+}

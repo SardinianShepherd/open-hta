@@ -1,0 +1,2078 @@
+{
+  "record_id": "DE-GBA-2022-07-01-D-835",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Paxlovid",
+    "indication": "Adults with COVID-19 who do not need supplemental oxygen and are at increased risk of severe COVID-19",
+    "patient_groups": 1,
+    "added_benefit": "considerable",
+    "certainty": "hint",
+    "source_inconsistencies": 2,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Paxlovid",
+    "active_substance": "Nirmatrelvir/ritonavir",
+    "active_substance_de": "Nirmatrelvir/Ritonavir",
+    "company": "Pfizer Pharma GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Coronavirus disease 2019 (COVID-19)",
+    "regimen": "Nirmatrelvir 300 mg plus ritonavir 100 mg twice daily for 5 days",
+    "population": "Adults with COVID-19 who do not need supplemental oxygen and are at increased risk of severe COVID-19",
+    "biomarker": null,
+    "stage": "No need for supplemental oxygen",
+    "prior_therapy_condition": null,
+    "approved_wording_de": "Paxlovid wird angewendet zur Behandlung einer Coronavirus-Krankheit 2019 (COVID-19) bei Erwachsenen, die keine zusätzliche Sauerstoffzufuhr benötigen und ein erhöhtes Risiko haben, einen schweren COVID-19-Verlauf zu entwickeln",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3,
+          14
+        ]
+      }
+    ],
+    "authorisation_date": "2022-01-28",
+    "indication_extension_date": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-07-01-D-835",
+    "procedure_start": "2022-07-01",
+    "decision_date": "2022-12-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/5772/",
+    "scope": "Initial assessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "Initial assessment",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults with COVID-19 who do not need supplemental oxygen and are at increased risk of severe COVID-19",
+    "split_by_agency": false,
+    "number_of_groups": 1,
+    "group_ids": [
+      "DE-GBA-2022-07-01-D-835-01"
+    ],
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA assessed the population as a whole, regardless of vaccination status.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2022-07-01-D-835-01",
+      "label": "a",
+      "short_label": "Adults at increased risk of severe COVID-19",
+      "population": "Adults with COVID-19 who do not need supplemental oxygen and are at increased risk of developing severe COVID-19",
+      "population_de": "Erwachsene mit COVID-19, die keine zusätzliche Sauerstoffzufuhr benötigen und ein erhöhtes Risiko haben einen schweren COVID-19-Verlauf zu entwickeln",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. The G-BA took the figures from the earlier remdesivir assessment. It thought the upper limit in the nirmatrelvir/ritonavir dossier (about 13.8 million) was probably a clear overestimate, and that the true lower limit was closer to the remdesivir figure than to the dossier's 44,500. It still called the numbers massively uncertain because of virus variants, immunity and public health measures.",
+        "low": 218000,
+        "high": 1307000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Treatment at the physician's discretion: the best possible, individually optimised treatment of COVID-19. Outside hospital this is mainly medicines for symptoms where indicated (such as painkillers, fever reducers or thrombosis prevention). If the disease progresses and the patient is admitted, it includes further drug treatment (such as dexamethasone, anticoagulation or antibiotics) and non-drug treatment (such as oxygen, ventilation or fluid therapy).",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "EPIC-HR"
+      ],
+      "additional_evidence_ids": [
+        "MA-01"
+      ],
+      "lead_trial_basis": "EPIC-HR compared nirmatrelvir/ritonavir directly with placebo. Background treatment with anti-inflammatory drugs and painkillers was accepted as a sufficient implementation of the comparator. The G-BA used a subpopulation of 1,908 patients whose risk factors matched the definition used for this assessment.",
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen beträchtlichen Zusatznutzen",
+        "extent": "considerable",
+        "certainty_grade": "hint",
+        "comparator": "Treatment at the physician's discretion",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA found a hint of a considerable added benefit of nirmatrelvir/ritonavir over treatment at the physician's discretion. In the placebo-controlled EPIC-HR trial, fewer patients died, developed severe COVID-19 or needed intensive care, and symptoms eased sooner. The side effect data were not usable, but the G-BA did not expect harms that would call the benefit into question. Certainty was limited to a hint because the trial enrolled only unvaccinated patients, almost all infected with the Delta variant, so it is unclear how far the results apply to current care in Germany.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "ALL_CAUSE_MORTALITY",
+          "evidence_id": "EPIC-HR",
+          "analysis_ids": [
+            "GBA_DEATH"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "The G-BA saw a statistically significant advantage in overall mortality and named it as one of the reasons for the considerable added benefit.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11
+              ]
+            }
+          ],
+          "tag": "Favourable"
+        },
+        {
+          "endpoint_code": "SEVERE_COVID",
+          "evidence_id": "EPIC-HR",
+          "analysis_ids": [
+            "GBA_SEVERE_COVID"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "The G-BA accepted hospital admission due to COVID-19 as a sufficient approximation of severe disease. The statistically significant advantage supported the rating.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11
+              ]
+            }
+          ],
+          "tag": "Favourable"
+        },
+        {
+          "endpoint_code": "ICU_CARE",
+          "evidence_id": "EPIC-HR",
+          "analysis_ids": [
+            "GBA_ICU"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "The G-BA used this endpoint as a further measure of disease progression. The statistically significant advantage supported the rating.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Favourable"
+        },
+        {
+          "endpoint_code": "COVID_SYMPTOM_RELIEF",
+          "evidence_id": "EPIC-HR",
+          "analysis_ids": [
+            "GBA_RELIEF"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "The G-BA used the time until all symptoms had eased, not the results for single symptoms. The statistically significant advantage supported the rating, although this was the one usable endpoint whose risk of bias was not rated as low.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Favourable"
+        },
+        {
+          "endpoint_code": "COVID_SYMPTOMS_W24",
+          "evidence_id": "EPIC-HR",
+          "analysis_ids": [
+            "GBA_SYMPTOMS_W24"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "There was no statistically significant difference between the groups in COVID-19 symptoms at week 24.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "WPAI_ACTIVITY",
+          "evidence_id": "EPIC-HR",
+          "analysis_ids": [
+            "GBA_WPAI"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA considered the endpoint relevant to patients, but too few questionnaires were returned for the data to be usable.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "EPIC-HR",
+          "analysis_ids": [
+            "GBA_EQ5D"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA considered the endpoint relevant to patients, but too few questionnaires were returned for the data to be usable.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "EPIC-HR",
+          "analysis_ids": [
+            "GBA_HRQOL"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Health-related quality of life was not measured in EPIC-HR.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "EPIC-HR",
+          "analysis_ids": [
+            "GBA_AE"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no usable data for any side effect endpoint, including total adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "EPIC-HR",
+          "analysis_ids": [
+            "GBA_SAE"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA could not use the data because events caused by COVID-19 itself were also counted. Judging from the results shown, it did not expect harms large enough to call the added benefit into question.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "EPIC-HR",
+          "analysis_ids": [
+            "GBA_SEVERE_AE"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA could not use the data because events caused by COVID-19 itself were also counted. Judging from the results shown, it did not expect harms large enough to call the added benefit into question.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "EPIC-HR",
+          "analysis_ids": [
+            "GBA_AE_STOP"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA could not use the data because events caused by COVID-19 itself were also counted. Judging from the results shown, it did not expect harms large enough to call the added benefit into question.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "Statistically significant advantage in overall mortality",
+          "Statistically significant advantages in severe COVID-19 and in the need for intensive care",
+          "Statistically significant advantage in the time until COVID-19 symptoms eased, up to day 28",
+          "No negative effects set against these advantages, and no harms expected that would call the added benefit into question"
+        ],
+        "limitations": [
+          "Only unvaccinated patients were studied, so it is unclear whether the effects apply fully to people who have been vaccinated but lack full immunity or have complex risk factors",
+          "Most patients were infected with the Delta variant, whereas Omicron was circulating at the time of the decision",
+          "The side effect data were not usable because they included events caused by COVID-19 itself",
+          "The data on activity impairment and health status were not usable because too few questionnaires were returned"
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Mortality and disease progression",
+            "text": "No patient treated with nirmatrelvir/ritonavir died, compared with 15 of 964 patients (1.6%) in the placebo group. Severe COVID-19, measured as hospital admission due to COVID-19, occurred in 1.1% and 6.2% of patients. Intensive care for any reason was needed by none and 0.9%. The G-BA based the considerable added benefit on these results together with the faster easing of symptoms.",
+            "endpoint_codes": [
+              "ALL_CAUSE_MORTALITY",
+              "SEVERE_COVID",
+              "ICU_CARE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Symptoms",
+            "text": "Symptoms eased after a median of 16 days with nirmatrelvir/ritonavir and 20 days with placebo (hazard ratio 1.30). Patients had recorded 14 symptoms daily in a digital diary over 28 days. The G-BA counted this advantage towards the rating. A telephone survey at week 24 showed no statistically significant difference in COVID-19 symptoms (3.9% and 3.5% of patients).",
+            "endpoint_codes": [
+              "COVID_SYMPTOM_RELIEF",
+              "COVID_SYMPTOMS_W24"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Activity, health status and quality of life",
+            "text": "Data on activity impairment and general health status could not be used. Only about 3% of questionnaires were returned at the start, and the rate stayed below 45% later. Health-related quality of life was not measured.",
+            "endpoint_codes": [
+              "WPAI_ACTIVITY",
+              "EQ_5D_VAS",
+              "HRQOL"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Side effects",
+            "text": "The G-BA found the side effect data unusable because events caused by COVID-19 itself had been counted to a relevant extent. A sign of this was that more events occurred with placebo than with the active treatment. The company did not explain which events it had classed as related to the disease. From the results available, the G-BA did not expect harms large enough to call the added benefit into question.",
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Certainty of the evidence",
+            "text": "EPIC-HR was randomised and double-blind, and the G-BA rated its overall risk of bias as low. However, the trial included only unvaccinated patients, and 99% were infected with the Delta variant. By the time of the decision, Omicron was circulating and much of the population had immunity. The G-BA considered it possible in principle to apply the results to vaccinated people who lack full immunity or have complex risk factors, but it was unclear whether the effects would be the same. It therefore concluded only a hint.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Second trial, EPIC-SR",
+            "text": "During the consultation the company submitted results from a subpopulation of a second trial, EPIC-SR, and pooled them with EPIC-HR. The G-BA did not use them. The data were not fully presented, and 70% of this subpopulation were fully vaccinated and so possibly not at increased risk of severe disease.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          5
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              10,
+              11,
+              12
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "EPIC-HR",
+      "registry_id": "NCT04960202",
+      "role": "Pivotal trial used by the G-BA for the added benefit",
+      "design": {
+        "phase": "2/3",
+        "randomised": true,
+        "masking": "double-blind",
+        "population": "Symptomatic, unvaccinated adults with COVID-19 who were not in hospital and had at least one risk factor for severe disease",
+        "eligibility": "Aged 18 or older, confirmed SARS-CoV-2 infection, symptom onset no more than 5 days before randomisation, and at least one characteristic or condition linked to a high risk of severe COVID-19. People with an earlier confirmed infection or a COVID-19 vaccination were excluded.",
+        "interventions": [
+          "Nirmatrelvir 300 mg plus ritonavir 100 mg every 12 hours for 5 days"
+        ],
+        "trial_control_arms": [
+          "Matched placebo every 12 hours for 5 days"
+        ],
+        "randomised_n": 2246,
+        "randomised_by_arm": [
+          {
+            "arm": "Nirmatrelvir/ritonavir",
+            "n": 1120
+          },
+          {
+            "arm": "Placebo",
+            "n": 1126
+          }
+        ],
+        "treated_by_arm": [
+          {
+            "arm": "Nirmatrelvir/ritonavir",
+            "n": 1109
+          },
+          {
+            "arm": "Placebo",
+            "n": 1115
+          }
+        ],
+        "gba_relevant_subpopulation_n": 1908,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Methods"
+          },
+          {
+            "source": "publication",
+            "locator": "Table 1"
+          },
+          {
+            "source": "publication",
+            "locator": "Table 2"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1056/nejmoa2118542",
+        "publication_title": "Oral Nirmatrelvir for High-Risk, Nonhospitalized Adults with Covid-19.",
+        "verification_access": "open-access full text"
+      },
+      "primary_endpoints": [
+        "COVID_HOSP_OR_DEATH"
+      ],
+      "secondary_endpoints": [
+        "VIRAL_LOAD",
+        "AE",
+        "SAE",
+        "AE_STOP"
+      ],
+      "hierarchy_gap": null,
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "COVID_HOSP_OR_DEATH",
+          "label": "COVID-19-related hospitalisation or death from any cause",
+          "source_term": "Covid-19–related hospitalization or death from any cause through day 28",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_PRIMARY_FINAL",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2118542",
+              "locator": "Results, Efficacy",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "Final analysis. No calendar cutoff date is given in the paper.",
+              "population": "Treated within 3 days of symptom onset, no monoclonal antibodies (modified intention-to-treat population), final analysis",
+              "measurement": "Patients with an event through day 28",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "5/697 (0.72%)",
+                  "events": 5,
+                  "n": 697,
+                  "percent": 0.72
+                },
+                "comparator": {
+                  "text": "44/682 (6.45%)",
+                  "events": 44,
+                  "n": 682,
+                  "percent": 6.45
+                },
+                "effect": {
+                  "text": "Difference in Kaplan-Meier event rate (percentage points) -5.81 (95% CI -7.78 to -3.84), p < 0.001",
+                  "measure": "Difference in Kaplan-Meier event rate (percentage points)",
+                  "estimate": -5.81,
+                  "ci95": [
+                    -7.78,
+                    -3.84
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "kaplan_meier_event_rates": "0.72% and 6.53%"
+            },
+            {
+              "id": "P_PRIMARY_INTERIM",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2118542",
+              "locator": "Results, Efficacy",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "Planned interim analysis. No calendar cutoff date is given in the paper.",
+              "population": "Treated within 3 days of symptom onset, no monoclonal antibodies (modified intention-to-treat population), planned interim analysis",
+              "measurement": "Patients with an event by day 28",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "3/389 (0.77%)",
+                  "events": 3,
+                  "n": 389,
+                  "percent": 0.77
+                },
+                "comparator": {
+                  "text": "27/385 (7.01%)",
+                  "events": 27,
+                  "n": 385,
+                  "percent": 7.01
+                },
+                "effect": {
+                  "text": "Difference in Kaplan-Meier event rate (percentage points) -6.32 (95% CI -9.04 to -3.59), p < 0.001",
+                  "measure": "Difference in Kaplan-Meier event rate (percentage points)",
+                  "estimate": -6.32,
+                  "ci95": [
+                    -9.04,
+                    -3.59
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "P_KEYSEC_FINAL",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2118542",
+              "locator": "Results, Efficacy",
+              "role": "key_secondary",
+              "data_cutoff": null,
+              "cutoff_note": "Final analysis. No calendar cutoff date is given in the paper.",
+              "population": "Treated within 5 days of symptom onset, no monoclonal antibodies, final analysis",
+              "measurement": "Patients with an event through day 28",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "8/1039 (0.77%)",
+                  "events": 8,
+                  "n": 1039,
+                  "percent": 0.77
+                },
+                "comparator": {
+                  "text": "66/1046 (6.31%)",
+                  "events": 66,
+                  "n": 1046,
+                  "percent": 6.31
+                },
+                "effect": {
+                  "measure": "Relative risk reduction",
+                  "estimate": null,
+                  "text": "Relative risk reduction 87.8%, p < 0.001",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "VIRAL_LOAD",
+          "label": "SARS-CoV-2 viral load",
+          "source_term": "Viral load in nasopharyngeal swabs",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_VIRAL_3D",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2118542",
+              "locator": "Results, Viral Load",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff date is given in the paper.",
+              "population": "Treated within 3 days of symptom onset, no monoclonal antibodies (modified intention-to-treat population), with virus detected at baseline",
+              "measurement": "Change from baseline to day 5 in log10 copies per millilitre",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "effect": {
+                  "text": "Adjusted mean difference -0.868 (95% CI -1.074 to -0.6615), p < 0.001",
+                  "measure": "Adjusted mean difference",
+                  "estimate": -0.868,
+                  "ci95": [
+                    -1.074,
+                    -0.6615
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "P_VIRAL_5D",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2118542",
+              "locator": "Results, Viral Load",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff date is given in the paper.",
+              "population": "Treated within 5 days of symptom onset, no monoclonal antibodies, with virus detected at baseline",
+              "measurement": "Change from baseline to day 5 in log10 copies per millilitre",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "effect": {
+                  "text": "Adjusted mean difference -0.695 (95% CI -0.861 to -0.53), p < 0.001",
+                  "measure": "Adjusted mean difference",
+                  "estimate": -0.695,
+                  "ci95": [
+                    -0.861,
+                    -0.53
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "ALL_CAUSE_MORTALITY",
+          "label": "All-cause mortality",
+          "analyses": [
+            {
+              "id": "GBA_DEATH",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5772/2022-12-15_AM-RL-XII_Nirmatrelvir-Ritonavir_D-835_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-835-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "RKI-mITT2 population: the company's subpopulation of EPIC-HR with at least one risk factor as defined for this assessment (including BMI of 30 or more)",
+              "measurement": "Patients who died",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "0/944 (0%)",
+                  "events": 0,
+                  "n": 944,
+                  "percent": 0
+                },
+                "comparator": {
+                  "text": "15/964 (1.6%)",
+                  "events": 15,
+                  "n": 964,
+                  "percent": 1.6
+                },
+                "effect": {
+                  "text": "RR 0.03 (95% CI 0 to 0.55), p = 0.017",
+                  "measure": "RR",
+                  "estimate": 0.03,
+                  "ci95": [
+                    0.0,
+                    0.55
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.017
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "SEVERE_COVID",
+          "label": "Severe COVID-19 (hospital admission due to COVID-19)",
+          "source_term": "Schwere COVID-19",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_SEVERE_COVID",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5772/2022-12-15_AM-RL-XII_Nirmatrelvir-Ritonavir_D-835_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 5",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-835-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "RKI-mITT2 population: the company's subpopulation of EPIC-HR with at least one risk factor as defined for this assessment (including BMI of 30 or more)",
+              "measurement": "Patients with severe COVID-19, defined as hospital admission due to COVID-19",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "10/944 (1.1%)",
+                  "events": 10,
+                  "n": 944,
+                  "percent": 1.1
+                },
+                "comparator": {
+                  "text": "60/964 (6.2%)",
+                  "events": 60,
+                  "n": 964,
+                  "percent": 6.2
+                },
+                "effect": {
+                  "text": "RR 0.17 (95% CI 0.09 to 0.33), p < 0.001",
+                  "measure": "RR",
+                  "estimate": 0.17,
+                  "ci95": [
+                    0.09,
+                    0.33
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "testing_note": "Relative risk, confidence interval and p value calculated by IQWiG (unconditional exact test)."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "ICU_CARE",
+          "label": "Need for intensive care for any reason",
+          "source_term": "Bedarf intensiv-medizinischer Betreuung aufgrund jeglicher Ursache",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_ICU",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5772/2022-12-15_AM-RL-XII_Nirmatrelvir-Ritonavir_D-835_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-835-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "RKI-mITT2 population: the company's subpopulation of EPIC-HR with at least one risk factor as defined for this assessment (including BMI of 30 or more)",
+              "measurement": "Patients who needed intensive care for any reason",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "0/944 (0%)",
+                  "events": 0,
+                  "n": 944,
+                  "percent": 0
+                },
+                "comparator": {
+                  "text": "9/964 (0.9%)",
+                  "events": 9,
+                  "n": 964,
+                  "percent": 0.9
+                },
+                "effect": {
+                  "text": "RR 0.05 (95% CI 0 to 0.92), p = 0.044",
+                  "measure": "RR",
+                  "estimate": 0.05,
+                  "ci95": [
+                    0.0,
+                    0.92
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.044
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "COVID_SYMPTOM_RELIEF",
+          "label": "Relief of COVID-19 symptoms up to day 28",
+          "source_term": "Linderung von COVID-19-Symptomen bis Tag 28",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_RELIEF",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5772/2022-12-15_AM-RL-XII_Nirmatrelvir-Ritonavir_D-835_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 5",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-835-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "RKI-mITT2 population: the company's subpopulation of EPIC-HR with at least one risk factor as defined for this assessment (including BMI of 30 or more)",
+              "measurement": "Time until all symptoms had eased for 4 days in a row (14 symptoms in a daily digital diary)",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "588/928 (63.4%) · median 16 days",
+                  "events": 588,
+                  "n": 928,
+                  "percent": 63.4,
+                  "median": 16,
+                  "unit": "days",
+                  "median_ci95": [
+                    15,
+                    17
+                  ]
+                },
+                "comparator": {
+                  "text": "522/955 (54.7%) · median 20 days",
+                  "events": 522,
+                  "n": 955,
+                  "percent": 54.7,
+                  "median": 20,
+                  "unit": "days",
+                  "median_ci95": [
+                    19,
+                    22
+                  ]
+                },
+                "effect": {
+                  "text": "HR 1.3 (95% CI 1.16 to 1.47), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 1.3,
+                  "ci95": [
+                    1.16,
+                    1.47
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "testing_note": "Adjusted Cox proportional hazards model. A hazard ratio above 1 favours nirmatrelvir/ritonavir because the event is relief of symptoms."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "COVID_SYMPTOMS_W24",
+          "label": "COVID-19 symptoms at week 24",
+          "source_term": "COVID-19-Symptome zu Woche 24",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_SYMPTOMS_W24",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5772/2022-12-15_AM-RL-XII_Nirmatrelvir-Ritonavir_D-835_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-835-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "RKI-mITT2 population: the company's subpopulation of EPIC-HR with at least one risk factor as defined for this assessment (including BMI of 30 or more)",
+              "measurement": "Patients with COVID-19 symptoms at week 24, by telephone survey",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "37/944 (3.9%)",
+                  "events": 37,
+                  "n": 944,
+                  "percent": 3.9
+                },
+                "comparator": {
+                  "text": "34/964 (3.5%)",
+                  "events": 34,
+                  "n": 964,
+                  "percent": 3.5
+                },
+                "effect": {
+                  "text": "RR 1.11 (95% CI 0.7 to 1.76), p = 0.651",
+                  "measure": "RR",
+                  "estimate": 1.11,
+                  "ci95": [
+                    0.7,
+                    1.76
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.651
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "WPAI_ACTIVITY",
+          "label": "Activity impairment (WPAI)",
+          "analyses": [
+            {
+              "id": "GBA_WPAI",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5772/2022-12-15_AM-RL-XII_Nirmatrelvir-Ritonavir_D-835_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 5",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-835-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "RKI-mITT2 population: the company's subpopulation of EPIC-HR with at least one risk factor as defined for this assessment (including BMI of 30 or more)",
+              "measurement": "Activity impairment, question 6 of the WPAI-COVID-19",
+              "status": "unusable",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": null,
+              "gap_reason": "Too few questionnaires were returned: about 3% at the start and below 45% later."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "analyses": [
+            {
+              "id": "GBA_EQ5D",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5772/2022-12-15_AM-RL-XII_Nirmatrelvir-Ritonavir_D-835_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 5",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-835-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "RKI-mITT2 population: the company's subpopulation of EPIC-HR with at least one risk factor as defined for this assessment (including BMI of 30 or more)",
+              "measurement": "Health status, visual analogue scale of the EQ-5D",
+              "status": "unusable",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": null,
+              "gap_reason": "Too few questionnaires were returned: about 3% at the start and below 45% later."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "HRQOL",
+          "label": "Health-related quality of life (HRQoL)",
+          "analyses": [
+            {
+              "id": "GBA_HRQOL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5772/2022-12-15_AM-RL-XII_Nirmatrelvir-Ritonavir_D-835_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-835-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "RKI-mITT2 population: the company's subpopulation of EPIC-HR with at least one risk factor as defined for this assessment (including BMI of 30 or more)",
+              "measurement": "Health-related quality of life",
+              "status": "unavailable",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": null,
+              "gap_reason": "Health-related quality of life was not measured in EPIC-HR."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "P_AE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2118542",
+              "locator": "Table 2",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff date is given in the paper.",
+              "population": "Safety analysis population: patients who received at least one dose",
+              "measurement": "Patients with any adverse event through day 34",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "251/1109 (22.6%)",
+                  "events": 251,
+                  "n": 1109,
+                  "percent": 22.6
+                },
+                "comparator": {
+                  "text": "266/1115 (23.9%)",
+                  "events": 266,
+                  "n": 1115,
+                  "percent": 23.9
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5772/2022-12-15_AM-RL-XII_Nirmatrelvir-Ritonavir_D-835_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 5",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-835-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "RKI-mITT2 population: the company's subpopulation of EPIC-HR with at least one risk factor as defined for this assessment (including BMI of 30 or more)",
+              "measurement": "Patients with any adverse event",
+              "status": "unusable",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": null,
+              "gap_reason": "The decision lists total adverse events as having no usable data. The company did not say which events it classed as related to the disease."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "P_SAE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2118542",
+              "locator": "Table 2",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff date is given in the paper.",
+              "population": "Safety analysis population: patients who received at least one dose",
+              "measurement": "Patients with a serious adverse event through day 34",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "18/1109 (1.6%)",
+                  "events": 18,
+                  "n": 1109,
+                  "percent": 1.6
+                },
+                "comparator": {
+                  "text": "74/1115 (6.6%)",
+                  "events": 74,
+                  "n": 1115,
+                  "percent": 6.6
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_SAE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5772/2022-12-15_AM-RL-XII_Nirmatrelvir-Ritonavir_D-835_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 5",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-835-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "RKI-mITT2 population: the company's subpopulation of EPIC-HR with at least one risk factor as defined for this assessment (including BMI of 30 or more)",
+              "measurement": "Patients with a serious adverse event",
+              "status": "unusable",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": null,
+              "gap_reason": "Events caused by COVID-19 itself were recorded as side effects to a relevant extent, so the G-BA found the data unusable. The company did not say which events it classed as related to the disease."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "P_SEVERE_AE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2118542",
+              "locator": "Table 2",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff date is given in the paper.",
+              "population": "Safety analysis population: patients who received at least one dose",
+              "measurement": "Patients with an adverse event of maximum grade 3 or 4 through day 34",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "45/1109 (4.1%)",
+                  "events": 45,
+                  "n": 1109,
+                  "percent": 4.1
+                },
+                "comparator": {
+                  "text": "93/1115 (8.3%)",
+                  "events": 93,
+                  "n": 1115,
+                  "percent": 8.3
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_SEVERE_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5772/2022-12-15_AM-RL-XII_Nirmatrelvir-Ritonavir_D-835_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 5",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-835-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "RKI-mITT2 population: the company's subpopulation of EPIC-HR with at least one risk factor as defined for this assessment (including BMI of 30 or more)",
+              "measurement": "Patients with a severe adverse event (DAIDS grade 3 or higher)",
+              "status": "unusable",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": null,
+              "gap_reason": "Events caused by COVID-19 itself were recorded as side effects to a relevant extent, so the G-BA found the data unusable. The company did not say which events it classed as related to the disease."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "P_AE_STOP",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2118542",
+              "locator": "Table 2",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff date is given in the paper.",
+              "population": "Safety analysis population: patients who received at least one dose",
+              "measurement": "Patients who stopped the drug or placebo because of an adverse event",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "23/1109 (2.1%)",
+                  "events": 23,
+                  "n": 1109,
+                  "percent": 2.1
+                },
+                "comparator": {
+                  "text": "47/1115 (4.2%)",
+                  "events": 47,
+                  "n": 1115,
+                  "percent": 4.2
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_AE_STOP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5772/2022-12-15_AM-RL-XII_Nirmatrelvir-Ritonavir_D-835_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 5",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-835-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "RKI-mITT2 population: the company's subpopulation of EPIC-HR with at least one risk factor as defined for this assessment (including BMI of 30 or more)",
+              "measurement": "Patients who stopped treatment because of adverse events",
+              "status": "unusable",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": null,
+              "gap_reason": "Events caused by COVID-19 itself were recorded as side effects to a relevant extent, so the G-BA found the data unusable. The company did not say which events it classed as related to the disease."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "analyses": [
+            {
+              "id": "P_AE_FATAL",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2118542",
+              "locator": "Table 2",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff date is given in the paper.",
+              "population": "Safety analysis population: patients who received at least one dose",
+              "measurement": "Patients with a grade 5 (fatal) adverse event through day 34",
+              "status": "reported",
+              "intervention": "Nirmatrelvir/ritonavir",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "0/1109",
+                  "events": 0,
+                  "n": 1109
+                },
+                "comparator": {
+                  "text": "13/1115 (1.2%)",
+                  "events": 13,
+                  "n": 1115,
+                  "percent": 1.2
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              },
+              "testing_note": "All reported deaths were related to COVID-19."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "trial_id": "EPIC-SR",
+      "registry_id": null,
+      "role": "Submitted during the consultation, not used by the G-BA",
+      "design": {
+        "phase": null,
+        "randomised": null,
+        "masking": null,
+        "population": "Not described in full by the G-BA. In the subpopulation submitted, 70% of patients were fully vaccinated.",
+        "eligibility": "People with an immunosuppressive disease or longer immunosuppressive treatment were excluded.",
+        "interventions": [
+          "Nirmatrelvir/ritonavir"
+        ],
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "randomised_by_arm": [],
+        "treated_by_arm": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "verification_access": null
+      },
+      "paper_gap": "The G-BA rejected this trial, so its results paper was not used.",
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "hierarchy_gap": "The G-BA does not describe the endpoints of this trial.",
+      "endpoints": [],
+      "exclusion_reason": "The data were not presented in full. It is doubtful whether enough patients in the subpopulation belong to the approved population, because 70% were fully vaccinated and therefore possibly not at increased risk of severe disease."
+    }
+  ],
+  "additional_evidence": [
+    {
+      "evidence_id": "MA-01",
+      "type": "meta_analysis",
+      "type_detail": "meta-analysis of a subpopulation of EPIC-SR with EPIC-HR",
+      "question": "What do the results of EPIC-HR and a subpopulation of EPIC-SR show when combined?",
+      "population": "Subpopulation of EPIC-SR combined with EPIC-HR",
+      "period": null,
+      "intervention": "Nirmatrelvir/ritonavir",
+      "comparator": "Not stated by the G-BA for the pooled analysis",
+      "methodology": {
+        "method": "Meta-analysis submitted by the company during the consultation. The G-BA gives no details of the method.",
+        "common_comparator": null,
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              9
+            ]
+          }
+        ]
+      },
+      "contributing_studies": [
+        {
+          "trial_id": "EPIC-HR",
+          "role": "Pivotal trial",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "EPIC-SR",
+          "role": "Second trial, subpopulation only",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "gba_acceptance": {
+        "status": "rejected",
+        "reason": "The G-BA did not use EPIC-SR. The company had not presented the data in full, and it was doubtful whether enough of the patients belonged to the approved population.",
+        "limitations": [
+          "70% of the EPIC-SR subpopulation were fully vaccinated and so possibly not at increased risk of severe disease.",
+          "It was not possible to tell whether patients at increased risk despite full vaccination had been included.",
+          "People with an immunosuppressive disease or longer immunosuppressive treatment were excluded from EPIC-SR."
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "group_ids": [
+        "DE-GBA-2022-07-01-D-835-01"
+      ],
+      "endpoints": []
+    }
+  ],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2022-07-01-D-835-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": null,
+      "intervention": {
+        "options": [
+          {
+            "name": "Nirmatrelvir/ritonavir",
+            "amount": 1084.39,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Treatment at the physician's discretion",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Costs after statutory rebates, based on the company's own figures. No additional statutory health insurance services were needed."
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2022-07-01-D-835-S01",
+      "level": 1,
+      "category": "clinical",
+      "action": "audit",
+      "issue": "The reasons give the body mass index (BMI) limit for increased risk in two ways: above 30 according to the Robert Koch Institute, and 30 or more in the subpopulation built on that definition.",
+      "note": "The G-BA accepted the subpopulation. The rating is not affected.",
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/2/analyses/0/population",
+        "/pivotal_trials/0/endpoints/3/analyses/0/population",
+        "/pivotal_trials/0/endpoints/4/analyses/0/population",
+        "/pivotal_trials/0/endpoints/5/analyses/0/population",
+        "/pivotal_trials/0/endpoints/6/analyses/0/population",
+        "/pivotal_trials/0/endpoints/7/analyses/0/population",
+        "/pivotal_trials/0/endpoints/8/analyses/0/population",
+        "/pivotal_trials/0/endpoints/9/analyses/0/population",
+        "/pivotal_trials/0/endpoints/10/analyses/1/population",
+        "/pivotal_trials/0/endpoints/11/analyses/1/population",
+        "/pivotal_trials/0/endpoints/12/analyses/1/population",
+        "/pivotal_trials/0/endpoints/13/analyses/1/population"
+      ],
+      "handling": "The subpopulation is described with a BMI of 30 or more, as defined for the analysis."
+    },
+    {
+      "id": "DE-GBA-2022-07-01-D-835-S02",
+      "level": 1,
+      "category": "clinical",
+      "action": "audit",
+      "issue": "The overall assessment refers to 'schweren SUEs' (severe serious adverse events), while the side effects section refers to 'schweren UEs' (severe adverse events) in the same statement.",
+      "note": "This appears to be a slip in wording. The meaning is clear from the side effects section.",
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/12/analyses/1"
+      ],
+      "handling": "Recorded as severe adverse events."
+    }
+  ],
+  "extraction_errors": [
+    {
+      "origin": "extraction_error",
+      "scope": "Total adverse events, G-BA analysis",
+      "id": "DE-GBA-2022-07-01-D-835-edit-1",
+      "status": "corrected",
+      "handling": "The reasons say that disease-related events were counted to a relevant extent for serious adverse events, severe adverse events and discontinuations only. For total adverse events the only reason printed is footnote d of the decision.",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/10/analyses/1/gap_reason"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/10/analyses/1/gap_reason": "Events caused by COVID-19 itself were recorded as side effects to a relevant extent, so the G-BA found the data unusable. The company did not say which events it classed as related to the disease."
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/10/analyses/1/gap_reason": "The decision lists total adverse events as having no usable data. The company did not say which events it classed as related to the disease."
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "Viral load, treated within 3 days",
+      "id": "DE-GBA-2022-07-01-D-835-edit-2",
+      "status": "corrected",
+      "handling": "The population was incomplete. Figure 3 names the modified intention-to-treat population without monoclonal antibody treatment, and the Methods exclude patients without detectable virus at baseline.",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/1/analyses/0/population"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/1/analyses/0/population": "Treated within 3 days of symptom onset"
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/1/analyses/0/population": "Treated within 3 days of symptom onset, no monoclonal antibodies (modified intention-to-treat population), with virus detected at baseline"
+      },
+      "references": [
+        {
+          "source": "publication",
+          "locator": "Methods, Statistical Analysis"
+        },
+        {
+          "source": "publication",
+          "locator": "Results, Viral Load"
+        },
+        {
+          "source": "publication",
+          "locator": "Figure 3"
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "Viral load, treated within 5 days",
+      "id": "DE-GBA-2022-07-01-D-835-edit-3",
+      "status": "corrected",
+      "handling": "The population was incomplete. The paper gives a separate result (-0.689) for the analysis that includes patients with monoclonal antibody treatment, so this one excludes them. The Methods exclude patients without detectable virus at baseline.",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/1/analyses/1/population"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/1/analyses/1/population": "Treated within 5 days of symptom onset"
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/1/analyses/1/population": "Treated within 5 days of symptom onset, no monoclonal antibodies, with virus detected at baseline"
+      },
+      "references": [
+        {
+          "source": "publication",
+          "locator": "Methods, Statistical Analysis"
+        },
+        {
+          "source": "publication",
+          "locator": "Results, Viral Load"
+        }
+      ]
+    }
+  ],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/844/",
+      "sha256": "ff2e03401575cd5b4ab434dbe8de0ec2fc8b87f1f0e2d4c987ea83857f0e1386"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5772/2022-12-15_AM-RL-XII_Nirmatrelvir-Ritonavir_D-835_BAnz.pdf",
+      "sha256": "a71b77b5b8de1f33e0fadf015238919df4947db35d990dd6b1790c20dc18584f",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9107/2022-12-15_AM-RL-XII_Nirmatrelvir-Ritonavir_D-835_TrG.pdf",
+      "sha256": "e964e19ce1e91d1269d9379946f3e0414e6deb560e6d1a504047fa3ce5406275",
+      "pages": 17
+    },
+    "publication": {
+      "url": "https://doi.org/10.1056/nejmoa2118542",
+      "sha256": "83cd40e76ea8033868b6f8ec2198fd7d5bac2ec48fa8ff8692b28b4e8f43c0f4",
+      "sha256_scope": "Europe PMC indexed abstract only, exact UTF-8 abstractText field. The original extraction file was not supplied.",
+      "abstract_lookup_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1056/nejmoa2118542&format=json&resultType=core",
+      "abstract_id": "MED:35172054",
+      "trial_ids": [
+        "EPIC-HR"
+      ]
+    }
+  }
+}

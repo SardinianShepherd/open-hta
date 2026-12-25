@@ -1,0 +1,3499 @@
+{
+  "record_id": "DE-GBA-2021-04-01-D-668",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Opdivo",
+    "indication": "Adults with melanoma with lymph node involvement or metastatic disease after complete resection",
+    "patient_groups": 1,
+    "added_benefit": "considerable",
+    "certainty": "hint",
+    "source_inconsistencies": 4,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Opdivo",
+    "active_substance": "Nivolumab",
+    "active_substance_de": "Nivolumab",
+    "company": "Bristol-Myers Squibb GmbH & Co. KGaA",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Melanoma",
+    "regimen": "Nivolumab monotherapy as adjuvant treatment",
+    "population": "Adults with melanoma with lymph node involvement or metastatic disease after complete resection",
+    "biomarker": null,
+    "stage": "Lymph node involvement or metastatic disease, completely resected (the G-BA's conclusion covers stages IIIA to IIIC and IV)",
+    "prior_therapy_condition": "After complete resection",
+    "approved_wording_de": "OPDIVO ist als Monotherapie zur adjuvanten Behandlung des Melanoms mit Lymphknotenbeteiligung oder Metastasierung nach vollständiger Resektion bei Erwachsenen indiziert (siehe Abschnitt 5.1)",
+    "decision_scope_de": "siehe Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3,
+          12
+        ]
+      }
+    ],
+    "authorisation_date": "2018-07-30",
+    "indication_extension_date": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-04-01-D-668",
+    "procedure_start": "2021-04-01",
+    "decision_date": "2021-09-16",
+    "decision_url": "https://www.g-ba.de/beschluesse/5020/",
+    "scope": "reassessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "Reassessment",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults with melanoma with lymph node involvement or metastatic disease after complete resection",
+    "split_by_agency": false,
+    "number_of_groups": 1,
+    "group_ids": [
+      "DE-GBA-2021-04-01-D-668-01"
+    ],
+    "segmentation_criteria": [],
+    "segmentation_rationale": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          6,
+          12
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2021-04-01-D-668-01",
+      "label": "a",
+      "short_label": "Resected melanoma, adjuvant treatment",
+      "population": "Adults with melanoma with lymph node involvement or metastatic disease after complete resection, adjuvant treatment",
+      "population_de": "Adjuvante Behandlung des Melanoms mit Lymphknotenbeteiligung oder Metastasierung nach vollständiger Resektion bei Erwachsenen",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. The figures come from the company's dossier. The G-BA considered them largely plausible despite uncertainty, and a better approximation than the figures used in this indication before, because they rest on newer sources and include additional patient subgroups.",
+        "low": 3450,
+        "high": 4340,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab (only for patients with stage III tumours after complete resection)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Dabrafenib in combination with trametinib (only for patients with BRAF V600 mutation-positive stage III melanoma after complete resection)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Watchful waiting",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "CA209-238",
+        "CA184-029",
+        "IMMUNED"
+      ],
+      "additional_evidence_ids": [
+        "ITC-01"
+      ],
+      "lead_trial_basis": "The rating rests on an adjusted indirect comparison of nivolumab with placebo (watchful waiting) through ipilimumab, using CA209-238 and CA184-029 in patients with stage IIIB or IIIC melanoma. The G-BA applied the result to stages IIIA and IV. The direct trial IMMUNED was not used to determine the extent.",
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen beträchtlichen Zusatznutzen",
+        "extent": "considerable",
+        "certainty_grade": "hint",
+        "comparator": "Watchful waiting",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              13
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA found a hint of a considerable added benefit of adjuvant nivolumab compared with watchful waiting. In an indirect comparison, nivolumab clearly reduced and delayed recurrences (recurrence-free survival: hazard ratio 0.53), while more frequent treatment discontinuation due to adverse events did not lead to a downgrade given the curative aim. The certainty is limited to a hint because the evidence is an indirect comparison with only one trial on each side. There were no usable data on overall survival.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_OS"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA did not use overall survival. Newer treatments, especially immunotherapies, were largely unavailable after recurrence in the older trial CA184-029, so the results of the two trials could not be compared. The company's sensitivity analyses adjusted for follow-on treatment but not for its type and were not considered sufficient.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "RECURRENCE_RATE",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_REC"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Statistically significant advantage for nivolumab over placebo. The G-BA judged the benefit for recurrences to be clear and clinically relevant, because avoiding recurrence is an essential goal in this curative setting.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                12
+              ]
+            }
+          ],
+          "tag": "Favourable"
+        },
+        {
+          "endpoint_code": "RFS",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_RFS"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Statistically significantly longer time to recurrence or death with nivolumab than with placebo. The G-BA called the advantage clear and clinically relevant and based on sufficiently long follow-up.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                12
+              ]
+            }
+          ],
+          "tag": "Favourable"
+        },
+        {
+          "endpoint_code": "EORTC_QLQ_C30_SYMPTOMS",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_SYMPTOMS"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Questionnaires were collected on different schedules in the two trials (during treatment plus two follow-up visits in CA209-238; regularly over two years regardless of treatment end in CA184-029), so the G-BA considered the data not usable for an indirect comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_VAS"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Health status was measured with the EQ-5D visual analogue scale only in CA209-238, so no indirect comparison was possible.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "EORTC_QLQ_C30_FUNCTION",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_FUNCTION"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Health-related quality of life had the same problem as symptoms: the two trials collected the questionnaire on different schedules, so the G-BA considered the results not usable.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_AE"
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Almost all trial participants had an adverse event. The G-BA shows the results only as supplementary information, without judging them as favourable or unfavourable, so they did not count towards the rating.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "tag": "No rating impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_SAE"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "No statistically significant difference between nivolumab and placebo in the indirect comparison; the G-BA saw no relevant difference.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_SEVERE_AE"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "No statistically significant difference between nivolumab and placebo in the indirect comparison; the G-BA saw no relevant difference.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "tag": "No difference"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_STOP"
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "Unfavourable: a statistically significant disadvantage for nivolumab compared with placebo. The G-BA weighed it against the curative aim of treatment and did not downgrade the added benefit because of it.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "tag": "No rating impact"
+        },
+        {
+          "endpoint_code": "AE_IMMUNE",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_IMMUNE"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA considered the data not usable. It is unclear which events were counted and whether the definitions were similar enough for an indirect comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "Clear, clinically relevant advantage in recurrences and recurrence-free survival, based on sufficiently long follow-up",
+          "Avoiding recurrence is an essential treatment goal in this curative setting",
+          "The disadvantage in discontinuations due to adverse events was weighed against the curative aim and did not lower the rating"
+        ],
+        "limitations": [
+          "Indirect comparison with only one trial on each side, which carries relevant uncertainty",
+          "Overall survival was not usable because follow-on treatments differed between the trials",
+          "No usable data on symptoms, health status or quality of life",
+          "Data on immune-mediated adverse events were not usable because their definition was unclear",
+          "The indirect comparison covers only stages IIIB and IIIC; the results were transferred to stages IIIA and IV"
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence",
+            "text": "There was no usable direct trial of nivolumab against watchful waiting. The G-BA used an adjusted indirect comparison (Bucher method) that links the trials CA209-238 (nivolumab versus ipilimumab) and CA184-029 (placebo versus ipilimumab) through ipilimumab. Placebo with follow-up care was accepted as a sufficient approximation to watchful waiting. Because the trials enrolled different disease stages, only patients with stage IIIB or IIIC melanoma were compared.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Recurrence and recurrence-free survival",
+            "text": "Nivolumab lowered the risk of recurrence or death compared with placebo (relative risk 0.67, 95% confidence interval 0.56 to 0.80). Recurrence or death also occurred later (hazard ratio 0.53, 95% confidence interval 0.41 to 0.70). The G-BA called this a clear, clinically relevant advantage. A recurrence means that the attempt to cure has failed, so avoiding it is an essential treatment goal here.",
+            "endpoint_codes": [
+              "RECURRENCE_RATE",
+              "RFS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall survival",
+            "text": "The G-BA could not use overall survival, although both trials reported final results. Most of today's treatments for recurrent melanoma, especially immunotherapies, were not available to a relevant extent in the older trial CA184-029. The survival results were therefore not comparable, and the company's sensitivity analyses did not solve this because they ignored the type of follow-on treatment.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Symptoms, health status and quality of life",
+            "text": "No usable data were available. The cancer questionnaire EORTC QLQ-C30 was collected on different schedules in the two trials, and the EQ-5D visual analogue scale was used only in CA209-238.",
+            "endpoint_codes": [
+              "EORTC_QLQ_C30_SYMPTOMS",
+              "EQ_5D_VAS",
+              "EORTC_QLQ_C30_FUNCTION"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Side effects",
+            "text": "Serious and severe adverse events did not differ significantly between nivolumab and placebo. Stopping treatment because of adverse events was a significant disadvantage for nivolumab (effect estimate 2.07, 95% confidence interval 1.19 to 3.62). The G-BA weighed this against the curative aim and did not downgrade the added benefit. Data on immune-mediated adverse events were not usable, because it was unclear which events were counted.",
+            "endpoint_codes": [
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP",
+              "AE_IMMUNE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Certainty and transfer to other stages",
+            "text": "The certainty is only a hint, because an indirect comparison with one trial on each side carries relevant uncertainty. The G-BA considered it medically plausible to apply the stage IIIB and IIIC results to stages IIIA and IV as well. It pointed to the high risk of recurrence in stage IIIA, to similar effects by stage in CA209-238 and to supporting stage IV data from the trial IMMUNED, which it did not use for the extent of the benefit. The rating therefore covers the whole approved population.",
+            "endpoint_codes": [
+              "RFS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          5,
+          6
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "CA209-238",
+      "registry_id": "NCT02388906",
+      "role": "Nivolumab side of the indirect comparison",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "double-blind",
+        "population": "Patients with completely resected stage IIIB, IIIC or IV melanoma",
+        "eligibility": "Completely resected melanoma of stage IIIB, IIIC or IV (AJCC version 7), free of disease, ECOG performance status 0 to 1",
+        "interventions": [
+          "Nivolumab 3 mg/kg for up to 1 year"
+        ],
+        "trial_control_arms": [
+          "Ipilimumab 10 mg/kg for up to 1 year"
+        ],
+        "randomised_n": 906,
+        "randomised_by_arm": [
+          {
+            "arm": "Nivolumab",
+            "n": 453
+          },
+          {
+            "arm": "Ipilimumab",
+            "n": 453
+          }
+        ],
+        "treated_by_arm": [],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1056/nejmoa1709030",
+        "publication_title": "Adjuvant Nivolumab versus Ipilimumab in Resected Stage III or IV Melanoma.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "RFS"
+      ],
+      "secondary_endpoints": [
+        "OS",
+        "EORTC_QLQ_C30_SYMPTOMS",
+        "EORTC_QLQ_C30_FUNCTION",
+        "AE"
+      ],
+      "hierarchy_gap": "Only the abstract of the main results paper was available. It names the primary endpoint but not the full order of secondary endpoints; these are taken from the G-BA's reasons.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "RFS",
+          "label": "Relapse-free survival (RFS)",
+          "analyses": [
+            {
+              "id": "P_238_RFS",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1709030",
+              "locator": "Abstract, Results",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "Minimum follow-up 18 months; no calendar cutoff in the abstract.",
+              "population": "Intention-to-treat population (stage IIIB, IIIC or IV)",
+              "measurement": "Recurrence-free survival rate at 12 months and hazard ratio for recurrence or death",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "12-month rate 70.5% (95% CI 66.1 to 74.5)",
+                  "n": 453,
+                  "rate_percent": 70.5,
+                  "rate_ci95": [
+                    66.1,
+                    74.5
+                  ],
+                  "landmark_months": 12
+                },
+                "comparator": {
+                  "text": "12-month rate 60.8% (95% CI 56.0 to 65.2)",
+                  "n": 453,
+                  "rate_percent": 60.8,
+                  "rate_ci95": [
+                    56.0,
+                    65.2
+                  ],
+                  "landmark_months": 12
+                },
+                "effect": {
+                  "text": "HR 0.65 (97.56% CI 0.51 to 0.83), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.65,
+                  "ci": [
+                    0.51,
+                    0.83
+                  ],
+                  "ci_level": "97.56%",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_238_RFS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-01-29",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Time to recurrence or death",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "median 52.37 months",
+                  "n": 368,
+                  "median": 52.37,
+                  "unit": "months",
+                  "median_ci95": [
+                    43.96,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "median 26.87 months",
+                  "n": 367,
+                  "median": 26.87,
+                  "unit": "months",
+                  "median_ci95": [
+                    17.08,
+                    38.01
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.71 (95% CI 0.58 to 0.87), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.71,
+                  "ci95": [
+                    0.58,
+                    0.87
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "RECURRENCE_RATE",
+          "label": "Recurrence rate",
+          "source_term": "Rezidivrate",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_238_REC",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-01-29",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Patients with recurrence or death by the data cutoff",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "166/368 (45.1%)",
+                  "events": 166,
+                  "n": 368,
+                  "percent": 45.1
+                },
+                "comparator": {
+                  "text": "205/367 (55.9%)",
+                  "events": 205,
+                  "n": 367,
+                  "percent": 55.9
+                },
+                "effect": {
+                  "text": "RR 0.81 (95% CI 0.7 to 0.93)",
+                  "measure": "RR",
+                  "estimate": 0.81,
+                  "ci95": [
+                    0.7,
+                    0.93
+                  ]
+                }
+              },
+              "testing_note": "p value printed as not stated (k. A.)."
+            },
+            {
+              "id": "GBA_238_REC_LOCAL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-01-29",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Component of the recurrence endpoint: local recurrence",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "32/368 (8.7%)",
+                  "events": 32,
+                  "n": 368,
+                  "percent": 8.7
+                },
+                "comparator": {
+                  "text": "42/367 (11.4%)",
+                  "events": 42,
+                  "n": 367,
+                  "percent": 11.4
+                },
+                "effect": null,
+                "effect_gap": "The decision prints no effect estimate for this result."
+              }
+            },
+            {
+              "id": "GBA_238_REC_REGIONAL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-01-29",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Component of the recurrence endpoint: regional recurrence",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "33/368 (9%)",
+                  "events": 33,
+                  "n": 368,
+                  "percent": 9.0
+                },
+                "comparator": {
+                  "text": "39/367 (10.6%)",
+                  "events": 39,
+                  "n": 367,
+                  "percent": 10.6
+                },
+                "effect": null,
+                "effect_gap": "The decision prints no effect estimate for this result."
+              }
+            },
+            {
+              "id": "GBA_238_REC_DISTANT",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-01-29",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Component of the recurrence endpoint: distant metastasis",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "97/368 (26.4%)",
+                  "events": 97,
+                  "n": 368,
+                  "percent": 26.4
+                },
+                "comparator": {
+                  "text": "111/367 (30.2%)",
+                  "events": 111,
+                  "n": 367,
+                  "percent": 30.2
+                },
+                "effect": null,
+                "effect_gap": "The decision prints no effect estimate for this result."
+              }
+            },
+            {
+              "id": "GBA_238_REC_DEATH",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-01-29",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Component of the recurrence endpoint: death before recurrence",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "3/368 (0.8%)",
+                  "events": 3,
+                  "n": 368,
+                  "percent": 0.8
+                },
+                "comparator": {
+                  "text": "11/367 (3%)",
+                  "events": 11,
+                  "n": 367,
+                  "percent": 3.0
+                },
+                "effect": null,
+                "effect_gap": "The decision prints no effect estimate for this result."
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "analyses": [
+            {
+              "id": "GBA_238_OS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-01-29",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Deaths and median overall survival",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "85/368 (23.1%) · median not reached",
+                  "events": 85,
+                  "n": 368,
+                  "percent": 23.1,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "89/367 (24.3%) · median not reached",
+                  "events": 89,
+                  "n": 367,
+                  "percent": 24.3,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.93 (95% CI 0.69 to 1.25), p = 0.634",
+                  "measure": "HR",
+                  "estimate": 0.93,
+                  "ci95": [
+                    0.69,
+                    1.25
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.634
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "GBA_238_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-01-29",
+              "population": "Patients with stage IIIB or IIIC melanoma included in the safety analysis",
+              "measurement": "Any adverse event, shown as supplementary information",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "360/367 (98.1%) · median 0.49 months",
+                  "events": 360,
+                  "n": 367,
+                  "percent": 98.1,
+                  "median": 0.49,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.43,
+                    0.56
+                  ]
+                },
+                "comparator": {
+                  "text": "362/367 (98.6%) · median 0.33 months",
+                  "events": 362,
+                  "n": 367,
+                  "percent": 98.6,
+                  "median": 0.33,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.26,
+                    0.39
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "The decision prints no effect estimate for this result."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "GBA_238_SAE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-01-29",
+              "population": "Patients with stage IIIB or IIIC melanoma included in the safety analysis",
+              "measurement": "Patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "75/367 (20.4%) · median not reached",
+                  "events": 75,
+                  "n": 367,
+                  "percent": 20.4,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "172/367 (46.9%) · median not reached",
+                  "events": 172,
+                  "n": 367,
+                  "percent": 46.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.44,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "Effect estimate (type not named in the decision) 0.31 (95% CI 0.23 to 0.4), p < 0.001",
+                  "measure": "Effect estimate (type not named in the decision)",
+                  "estimate": 0.31,
+                  "ci95": [
+                    0.23,
+                    0.4
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "P_238_TR_SEVERE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1709030",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Minimum follow-up 18 months; no calendar cutoff in the abstract.",
+              "population": "Trial safety results; the abstract gives no denominators",
+              "measurement": "Treatment-related adverse events of grade 3 or 4",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "14.4%",
+                  "percent": 14.4
+                },
+                "comparator": {
+                  "text": "45.9%",
+                  "percent": 45.9
+                },
+                "effect": null,
+                "effect_gap": "The abstract reports no comparative estimate."
+              }
+            },
+            {
+              "id": "GBA_238_SEVERE_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-01-29",
+              "population": "Patients with stage IIIB or IIIC melanoma included in the safety analysis",
+              "measurement": "Adverse events of CTCAE grade 3 or higher: patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "111/367 (30.2%) · median not reached",
+                  "events": 111,
+                  "n": 367,
+                  "percent": 30.2,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "228/367 (62.1%) · median 3.25 months",
+                  "events": 228,
+                  "n": 367,
+                  "percent": 62.1,
+                  "median": 3.25,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.76,
+                    4.8
+                  ]
+                },
+                "effect": {
+                  "text": "Effect estimate (type not named in the decision) 0.3 (95% CI 0.24 to 0.38), p < 0.001",
+                  "measure": "Effect estimate (type not named in the decision)",
+                  "estimate": 0.3,
+                  "ci95": [
+                    0.24,
+                    0.38
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "P_238_STOP",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1709030",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Minimum follow-up 18 months; no calendar cutoff in the abstract.",
+              "population": "Trial safety results; the abstract gives no denominators",
+              "measurement": "Treatment stopped because of any adverse event",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "9.7%",
+                  "percent": 9.7
+                },
+                "comparator": {
+                  "text": "42.6%",
+                  "percent": 42.6
+                },
+                "effect": null,
+                "effect_gap": "The abstract reports no comparative estimate."
+              }
+            },
+            {
+              "id": "GBA_238_STOP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-01-29",
+              "population": "Patients with stage IIIB or IIIC melanoma included in the safety analysis",
+              "measurement": "Patients with an event and time to event",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "43/367 (11.7%) · median not reached",
+                  "events": 43,
+                  "n": 367,
+                  "percent": 11.7,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "173/367 (47.1%) · median not reached",
+                  "events": 173,
+                  "n": 367,
+                  "percent": 47.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.85,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "Effect estimate (type not named in the decision) 0.18 (95% CI 0.13 to 0.25), p < 0.001",
+                  "measure": "Effect estimate (type not named in the decision)",
+                  "estimate": 0.18,
+                  "ci95": [
+                    0.13,
+                    0.25
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "analyses": [
+            {
+              "id": "P_238_FATAL",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1709030",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Minimum follow-up 18 months; no calendar cutoff in the abstract.",
+              "population": "Trial safety results; the abstract gives no denominators",
+              "measurement": "Deaths related to toxic effects, reported more than 100 days after treatment",
+              "status": "reported",
+              "intervention": "Nivolumab 3 mg/kg",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": null,
+                "comparator": {
+                  "text": "2 (0.4%)",
+                  "events": 2,
+                  "percent": 0.4
+                },
+                "effect": null,
+                "effect_gap": "The abstract reports no comparative estimate and gives no figure for the nivolumab group."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "trial_id": "CA184-029",
+      "registry_id": "NCT00636168",
+      "role": "Placebo side of the indirect comparison (also known as EORTC 18071)",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "double-blind",
+        "population": "Patients with completely resected stage III melanoma at high risk of recurrence",
+        "eligibility": "Completely resected melanoma of stage IIIA with metastases larger than 1 mm, or stage IIIB or IIIC without in-transit metastases (AJCC version 6), free of disease, ECOG performance status 0 to 1",
+        "interventions": [
+          "Ipilimumab 10 mg/kg for up to 3 years"
+        ],
+        "trial_control_arms": [
+          "Placebo for up to 3 years"
+        ],
+        "randomised_n": 951,
+        "randomised_by_arm": [
+          {
+            "arm": "Ipilimumab",
+            "n": 475
+          },
+          {
+            "arm": "Placebo",
+            "n": 476
+          }
+        ],
+        "treated_by_arm": [],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          },
+          {
+            "source": "publication2",
+            "locator": "Abstract"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1016/s1470-2045(15)70122-1",
+        "publication_title": "Adjuvant ipilimumab versus placebo after complete resection of high-risk stage III melanoma (EORTC 18071): a randomised, double-blind, phase 3 trial.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "RFS"
+      ],
+      "secondary_endpoints": [
+        "OS",
+        "EORTC_QLQ_C30_SYMPTOMS",
+        "EORTC_QLQ_C30_FUNCTION",
+        "AE"
+      ],
+      "hierarchy_gap": "Only the abstract of the main results paper was available. It names the primary endpoint but not the full order of secondary endpoints; these are taken from the G-BA's reasons. The G-BA also lists distant metastasis-free survival as a secondary endpoint.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "RFS",
+          "label": "Relapse-free survival (RFS)",
+          "analyses": [
+            {
+              "id": "P_029_RFS",
+              "source": "publication2",
+              "source_url": "https://doi.org/10.1016/s1470-2045(15)70122-1",
+              "locator": "Abstract, Findings",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "Median follow-up 2.74 years; no calendar cutoff in the abstract.",
+              "population": "Intention-to-treat population",
+              "measurement": "Recurrence-free survival assessed by an independent review committee",
+              "status": "reported",
+              "intervention": "Ipilimumab 10 mg/kg",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "234/475 · median 26.1 months",
+                  "events": 234,
+                  "n": 475,
+                  "median": 26.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    19.3,
+                    39.3
+                  ]
+                },
+                "comparator": {
+                  "text": "294/476 · median 17.1 months",
+                  "events": 294,
+                  "n": 476,
+                  "median": 17.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    13.4,
+                    21.6
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.75 (95% CI 0.64 to 0.9), p = 0.0013",
+                  "measure": "HR",
+                  "estimate": 0.75,
+                  "ci95": [
+                    0.64,
+                    0.9
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0013
+                }
+              }
+            },
+            {
+              "id": "GBA_029_RFS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-13",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Time to recurrence or death",
+              "status": "reported",
+              "intervention": "Placebo",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "median 11.63 months",
+                  "n": 378,
+                  "median": 11.63,
+                  "unit": "months",
+                  "median_ci95": [
+                    10.32,
+                    16.2
+                  ]
+                },
+                "comparator": {
+                  "text": "median 21.19 months",
+                  "n": 377,
+                  "median": 21.19,
+                  "unit": "months",
+                  "median_ci95": [
+                    16.46,
+                    28.12
+                  ]
+                },
+                "effect": {
+                  "text": "HR 1.33 (95% CI 1.12 to 1.59), p = 0.001",
+                  "measure": "HR",
+                  "estimate": 1.33,
+                  "ci95": [
+                    1.12,
+                    1.59
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "RECURRENCE_RATE",
+          "label": "Recurrence rate",
+          "source_term": "Rezidivrate",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_029_REC",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-13",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Patients with recurrence or death by the data cutoff",
+              "status": "reported",
+              "intervention": "Placebo",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "274/378 (72.5%)",
+                  "events": 274,
+                  "n": 378,
+                  "percent": 72.5
+                },
+                "comparator": {
+                  "text": "227/377 (60.2%)",
+                  "events": 227,
+                  "n": 377,
+                  "percent": 60.2
+                },
+                "effect": {
+                  "text": "RR 1.2 (95% CI 1.09 to 1.33)",
+                  "measure": "RR",
+                  "estimate": 1.2,
+                  "ci95": [
+                    1.09,
+                    1.33
+                  ]
+                }
+              },
+              "testing_note": "p value printed as not stated (k. A.)."
+            },
+            {
+              "id": "GBA_029_REC_LOCAL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-13",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Component of the recurrence endpoint: local recurrence",
+              "status": "reported",
+              "intervention": "Placebo",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "10/378 (2.6%)",
+                  "events": 10,
+                  "n": 378,
+                  "percent": 2.6
+                },
+                "comparator": {
+                  "text": "13/377 (3.4%)",
+                  "events": 13,
+                  "n": 377,
+                  "percent": 3.4
+                },
+                "effect": null,
+                "effect_gap": "The decision prints no effect estimate for this result."
+              }
+            },
+            {
+              "id": "GBA_029_REC_TRANSIT",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-13",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Component of the recurrence endpoint: in-transit metastases",
+              "status": "reported",
+              "intervention": "Placebo",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "28/378 (7.4%)",
+                  "events": 28,
+                  "n": 378,
+                  "percent": 7.4
+                },
+                "comparator": {
+                  "text": "23/377 (6.1%)",
+                  "events": 23,
+                  "n": 377,
+                  "percent": 6.1
+                },
+                "effect": null,
+                "effect_gap": "The decision prints no effect estimate for this result."
+              }
+            },
+            {
+              "id": "GBA_029_REC_REGIONAL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-13",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Component of the recurrence endpoint: regional recurrence",
+              "status": "reported",
+              "intervention": "Placebo",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "57/378 (15.1%)",
+                  "events": 57,
+                  "n": 378,
+                  "percent": 15.1
+                },
+                "comparator": {
+                  "text": "39/377 (10.3%)",
+                  "events": 39,
+                  "n": 377,
+                  "percent": 10.3
+                },
+                "effect": null,
+                "effect_gap": "The decision prints no effect estimate for this result."
+              }
+            },
+            {
+              "id": "GBA_029_REC_DISTANT",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-13",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Component of the recurrence endpoint: distant metastasis",
+              "status": "reported",
+              "intervention": "Placebo",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "170/378 (45%)",
+                  "events": 170,
+                  "n": 378,
+                  "percent": 45.0
+                },
+                "comparator": {
+                  "text": "136/377 (36.1%)",
+                  "events": 136,
+                  "n": 377,
+                  "percent": 36.1
+                },
+                "effect": null,
+                "effect_gap": "The decision prints no effect estimate for this result."
+              }
+            },
+            {
+              "id": "GBA_029_REC_DEATH",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-13",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Component of the recurrence endpoint: death before recurrence",
+              "status": "reported",
+              "intervention": "Placebo",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "9/378 (2.4%)",
+                  "events": 9,
+                  "n": 378,
+                  "percent": 2.4
+                },
+                "comparator": {
+                  "text": "16/377 (4.2%)",
+                  "events": 16,
+                  "n": 377,
+                  "percent": 4.2
+                },
+                "effect": null,
+                "effect_gap": "The decision prints no effect estimate for this result."
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "analyses": [
+            {
+              "id": "GBA_029_OS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-13",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Deaths and median overall survival",
+              "status": "reported",
+              "intervention": "Placebo",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "189/378 (50%) · median 59.14 months",
+                  "events": 189,
+                  "n": 378,
+                  "percent": 50.0,
+                  "median": 59.14,
+                  "unit": "months",
+                  "median_ci95": [
+                    48.39,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "144/377 (38.2%) · median not reached",
+                  "events": 144,
+                  "n": 377,
+                  "percent": 38.2,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    79.41,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 1.39 (95% CI 1.12 to 1.72), p = 0.003",
+                  "measure": "HR",
+                  "estimate": 1.39,
+                  "ci95": [
+                    1.12,
+                    1.72
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.003
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "GBA_029_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-13",
+              "population": "Patients with stage IIIB or IIIC melanoma included in the safety analysis",
+              "measurement": "Any adverse event, shown as supplementary information",
+              "status": "reported",
+              "intervention": "Placebo",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "334/377 (88.6%) · median 0.82 months",
+                  "events": 334,
+                  "n": 377,
+                  "percent": 88.6,
+                  "median": 0.82,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.72,
+                    1.05
+                  ]
+                },
+                "comparator": {
+                  "text": "366/373 (98.1%) · median 0.26 months",
+                  "events": 366,
+                  "n": 373,
+                  "percent": 98.1,
+                  "median": 0.26,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.26,
+                    0.36
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "The decision prints no effect estimate for this result."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "GBA_029_SAE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-13",
+              "population": "Patients with stage IIIB or IIIC melanoma included in the safety analysis",
+              "measurement": "Patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Placebo",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "80/377 (21.2%) · median not reached",
+                  "events": 80,
+                  "n": 377,
+                  "percent": 21.2,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "200/373 (53.6%) · median 9.69 months",
+                  "events": 200,
+                  "n": 373,
+                  "percent": 53.6,
+                  "median": 9.69,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.21,
+                    21.22
+                  ]
+                },
+                "effect": {
+                  "text": "Effect estimate (type not named in the decision) 0.28 (95% CI 0.22 to 0.36), p < 0.001",
+                  "measure": "Effect estimate (type not named in the decision)",
+                  "estimate": 0.28,
+                  "ci95": [
+                    0.22,
+                    0.36
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "GBA_029_SEVERE_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-13",
+              "population": "Patients with stage IIIB or IIIC melanoma included in the safety analysis",
+              "measurement": "Adverse events of CTCAE grade 3 or higher: patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Placebo",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "96/377 (25.5%) · median not reached",
+                  "events": 96,
+                  "n": 377,
+                  "percent": 25.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    38.6,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "204/373 (54.7%) · median 8.08 months",
+                  "events": 204,
+                  "n": 373,
+                  "percent": 54.7,
+                  "median": 8.08,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.29,
+                    14.52
+                  ]
+                },
+                "effect": {
+                  "text": "Effect estimate (type not named in the decision) 0.33 (95% CI 0.26 to 0.42), p < 0.001",
+                  "measure": "Effect estimate (type not named in the decision)",
+                  "estimate": 0.33,
+                  "ci95": [
+                    0.26,
+                    0.42
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "P_029_STOP",
+              "source": "publication2",
+              "source_url": "https://doi.org/10.1016/s1470-2045(15)70122-1",
+              "locator": "Abstract, Findings",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Median follow-up 2.74 years; no calendar cutoff in the abstract.",
+              "population": "Patients who started ipilimumab",
+              "measurement": "Treatment stopped because of adverse events",
+              "status": "reported",
+              "intervention": "Ipilimumab 10 mg/kg",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "245/471 (52%)",
+                  "events": 245,
+                  "n": 471,
+                  "percent": 52
+                },
+                "comparator": null,
+                "effect": null,
+                "effect_gap": "The abstract reports no comparative estimate and gives no figure for the placebo group."
+              }
+            },
+            {
+              "id": "GBA_029_STOP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-13",
+              "population": "Patients with stage IIIB or IIIC melanoma included in the safety analysis",
+              "measurement": "Patients with an event and time to event",
+              "status": "reported",
+              "intervention": "Placebo",
+              "comparator": "Ipilimumab 10 mg/kg",
+              "data": {
+                "intervention": {
+                  "text": "22/377 (5.8%) · median not reached",
+                  "events": 22,
+                  "n": 377,
+                  "percent": 5.8,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "184/373 (49.3%) · median 17.97 months",
+                  "events": 184,
+                  "n": 373,
+                  "percent": 49.3,
+                  "median": 17.97,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.31,
+                    28.78
+                  ]
+                },
+                "effect": {
+                  "text": "Effect estimate (type not named in the decision) 0.09 (95% CI 0.05 to 0.13), p < 0.001",
+                  "measure": "Effect estimate (type not named in the decision)",
+                  "estimate": 0.09,
+                  "ci95": [
+                    0.05,
+                    0.13
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "analyses": [
+            {
+              "id": "P_029_FATAL",
+              "source": "publication2",
+              "source_url": "https://doi.org/10.1016/s1470-2045(15)70122-1",
+              "locator": "Abstract, Findings",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Median follow-up 2.74 years; no calendar cutoff in the abstract.",
+              "population": "Ipilimumab group",
+              "measurement": "Deaths due to drug-related adverse events",
+              "status": "reported",
+              "intervention": "Ipilimumab 10 mg/kg",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "5 (1%)",
+                  "events": 5,
+                  "percent": 1
+                },
+                "comparator": null,
+                "effect": null,
+                "effect_gap": "The abstract reports no comparative estimate and gives no figure for the placebo group."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "trial_id": "IMMUNED",
+      "registry_id": "NCT02523313",
+      "role": "Direct comparison with placebo in stage IV; submitted but not used for the assessment",
+      "design": {
+        "phase": 2,
+        "randomised": true,
+        "masking": "double-blind",
+        "population": "Patients with stage IV melanoma with no evidence of disease after surgery or radiotherapy",
+        "eligibility": "Stage IV melanoma, surgery or radiotherapy within 8 weeks before the start of the study, no evidence of disease afterwards, ECOG performance status 0 to 1",
+        "interventions": [
+          "Nivolumab 3 mg/kg",
+          "Nivolumab plus ipilimumab"
+        ],
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": 167,
+        "randomised_by_arm": [
+          {
+            "arm": "Nivolumab plus ipilimumab",
+            "n": 56
+          },
+          {
+            "arm": "Nivolumab",
+            "n": 59
+          },
+          {
+            "arm": "Placebo",
+            "n": 52
+          }
+        ],
+        "treated_by_arm": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          },
+          {
+            "source": "publication3",
+            "locator": "Abstract"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1016/s0140-6736(20)30417-7",
+        "publication_title": "Adjuvant nivolumab plus ipilimumab or nivolumab monotherapy versus placebo in patients with resected stage IV melanoma with no evidence of disease (IMMUNED): a randomised, double-blind, placebo-controlled, phase 2 trial.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "RFS"
+      ],
+      "secondary_endpoints": [
+        "OS",
+        "AE"
+      ],
+      "hierarchy_gap": "Only the abstract of the main results paper was available. It names the primary endpoint but not the full order of secondary endpoints; these are taken from the G-BA's reasons.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "RFS",
+          "label": "Relapse-free survival (RFS)",
+          "analyses": [
+            {
+              "id": "P_IMM_RFS",
+              "source": "publication3",
+              "source_url": "https://doi.org/10.1016/s0140-6736(20)30417-7",
+              "locator": "Abstract, Findings",
+              "role": "primary",
+              "data_cutoff": "2019-07-02",
+              "population": "Intention-to-treat population, nivolumab alone versus placebo",
+              "measurement": "Recurrence-free survival at the prespecified interim analysis",
+              "status": "reported",
+              "intervention": "Nivolumab",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "median 12.4 months",
+                  "n": 59,
+                  "median": 12.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.3,
+                    33.3
+                  ]
+                },
+                "comparator": {
+                  "text": "median 6.4 months",
+                  "n": 52,
+                  "median": 6.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.3,
+                    9.6
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.56 (97.5% CI 0.33 to 0.94), p = 0.011",
+                  "measure": "HR",
+                  "estimate": 0.56,
+                  "ci": [
+                    0.33,
+                    0.94
+                  ],
+                  "ci_level": "97.5%",
+                  "p_operator": "=",
+                  "p_value": 0.011
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "P_IMM_TR_SEVERE",
+              "source": "publication3",
+              "source_url": "https://doi.org/10.1016/s0140-6736(20)30417-7",
+              "locator": "Abstract, Findings",
+              "role": "reported",
+              "data_cutoff": "2019-07-02",
+              "population": "Nivolumab group; the abstract gives no denominator",
+              "measurement": "Treatment-related adverse events of grade 3 or 4",
+              "status": "reported",
+              "intervention": "Nivolumab",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "27% (95% CI 16 to 40)",
+                  "percent": 27
+                },
+                "comparator": null,
+                "effect": null,
+                "effect_gap": "The abstract reports no comparative estimate and gives no figure for the placebo group."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "P_IMM_STOP",
+              "source": "publication3",
+              "source_url": "https://doi.org/10.1016/s0140-6736(20)30417-7",
+              "locator": "Abstract, Findings",
+              "role": "reported",
+              "data_cutoff": "2019-07-02",
+              "population": "Nivolumab group",
+              "measurement": "Treatment stopped because of treatment-related adverse events",
+              "status": "reported",
+              "intervention": "Nivolumab",
+              "comparator": "Placebo",
+              "data": {
+                "intervention": {
+                  "text": "7/56 (13%)",
+                  "events": 7,
+                  "n": 56,
+                  "percent": 13
+                },
+                "comparator": null,
+                "effect": null,
+                "effect_gap": "The abstract reports no comparative estimate and gives no figure for the placebo group."
+              }
+            }
+          ]
+        }
+      ],
+      "exclusion_reason": "The G-BA did not use the trial because it is unclear whether patients who had surgery met the criteria for complete resection used in the approval trial CA209-238, and some patients in both study arms had received only radiotherapy. The G-BA mentions the stage IV data only as support for transferring the results to stage IV."
+    }
+  ],
+  "additional_evidence": [
+    {
+      "evidence_id": "ITC-01",
+      "type": "indirect_comparison",
+      "question": "Nivolumab versus watchful waiting as adjuvant treatment of completely resected melanoma",
+      "population": "Patients with stage IIIB or IIIC melanoma, the overlap of both trial populations",
+      "period": null,
+      "intervention": "Nivolumab",
+      "comparator": "Placebo (as watchful waiting)",
+      "methodology": {
+        "method": "Adjusted indirect comparison according to Bucher",
+        "common_comparator": "Ipilimumab",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "contributing_studies": [
+        {
+          "trial_id": "CA209-238",
+          "role": "Nivolumab versus ipilimumab; final analysis, data cutoff 29 January 2020",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "CA184-029",
+          "role": "Placebo versus ipilimumab; final analysis, data cutoff 13 May 2016",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "gba_acceptance": {
+        "status": "accepted_with_limitations",
+        "reason": "Apart from disease stages and follow-on treatments, the G-BA saw no differences that called the similarity of the trials into question across endpoints. It therefore used the comparison for the overlapping stage IIIB and IIIC population.",
+        "limitations": [
+          "Overall survival not usable because of different follow-on treatments",
+          "EORTC QLQ-C30 results not usable because of different collection schedules",
+          "EQ-5D visual analogue scale collected in only one trial",
+          "Similarity of the definitions of immune-mediated adverse events unclear",
+          "Only one trial on each side of the comparison"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              13
+            ]
+          }
+        ]
+      },
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-668-01"
+      ],
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "analyses": [
+            {
+              "id": "ITC_OS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "Two data cutoffs: 29 January 2020 (CA209-238) and 13 May 2016 (CA184-029).",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Overall survival",
+              "status": "unusable",
+              "intervention": "Nivolumab",
+              "comparator": "Placebo (as watchful waiting)",
+              "data": null,
+              "gap_reason": "Follow-on treatments after recurrence differed because the trials ran at different times, so the overall survival results were not comparable in content and not usable for an indirect comparison."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "RECURRENCE_RATE",
+          "label": "Recurrence rate",
+          "source_term": "Rezidivrate",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "ITC_REC",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "Two data cutoffs: 29 January 2020 (CA209-238) and 13 May 2016 (CA184-029).",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Patients with recurrence or death by the data cutoff",
+              "status": "reported",
+              "intervention": "Nivolumab",
+              "comparator": "Placebo (as watchful waiting)",
+              "data": {
+                "effect": {
+                  "text": "RR 0.67 (95% CI 0.56 to 0.8), p < 0.001",
+                  "measure": "RR",
+                  "estimate": 0.67,
+                  "ci95": [
+                    0.56,
+                    0.8
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "RFS",
+          "label": "Relapse-free survival (RFS)",
+          "analyses": [
+            {
+              "id": "ITC_RFS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "Two data cutoffs: 29 January 2020 (CA209-238) and 13 May 2016 (CA184-029).",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Time to recurrence or death",
+              "status": "reported",
+              "intervention": "Nivolumab",
+              "comparator": "Placebo (as watchful waiting)",
+              "data": {
+                "effect": {
+                  "text": "HR 0.53 (95% CI 0.41 to 0.7), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.53,
+                  "ci95": [
+                    0.41,
+                    0.7
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EORTC_QLQ_C30_SYMPTOMS",
+          "label": "Symptoms (EORTC QLQ-C30)",
+          "analyses": [
+            {
+              "id": "ITC_SYMPTOMS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "Two data cutoffs: 29 January 2020 (CA209-238) and 13 May 2016 (CA184-029).",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Time to deterioration by at least 10 points on the symptom scales",
+              "status": "unusable",
+              "intervention": "Nivolumab",
+              "comparator": "Placebo (as watchful waiting)",
+              "data": null,
+              "gap_reason": "Questionnaires were collected on different schedules in the two trials (during treatment plus two follow-up visits in CA209-238; regularly over two years regardless of treatment end in CA184-029), so the G-BA considered the data not usable for an indirect comparison."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "analyses": [
+            {
+              "id": "ITC_VAS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "Two data cutoffs: 29 January 2020 (CA209-238) and 13 May 2016 (CA184-029).",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Health status",
+              "status": "unusable",
+              "intervention": "Nivolumab",
+              "comparator": "Placebo (as watchful waiting)",
+              "data": null,
+              "gap_reason": "Health status was measured with the EQ-5D visual analogue scale only in CA209-238, so no indirect comparison was possible."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EORTC_QLQ_C30_FUNCTION",
+          "label": "Functioning and global health status (EORTC QLQ-C30)",
+          "analyses": [
+            {
+              "id": "ITC_FUNCTION",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "Two data cutoffs: 29 January 2020 (CA209-238) and 13 May 2016 (CA184-029).",
+              "population": "Patients with stage IIIB or IIIC melanoma (overlapping subpopulation used for the indirect comparison)",
+              "measurement": "Time to deterioration by at least 10 points on the functioning and global health status scales",
+              "status": "unusable",
+              "intervention": "Nivolumab",
+              "comparator": "Placebo (as watchful waiting)",
+              "data": null,
+              "gap_reason": "Questionnaires were collected on different schedules in the two trials (during treatment plus two follow-up visits in CA209-238; regularly over two years regardless of treatment end in CA184-029), so the G-BA considered the data not usable for an indirect comparison."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "ITC_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 7",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "Two data cutoffs: 29 January 2020 (CA209-238) and 13 May 2016 (CA184-029).",
+              "population": "Patients with stage IIIB or IIIC melanoma included in the safety analysis",
+              "measurement": "Any adverse event",
+              "status": "unavailable",
+              "intervention": "Nivolumab",
+              "comparator": "Placebo (as watchful waiting)",
+              "data": null,
+              "gap_reason": "The decision shows total adverse events for each trial only as supplementary information and prints no indirect estimate."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "ITC_SAE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "Two data cutoffs: 29 January 2020 (CA209-238) and 13 May 2016 (CA184-029).",
+              "population": "Patients with stage IIIB or IIIC melanoma included in the safety analysis",
+              "measurement": "Serious adverse events",
+              "status": "reported",
+              "intervention": "Nivolumab",
+              "comparator": "Placebo (as watchful waiting)",
+              "data": {
+                "effect": {
+                  "text": "Effect estimate (type not named in the decision) 1.1 (95% CI 0.75 to 1.6), p = 0.633",
+                  "measure": "Effect estimate (type not named in the decision)",
+                  "estimate": 1.1,
+                  "ci95": [
+                    0.75,
+                    1.6
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.633
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "ITC_SEVERE_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "Two data cutoffs: 29 January 2020 (CA209-238) and 13 May 2016 (CA184-029).",
+              "population": "Patients with stage IIIB or IIIC melanoma included in the safety analysis",
+              "measurement": "Severe adverse events (CTCAE grade 3 or higher)",
+              "status": "reported",
+              "intervention": "Nivolumab",
+              "comparator": "Placebo (as watchful waiting)",
+              "data": {
+                "effect": {
+                  "text": "Effect estimate (type not named in the decision) 0.93 (95% CI 0.66 to 1.29), p = 0.646",
+                  "measure": "Effect estimate (type not named in the decision)",
+                  "estimate": 0.93,
+                  "ci95": [
+                    0.66,
+                    1.29
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.646
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "ITC_STOP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "Two data cutoffs: 29 January 2020 (CA209-238) and 13 May 2016 (CA184-029).",
+              "population": "Patients with stage IIIB or IIIC melanoma included in the safety analysis",
+              "measurement": "Treatment discontinuation due to adverse events",
+              "status": "reported",
+              "intervention": "Nivolumab",
+              "comparator": "Placebo (as watchful waiting)",
+              "data": {
+                "effect": {
+                  "text": "Effect estimate (type not named in the decision) 2.07 (95% CI 1.19 to 3.62), p = 0.01",
+                  "measure": "Effect estimate (type not named in the decision)",
+                  "estimate": 2.07,
+                  "ci95": [
+                    1.19,
+                    3.62
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.01
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_IMMUNE",
+          "label": "Immune-mediated adverse events",
+          "source_term": "Immunvermittelte UEs",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "ITC_IMMUNE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-668-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "Two data cutoffs: 29 January 2020 (CA209-238) and 13 May 2016 (CA184-029).",
+              "population": "Patients with stage IIIB or IIIC melanoma included in the safety analysis",
+              "measurement": "Immune-mediated adverse events",
+              "status": "unusable",
+              "intervention": "Nivolumab",
+              "comparator": "Placebo (as watchful waiting)",
+              "data": null,
+              "gap_reason": "It is unclear which events were counted and whether the definitions were similar enough for an indirect comparison."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-04-01-D-668-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2021-09-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Nivolumab",
+            "amount": 79308.84,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Pembrolizumab",
+            "amount": 103144.32,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dabrafenib plus trametinib",
+            "amount": 124045.37,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Watchful waiting",
+            "note": "Not quantifiable (nicht bezifferbar)",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2021-04-01-D-668-S01",
+      "level": 3,
+      "category": "clinical",
+      "action": "warning",
+      "issue": "The reasons give 95 patients in the nivolumab arm of IMMUNED, next to 56 and 52 in the other two arms, although randomisation was 1:1:1.",
+      "note": "The figure 95 does not fit the stated 1:1:1 ratio and looks like a misprint. IMMUNED was not used for the rating.",
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/2/design/randomised_by_arm/1"
+      ],
+      "handling": "The G-BA figure of 95 is not stored. The arm sizes shown are those of the main results paper."
+    },
+    {
+      "id": "DE-GBA-2021-04-01-D-668-S02",
+      "level": 1,
+      "category": "clinical",
+      "action": "audit",
+      "issue": "Severe adverse events are defined as CTCAE grade 3 or higher in the decision, but the reasons also write grade 3-4.",
+      "note": "Both terms refer to the same result.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/5",
+        "/pivotal_trials/1/endpoints/5",
+        "/pivotal_trials/2/endpoints/1",
+        "/additional_evidence/0/endpoints/8"
+      ],
+      "handling": "The definition in the decision's results table is used."
+    },
+    {
+      "id": "DE-GBA-2021-04-01-D-668-S03",
+      "level": 1,
+      "category": "clinical",
+      "action": "audit",
+      "issue": "The reasons once write CA184-092 instead of CA184-029.",
+      "note": "Transposed digits in the trial name.",
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/1/trial_id"
+      ],
+      "handling": "The trial name CA184-029 is used throughout."
+    },
+    {
+      "id": "DE-GBA-2021-04-01-D-668-S04",
+      "level": 1,
+      "category": "clinical",
+      "action": "audit",
+      "issue": "The overall conclusion says that results on quality of life are available, but then states that these data are not usable.",
+      "note": "The results tables and the detailed section both say that there are no usable quality-of-life data.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            12
+          ]
+        }
+      ],
+      "field_paths": [
+        "/patient_groups/0/endpoint_assessments/5"
+      ],
+      "handling": "Quality of life is recorded as not usable."
+    }
+  ],
+  "extraction_errors": [
+    {
+      "origin": "extraction_error",
+      "scope": "Decision basis, reason for certainty",
+      "id": "DE-GBA-2021-04-01-D-668-edit-1",
+      "status": "corrected",
+      "handling": "The text gave missing overall survival data as a reason for the grade 'hint'. The G-BA bases the grade on the indirect comparison with one trial per side; it reports the unusable survival data separately.",
+      "field_paths": [
+        "/patient_groups/0/decision_basis"
+      ],
+      "before": {
+        "/patient_groups/0/decision_basis": "The G-BA found a hint of a considerable added benefit of adjuvant nivolumab compared with watchful waiting. In an indirect comparison, nivolumab clearly reduced and delayed recurrences (recurrence-free survival: hazard ratio 0.53), while more frequent treatment discontinuation due to adverse events did not lead to a downgrade given the curative aim. The certainty is limited to a hint because the evidence is an indirect comparison with only one trial on each side, and overall survival could not be assessed."
+      },
+      "after": {
+        "/patient_groups/0/decision_basis": "The G-BA found a hint of a considerable added benefit of adjuvant nivolumab compared with watchful waiting. In an indirect comparison, nivolumab clearly reduced and delayed recurrences (recurrence-free survival: hazard ratio 0.53), while more frequent treatment discontinuation due to adverse events did not lead to a downgrade given the curative aim. The certainty is limited to a hint because the evidence is an indirect comparison with only one trial on each side. There were no usable data on overall survival."
+      },
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12,
+            13
+          ]
+        }
+      ]
+    }
+  ],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2021-04-01-D-668-S01"
+    ],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/667/",
+      "sha256": "6b486217e1a49492f1c44b7394252648f248795e829316cc74e22940bb77f2e2"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5020/2021-09-16_AM-RL-XII_Nivolumab_D-668_BAnz.pdf",
+      "sha256": "d6806dadbdc3f555f8db756bbe1772345fbf34dfa66eb1ae16e91d1b8bc46c6c",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7845/2021-09-16_AM-RL-XII_Nivolumab_D-668_TrG.pdf",
+      "sha256": "bcc4b88953dadbe87c0469b44aea039df0887abba713f099742c9873d7e20150",
+      "pages": 19
+    },
+    "publication": {
+      "url": "https://doi.org/10.1056/nejmoa1709030",
+      "sha256": "f212bc4683454cc8c9d7c0c56a6bb4111ec849872bcf1648b27e6a0a8da54f18",
+      "sha256_scope": "Europe PMC indexed abstract only, exact UTF-8 abstractText field. The original extraction file was not supplied.",
+      "abstract_lookup_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1056/nejmoa1709030&format=json&resultType=core",
+      "abstract_id": "MED:28891423",
+      "trial_ids": [
+        "CA209-238"
+      ]
+    },
+    "publication2": {
+      "url": "https://doi.org/10.1016/s1470-2045(15)70122-1",
+      "sha256": "64ea49772b53c7e4c7a58e97dfaf92935a166f5bd10f618ae89482eb9c66f6c3",
+      "sha256_scope": "Europe PMC indexed abstract only, exact UTF-8 abstractText field. The original extraction file was not supplied.",
+      "abstract_lookup_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fs1470-2045%2815%2970122-1%22&format=json&resultType=core",
+      "abstract_id": "MED:25840693",
+      "trial_ids": [
+        "CA184-029"
+      ]
+    },
+    "publication3": {
+      "url": "https://doi.org/10.1016/s0140-6736(20)30417-7",
+      "sha256": "5e04b34b0b4c255ff4e2ff086a0c09bc81d6b5afc686063eaacd0f4e78ff9aa5",
+      "sha256_scope": "Europe PMC indexed abstract only, exact UTF-8 abstractText field. The original extraction file was not supplied.",
+      "abstract_lookup_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fs0140-6736%2820%2930417-7%22&format=json&resultType=core",
+      "abstract_id": "MED:32416781",
+      "trial_ids": [
+        "IMMUNED"
+      ]
+    }
+  }
+}

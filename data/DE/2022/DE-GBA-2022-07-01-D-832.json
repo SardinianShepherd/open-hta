@@ -1,0 +1,2002 @@
+{
+  "record_id": "DE-GBA-2022-07-01-D-832",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Retsevmo",
+    "indication": "Adults with advanced RET fusion-positive NSCLC not previously treated with a RET inhibitor; first-line treatment",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Retsevmo",
+    "active_substance": "Selpercatinib",
+    "active_substance_de": "Selpercatinib",
+    "company": "Lilly Deutschland GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Non-small cell lung cancer (NSCLC)",
+    "regimen": "Selpercatinib monotherapy",
+    "population": "Adults with advanced RET fusion-positive NSCLC not previously treated with a RET inhibitor; first-line treatment",
+    "biomarker": "RET fusion-positive",
+    "stage": "Advanced",
+    "prior_therapy_condition": "No previous treatment with a RET inhibitor; this decision covers first-line treatment only",
+    "approved_wording_de": "Retsevmo als Monotherapie wird angewendet zur Behandlung von Erwachsenen mit: – fortgeschrittenem RET-Fusions-positivem nicht-kleinzelligen Lungenkarzinom (NSCLC), die zuvor nicht mit einem RET-Inhibitor behandelt wurden.",
+    "decision_scope_de": "Es handelt sich um eine Indikationserweiterung für Selpercatinib als Monotherapie zur Behandlung des fortgeschrittenen RET-Fusions-positiven nicht-kleinzelligen Lungenkarzinoms (NSCLC) bei Erwachsenen in der Erstlinie, die zuvor nicht mit einem RET-Inhibitor behandelt wurden.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "authorisation_date": "2022-06-21",
+    "indication_extension_date": "2022-06-21"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-07-01-D-832",
+    "procedure_start": "2022-07-01",
+    "decision_date": "2022-12-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/5770/",
+    "scope": "indication_extension",
+    "assessment_pathway": "regular",
+    "historical_only": true,
+    "scope_label": "New indication",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults with advanced RET fusion-positive NSCLC not previously treated with a RET inhibitor; first-line treatment",
+    "split_by_agency": true,
+    "number_of_groups": 2,
+    "group_ids": [
+      "DE-GBA-2022-07-01-D-832-01",
+      "DE-GBA-2022-07-01-D-832-02"
+    ],
+    "segmentation_criteria": [
+      "PD-L1 expression on tumour cells (50% or more versus less than 50%)"
+    ],
+    "segmentation_rationale": "The evidence on first-line treatment options for advanced NSCLC depends on PD-L1 expression, so the G-BA separated two groups at a threshold of 50%.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          6
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2022-07-01-D-832-01",
+      "label": "a",
+      "short_label": "First line, PD-L1 50% or more",
+      "population": "Adults with advanced RET fusion-positive non-small cell lung cancer (NSCLC) and PD-L1 expression on 50% or more of tumour cells; first-line treatment",
+      "population_de": "Erwachsene mit einem fortgeschrittenen RET-Fusions-positiven, nicht-kleinzelligen Lungenkarzinom (NSCLC) mit einer PD-L1-Expression ≥ 50 % der Tumorzellen; Erstlinienbehandlung",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate number of patients with statutory health insurance. The calculation in the reasons gives 30 to 87 patients. The G-BA says the figures are uncertain because of the data available for Germany, so both an overestimate and an underestimate are possible.",
+        "low": 30,
+        "high": 90,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab as monotherapy",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "LIBRETTO-001"
+      ],
+      "additional_evidence_ids": [
+        "EXT-01",
+        "MAIC-01"
+      ],
+      "lead_trial_basis": "The company submitted the uncontrolled study LIBRETTO-001, using its patients with previously untreated RET fusion-positive advanced NSCLC, and comparisons with four retrospective studies. The G-BA did not accept any of these data for assessing the added benefit, and the comparisons were not split by PD-L1 expression.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Pembrolizumab as monotherapy",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              13,
+              15
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of selpercatinib is not proven for the first-line treatment of adults with advanced RET fusion-positive non-small cell lung cancer whose PD-L1 expression is 50% or more. The only study of selpercatinib submitted, LIBRETTO-001, had no control group and so allowed no comparison with pembrolizumab monotherapy. The company's comparisons with four retrospective studies were also unsuitable, so there were no assessable data on mortality, morbidity, quality of life or side effects.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "LIBRETTO-001",
+          "analysis_ids": [
+            "GBA_MORTALITY"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on mortality. LIBRETTO-001 has no control group, and the company's comparisons of overall survival with other studies were not suitable, because bias from confounding factors could not be ruled out as the sole cause of any effect.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "LIBRETTO-001",
+          "analysis_ids": [
+            "GBA_MORBIDITY"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on morbidity. LIBRETTO-001 has no control group, and the company's comparisons of progression-free survival and tumour response with other studies were not suitable for assessing the added benefit.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "LIBRETTO-001",
+          "analysis_ids": [
+            "GBA_HRQOL"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on health-related quality of life. LIBRETTO-001 recorded it, but without a control group a comparison with the appropriate comparator therapy was not possible.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                13
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "LIBRETTO-001",
+          "analysis_ids": [
+            "GBA_SIDE_EFFECTS"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on side effects. LIBRETTO-001 recorded them, but without a control group a comparison with the appropriate comparator therapy was not possible.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                13
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "LIBRETTO-001 has no control group, so it allows no comparison with the appropriate comparator therapy.",
+          "The company's comparisons with four retrospective studies, including the matching-adjusted analyses, are not suitable for assessing the added benefit."
+        ],
+        "limitations": [
+          "The unadjusted comparisons did not account for factors that may modify the effect or influence prognosis, and are inherently uncertain because patients were not randomised.",
+          "The matching-adjusted analyses had no common comparator and adjusted for confounding using aggregate rather than individual patient data.",
+          "For overall survival, it could not be ruled out that any effect was due solely to systematic bias from confounding factors.",
+          "The comparisons were not split by PD-L1 expression, so it could not be checked whether patients in the comparison studies had received the appropriate comparator therapy."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence from LIBRETTO-001",
+            "text": "The company relied on LIBRETTO-001, an ongoing uncontrolled study in solid tumours, and used the patients with RET fusion-positive advanced non-small cell lung cancer (NSCLC) who had not yet been treated. As every patient received selpercatinib, the G-BA found that the study alone could not show an added benefit over the appropriate comparator therapy. The G-BA named pembrolizumab alone as the only appropriate comparator for this group.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  10,
+                  11,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Comparisons with other studies",
+            "text": "The company set the LIBRETTO-001 results for overall survival, progression-free survival and tumour response beside those of four retrospective studies. Three covered chemotherapy, and one covered an antibody against PD-1 or PD-L1 combined with platinum-based chemotherapy. For one chemotherapy study, Shen 2020, it also carried out matching-adjusted indirect comparisons of overall survival and progression-free survival.",
+            "endpoint_codes": [
+              "OS",
+              "PFS",
+              "ORR"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Why the comparisons were rejected",
+            "text": "The unadjusted comparisons ignored differences between the study populations that could affect the results. The G-BA also rejected the matching-adjusted analyses, because without a common comparator such an adjustment generally makes sense only with individual patient data, and these analyses used aggregate data. For overall survival, the only patient-relevant endpoint in the comparisons, it could not be ruled out that any effect came from systematic bias alone.",
+            "endpoint_codes": [
+              "OS",
+              "PFS",
+              "ORR"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "PD-L1 expression and treatment in the comparison studies",
+            "text": "The comparisons were not split by PD-L1 expression, although the G-BA assessed patients above and below the 50% threshold separately. It was therefore not possible to check whether patients in the comparison studies had received the appropriate comparator therapy. The G-BA considered the comparisons unsuitable regardless of this point.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Time limit and expected data",
+            "text": "The G-BA limited the decision to 31 December 2025. It expects results from LIBRETTO-431, a phase 3 study comparing selpercatinib with platinum-based and pemetrexed therapy, with or without pembrolizumab, which includes patients without previous systemic treatment for metastatic disease. A new dossier is to include that study's final results on overall survival and on all other patient-relevant endpoints used to show an added benefit.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          3
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              13,
+              15
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2022-07-01-D-832-02",
+      "label": "b",
+      "short_label": "First line, PD-L1 below 50%",
+      "population": "Adults with advanced RET fusion-positive non-small cell lung cancer (NSCLC) and PD-L1 expression on less than 50% of tumour cells; first-line treatment",
+      "population_de": "Erwachsene mit einem fortgeschrittenen RET-Fusions-positiven, nicht-kleinzelligen Lungenkarzinom (NSCLC) mit einer PD-L1-Expression < 50 % der Tumorzellen; Erstlinienbehandlung",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate number of patients with statutory health insurance. The calculation in the reasons gives 84 to 223 patients. The G-BA says the figures are uncertain because of the data available for Germany, so both an overestimate and an underestimate are possible.",
+        "low": 85,
+        "high": 220,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Cisplatin plus a third-generation cytotoxic agent: vinorelbine, gemcitabine, docetaxel, paclitaxel or pemetrexed (pemetrexed not for predominantly squamous histology)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/1",
+            "/economic_evidence/1/comparator_cost/options/2",
+            "/economic_evidence/1/comparator_cost/options/3",
+            "/economic_evidence/1/comparator_cost/options/4"
+          ]
+        },
+        {
+          "name": "Carboplatin plus a third-generation cytotoxic agent: vinorelbine, gemcitabine, docetaxel, paclitaxel or pemetrexed (pemetrexed not for predominantly squamous histology); off-label use under Annex VI to Section K of the Pharmaceuticals Directive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                7,
+                8
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/5",
+            "/economic_evidence/1/comparator_cost/options/6",
+            "/economic_evidence/1/comparator_cost/options/7",
+            "/economic_evidence/1/comparator_cost/options/8",
+            "/economic_evidence/1/comparator_cost/options/9"
+          ]
+        },
+        {
+          "name": "Carboplatin plus nab-paclitaxel",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/10"
+          ]
+        },
+        {
+          "name": "Pembrolizumab plus pemetrexed and platinum-containing chemotherapy (only without EGFR- or ALK-positive tumour mutations and with non-squamous histology)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/11",
+            "/economic_evidence/1/comparator_cost/options/12"
+          ]
+        },
+        {
+          "name": "Pembrolizumab plus carboplatin and either paclitaxel or nab-paclitaxel (only squamous histology)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/13",
+            "/economic_evidence/1/comparator_cost/options/14"
+          ]
+        },
+        {
+          "name": "Gemcitabine or vinorelbine as monotherapy (only for patients with ECOG performance status 2, as an alternative to platinum-based combination treatment)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/15",
+            "/economic_evidence/1/comparator_cost/options/16"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "LIBRETTO-001"
+      ],
+      "additional_evidence_ids": [
+        "EXT-01",
+        "MAIC-01"
+      ],
+      "lead_trial_basis": "The company submitted the uncontrolled study LIBRETTO-001, using its patients with previously untreated RET fusion-positive advanced NSCLC, and comparisons with four retrospective studies. The G-BA did not accept any of these data for assessing the added benefit, and the comparisons were not split by PD-L1 expression.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Platinum-based chemotherapy, pembrolizumab combined with platinum-based chemotherapy, or gemcitabine or vinorelbine alone, each under the stated conditions",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              13,
+              15
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of selpercatinib is not proven for the first-line treatment of adults with advanced RET fusion-positive non-small cell lung cancer whose PD-L1 expression is below 50%. The only study of selpercatinib submitted, LIBRETTO-001, had no control group and so allowed no comparison with the G-BA's options of platinum-based chemotherapy, pembrolizumab combinations or, for patients in poorer general condition, single-agent chemotherapy. The company's comparisons with four retrospective studies were also unsuitable, so there were no assessable data on mortality, morbidity, quality of life or side effects.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "LIBRETTO-001",
+          "analysis_ids": [
+            "GBA_MORTALITY"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on mortality. LIBRETTO-001 has no control group, and the company's comparisons of overall survival with other studies were not suitable, because bias from confounding factors could not be ruled out as the sole cause of any effect.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "LIBRETTO-001",
+          "analysis_ids": [
+            "GBA_MORBIDITY"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on morbidity. LIBRETTO-001 has no control group, and the company's comparisons of progression-free survival and tumour response with other studies were not suitable for assessing the added benefit.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "LIBRETTO-001",
+          "analysis_ids": [
+            "GBA_HRQOL"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on health-related quality of life. LIBRETTO-001 recorded it, but without a control group a comparison with the appropriate comparator therapy was not possible.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                13
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "LIBRETTO-001",
+          "analysis_ids": [
+            "GBA_SIDE_EFFECTS"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on side effects. LIBRETTO-001 recorded them, but without a control group a comparison with the appropriate comparator therapy was not possible.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                13
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "LIBRETTO-001 has no control group, so it allows no comparison with the appropriate comparator therapy.",
+          "The company's comparisons with four retrospective studies, including the matching-adjusted analyses, are not suitable for assessing the added benefit."
+        ],
+        "limitations": [
+          "The unadjusted comparisons did not account for factors that may modify the effect or influence prognosis, and are inherently uncertain because patients were not randomised.",
+          "The matching-adjusted analyses had no common comparator and adjusted for confounding using aggregate rather than individual patient data.",
+          "For overall survival, it could not be ruled out that any effect was due solely to systematic bias from confounding factors.",
+          "The comparisons were not split by PD-L1 expression, so it could not be checked whether patients in the comparison studies had received the appropriate comparator therapy."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence from LIBRETTO-001",
+            "text": "The company relied on LIBRETTO-001, an ongoing uncontrolled study in solid tumours, and used the patients with RET fusion-positive advanced non-small cell lung cancer (NSCLC) who had not yet been treated. As every patient received selpercatinib, the G-BA found that the study alone could not show an added benefit over the appropriate comparator therapy. For this group the G-BA named several equally appropriate options, and showing an advantage over one of them would have been enough.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  9,
+                  10,
+                  11,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Comparisons with other studies",
+            "text": "The company set the LIBRETTO-001 results for overall survival, progression-free survival and tumour response beside those of four retrospective studies. Three covered chemotherapy, and one covered an antibody against PD-1 or PD-L1 combined with platinum-based chemotherapy. For one chemotherapy study, Shen 2020, it also carried out matching-adjusted indirect comparisons of overall survival and progression-free survival.",
+            "endpoint_codes": [
+              "OS",
+              "PFS",
+              "ORR"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Why the comparisons were rejected",
+            "text": "The unadjusted comparisons ignored differences between the study populations that could affect the results. The G-BA also rejected the matching-adjusted analyses, because without a common comparator such an adjustment generally makes sense only with individual patient data, and these analyses used aggregate data. For overall survival, the only patient-relevant endpoint in the comparisons, it could not be ruled out that any effect came from systematic bias alone.",
+            "endpoint_codes": [
+              "OS",
+              "PFS",
+              "ORR"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "PD-L1 expression and treatment in the comparison studies",
+            "text": "The comparisons were not split by PD-L1 expression, although the G-BA assessed patients above and below the 50% threshold separately. It was therefore not possible to check whether patients in the comparison studies had received the appropriate comparator therapy. The G-BA considered the comparisons unsuitable regardless of this point.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Time limit and expected data",
+            "text": "The G-BA limited the decision to 31 December 2025. It expects results from LIBRETTO-431, a phase 3 study comparing selpercatinib with platinum-based and pemetrexed therapy, with or without pembrolizumab, which includes patients without previous systemic treatment for metastatic disease. A new dossier is to include that study's final results on overall survival and on all other patient-relevant endpoints used to show an added benefit.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          3
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              13,
+              15
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "LIBRETTO-001",
+      "registry_id": "NCT03157128",
+      "role": "Approval study of selpercatinib; submitted by the company but not suitable for assessing the added benefit",
+      "design": {
+        "phase": "1/2",
+        "randomised": false,
+        "masking": null,
+        "population": "Patients aged 12 years or older with locally advanced or metastatic solid tumours. The company used the patients with RET fusion-positive advanced NSCLC who had not yet received first-line treatment.",
+        "eligibility": "Phase 2 enrolled patients with a RET alteration into several cohorts. Cohort 2, the relevant one here, took patients with advanced or metastatic RET fusion-positive solid tumours and no previous standard therapy.",
+        "interventions": [
+          "Selpercatinib 160 mg twice daily in 28-day cycles, until unacceptable toxicity or another event leading to discontinuation; treatment could continue after progression under certain conditions (phase 2)"
+        ],
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "randomised_by_arm": [],
+        "treated_by_arm": [],
+        "setting": "84 study centres in 16 countries in Europe, North America and Asia-Pacific; ongoing since May 2017",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1056/nejmoa2005653",
+        "publication_title": "Efficacy of Selpercatinib in RET Fusion-Positive Non-Small-Cell Lung Cancer.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "ORR"
+      ],
+      "secondary_endpoints": [
+        "DOR",
+        "PFS",
+        "OS"
+      ],
+      "hierarchy_gap": "Only the abstract of the paper was available. It names objective response as the primary endpoint and duration of response, progression-free survival and safety as secondary endpoints, but gives no progression-free survival result and no testing hierarchy. Overall survival is named as a secondary endpoint only in the G-BA's reasons.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "ORR",
+          "label": "Objective response rate (ORR)",
+          "analyses": [
+            {
+              "id": "P_ORR_UNTREATED",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2005653",
+              "locator": "Abstract, Results",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff.",
+              "population": "39 previously untreated patients with advanced RET fusion-positive NSCLC",
+              "measurement": "Complete or partial response, judged by an independent review committee",
+              "status": "reported",
+              "intervention": "Selpercatinib",
+              "data": {
+                "intervention": {
+                  "text": "85% of 39 patients (95% CI 70 to 94)",
+                  "n": 39,
+                  "percent": 85,
+                  "ci95": [
+                    70,
+                    94
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "P_ORR_PRETREATED",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2005653",
+              "locator": "Abstract, Results",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff.",
+              "population": "First 105 consecutively enrolled patients who had previously received at least platinum-based chemotherapy; outside the first-line population assessed here",
+              "measurement": "Complete or partial response, judged by an independent review committee",
+              "status": "reported",
+              "intervention": "Selpercatinib",
+              "data": {
+                "intervention": {
+                  "text": "64% of 105 patients (95% CI 54 to 73)",
+                  "n": 105,
+                  "percent": 64,
+                  "ci95": [
+                    54,
+                    73
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "DOR",
+          "label": "Duration of response (DOR)",
+          "analyses": [
+            {
+              "id": "P_DOR_UNTREATED",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2005653",
+              "locator": "Abstract, Results",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff.",
+              "population": "Previously untreated patients with a response",
+              "measurement": "Share of responses ongoing at 6 months",
+              "status": "reported",
+              "intervention": "Selpercatinib",
+              "data": {
+                "intervention": {
+                  "text": "90% of responses ongoing at 6 months",
+                  "percent": 90
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "P_DOR_PRETREATED",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2005653",
+              "locator": "Abstract, Results",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff.",
+              "population": "Patients with a response who had previously received at least platinum-based chemotherapy; outside the first-line population assessed here",
+              "measurement": "Median duration of response; 63% of responses were ongoing at a median follow-up of 12.1 months",
+              "status": "reported",
+              "intervention": "Selpercatinib",
+              "data": {
+                "intervention": {
+                  "text": "median 17.5 months",
+                  "median": 17.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    12.0,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "INTRACRANIAL_RESPONSE",
+          "label": "Objective intracranial response",
+          "source_term": "objective intracranial response",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_ICR",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2005653",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff.",
+              "population": "11 patients with measurable central nervous system metastasis at enrolment; the abstract does not say how many were previously untreated",
+              "measurement": "Objective intracranial response",
+              "status": "reported",
+              "intervention": "Selpercatinib",
+              "data": {
+                "intervention": {
+                  "text": "91% of 11 patients (95% CI 59 to 100)",
+                  "n": 11,
+                  "percent": 91,
+                  "ci95": [
+                    59,
+                    100
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "P_AE_STOP",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2005653",
+              "locator": "Abstract, Results",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff.",
+              "population": "531 patients, as reported in the abstract; not limited to previously untreated NSCLC",
+              "measurement": "Discontinuation of selpercatinib because of a drug-related adverse event",
+              "status": "reported",
+              "intervention": "Selpercatinib",
+              "data": {
+                "intervention": {
+                  "text": "12/531 (2%)",
+                  "events": 12,
+                  "n": 531,
+                  "percent": 2
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORTALITY",
+          "label": "Mortality",
+          "analyses": [
+            {
+              "id": "GBA_MORTALITY",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5770/2022-12-15_AM-RL-XII_Selpercatinib_D-832_BAnz.pdf#page=3",
+              "locator": "Decision p. 3, 4",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-832-01",
+                "DE-GBA-2022-07-01-D-832-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Patients with previously untreated RET fusion-positive advanced NSCLC; not split by PD-L1 expression",
+              "measurement": "Mortality: whole endpoint category, no assessable data",
+              "status": "unusable",
+              "intervention": "Selpercatinib",
+              "data": null,
+              "gap_reason": "LIBRETTO-001 has no control group, so its results allow no comparison with the appropriate comparator therapy."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORBIDITY",
+          "label": "Morbidity",
+          "analyses": [
+            {
+              "id": "GBA_MORBIDITY",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5770/2022-12-15_AM-RL-XII_Selpercatinib_D-832_BAnz.pdf#page=3",
+              "locator": "Decision p. 3, 4",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-832-01",
+                "DE-GBA-2022-07-01-D-832-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Patients with previously untreated RET fusion-positive advanced NSCLC; not split by PD-L1 expression",
+              "measurement": "Morbidity: whole endpoint category, no assessable data",
+              "status": "unusable",
+              "intervention": "Selpercatinib",
+              "data": null,
+              "gap_reason": "LIBRETTO-001 has no control group, so its results allow no comparison with the appropriate comparator therapy."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "HRQOL",
+          "label": "Health-related quality of life (HRQoL)",
+          "analyses": [
+            {
+              "id": "GBA_HRQOL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5770/2022-12-15_AM-RL-XII_Selpercatinib_D-832_BAnz.pdf#page=3",
+              "locator": "Decision p. 3, 4",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-832-01",
+                "DE-GBA-2022-07-01-D-832-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Patients with previously untreated RET fusion-positive advanced NSCLC; not split by PD-L1 expression",
+              "measurement": "Health-related quality of life: whole endpoint category, no assessable data",
+              "status": "unusable",
+              "intervention": "Selpercatinib",
+              "data": null,
+              "gap_reason": "LIBRETTO-001 has no control group, so its results allow no comparison with the appropriate comparator therapy."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SIDE_EFFECTS",
+          "label": "Side effects",
+          "analyses": [
+            {
+              "id": "GBA_SIDE_EFFECTS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5770/2022-12-15_AM-RL-XII_Selpercatinib_D-832_BAnz.pdf#page=3",
+              "locator": "Decision p. 3, 4",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-832-01",
+                "DE-GBA-2022-07-01-D-832-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Patients with previously untreated RET fusion-positive advanced NSCLC; not split by PD-L1 expression",
+              "measurement": "Side effects: whole endpoint category, no assessable data",
+              "status": "unusable",
+              "intervention": "Selpercatinib",
+              "data": null,
+              "gap_reason": "LIBRETTO-001 has no control group, so its results allow no comparison with the appropriate comparator therapy."
+            }
+          ]
+        }
+      ],
+      "exclusion_reason": "Uncontrolled study: it allows no comparison with the appropriate comparator therapy, so the G-BA did not consider it suitable for assessing the added benefit."
+    }
+  ],
+  "additional_evidence": [
+    {
+      "evidence_id": "EXT-01",
+      "type": "external_control",
+      "type_detail": "unadjusted comparison of single arms from different studies",
+      "question": "How do the results of selpercatinib in LIBRETTO-001 compare with those of chemotherapy or immunotherapy plus chemotherapy in retrospective studies?",
+      "population": "Patients with RET fusion-positive NSCLC receiving first-line treatment; not split by PD-L1 expression",
+      "period": null,
+      "intervention": "Selpercatinib (LIBRETTO-001, data cutoff 15 June 2021)",
+      "comparator": "Platinum-based or pemetrexed-based chemotherapy, or carboplatin plus pemetrexed and pembrolizumab",
+      "methodology": {
+        "method": "Descriptive comparison of overall survival, progression-free survival and tumour response, with approximate relative risks for tumour response. For Shen 2020 the company also submitted unweighted time-to-event comparisons based on Kaplan-Meier curves.",
+        "common_comparator": "None",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "contributing_studies": [
+        {
+          "trial_id": "LIBRETTO-001",
+          "role": "Selpercatinib arm: previously untreated patients with RET fusion-positive advanced NSCLC",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "Gautschi 2017",
+          "role": "Retrospective study of 165 patients; 84 with first-line platinum-based chemotherapy used for overall survival and progression-free survival",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "Lee 2020",
+          "role": "Retrospective study of 59 patients; 36 with first-line pemetrexed-based chemotherapy used for tumour response",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "Shen 2020",
+          "role": "Retrospective study of 62 patients; 38 with first-line platinum-based chemotherapy, with or without pemetrexed, or pemetrexed alone",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "Bhandari 2021",
+          "role": "Retrospective database study of 69 patients; 12 with first-line carboplatin, pemetrexed and pembrolizumab",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "gba_acceptance": {
+        "status": "rejected",
+        "reason": "The comparisons were made without adjusting for factors that may modify the effect or influence prognosis, and are inherently uncertain because patients were not randomised. The G-BA considered them unsuitable for assessing the added benefit.",
+        "limitations": [
+          "No split by PD-L1 expression, so it could not be checked whether the comparison patients had received the appropriate comparator therapy.",
+          "The three chemotherapy studies gave no information on the length of treatment or observation, or on PD-L1 expression.",
+          "Bhandari 2021 gave no information on EGFR or ALK mutation status or tumour histology for the patients used, and PD-L1 data were available for only 45% of its 69 patients."
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "group_ids": [
+        "DE-GBA-2022-07-01-D-832-01",
+        "DE-GBA-2022-07-01-D-832-02"
+      ],
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "analyses": [
+            {
+              "id": "GBA_EXT_OS",
+              "source": "reasons",
+              "source_url": "https://www.g-ba.de/downloads/40-268-9105/2022-12-15_AM-RL-XII_Selpercatinib_D-832_TrG.pdf#page=11",
+              "locator": "Reasons p. 11, 12, 13",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-832-01",
+                "DE-GBA-2022-07-01-D-832-02"
+              ],
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "external_control",
+              "data_cutoff": "2021-06-15",
+              "population": "Patients with previously untreated RET fusion-positive advanced NSCLC; not split by PD-L1 expression",
+              "measurement": "Overall survival",
+              "status": "unusable",
+              "intervention": "Selpercatinib",
+              "comparator": "First-line treatment in the comparison studies",
+              "data": null,
+              "gap_reason": "Comparison of single arms from different studies without adjustment for possible effect modifiers or prognostic factors; not suitable for assessing the added benefit."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "PFS",
+          "label": "Progression-free survival (PFS)",
+          "analyses": [
+            {
+              "id": "GBA_EXT_PFS",
+              "source": "reasons",
+              "source_url": "https://www.g-ba.de/downloads/40-268-9105/2022-12-15_AM-RL-XII_Selpercatinib_D-832_TrG.pdf#page=11",
+              "locator": "Reasons p. 11, 12, 13",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-832-01",
+                "DE-GBA-2022-07-01-D-832-02"
+              ],
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "external_control",
+              "data_cutoff": "2021-06-15",
+              "population": "Patients with previously untreated RET fusion-positive advanced NSCLC; not split by PD-L1 expression",
+              "measurement": "Progression-free survival",
+              "status": "unusable",
+              "intervention": "Selpercatinib",
+              "comparator": "First-line treatment in the comparison studies",
+              "data": null,
+              "gap_reason": "Comparison of single arms from different studies without adjustment for possible effect modifiers or prognostic factors; not suitable for assessing the added benefit."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "ORR",
+          "label": "Objective response rate (ORR)",
+          "analyses": [
+            {
+              "id": "GBA_EXT_ORR",
+              "source": "reasons",
+              "source_url": "https://www.g-ba.de/downloads/40-268-9105/2022-12-15_AM-RL-XII_Selpercatinib_D-832_TrG.pdf#page=11",
+              "locator": "Reasons p. 11, 12, 13",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-832-01",
+                "DE-GBA-2022-07-01-D-832-02"
+              ],
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "external_control",
+              "data_cutoff": "2021-06-15",
+              "population": "Patients with previously untreated RET fusion-positive advanced NSCLC; not split by PD-L1 expression",
+              "measurement": "Tumour response",
+              "status": "unusable",
+              "intervention": "Selpercatinib",
+              "comparator": "First-line treatment in the comparison studies",
+              "data": null,
+              "gap_reason": "Comparison of single arms from different studies without adjustment for possible effect modifiers or prognostic factors; not suitable for assessing the added benefit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "evidence_id": "MAIC-01",
+      "type": "indirect_comparison",
+      "type_detail": "matching-adjusted indirect comparison without a common comparator",
+      "question": "How does selpercatinib compare with chemotherapy for overall survival and progression-free survival after matching for patient characteristics?",
+      "population": "Patients with RET fusion-positive NSCLC receiving first-line treatment; not split by PD-L1 expression",
+      "period": null,
+      "intervention": "Selpercatinib (LIBRETTO-001)",
+      "comparator": "Platinum-based chemotherapy with or without pemetrexed, or pemetrexed alone (Shen 2020)",
+      "methodology": {
+        "method": "Matching-adjusted indirect comparison (MAIC) of single arms, using the Kaplan-Meier curves of Shen 2020 for time-to-event analyses",
+        "common_comparator": "None",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "contributing_studies": [
+        {
+          "trial_id": "LIBRETTO-001",
+          "role": "Selpercatinib arm",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "Shen 2020",
+          "role": "Chemotherapy arm: 38 patients with first-line treatment",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "gba_acceptance": {
+        "status": "rejected",
+        "reason": "For non-randomised comparisons without a common comparator, the G-BA generally considers adjustment for confounding meaningful only when individual patient data are used. The MAIC relied on aggregate data and was not suitable.",
+        "limitations": [
+          "For overall survival, it could not be ruled out that any effect was due solely to systematic bias from confounding factors.",
+          "For Shen 2020, the length of observation could only be assumed from the Kaplan-Meier curve."
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "group_ids": [
+        "DE-GBA-2022-07-01-D-832-01",
+        "DE-GBA-2022-07-01-D-832-02"
+      ],
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "analyses": [
+            {
+              "id": "GBA_MAIC_OS",
+              "source": "reasons",
+              "source_url": "https://www.g-ba.de/downloads/40-268-9105/2022-12-15_AM-RL-XII_Selpercatinib_D-832_TrG.pdf#page=11",
+              "locator": "Reasons p. 11, 12, 13",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-832-01",
+                "DE-GBA-2022-07-01-D-832-02"
+              ],
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Patients with previously untreated RET fusion-positive advanced NSCLC; not split by PD-L1 expression",
+              "measurement": "Overall survival",
+              "status": "unusable",
+              "intervention": "Selpercatinib",
+              "comparator": "First-line chemotherapy (Shen 2020)",
+              "data": null,
+              "gap_reason": "Matching-adjusted analysis without a common comparator, based on aggregate rather than individual patient data; not suitable for assessing the added benefit."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "PFS",
+          "label": "Progression-free survival (PFS)",
+          "analyses": [
+            {
+              "id": "GBA_MAIC_PFS",
+              "source": "reasons",
+              "source_url": "https://www.g-ba.de/downloads/40-268-9105/2022-12-15_AM-RL-XII_Selpercatinib_D-832_TrG.pdf#page=11",
+              "locator": "Reasons p. 11, 12, 13",
+              "group_ids": [
+                "DE-GBA-2022-07-01-D-832-01",
+                "DE-GBA-2022-07-01-D-832-02"
+              ],
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Patients with previously untreated RET fusion-positive advanced NSCLC; not split by PD-L1 expression",
+              "measurement": "Progression-free survival",
+              "status": "unusable",
+              "intervention": "Selpercatinib",
+              "comparator": "First-line chemotherapy (Shen 2020)",
+              "data": null,
+              "gap_reason": "Matching-adjusted analysis without a common comparator, based on aggregate rather than individual patient data; not suitable for assessing the added benefit."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2022-07-01-D-832-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-11-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Selpercatinib",
+            "amount": 50695.13,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Pembrolizumab monotherapy",
+            "amount": 99671.38,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2022-07-01-D-832-02",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-11-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Selpercatinib",
+            "amount": 50695.13,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Cisplatin + vinorelbine",
+            "low": 7031.51,
+            "high": 8755.68,
+            "note": "Additional statutory health insurance costs shown separately: EUR 324.87 to 416.67.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin + gemcitabine",
+            "low": 10234.51,
+            "high": 10713.18,
+            "note": "Additional statutory health insurance costs shown separately: EUR 324.87 to 416.67.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin + docetaxel",
+            "amount": 15757.96,
+            "note": "Additional statutory health insurance costs shown separately: EUR 324.87 to 416.67.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin + paclitaxel",
+            "amount": 19770.05,
+            "note": "Additional statutory health insurance costs shown separately: EUR 540.45 to 632.25.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin + pemetrexed",
+            "amount": 39091.19,
+            "note": "Additional statutory health insurance costs shown separately: EUR 453.66 to 594.84.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin + vinorelbine",
+            "low": 13090.19,
+            "high": 14335.69,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin + gemcitabine",
+            "amount": 16293.19,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin + docetaxel",
+            "amount": 21816.64,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin + paclitaxel",
+            "amount": 25560.43,
+            "note": "Additional statutory health insurance costs shown separately: EUR 215.58.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin + pemetrexed",
+            "amount": 45149.87,
+            "note": "Additional statutory health insurance costs shown separately: EUR 128.79 to 178.17.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin + nab-paclitaxel",
+            "amount": 47187.93,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab + pemetrexed + cisplatin",
+            "amount": 138762.57,
+            "note": "Additional statutory health insurance costs shown separately: EUR 453.66 to 594.84.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab + pemetrexed + carboplatin",
+            "amount": 144821.25,
+            "note": "Additional statutory health insurance costs shown separately: EUR 128.79 to 178.17.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab + carboplatin + paclitaxel",
+            "amount": 125231.81,
+            "note": "Additional statutory health insurance costs shown separately: EUR 215.58.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab + carboplatin + nab-paclitaxel",
+            "amount": 146859.31,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Gemcitabine monotherapy",
+            "amount": 7166.25,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Vinorelbine monotherapy",
+            "low": 7509.17,
+            "high": 9373.83,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Combination rows show the printed total. The additional statutory health insurance costs in the row notes are not included in these totals."
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2022-07-01-D-832-S01",
+      "level": 1,
+      "category": "administrative",
+      "action": "audit",
+      "issue": "The earlier selpercatinib decision is dated differently within the documents.",
+      "note": "The decision and page 3 of the reasons date the earlier decision on pretreated patients 2 September 2021; page 6 of the reasons says 21 September 2021. This has no effect on the assessment.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            3,
+            6
+          ]
+        }
+      ],
+      "field_paths": [
+        "/sources/decision",
+        "/sources/reasons"
+      ],
+      "handling": "Recorded only; neither date is used in the record."
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/846/",
+      "sha256": "cbc4fa6dbfc36089291188cbb26fb4fb27cc729475d086ac0621af0982a0cde4"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5770/2022-12-15_AM-RL-XII_Selpercatinib_D-832_BAnz.pdf",
+      "sha256": "fd55166297fa2fd64606255e8e148c2d7131e1e8ac698920e4eb4add3f73a762",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9105/2022-12-15_AM-RL-XII_Selpercatinib_D-832_TrG.pdf",
+      "sha256": "b5c785ab4e66f805ec47da9165fc2436c3281b3473d7ae13e436dd75daeb0c41",
+      "pages": 27
+    },
+    "publication": {
+      "url": "https://doi.org/10.1056/nejmoa2005653",
+      "sha256": "accdb7071f4aa4e4632991b124488cf4af59cc4bff6223c9299da3d8c4c0d66d",
+      "sha256_scope": "Europe PMC indexed abstract only, exact UTF-8 abstractText field. The original extraction file was not supplied.",
+      "abstract_lookup_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1056/nejmoa2005653&format=json&resultType=core",
+      "abstract_id": "MED:32846060",
+      "trial_ids": [
+        "LIBRETTO-001"
+      ]
+    }
+  }
+}

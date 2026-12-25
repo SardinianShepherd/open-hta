@@ -1,0 +1,3524 @@
+{
+  "record_id": "DE-GBA-2021-12-15-D-757",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Gavreto",
+    "indication": "Adults with RET fusion-positive, advanced non-small cell lung cancer (NSCLC) not previously treated with a RET inhibitor",
+    "patient_groups": 5,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 3,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Gavreto",
+    "active_substance": "Pralsetinib",
+    "active_substance_de": "Pralsetinib",
+    "company": "Roche Pharma AG",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Advanced non-small cell lung cancer (NSCLC)",
+    "regimen": "Pralsetinib as monotherapy",
+    "population": "Adults with RET fusion-positive, advanced non-small cell lung cancer (NSCLC) not previously treated with a RET inhibitor",
+    "biomarker": "RET fusion-positive",
+    "stage": "Advanced",
+    "prior_therapy_condition": "No previous treatment with a RET inhibitor",
+    "approved_wording_de": "Gavreto wird angewendet als Monotherapie zur Behandlung von erwachsenen Patienten mit Rearranged-during-Transfection (RET)-Fusions-positivem, fortgeschrittenem nicht-kleinzelligem Lungenkarzinom (NSCLC), die zuvor nicht mit einem RET-Inhibitor behandelt wurden.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "authorisation_date": "2021-11-18",
+    "indication_extension_date": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-12-15-D-757",
+    "procedure_start": "2021-12-15",
+    "decision_date": "2022-06-16",
+    "decision_url": "https://www.g-ba.de/beschluesse/5465/",
+    "scope": "Initial assessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "Initial assessment",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults with RET fusion-positive, advanced non-small cell lung cancer (NSCLC) not previously treated with a RET inhibitor",
+    "split_by_agency": true,
+    "number_of_groups": 5,
+    "group_ids": [
+      "DE-GBA-2021-12-15-D-757-01",
+      "DE-GBA-2021-12-15-D-757-02",
+      "DE-GBA-2021-12-15-D-757-03",
+      "DE-GBA-2021-12-15-D-757-04",
+      "DE-GBA-2021-12-15-D-757-05"
+    ],
+    "segmentation_criteria": [
+      "Line of therapy",
+      "PD-L1 expression in first-line therapy (at least 50% or below 50% of tumour cells)",
+      "Type of first-line therapy in pretreated patients"
+    ],
+    "segmentation_rationale": "In first-line therapy, the evidence on treatment options depends on PD-L1 expression, with a cut-off of 50%. In later lines, the G-BA distinguished patients by the type of earlier therapy.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          6,
+          9
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2021-12-15-D-757-01",
+      "label": "a",
+      "short_label": "First line, PD-L1 at least 50%",
+      "population": "Adults with RET fusion-positive, advanced non-small cell lung cancer (NSCLC) and PD-L1 expression in at least 50% of tumour cells; first-line therapy",
+      "population_de": "Erwachsene mit RET-Fusions-positivem, fortgeschrittenen nicht-kleinzelligen Lungenkarzinom (NSCLC) mit einer PD-L1-Expression ≥ 50 % der Tumorzellen; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. Because data for Germany are uncertain, the G-BA says the figures may be too high or too low.",
+        "low": 30,
+        "high": 90,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19,
+              20
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab as monotherapy",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ARROW"
+      ],
+      "additional_evidence_ids": [
+        "ITC-01"
+      ],
+      "lead_trial_basis": "ARROW is the only pralsetinib study submitted. It has no control group, and the G-BA considered neither the study alone nor its indirect comparison with IMpower132 suitable for assessing the added benefit.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Pembrolizumab as monotherapy",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13,
+              15
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of pralsetinib over the appropriate comparator therapy is not proven for this group. The company submitted the ARROW study, which has no control group, and an indirect comparison with chemotherapy patients from the IMpower132 study. The G-BA considered both unsuitable, because ARROW alone allows no comparison and the indirect comparison was incomplete, poorly documented and open to bias. Benefits and harms could therefore not be weighed against the comparator therapy.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_MORT",
+            "ARROW_MORT"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. ARROW has no control group, and the G-BA rejected the indirect comparison of overall survival with IMpower132 because of poorly documented methods, incomplete results and possible bias.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "tag": "Not usable",
+          "analysis_links": [
+            {
+              "analysis_id": "ITC_MORT",
+              "evidence_id": "ITC-01",
+              "analysis_path": "/additional_evidence/0/endpoints/0/analyses/0"
+            },
+            {
+              "analysis_id": "ARROW_MORT",
+              "evidence_id": "ARROW",
+              "analysis_path": "/pivotal_trials/0/endpoints/3/analyses/0"
+            }
+          ]
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_MORB",
+            "ARROW_MORB"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. The rejected indirect comparison covered progression-free survival only. Symptoms were reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "tag": "Not usable",
+          "analysis_links": [
+            {
+              "analysis_id": "ITC_MORB",
+              "evidence_id": "ITC-01",
+              "analysis_path": "/additional_evidence/0/endpoints/1/analyses/0"
+            },
+            {
+              "analysis_id": "ARROW_MORB",
+              "evidence_id": "ARROW",
+              "analysis_path": "/pivotal_trials/0/endpoints/4/analyses/0"
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "ARROW",
+          "analysis_ids": [
+            "ARROW_HRQOL"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. Quality of life was reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "ARROW",
+          "analysis_ids": [
+            "ARROW_SAFETY"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. Side effects were reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "No suitable data were available for a comparison with the appropriate comparator therapy.",
+          "ARROW has no control group, so its results alone allow no comparison.",
+          "The indirect comparison with IMpower132 was not suitable for conclusions on added benefit."
+        ],
+        "limitations": [
+          "The propensity score methods were not sufficiently documented.",
+          "The comparison covered only overall survival and progression-free survival. Symptoms, quality of life and side effects were reported for ARROW alone.",
+          "The company did not search for further studies of the comparator therapy, so the study pool may be incomplete.",
+          "The observed effects were not large enough to rule out that they came from systematic bias alone, as the comparison had no common comparator.",
+          "The chemotherapy used in the comparison matched the appropriate comparator only in group b."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence submitted",
+            "text": "The company submitted ARROW, an ongoing, open-label phase 1/2 study in which all patients received pralsetinib. The study included separate cohorts of patients with NSCLC with and without earlier platinum-based treatment.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "No comparison within ARROW",
+            "text": "ARROW has no control group. The G-BA therefore found that its results alone could not show how pralsetinib compares with the appropriate comparator therapy.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Indirect comparison with IMpower132",
+            "text": "The company compared ARROW with the pemetrexed plus cisplatin or carboplatin arm of the IMpower132 study, using propensity score analyses. The control regimen of pemetrexed plus platinum chemotherapy was not the appropriate comparator for this group. The G-BA stated that it matched the comparator only in group b.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Why the comparison was rejected",
+            "text": "The propensity score methods were not sufficiently documented. The comparison covered only overall survival and progression-free survival, while symptoms, quality of life and side effects were reported for ARROW alone. The company did not search for further studies of the comparator therapy, so the study pool may be incomplete. The observed effects were also not large enough to rule out that systematic bias from confounding alone explained them.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Conclusion",
+            "text": "The G-BA found no suitable data for the comparison with the appropriate comparator therapy, so an added benefit is not proven. It noted that pralsetinib can be a relevant treatment option in individual cases. The decision is limited until 31 December 2027, because results of the first-line study AcceleRET-Lung are expected.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  17
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16,
+                  17
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          4,
+          5
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              18
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-15-D-757-02",
+      "label": "b",
+      "short_label": "First line, PD-L1 below 50%",
+      "population": "Adults with RET fusion-positive, advanced non-small cell lung cancer (NSCLC) and PD-L1 expression in less than 50% of tumour cells; first-line therapy",
+      "population_de": "Erwachsene mit RET-Fusions-positivem, fortgeschrittenen nicht-kleinzelligen Lungenkarzinom (NSCLC) mit einer PD-L1-Expression < 50 % der Tumorzellen; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. Because data for Germany are uncertain, the G-BA says the figures may be too high or too low.",
+        "low": 85,
+        "high": 220,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19,
+              20
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Cisplatin plus a third-generation cytotoxic agent (vinorelbine, gemcitabine, docetaxel, paclitaxel or pemetrexed; pemetrexed not for predominantly squamous histology)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/1",
+            "/economic_evidence/1/comparator_cost/options/2",
+            "/economic_evidence/1/comparator_cost/options/3",
+            "/economic_evidence/1/comparator_cost/options/4"
+          ]
+        },
+        {
+          "name": "Carboplatin plus a third-generation cytotoxic agent (vinorelbine, gemcitabine, docetaxel, paclitaxel or pemetrexed; pemetrexed not for predominantly squamous histology); off-label use under Annex VI to Section K of the Pharmaceuticals Directive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/5",
+            "/economic_evidence/1/comparator_cost/options/6",
+            "/economic_evidence/1/comparator_cost/options/7",
+            "/economic_evidence/1/comparator_cost/options/8",
+            "/economic_evidence/1/comparator_cost/options/9"
+          ]
+        },
+        {
+          "name": "Carboplatin plus nab-paclitaxel",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/10"
+          ]
+        },
+        {
+          "name": "Pembrolizumab plus pemetrexed and platinum-based chemotherapy (only for patients without EGFR- or ALK-positive tumour mutations and with non-squamous histology)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/11",
+            "/economic_evidence/1/comparator_cost/options/12"
+          ]
+        },
+        {
+          "name": "Pembrolizumab plus carboplatin and either paclitaxel or nab-paclitaxel (only for squamous histology)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/13",
+            "/economic_evidence/1/comparator_cost/options/14"
+          ]
+        },
+        {
+          "name": "Gemcitabine or vinorelbine monotherapy (only for patients with ECOG performance status 2, as an alternative to platinum-based combination treatment)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/15",
+            "/economic_evidence/1/comparator_cost/options/16"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ARROW"
+      ],
+      "additional_evidence_ids": [
+        "ITC-01"
+      ],
+      "lead_trial_basis": "ARROW is the only pralsetinib study submitted. It has no control group, and the G-BA considered neither the study alone nor its indirect comparison with IMpower132 suitable for assessing the added benefit.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Platinum-based combination chemotherapy, alone or with pembrolizumab, or gemcitabine or vinorelbine alone for ECOG performance status 2",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13,
+              15
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of pralsetinib over the appropriate comparator therapy is not proven for this group. The company submitted the ARROW study, which has no control group, and an indirect comparison with chemotherapy patients from the IMpower132 study. The G-BA considered both unsuitable, because ARROW alone allows no comparison and the indirect comparison was incomplete, poorly documented and open to bias. Benefits and harms could therefore not be weighed against the comparator therapy.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_MORT",
+            "ARROW_MORT"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. ARROW has no control group, and the G-BA rejected the indirect comparison of overall survival with IMpower132 because of poorly documented methods, incomplete results and possible bias.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "tag": "Not usable",
+          "analysis_links": [
+            {
+              "analysis_id": "ITC_MORT",
+              "evidence_id": "ITC-01",
+              "analysis_path": "/additional_evidence/0/endpoints/0/analyses/0"
+            },
+            {
+              "analysis_id": "ARROW_MORT",
+              "evidence_id": "ARROW",
+              "analysis_path": "/pivotal_trials/0/endpoints/3/analyses/0"
+            }
+          ]
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_MORB",
+            "ARROW_MORB"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. The rejected indirect comparison covered progression-free survival only. Symptoms were reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "tag": "Not usable",
+          "analysis_links": [
+            {
+              "analysis_id": "ITC_MORB",
+              "evidence_id": "ITC-01",
+              "analysis_path": "/additional_evidence/0/endpoints/1/analyses/0"
+            },
+            {
+              "analysis_id": "ARROW_MORB",
+              "evidence_id": "ARROW",
+              "analysis_path": "/pivotal_trials/0/endpoints/4/analyses/0"
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "ARROW",
+          "analysis_ids": [
+            "ARROW_HRQOL"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. Quality of life was reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "ARROW",
+          "analysis_ids": [
+            "ARROW_SAFETY"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. Side effects were reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "No suitable data were available for a comparison with the appropriate comparator therapy.",
+          "ARROW has no control group, so its results alone allow no comparison.",
+          "The indirect comparison with IMpower132 was not suitable for conclusions on added benefit."
+        ],
+        "limitations": [
+          "The propensity score methods were not sufficiently documented.",
+          "The comparison covered only overall survival and progression-free survival. Symptoms, quality of life and side effects were reported for ARROW alone.",
+          "The company did not search for further studies of the comparator therapy, so the study pool may be incomplete.",
+          "The observed effects were not large enough to rule out that they came from systematic bias alone, as the comparison had no common comparator."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence submitted",
+            "text": "The company submitted ARROW, an ongoing, open-label phase 1/2 study in which all patients received pralsetinib. The study included separate cohorts of patients with NSCLC with and without earlier platinum-based treatment.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "No comparison within ARROW",
+            "text": "ARROW has no control group. The G-BA therefore found that its results alone could not show how pralsetinib compares with the appropriate comparator therapy.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Indirect comparison with IMpower132",
+            "text": "The company compared ARROW with the pemetrexed plus cisplatin or carboplatin arm of the IMpower132 study, using propensity score analyses. The control regimen of pemetrexed plus platinum chemotherapy matched the appropriate comparator in this group only. The G-BA still rejected the comparison.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Why the comparison was rejected",
+            "text": "The propensity score methods were not sufficiently documented. The comparison covered only overall survival and progression-free survival, while symptoms, quality of life and side effects were reported for ARROW alone. The company did not search for further studies of the comparator therapy, so the study pool may be incomplete. The observed effects were also not large enough to rule out that systematic bias from confounding alone explained them.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Conclusion",
+            "text": "The G-BA found no suitable data for the comparison with the appropriate comparator therapy, so an added benefit is not proven. It noted that pralsetinib can be a relevant treatment option in individual cases. The decision is limited until 31 December 2027, because results of the first-line study AcceleRET-Lung are expected.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  17
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16,
+                  17
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          4,
+          5
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              18
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-15-D-757-03",
+      "label": "c",
+      "short_label": "After PD-1/PD-L1 antibody monotherapy",
+      "population": "Adults with RET fusion-positive, advanced non-small cell lung cancer (NSCLC) after first-line therapy with a PD-1/PD-L1 antibody as monotherapy",
+      "population_de": "Erwachsene mit RET-Fusions-positivem, fortgeschrittenen nicht-kleinzelligen Lungenkarzinom (NSCLC) nach Erstlinientherapie mit einem PD-1/PD-L1-Antikörper als Monotherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. Because data for Germany are uncertain, the G-BA says the figures may be too high or too low.",
+        "low": 5,
+        "high": 20,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19,
+              20
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Cisplatin plus a third-generation cytotoxic agent (vinorelbine, gemcitabine, docetaxel, paclitaxel or pemetrexed; pemetrexed not for predominantly squamous histology)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/2/comparator_cost/options/0",
+            "/economic_evidence/2/comparator_cost/options/1",
+            "/economic_evidence/2/comparator_cost/options/2",
+            "/economic_evidence/2/comparator_cost/options/3",
+            "/economic_evidence/2/comparator_cost/options/4"
+          ]
+        },
+        {
+          "name": "Carboplatin plus a third-generation cytotoxic agent (vinorelbine, gemcitabine, docetaxel, paclitaxel or pemetrexed; pemetrexed not for predominantly squamous histology); off-label use under Annex VI to Section K of the Pharmaceuticals Directive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/2/comparator_cost/options/5",
+            "/economic_evidence/2/comparator_cost/options/6",
+            "/economic_evidence/2/comparator_cost/options/7",
+            "/economic_evidence/2/comparator_cost/options/8",
+            "/economic_evidence/2/comparator_cost/options/9"
+          ]
+        },
+        {
+          "name": "Carboplatin plus nab-paclitaxel",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/2/comparator_cost/options/10"
+          ]
+        },
+        {
+          "name": "Gemcitabine or vinorelbine monotherapy (only for patients with ECOG performance status 2, as an alternative to platinum-based combination treatment)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/2/comparator_cost/options/11",
+            "/economic_evidence/2/comparator_cost/options/12"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ARROW"
+      ],
+      "additional_evidence_ids": [
+        "ITC-01"
+      ],
+      "lead_trial_basis": "ARROW is the only pralsetinib study submitted. It has no control group, and the G-BA considered neither the study alone nor its indirect comparison with IMpower132 suitable for assessing the added benefit.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Platinum-based combination chemotherapy, or gemcitabine or vinorelbine alone for ECOG performance status 2",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13,
+              16
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of pralsetinib over the appropriate comparator therapy is not proven for this group. The company submitted the ARROW study, which has no control group, and an indirect comparison with chemotherapy patients from the IMpower132 study. The G-BA considered both unsuitable, because ARROW alone allows no comparison and the indirect comparison was incomplete, poorly documented and open to bias. Benefits and harms could therefore not be weighed against the comparator therapy.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_MORT",
+            "ARROW_MORT"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. ARROW has no control group, and the G-BA rejected the indirect comparison of overall survival with IMpower132 because of poorly documented methods, incomplete results and possible bias.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "tag": "Not usable",
+          "analysis_links": [
+            {
+              "analysis_id": "ITC_MORT",
+              "evidence_id": "ITC-01",
+              "analysis_path": "/additional_evidence/0/endpoints/0/analyses/0"
+            },
+            {
+              "analysis_id": "ARROW_MORT",
+              "evidence_id": "ARROW",
+              "analysis_path": "/pivotal_trials/0/endpoints/3/analyses/0"
+            }
+          ]
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_MORB",
+            "ARROW_MORB"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. The rejected indirect comparison covered progression-free survival only. Symptoms were reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "tag": "Not usable",
+          "analysis_links": [
+            {
+              "analysis_id": "ITC_MORB",
+              "evidence_id": "ITC-01",
+              "analysis_path": "/additional_evidence/0/endpoints/1/analyses/0"
+            },
+            {
+              "analysis_id": "ARROW_MORB",
+              "evidence_id": "ARROW",
+              "analysis_path": "/pivotal_trials/0/endpoints/4/analyses/0"
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "ARROW",
+          "analysis_ids": [
+            "ARROW_HRQOL"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. Quality of life was reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "ARROW",
+          "analysis_ids": [
+            "ARROW_SAFETY"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. Side effects were reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "No suitable data were available for a comparison with the appropriate comparator therapy.",
+          "ARROW has no control group, so its results alone allow no comparison.",
+          "The indirect comparison with IMpower132 was not suitable for conclusions on added benefit."
+        ],
+        "limitations": [
+          "The propensity score methods were not sufficiently documented.",
+          "The comparison covered only overall survival and progression-free survival. Symptoms, quality of life and side effects were reported for ARROW alone.",
+          "The company did not search for further studies of the comparator therapy, so the study pool may be incomplete.",
+          "The observed effects were not large enough to rule out that they came from systematic bias alone, as the comparison had no common comparator.",
+          "The chemotherapy used in the comparison matched the appropriate comparator only in group b."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence submitted",
+            "text": "The company submitted ARROW, an ongoing, open-label phase 1/2 study in which all patients received pralsetinib. The study included separate cohorts of patients with NSCLC with and without earlier platinum-based treatment. The company looked at all pretreated patients together, whereas the G-BA divided them into three groups by type of first-line therapy.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "No comparison within ARROW",
+            "text": "ARROW has no control group. The G-BA therefore found that its results alone could not show how pralsetinib compares with the appropriate comparator therapy.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Indirect comparison with IMpower132",
+            "text": "The company compared ARROW with the pemetrexed plus cisplatin or carboplatin arm of the IMpower132 study, using propensity score analyses. The control regimen of pemetrexed plus platinum chemotherapy came from patients without earlier treatment for metastatic disease. The G-BA stated that it matched the appropriate comparator only in group b.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Why the comparison was rejected",
+            "text": "The propensity score methods were not sufficiently documented. The comparison covered only overall survival and progression-free survival, while symptoms, quality of life and side effects were reported for ARROW alone. The company did not search for further studies of the comparator therapy, so the study pool may be incomplete. The observed effects were also not large enough to rule out that systematic bias from confounding alone explained them.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Conclusion",
+            "text": "The G-BA found no suitable data for the comparison with the appropriate comparator therapy, so an added benefit is not proven. It noted that pralsetinib can be a relevant treatment option in individual cases.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          4,
+          5
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              16,
+              18
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-15-D-757-04",
+      "label": "d",
+      "short_label": "After cytotoxic chemotherapy",
+      "population": "Adults with RET fusion-positive, advanced non-small cell lung cancer (NSCLC) after first-line therapy with cytotoxic chemotherapy",
+      "population_de": "Erwachsene mit RET-Fusions-positivem, fortgeschrittenen nicht-kleinzelligen Lungenkarzinom (NSCLC) nach Erstlinientherapie mit einer zytotoxischen Chemotherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. Because data for Germany are uncertain, the G-BA says the figures may be too high or too low.",
+        "low": 20,
+        "high": 80,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19,
+              20
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Docetaxel (only for patients with PD-L1-negative tumours)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/3/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Pemetrexed (only for patients with PD-L1-negative tumours and not for predominantly squamous histology)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/3/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Nivolumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/3/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Pembrolizumab (only for patients with PD-L1-expressing tumours, PD-L1 expression in at least 1% of tumour cells)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/3/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Atezolizumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/3/comparator_cost/options/4"
+          ]
+        },
+        {
+          "name": "Docetaxel plus nintedanib (only for patients with PD-L1-negative tumours and adenocarcinoma histology)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/3/comparator_cost/options/5"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ARROW"
+      ],
+      "additional_evidence_ids": [
+        "ITC-01"
+      ],
+      "lead_trial_basis": "ARROW is the only pralsetinib study submitted. It has no control group, and the G-BA considered neither the study alone nor its indirect comparison with IMpower132 suitable for assessing the added benefit.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Docetaxel, pemetrexed, nivolumab, pembrolizumab, atezolizumab, or docetaxel plus nintedanib, depending on PD-L1 status and histology",
+        "source_page": 4,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13,
+              16
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of pralsetinib over the appropriate comparator therapy is not proven for this group. The company submitted the ARROW study, which has no control group, and an indirect comparison with chemotherapy patients from the IMpower132 study. The G-BA considered both unsuitable, because ARROW alone allows no comparison and the indirect comparison was incomplete, poorly documented and open to bias. Benefits and harms could therefore not be weighed against the comparator therapy.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_MORT",
+            "ARROW_MORT"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. ARROW has no control group, and the G-BA rejected the indirect comparison of overall survival with IMpower132 because of poorly documented methods, incomplete results and possible bias.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "tag": "Not usable",
+          "analysis_links": [
+            {
+              "analysis_id": "ITC_MORT",
+              "evidence_id": "ITC-01",
+              "analysis_path": "/additional_evidence/0/endpoints/0/analyses/0"
+            },
+            {
+              "analysis_id": "ARROW_MORT",
+              "evidence_id": "ARROW",
+              "analysis_path": "/pivotal_trials/0/endpoints/3/analyses/0"
+            }
+          ]
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_MORB",
+            "ARROW_MORB"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. The rejected indirect comparison covered progression-free survival only. Symptoms were reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "tag": "Not usable",
+          "analysis_links": [
+            {
+              "analysis_id": "ITC_MORB",
+              "evidence_id": "ITC-01",
+              "analysis_path": "/additional_evidence/0/endpoints/1/analyses/0"
+            },
+            {
+              "analysis_id": "ARROW_MORB",
+              "evidence_id": "ARROW",
+              "analysis_path": "/pivotal_trials/0/endpoints/4/analyses/0"
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "ARROW",
+          "analysis_ids": [
+            "ARROW_HRQOL"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. Quality of life was reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "ARROW",
+          "analysis_ids": [
+            "ARROW_SAFETY"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. Side effects were reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "No suitable data were available for a comparison with the appropriate comparator therapy.",
+          "ARROW has no control group, so its results alone allow no comparison.",
+          "The indirect comparison with IMpower132 was not suitable for conclusions on added benefit."
+        ],
+        "limitations": [
+          "The propensity score methods were not sufficiently documented.",
+          "The comparison covered only overall survival and progression-free survival. Symptoms, quality of life and side effects were reported for ARROW alone.",
+          "The company did not search for further studies of the comparator therapy, so the study pool may be incomplete.",
+          "The observed effects were not large enough to rule out that they came from systematic bias alone, as the comparison had no common comparator.",
+          "The chemotherapy used in the comparison matched the appropriate comparator only in group b."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence submitted",
+            "text": "The company submitted ARROW, an ongoing, open-label phase 1/2 study in which all patients received pralsetinib. The study included separate cohorts of patients with NSCLC with and without earlier platinum-based treatment. The company looked at all pretreated patients together, whereas the G-BA divided them into three groups by type of first-line therapy.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "No comparison within ARROW",
+            "text": "ARROW has no control group. The G-BA therefore found that its results alone could not show how pralsetinib compares with the appropriate comparator therapy.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Indirect comparison with IMpower132",
+            "text": "The company compared ARROW with the pemetrexed plus cisplatin or carboplatin arm of the IMpower132 study, using propensity score analyses. The control regimen of pemetrexed plus platinum chemotherapy came from patients without earlier treatment for metastatic disease. The G-BA stated that it matched the appropriate comparator only in group b.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Why the comparison was rejected",
+            "text": "The propensity score methods were not sufficiently documented. The comparison covered only overall survival and progression-free survival, while symptoms, quality of life and side effects were reported for ARROW alone. The company did not search for further studies of the comparator therapy, so the study pool may be incomplete. The observed effects were also not large enough to rule out that systematic bias from confounding alone explained them.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Conclusion",
+            "text": "The G-BA found no suitable data for the comparison with the appropriate comparator therapy, so an added benefit is not proven. It noted that pralsetinib can be a relevant treatment option in individual cases.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          4,
+          5
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              16,
+              18
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-15-D-757-05",
+      "label": "e",
+      "short_label": "After PD-1/PD-L1 antibody and platinum chemotherapy",
+      "population": "Adults with RET fusion-positive, advanced non-small cell lung cancer (NSCLC); after first-line therapy with a PD-1/PD-L1 antibody combined with platinum-based chemotherapy, or after sequential therapy with a PD-1/PD-L1 antibody and platinum-based chemotherapy",
+      "population_de": "Erwachsene mit RET-Fusions-positivem, fortgeschrittenen nicht-kleinzelligen Lungenkarzinom (NSCLC); nach Erstlinientherapie mit einem PD-1/PD-L1-Antikörper in Kombination mit einer platinhaltigen Chemotherapie oder nach sequenzieller Therapie mit einem PD-1/PD-L1-Antikörper und einer platinhaltigen Chemotherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. The figure combines patients whose first-line therapy was a PD-1/PD-L1 antibody plus platinum chemotherapy with patients who had at least two earlier systemic therapies. Because data for Germany are uncertain, the G-BA says the figures may be too high or too low.",
+        "low": 30,
+        "high": 100,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19,
+              20
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Individualised therapy, taking prior therapy and histology into account, chosen from afatinib, pemetrexed, erlotinib, docetaxel, docetaxel plus ramucirumab, docetaxel plus nintedanib, and vinorelbine",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/4/comparator_cost/options/0",
+            "/economic_evidence/4/comparator_cost/options/1",
+            "/economic_evidence/4/comparator_cost/options/2",
+            "/economic_evidence/4/comparator_cost/options/3",
+            "/economic_evidence/4/comparator_cost/options/4",
+            "/economic_evidence/4/comparator_cost/options/5",
+            "/economic_evidence/4/comparator_cost/options/6"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ARROW"
+      ],
+      "additional_evidence_ids": [
+        "ITC-01"
+      ],
+      "lead_trial_basis": "ARROW is the only pralsetinib study submitted. It has no control group, and the G-BA considered neither the study alone nor its indirect comparison with IMpower132 suitable for assessing the added benefit.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Individualised therapy chosen from afatinib, pemetrexed, erlotinib, docetaxel (alone or with ramucirumab or nintedanib) and vinorelbine",
+        "source_page": 4,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13,
+              16
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of pralsetinib over the appropriate comparator therapy is not proven for this group. The company submitted the ARROW study, which has no control group, and an indirect comparison with chemotherapy patients from the IMpower132 study. The G-BA considered both unsuitable, because ARROW alone allows no comparison and the indirect comparison was incomplete, poorly documented and open to bias. Benefits and harms could therefore not be weighed against the comparator therapy.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_MORT",
+            "ARROW_MORT"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. ARROW has no control group, and the G-BA rejected the indirect comparison of overall survival with IMpower132 because of poorly documented methods, incomplete results and possible bias.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "tag": "Not usable",
+          "analysis_links": [
+            {
+              "analysis_id": "ITC_MORT",
+              "evidence_id": "ITC-01",
+              "analysis_path": "/additional_evidence/0/endpoints/0/analyses/0"
+            },
+            {
+              "analysis_id": "ARROW_MORT",
+              "evidence_id": "ARROW",
+              "analysis_path": "/pivotal_trials/0/endpoints/3/analyses/0"
+            }
+          ]
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_MORB",
+            "ARROW_MORB"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. The rejected indirect comparison covered progression-free survival only. Symptoms were reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "tag": "Not usable",
+          "analysis_links": [
+            {
+              "analysis_id": "ITC_MORB",
+              "evidence_id": "ITC-01",
+              "analysis_path": "/additional_evidence/0/endpoints/1/analyses/0"
+            },
+            {
+              "analysis_id": "ARROW_MORB",
+              "evidence_id": "ARROW",
+              "analysis_path": "/pivotal_trials/0/endpoints/4/analyses/0"
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "ARROW",
+          "analysis_ids": [
+            "ARROW_HRQOL"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. Quality of life was reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "ARROW",
+          "analysis_ids": [
+            "ARROW_SAFETY"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data. Side effects were reported for ARROW alone, without a comparator.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "No suitable data were available for a comparison with the appropriate comparator therapy.",
+          "ARROW has no control group, so its results alone allow no comparison.",
+          "The indirect comparison with IMpower132 was not suitable for conclusions on added benefit."
+        ],
+        "limitations": [
+          "The propensity score methods were not sufficiently documented.",
+          "The comparison covered only overall survival and progression-free survival. Symptoms, quality of life and side effects were reported for ARROW alone.",
+          "The company did not search for further studies of the comparator therapy, so the study pool may be incomplete.",
+          "The observed effects were not large enough to rule out that they came from systematic bias alone, as the comparison had no common comparator.",
+          "The chemotherapy used in the comparison matched the appropriate comparator only in group b."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence submitted",
+            "text": "The company submitted ARROW, an ongoing, open-label phase 1/2 study in which all patients received pralsetinib. The study included separate cohorts of patients with NSCLC with and without earlier platinum-based treatment. The company looked at all pretreated patients together, whereas the G-BA divided them into three groups by type of first-line therapy.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "No comparison within ARROW",
+            "text": "ARROW has no control group. The G-BA therefore found that its results alone could not show how pralsetinib compares with the appropriate comparator therapy.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Indirect comparison with IMpower132",
+            "text": "The company compared ARROW with the pemetrexed plus cisplatin or carboplatin arm of the IMpower132 study, using propensity score analyses. The control regimen of pemetrexed plus platinum chemotherapy came from patients without earlier treatment for metastatic disease. The G-BA stated that it matched the appropriate comparator only in group b.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Why the comparison was rejected",
+            "text": "The propensity score methods were not sufficiently documented. The comparison covered only overall survival and progression-free survival, while symptoms, quality of life and side effects were reported for ARROW alone. The company did not search for further studies of the comparator therapy, so the study pool may be incomplete. The observed effects were also not large enough to rule out that systematic bias from confounding alone explained them.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Conclusion",
+            "text": "The G-BA found no suitable data for the comparison with the appropriate comparator therapy, so an added benefit is not proven. It noted that pralsetinib can be a relevant treatment option in individual cases.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          4,
+          5
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              16,
+              18
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "ARROW",
+      "registry_id": "NCT03037385",
+      "role": "Single-arm study of pralsetinib submitted by the company; not suitable for assessing the added benefit",
+      "design": {
+        "phase": "1/2",
+        "randomised": false,
+        "masking": "open-label",
+        "population": "Adults with RET fusion-positive NSCLC, medullary thyroid cancer or other solid tumours with RET alterations. Three of the nine cohorts enrolled patients with NSCLC.",
+        "eligibility": "Aged 18 years or older, locally advanced or metastatic solid tumour, ECOG performance status 0-2, later limited to 0-1",
+        "interventions": [
+          "Pralsetinib 400 mg by mouth once daily in phase 2; dose escalation in phase 1"
+        ],
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "randomised_by_arm": [],
+        "treated_by_arm": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13,
+              14
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1016/s1470-2045(21)00247-3",
+        "publication_title": "Pralsetinib for RET fusion-positive non-small-cell lung cancer (ARROW): a multi-cohort, open-label, phase 1/2 study.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "ORR",
+        "SIDE_EFFECTS"
+      ],
+      "secondary_endpoints": [],
+      "hierarchy_gap": "Only the abstract of the main paper was available. It names overall response rate and safety as the primary endpoints of phase 2 and does not list secondary endpoints.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "ORR",
+          "label": "Objective response rate (ORR)",
+          "analyses": [
+            {
+              "id": "P_ORR_PRE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s1470-2045(21)00247-3",
+              "locator": "Abstract, Findings",
+              "role": "primary",
+              "data_cutoff": "2020-05-22",
+              "population": "Patients with previous platinum-based chemotherapy who received pralsetinib before 11 July 2019 and had centrally adjudicated measurable disease at baseline",
+              "measurement": "Overall response by blinded independent central review (RECIST 1.1)",
+              "status": "reported",
+              "intervention": "Pralsetinib",
+              "data": {
+                "intervention": {
+                  "text": "53/87 (61%)",
+                  "events": 53,
+                  "n": 87,
+                  "percent": 61,
+                  "ci95": [
+                    50,
+                    71
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "The study has no control group."
+              }
+            },
+            {
+              "id": "P_ORR_NAIVE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s1470-2045(21)00247-3",
+              "locator": "Abstract, Findings",
+              "role": "primary",
+              "data_cutoff": "2020-05-22",
+              "population": "Treatment-naive patients, ineligible for standard therapy, who received pralsetinib before 11 July 2019 and had centrally adjudicated measurable disease at baseline",
+              "measurement": "Overall response by blinded independent central review (RECIST 1.1)",
+              "status": "reported",
+              "intervention": "Pralsetinib",
+              "data": {
+                "intervention": {
+                  "text": "19/27 (70%)",
+                  "events": 19,
+                  "n": 27,
+                  "percent": 70,
+                  "ci95": [
+                    50,
+                    86
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "The study has no control group."
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "CR",
+          "label": "Complete response or remission (CR)",
+          "analyses": [
+            {
+              "id": "P_CR_PRE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s1470-2045(21)00247-3",
+              "locator": "Abstract, Findings",
+              "role": "reported",
+              "data_cutoff": "2020-05-22",
+              "population": "Patients with previous platinum-based chemotherapy who received pralsetinib before 11 July 2019 and had centrally adjudicated measurable disease at baseline",
+              "measurement": "Complete response",
+              "status": "reported",
+              "intervention": "Pralsetinib",
+              "data": {
+                "intervention": {
+                  "text": "5/87 (6%)",
+                  "events": 5,
+                  "n": 87,
+                  "percent": 6
+                },
+                "effect": null,
+                "effect_gap": "The study has no control group."
+              }
+            },
+            {
+              "id": "P_CR_NAIVE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s1470-2045(21)00247-3",
+              "locator": "Abstract, Findings",
+              "role": "reported",
+              "data_cutoff": "2020-05-22",
+              "population": "Treatment-naive patients, ineligible for standard therapy, who received pralsetinib before 11 July 2019 and had centrally adjudicated measurable disease at baseline",
+              "measurement": "Complete response",
+              "status": "reported",
+              "intervention": "Pralsetinib",
+              "data": {
+                "intervention": {
+                  "text": "3/27 (11%)",
+                  "events": 3,
+                  "n": 27,
+                  "percent": 11
+                },
+                "effect": null,
+                "effect_gap": "The study has no control group."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "analyses": [
+            {
+              "id": "P_AE_FATAL",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s1470-2045(21)00247-3",
+              "locator": "Abstract, Findings",
+              "role": "reported",
+              "data_cutoff": "2020-05-22",
+              "population": "All 233 enrolled patients with RET fusion-positive NSCLC",
+              "measurement": "Treatment-related deaths",
+              "status": "reported",
+              "intervention": "Pralsetinib",
+              "data": {
+                "intervention": {
+                  "text": "0/233",
+                  "events": 0,
+                  "n": 233
+                },
+                "effect": null,
+                "effect_gap": "The study has no control group."
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORTALITY",
+          "label": "Mortality",
+          "analyses": [
+            {
+              "id": "ARROW_MORT",
+              "source": "reasons",
+              "source_url": "https://www.g-ba.de/downloads/40-268-8574/2022-06-16_AM-RL-XII_Pralsetinib_D-757_TrG.pdf#page=14",
+              "locator": "Reasons p. 14, 15",
+              "group_ids": [
+                "DE-GBA-2021-12-15-D-757-01",
+                "DE-GBA-2021-12-15-D-757-02",
+                "DE-GBA-2021-12-15-D-757-03",
+                "DE-GBA-2021-12-15-D-757-04",
+                "DE-GBA-2021-12-15-D-757-05"
+              ],
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "The cited pages give no data cutoff.",
+              "population": "Patients with RET fusion-positive NSCLC in ARROW",
+              "measurement": "Mortality",
+              "status": "unusable",
+              "intervention": "Pralsetinib",
+              "data": null,
+              "gap_reason": "The G-BA did not use these results because ARROW has no control group. The cited pages give no figures."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORBIDITY",
+          "label": "Morbidity",
+          "analyses": [
+            {
+              "id": "ARROW_MORB",
+              "source": "reasons",
+              "source_url": "https://www.g-ba.de/downloads/40-268-8574/2022-06-16_AM-RL-XII_Pralsetinib_D-757_TrG.pdf#page=14",
+              "locator": "Reasons p. 14, 15",
+              "group_ids": [
+                "DE-GBA-2021-12-15-D-757-01",
+                "DE-GBA-2021-12-15-D-757-02",
+                "DE-GBA-2021-12-15-D-757-03",
+                "DE-GBA-2021-12-15-D-757-04",
+                "DE-GBA-2021-12-15-D-757-05"
+              ],
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "The cited pages give no data cutoff.",
+              "population": "Patients with RET fusion-positive NSCLC in ARROW",
+              "measurement": "Morbidity, including symptoms",
+              "status": "unusable",
+              "intervention": "Pralsetinib",
+              "data": null,
+              "gap_reason": "The G-BA did not use these results because ARROW has no control group. The cited pages give no figures."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "HRQOL",
+          "label": "Health-related quality of life (HRQoL)",
+          "analyses": [
+            {
+              "id": "ARROW_HRQOL",
+              "source": "reasons",
+              "source_url": "https://www.g-ba.de/downloads/40-268-8574/2022-06-16_AM-RL-XII_Pralsetinib_D-757_TrG.pdf#page=14",
+              "locator": "Reasons p. 14, 15",
+              "group_ids": [
+                "DE-GBA-2021-12-15-D-757-01",
+                "DE-GBA-2021-12-15-D-757-02",
+                "DE-GBA-2021-12-15-D-757-03",
+                "DE-GBA-2021-12-15-D-757-04",
+                "DE-GBA-2021-12-15-D-757-05"
+              ],
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "The cited pages give no data cutoff.",
+              "population": "Patients with RET fusion-positive NSCLC in ARROW",
+              "measurement": "Health-related quality of life",
+              "status": "unusable",
+              "intervention": "Pralsetinib",
+              "data": null,
+              "gap_reason": "The G-BA did not use these results because ARROW has no control group. The cited pages give no figures."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SIDE_EFFECTS",
+          "label": "Side effects",
+          "analyses": [
+            {
+              "id": "ARROW_SAFETY",
+              "source": "reasons",
+              "source_url": "https://www.g-ba.de/downloads/40-268-8574/2022-06-16_AM-RL-XII_Pralsetinib_D-757_TrG.pdf#page=14",
+              "locator": "Reasons p. 14, 15",
+              "group_ids": [
+                "DE-GBA-2021-12-15-D-757-01",
+                "DE-GBA-2021-12-15-D-757-02",
+                "DE-GBA-2021-12-15-D-757-03",
+                "DE-GBA-2021-12-15-D-757-04",
+                "DE-GBA-2021-12-15-D-757-05"
+              ],
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "The cited pages give no data cutoff.",
+              "population": "Patients with RET fusion-positive NSCLC in ARROW",
+              "measurement": "Side effects",
+              "status": "unusable",
+              "intervention": "Pralsetinib",
+              "data": null,
+              "gap_reason": "The G-BA did not use these results because ARROW has no control group. The cited pages give no figures."
+            }
+          ]
+        }
+      ],
+      "exclusion_reason": "The study has no control group, so the G-BA could not use it to compare pralsetinib with the appropriate comparator therapy."
+    }
+  ],
+  "additional_evidence": [
+    {
+      "evidence_id": "ITC-01",
+      "type": "indirect_comparison",
+      "type_detail": "propensity score comparison of single study arms without a common comparator",
+      "question": "How do overall survival and progression-free survival with pralsetinib compare with pemetrexed plus platinum chemotherapy?",
+      "population": "Patients with NSCLC from ARROW, compared with patients from IMpower132 who had stage IV non-squamous NSCLC, ECOG performance status 0 or 1 and no earlier treatment for metastatic disease. IMpower132 did not test for RET fusions.",
+      "period": null,
+      "intervention": "Pralsetinib",
+      "comparator": "Pemetrexed plus cisplatin or carboplatin",
+      "methodology": {
+        "method": "Propensity score analyses using individual patient data from IMpower132",
+        "common_comparator": "None",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15,
+              16
+            ]
+          }
+        ]
+      },
+      "contributing_studies": [
+        {
+          "trial_id": "ARROW",
+          "role": "Single-arm source of the pralsetinib data",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "IMpower132",
+          "role": "Open-label phase 3 study; its control arm of pemetrexed plus cisplatin or carboplatin supplied the comparator data",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "gba_acceptance": {
+        "status": "rejected",
+        "reason": "The G-BA considered the comparison unsuitable for conclusions on added benefit.",
+        "limitations": [
+          "Propensity score methods not sufficiently documented",
+          "Only overall survival and progression-free survival compared",
+          "No search for further studies of the comparator therapy",
+          "Effects not large enough to rule out systematic bias as the only cause",
+          "Chemotherapy regimen matched the appropriate comparator only in group b"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15,
+              16,
+              18
+            ]
+          }
+        ]
+      },
+      "group_ids": [
+        "DE-GBA-2021-12-15-D-757-01",
+        "DE-GBA-2021-12-15-D-757-02",
+        "DE-GBA-2021-12-15-D-757-03",
+        "DE-GBA-2021-12-15-D-757-04",
+        "DE-GBA-2021-12-15-D-757-05"
+      ],
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "MORTALITY",
+          "label": "Mortality",
+          "analyses": [
+            {
+              "id": "ITC_MORT",
+              "source": "reasons",
+              "source_url": "https://www.g-ba.de/downloads/40-268-8574/2022-06-16_AM-RL-XII_Pralsetinib_D-757_TrG.pdf#page=14",
+              "locator": "Reasons p. 14, 15, 16",
+              "group_ids": [
+                "DE-GBA-2021-12-15-D-757-01",
+                "DE-GBA-2021-12-15-D-757-02",
+                "DE-GBA-2021-12-15-D-757-03",
+                "DE-GBA-2021-12-15-D-757-04",
+                "DE-GBA-2021-12-15-D-757-05"
+              ],
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    14,
+                    15,
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "The cited pages give no data cutoff.",
+              "population": "Patients from ARROW and from the control arm of IMpower132",
+              "measurement": "Overall survival",
+              "status": "unusable",
+              "intervention": "Pralsetinib",
+              "comparator": "Pemetrexed plus cisplatin or carboplatin",
+              "data": null,
+              "gap_reason": "The G-BA rejected the indirect comparison. The cited pages give no figures."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORBIDITY",
+          "label": "Morbidity",
+          "analyses": [
+            {
+              "id": "ITC_MORB",
+              "source": "reasons",
+              "source_url": "https://www.g-ba.de/downloads/40-268-8574/2022-06-16_AM-RL-XII_Pralsetinib_D-757_TrG.pdf#page=14",
+              "locator": "Reasons p. 14, 15, 16",
+              "group_ids": [
+                "DE-GBA-2021-12-15-D-757-01",
+                "DE-GBA-2021-12-15-D-757-02",
+                "DE-GBA-2021-12-15-D-757-03",
+                "DE-GBA-2021-12-15-D-757-04",
+                "DE-GBA-2021-12-15-D-757-05"
+              ],
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    14,
+                    15,
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "The cited pages give no data cutoff.",
+              "population": "Patients from ARROW and from the control arm of IMpower132",
+              "measurement": "Progression-free survival",
+              "status": "unusable",
+              "intervention": "Pralsetinib",
+              "comparator": "Pemetrexed plus cisplatin or carboplatin",
+              "data": null,
+              "gap_reason": "The G-BA rejected the indirect comparison. The cited pages give no figures."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-12-15-D-757-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-06-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pralsetinib",
+            "amount": 115979.85,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Pembrolizumab",
+            "amount": 99714.53,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-15-D-757-02",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-06-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pralsetinib",
+            "amount": 115979.85,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Cisplatin plus vinorelbine",
+            "low": 7031.51,
+            "high": 8755.68,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin plus gemcitabine",
+            "low": 10234.51,
+            "high": 10713.18,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin plus docetaxel",
+            "amount": 15757.96,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin plus paclitaxel",
+            "amount": 19770.05,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin plus pemetrexed",
+            "amount": 39091.19,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus vinorelbine",
+            "low": 13090.19,
+            "high": 14335.69,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus gemcitabine",
+            "amount": 16293.19,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus docetaxel",
+            "amount": 21816.64,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus paclitaxel",
+            "amount": 25560.43,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus pemetrexed",
+            "amount": 45149.87,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus nab-paclitaxel",
+            "amount": 47187.93,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab plus pemetrexed plus cisplatin",
+            "amount": 138805.72,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab plus pemetrexed plus carboplatin",
+            "amount": 144864.4,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab plus carboplatin plus paclitaxel",
+            "amount": 125274.95,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab plus carboplatin plus nab-paclitaxel",
+            "amount": 146902.46,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Gemcitabine monotherapy",
+            "amount": 7166.25,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Vinorelbine monotherapy",
+            "low": 7509.17,
+            "high": 9373.83,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-15-D-757-03",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-06-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pralsetinib",
+            "amount": 115979.85,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Cisplatin plus vinorelbine",
+            "low": 7031.51,
+            "high": 8755.68,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin plus gemcitabine",
+            "low": 10234.51,
+            "high": 10713.18,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin plus docetaxel",
+            "amount": 15757.96,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin plus paclitaxel",
+            "amount": 19770.05,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin plus pemetrexed",
+            "amount": 39091.19,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus vinorelbine",
+            "low": 13090.19,
+            "high": 14335.69,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus gemcitabine",
+            "amount": 16293.19,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus docetaxel",
+            "amount": 21816.64,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus paclitaxel",
+            "amount": 25560.43,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus pemetrexed",
+            "amount": 45149.87,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus nab-paclitaxel",
+            "amount": 47187.93,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Gemcitabine monotherapy",
+            "amount": 7166.25,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Vinorelbine monotherapy",
+            "low": 7509.17,
+            "high": 9373.83,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-15-D-757-04",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-06-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pralsetinib",
+            "amount": 115979.85,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Docetaxel",
+            "amount": 13742.17,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pemetrexed",
+            "amount": 37075.4,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Nivolumab",
+            "amount": 76217.74,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab",
+            "amount": 99714.53,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab",
+            "amount": 68139.62,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Docetaxel plus nintedanib",
+            "amount": 45752.26,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-15-D-757-05",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-06-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pralsetinib",
+            "amount": 115979.85,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Afatinib",
+            "amount": 30935.18,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pemetrexed",
+            "amount": 37075.4,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Erlotinib",
+            "amount": 9851.84,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Docetaxel",
+            "note": "The cost table for this group has no separate row for docetaxel alone. Docetaxel is priced only as part of the two combinations.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Docetaxel plus ramucirumab",
+            "amount": 70592.32,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Docetaxel plus nintedanib",
+            "amount": 45752.26,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Vinorelbine",
+            "low": 7509.17,
+            "high": 9373.83,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2021-12-15-D-757-S01",
+      "level": 3,
+      "category": "economic",
+      "action": "warning",
+      "issue": "Docetaxel alone is one of the comparator options for group e, but the cost table for this group has no separate row for it.",
+      "note": "The table prices docetaxel only as part of the combinations with ramucirumab and nintedanib.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            14,
+            15
+          ]
+        }
+      ],
+      "field_paths": [
+        "/economic_evidence/4/comparator_cost/options/3"
+      ],
+      "handling": "The docetaxel option is kept without an amount and with a note."
+    },
+    {
+      "id": "DE-GBA-2021-12-15-D-757-S02",
+      "level": 3,
+      "category": "administrative",
+      "action": "warning",
+      "issue": "The decision limits its validity until 31 December 2027 without naming groups, while the reasons limit it for groups a and b only.",
+      "note": "The reasons link the time limit to the first-line study AcceleRET-Lung.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            17
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            17,
+            18
+          ]
+        }
+      ],
+      "field_paths": [
+        "/patient_groups/0/agency_critique/decision_rationale/4/text",
+        "/patient_groups/1/agency_critique/decision_rationale/4/text"
+      ],
+      "handling": "The time limit is mentioned only for groups a and b, as explained in the reasons."
+    },
+    {
+      "id": "DE-GBA-2021-12-15-D-757-S03",
+      "level": 1,
+      "category": "clinical",
+      "action": "audit",
+      "issue": "The study description gives the pralsetinib dose as 400 mg once daily every 4 weeks, while the treatment table gives once daily on 365 days a year.",
+      "note": "The wording on the 4-week interval does not fit daily dosing.",
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            14,
+            20
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/design/interventions/0"
+      ],
+      "handling": "The dose is recorded as 400 mg once daily."
+    }
+  ],
+  "extraction_errors": [
+    {
+      "origin": "extraction_error",
+      "scope": "P_ORR_PRE population",
+      "id": "DE-GBA-2021-12-15-D-757-edit-1",
+      "status": "corrected",
+      "handling": "The population was incomplete. The abstract limits the efficacy analysis to patients who received pralsetinib before 11 July 2019 (efficacy enrolment cutoff).",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/0/analyses/0/population"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/0/analyses/0/population": "Patients with previous platinum-based chemotherapy and centrally adjudicated measurable disease at baseline"
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/0/analyses/0/population": "Patients with previous platinum-based chemotherapy who received pralsetinib before 11 July 2019 and had centrally adjudicated measurable disease at baseline"
+      },
+      "references": [
+        {
+          "source": "publication",
+          "locator": "Abstract, Methods and Findings"
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "P_ORR_NAIVE population",
+      "id": "DE-GBA-2021-12-15-D-757-edit-2",
+      "status": "corrected",
+      "handling": "The population was incomplete. The abstract limits the efficacy analysis to patients who received pralsetinib before 11 July 2019 (efficacy enrolment cutoff) and says treatment-naive patients were included because they were ineligible for standard therapy.",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/0/analyses/1/population"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/0/analyses/1/population": "Treatment-naive patients with centrally adjudicated measurable disease at baseline"
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/0/analyses/1/population": "Treatment-naive patients, ineligible for standard therapy, who received pralsetinib before 11 July 2019 and had centrally adjudicated measurable disease at baseline"
+      },
+      "references": [
+        {
+          "source": "publication",
+          "locator": "Abstract, Methods and Findings"
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "P_CR_PRE population",
+      "id": "DE-GBA-2021-12-15-D-757-edit-3",
+      "status": "corrected",
+      "handling": "The population was incomplete. The abstract limits the efficacy analysis to patients who received pralsetinib before 11 July 2019 (efficacy enrolment cutoff).",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/1/analyses/0/population"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/1/analyses/0/population": "Patients with previous platinum-based chemotherapy and centrally adjudicated measurable disease at baseline"
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/1/analyses/0/population": "Patients with previous platinum-based chemotherapy who received pralsetinib before 11 July 2019 and had centrally adjudicated measurable disease at baseline"
+      },
+      "references": [
+        {
+          "source": "publication",
+          "locator": "Abstract, Methods and Findings"
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "P_CR_NAIVE population",
+      "id": "DE-GBA-2021-12-15-D-757-edit-4",
+      "status": "corrected",
+      "handling": "The population was incomplete. The abstract limits the efficacy analysis to patients who received pralsetinib before 11 July 2019 (efficacy enrolment cutoff) and says treatment-naive patients were included because they were ineligible for standard therapy.",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/1/analyses/1/population"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/1/analyses/1/population": "Treatment-naive patients with centrally adjudicated measurable disease at baseline"
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/1/analyses/1/population": "Treatment-naive patients, ineligible for standard therapy, who received pralsetinib before 11 July 2019 and had centrally adjudicated measurable disease at baseline"
+      },
+      "references": [
+        {
+          "source": "publication",
+          "locator": "Abstract, Methods and Findings"
+        }
+      ]
+    }
+  ],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2021-12-15-D-757-S01",
+      "DE-GBA-2021-12-15-D-757-S02"
+    ],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/770/",
+      "sha256": "7356bb3cbf5f2a984d4aadb62f8f88e6d9ae309be46420faa299e45036cd7233"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5465/2022-06-16_AM-RL-XII_Pralsetinib_D-757_BAnz.pdf",
+      "sha256": "d2899758914162fcc3bec2f593d76c286f42c8f44e3ed5dd226eb5fa44a35117",
+      "pages": 17
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8574/2022-06-16_AM-RL-XII_Pralsetinib_D-757_TrG.pdf",
+      "sha256": "bda25f3e4cf09a9bc8f3e9fafcb0f3eec0d137919bf819946192fce5ec226d89",
+      "pages": 35
+    },
+    "publication": {
+      "url": "https://doi.org/10.1016/s1470-2045(21)00247-3",
+      "sha256": "a660582e2f972816965e71609c6fd1875443c5b2260b2acc12a1093dae421d5a",
+      "sha256_scope": "Europe PMC indexed abstract only, exact UTF-8 abstractText field. The original extraction file was not supplied.",
+      "abstract_lookup_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fs1470-2045%2821%2900247-3%22&format=json&resultType=core",
+      "abstract_id": "MED:34118197",
+      "trial_ids": [
+        "ARROW"
+      ]
+    }
+  }
+}

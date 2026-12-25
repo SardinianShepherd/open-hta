@@ -1,0 +1,1791 @@
+{
+  "record_id": "DE-GBA-2021-12-15-D-763",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Keytruda",
+    "indication": "Adults with previously untreated advanced renal cell carcinoma",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Keytruda",
+    "active_substance": "Pembrolizumab",
+    "active_substance_de": "Pembrolizumab",
+    "company": "MSD Sharp & Dohme GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Advanced renal cell carcinoma",
+    "regimen": "Pembrolizumab in combination with lenvatinib, first-line treatment",
+    "population": "Adults with previously untreated advanced renal cell carcinoma",
+    "biomarker": null,
+    "stage": "Advanced",
+    "prior_therapy_condition": "No previous treatment for advanced disease (first line)",
+    "approved_wording_de": "Keytruda ist in Kombination mit Lenvatinib zur Erstlinienbehandlung des fortgeschrittenen Nierenzellkarzinoms bei Erwachsenen angezeigt",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "authorisation_date": "2021-11-15",
+    "indication_extension_date": "2021-11-15"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-12-15-D-763",
+    "procedure_start": "2021-12-15",
+    "decision_date": "2022-07-07",
+    "decision_url": "https://www.g-ba.de/beschluesse/5520/",
+    "scope": "indication_extension",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults with previously untreated advanced renal cell carcinoma",
+    "split_by_agency": true,
+    "number_of_groups": 2,
+    "group_ids": [
+      "DE-GBA-2021-12-15-D-763-01",
+      "DE-GBA-2021-12-15-D-763-02"
+    ],
+    "segmentation_criteria": [
+      "Risk profile according to the IMDC score: favourable (0) versus intermediate (1-2) or poor (3 or higher)"
+    ],
+    "segmentation_rationale": "Patients with favourable, intermediate and poor risk profiles differ in prognosis and response to treatment, which shows in marked differences in overall survival. Guidelines give separate recommendations by risk profile, and the approved uses of the possible comparators also differ.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          6
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2021-12-15-D-763-01",
+      "label": "a",
+      "short_label": "Favourable risk (IMDC score 0)",
+      "population": "Adults with previously untreated advanced renal cell carcinoma and a favourable risk profile (IMDC score 0), as classified by the International Metastatic Renal Cell Carcinoma Database Consortium (IMDC)",
+      "population_de": "Erwachsene mit nicht vorbehandeltem, fortgeschrittenem Nierenzellkarzinom mit günstigem Risikoprofil (IMDC-Score 0)",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate number of patients in the statutory health insurance. The G-BA took the figures from its decision of 21 October 2021 on cabozantinib plus nivolumab, which it considered largely plausible in size despite uncertainties. It judged the company's own lower limit to be probably too low because of the low recurrence rate assumed.",
+        "low": 400,
+        "high": 760,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab plus axitinib",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "CLEAR",
+        "KEYNOTE-426"
+      ],
+      "additional_evidence_ids": [
+        "ITC-01"
+      ],
+      "lead_trial_basis": "CLEAR (pembrolizumab plus lenvatinib) and KEYNOTE-426 (pembrolizumab plus axitinib) were linked through sunitinib in an adjusted indirect comparison for this risk group. The G-BA did not find this comparison suitable for assessing the added benefit.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Pembrolizumab plus axitinib",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of pembrolizumab plus lenvatinib is not proven for adults with previously untreated advanced renal cell carcinoma and a favourable risk profile (IMDC score 0). There was no direct comparison with an appropriate comparator, and the company submitted an adjusted indirect comparison with pembrolizumab plus axitinib through sunitinib. The G-BA found no suitable data in it, because the company did not show that the relevant subpopulations of the two trials were similar enough. Benefits and harms could therefore not be weighed.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "GBA_MORTALITY_a"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on mortality. The company's indirect comparison was not suitable because the similarity of the relevant subpopulations could not be established.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "GBA_MORBIDITY_a"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on morbidity. The company's indirect comparison was not suitable because the similarity of the relevant subpopulations could not be established.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "GBA_HRQOL_a"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on health-related quality of life. The company's indirect comparison was not suitable because the similarity of the relevant subpopulations could not be established.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "GBA_SIDE_EFFECTS_a"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on side effects. The company's indirect comparison was not suitable because the similarity of the relevant subpopulations could not be established.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "No suitable data were available to assess the added benefit against the appropriate comparator therapy.",
+          "It could not be established with sufficient certainty that the relevant subpopulations of CLEAR and KEYNOTE-426 were similar enough for an indirect comparison."
+        ],
+        "limitations": [
+          "The company checked similarity only in the whole trial populations and gave no patient characteristics for this risk group.",
+          "Data on treatment and observation times and on previous and subsequent therapies were missing for this risk group."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence submitted",
+            "text": "No trial compared pembrolizumab plus lenvatinib directly with an appropriate comparator. The company therefore submitted an adjusted indirect comparison with pembrolizumab plus axitinib, using sunitinib as the common comparator. It relied on two randomised, open-label phase 3 trials. The relevant subpopulation was 110 patients on pembrolizumab plus lenvatinib and 124 on sunitinib in CLEAR, and 138 patients on pembrolizumab plus axitinib and 131 on sunitinib in KEYNOTE-426.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Similarity of the trials",
+            "text": "An adjusted indirect comparison requires sufficiently similar trials. The G-BA found the two trials similar in design and in their use of sunitinib. The company, however, compared patient characteristics only for the whole trial populations and gave no information for this risk group. It argued that risk profile was a stratification factor in both trials. The G-BA did not accept this, because similarity has to be checked in the relevant subpopulations. Patients with a favourable risk profile made up only 33% of CLEAR and 31% of KEYNOTE-426.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Missing information and conclusion",
+            "text": "Data for this risk group were also missing on the length of treatment and observation and on previous and subsequent therapies. The G-BA could not conclude with sufficient certainty that the subpopulations were similar enough. It therefore treated mortality, morbidity, health-related quality of life and side effects as not assessable, and an added benefit is not proven.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              10,
+              11
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-15-D-763-02",
+      "label": "b",
+      "short_label": "Intermediate or poor risk (IMDC score 1 or higher)",
+      "population": "Adults with previously untreated advanced renal cell carcinoma and an intermediate (IMDC score 1-2) or poor (IMDC score 3 or higher) risk profile, as classified by the International Metastatic Renal Cell Carcinoma Database Consortium (IMDC)",
+      "population_de": "Erwachsene mit nicht vorbehandeltem, fortgeschrittenem Nierenzellkarzinom mit intermediärem (IMDC-Score 1-2) oder ungünstigem Risikoprofil (IMDC-Score ≥ 3)",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate number of patients in the statutory health insurance. The G-BA took the figures from its decision of 21 October 2021 on cabozantinib plus nivolumab, which it considered largely plausible in size despite uncertainties. It judged the company's own lower limit to be probably too low because of the low recurrence rate assumed.",
+        "low": 2390,
+        "high": 3420,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Avelumab plus axitinib (only for patients with a poor risk profile)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Nivolumab plus ipilimumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Pembrolizumab plus axitinib",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/2"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "CLEAR",
+        "KEYNOTE-426"
+      ],
+      "additional_evidence_ids": [
+        "ITC-02"
+      ],
+      "lead_trial_basis": "CLEAR (pembrolizumab plus lenvatinib) and KEYNOTE-426 (pembrolizumab plus axitinib) were linked through sunitinib in an adjusted indirect comparison for this risk group. The G-BA did not find this comparison suitable for assessing the added benefit.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Avelumab plus axitinib (poor risk only), nivolumab plus ipilimumab, or pembrolizumab plus axitinib",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of pembrolizumab plus lenvatinib is not proven for adults with previously untreated advanced renal cell carcinoma and an intermediate (IMDC score 1-2) or poor (IMDC score 3 or higher) risk profile. There was no direct comparison with an appropriate comparator, and the company submitted an adjusted indirect comparison with pembrolizumab plus axitinib through sunitinib. The G-BA found no suitable data in it, because the company did not show that the relevant subpopulations of the two trials were similar enough. Benefits and harms could therefore not be weighed.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "ITC-02",
+          "analysis_ids": [
+            "GBA_MORTALITY_b"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on mortality. The company's indirect comparison was not suitable because the similarity of the relevant subpopulations could not be established.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "ITC-02",
+          "analysis_ids": [
+            "GBA_MORBIDITY_b"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on morbidity. The company's indirect comparison was not suitable because the similarity of the relevant subpopulations could not be established.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "ITC-02",
+          "analysis_ids": [
+            "GBA_HRQOL_b"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on health-related quality of life. The company's indirect comparison was not suitable because the similarity of the relevant subpopulations could not be established.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "ITC-02",
+          "analysis_ids": [
+            "GBA_SIDE_EFFECTS_b"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on side effects. The company's indirect comparison was not suitable because the similarity of the relevant subpopulations could not be established.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "No suitable data were available to assess the added benefit against the appropriate comparator therapy.",
+          "It could not be established with sufficient certainty that the relevant subpopulations of CLEAR and KEYNOTE-426 were similar enough for an indirect comparison."
+        ],
+        "limitations": [
+          "The company checked similarity only in the whole trial populations and gave no patient characteristics for this risk group.",
+          "Data on treatment and observation times and on previous and subsequent therapies were missing for this risk group."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence submitted",
+            "text": "No trial compared pembrolizumab plus lenvatinib directly with an appropriate comparator. The company therefore submitted an adjusted indirect comparison with pembrolizumab plus axitinib, using sunitinib as the common comparator. It relied on two randomised, open-label phase 3 trials. The relevant subpopulation was 243 patients on pembrolizumab plus lenvatinib and 229 on sunitinib in CLEAR, and 294 patients on pembrolizumab plus axitinib and 298 on sunitinib in KEYNOTE-426.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Similarity of the trials",
+            "text": "An adjusted indirect comparison requires sufficiently similar trials. The G-BA found the two trials similar in design and in their use of sunitinib. The company, however, compared patient characteristics only for the whole trial populations and gave no information for this risk group. It argued that risk profile was a stratification factor in both trials. The G-BA did not accept this, because similarity has to be checked in the relevant subpopulations. Patients with an intermediate or poor risk profile made up the majority of both trials, 66% of CLEAR and 69% of KEYNOTE-426. The G-BA still found these shares too small to judge the subpopulations from the whole trials.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Missing information and conclusion",
+            "text": "Data for this risk group were also missing on the length of treatment and observation and on previous and subsequent therapies. The G-BA could not conclude with sufficient certainty that the subpopulations were similar enough. It therefore treated mortality, morbidity, health-related quality of life and side effects as not assessable, and an added benefit is not proven.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              10,
+              11
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "CLEAR",
+      "registry_id": "NCT02811861",
+      "role": "Trial of the assessed combination, used on one side of the indirect comparison",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "open-label",
+        "population": "Adults with advanced renal cell carcinoma with a clear-cell component and no previous systemic therapy",
+        "eligibility": "Patients without a clear-cell component, with a Karnofsky performance status below 70% or with active brain metastases were excluded.",
+        "interventions": [
+          "Pembrolizumab plus lenvatinib",
+          "Lenvatinib plus everolimus (not relevant to this assessment)"
+        ],
+        "trial_control_arms": [
+          "Sunitinib"
+        ],
+        "randomised_n": 1069,
+        "randomised_by_arm": [
+          {
+            "arm": "Pembrolizumab plus lenvatinib",
+            "n": 355
+          },
+          {
+            "arm": "Lenvatinib plus everolimus",
+            "n": 357
+          },
+          {
+            "arm": "Sunitinib",
+            "n": 357
+          }
+        ],
+        "treated_by_arm": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods and Results"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1056/nejmoa2035716",
+        "publication_title": "Lenvatinib plus Pembrolizumab or Everolimus for Advanced Renal Cell Carcinoma.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "OS"
+      ],
+      "hierarchy_gap": "Only the abstract of the paper was available. It names progression-free survival as the primary endpoint and says that overall survival and safety were also evaluated, without giving the full order of endpoints.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "PFS",
+          "label": "Progression-free survival (PFS)",
+          "analyses": [
+            {
+              "id": "P_CLEAR_PFS",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2035716",
+              "locator": "Abstract, Results",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract does not give the data cutoff.",
+              "population": "All randomised patients",
+              "measurement": "Time to progression or death, assessed by an independent review committee (RECIST 1.1)",
+              "status": "reported",
+              "intervention": "Pembrolizumab plus lenvatinib",
+              "comparator": "Sunitinib",
+              "data": {
+                "intervention": {
+                  "text": "median 23.9 months",
+                  "median": 23.9,
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "median 9.2 months",
+                  "median": 9.2,
+                  "unit": "months"
+                },
+                "effect": {
+                  "text": "HR 0.39 (95% CI 0.32 to 0.49), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.39,
+                  "ci95": [
+                    0.32,
+                    0.49
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "analyses": [
+            {
+              "id": "P_CLEAR_OS",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2035716",
+              "locator": "Abstract, Results",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract does not give the data cutoff.",
+              "population": "All randomised patients",
+              "measurement": "Time to death from any cause",
+              "status": "reported",
+              "intervention": "Pembrolizumab plus lenvatinib",
+              "comparator": "Sunitinib",
+              "data": {
+                "effect": {
+                  "text": "HR 0.66 (95% CI 0.49 to 0.88), p = 0.005",
+                  "measure": "HR",
+                  "estimate": 0.66,
+                  "ci95": [
+                    0.49,
+                    0.88
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.005
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "P_CLEAR_SEVERE_AE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2035716",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract does not give the data cutoff.",
+              "population": "Patients who received the study treatment",
+              "measurement": "Adverse events of grade 3 or higher that emerged or worsened during treatment",
+              "status": "reported",
+              "intervention": "Pembrolizumab plus lenvatinib",
+              "comparator": "Sunitinib",
+              "data": {
+                "intervention": {
+                  "text": "82.4%",
+                  "percent": 82.4
+                },
+                "comparator": {
+                  "text": "71.8%",
+                  "percent": 71.8
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        }
+      ],
+      "exclusion_reason": "The trial has no arm with an appropriate comparator. The G-BA did not use its results in the indirect comparison because the similarity of the relevant subpopulations with those of KEYNOTE-426 could not be established."
+    },
+    {
+      "trial_id": "KEYNOTE-426",
+      "registry_id": "NCT02853331",
+      "role": "Trial of the comparator pembrolizumab plus axitinib, used on the other side of the indirect comparison",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "open-label",
+        "population": "Adults with advanced or metastatic clear-cell renal cell carcinoma (stage IV) and no previous systemic therapy for advanced disease",
+        "eligibility": "A Karnofsky performance status of at least 70% was required. Patients with non-clear-cell carcinoma or active brain metastases were excluded. Any adjuvant or neoadjuvant therapy had to be more than 12 months before the start of the trial.",
+        "interventions": [
+          "Pembrolizumab plus axitinib"
+        ],
+        "trial_control_arms": [
+          "Sunitinib"
+        ],
+        "randomised_n": 861,
+        "randomised_by_arm": [
+          {
+            "arm": "Pembrolizumab plus axitinib",
+            "n": 432
+          },
+          {
+            "arm": "Sunitinib",
+            "n": 429
+          }
+        ],
+        "treated_by_arm": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              9
+            ]
+          },
+          {
+            "source": "publication2",
+            "locator": "Abstract, Methods"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1056/nejmoa1816714",
+        "publication_title": "Pembrolizumab plus Axitinib versus Sunitinib for Advanced Renal-Cell Carcinoma.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "OS",
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "ORR"
+      ],
+      "hierarchy_gap": "Only the abstract of the paper was available. It names the two primary endpoints and the key secondary endpoint, but no further secondary endpoints.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "analyses": [
+            {
+              "id": "P_KN426_OS",
+              "source": "publication2",
+              "source_url": "https://doi.org/10.1056/nejmoa1816714",
+              "locator": "Abstract, Results",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "First interim analysis specified in the protocol; the abstract does not give the date.",
+              "population": "All randomised patients",
+              "measurement": "Estimated percentage of patients alive at 12 months, and time to death",
+              "status": "reported",
+              "intervention": "Pembrolizumab plus axitinib",
+              "comparator": "Sunitinib",
+              "data": {
+                "intervention": {
+                  "text": "89.9%",
+                  "percent": 89.9
+                },
+                "comparator": {
+                  "text": "78.3%",
+                  "percent": 78.3
+                },
+                "effect": {
+                  "text": "HR 0.53 (95% CI 0.38 to 0.74), p < 0.0001",
+                  "measure": "HR",
+                  "estimate": 0.53,
+                  "ci95": [
+                    0.38,
+                    0.74
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.0001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "PFS",
+          "label": "Progression-free survival (PFS)",
+          "analyses": [
+            {
+              "id": "P_KN426_PFS",
+              "source": "publication2",
+              "source_url": "https://doi.org/10.1056/nejmoa1816714",
+              "locator": "Abstract, Results",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "First interim analysis specified in the protocol; the abstract does not give the date.",
+              "population": "All randomised patients",
+              "measurement": "Time to progression or death",
+              "status": "reported",
+              "intervention": "Pembrolizumab plus axitinib",
+              "comparator": "Sunitinib",
+              "data": {
+                "intervention": {
+                  "text": "median 15.1 months",
+                  "median": 15.1,
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "median 11.1 months",
+                  "median": 11.1,
+                  "unit": "months"
+                },
+                "effect": {
+                  "text": "HR 0.69 (95% CI 0.57 to 0.84), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.69,
+                  "ci95": [
+                    0.57,
+                    0.84
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "ORR",
+          "label": "Objective response rate (ORR)",
+          "analyses": [
+            {
+              "id": "P_KN426_ORR",
+              "source": "publication2",
+              "source_url": "https://doi.org/10.1056/nejmoa1816714",
+              "locator": "Abstract, Results",
+              "role": "key_secondary",
+              "data_cutoff": null,
+              "cutoff_note": "First interim analysis specified in the protocol; the abstract does not give the date.",
+              "population": "All randomised patients",
+              "measurement": "Patients with an objective response",
+              "status": "reported",
+              "intervention": "Pembrolizumab plus axitinib",
+              "comparator": "Sunitinib",
+              "data": {
+                "intervention": {
+                  "text": "59.3%",
+                  "percent": 59.3,
+                  "percent_ci95": [
+                    54.5,
+                    63.9
+                  ]
+                },
+                "comparator": {
+                  "text": "35.7%",
+                  "percent": 35.7,
+                  "percent_ci95": [
+                    31.1,
+                    40.4
+                  ]
+                },
+                "effect": {
+                  "text": "Difference in response rate not reported, p < 0.001",
+                  "measure": "Difference in response rate",
+                  "estimate": null,
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "P_KN426_SEVERE_AE",
+              "source": "publication2",
+              "source_url": "https://doi.org/10.1056/nejmoa1816714",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "First interim analysis specified in the protocol; the abstract does not give the date.",
+              "population": "Patients in each treatment group",
+              "measurement": "Adverse events of grade 3 or higher from any cause",
+              "status": "reported",
+              "intervention": "Pembrolizumab plus axitinib",
+              "comparator": "Sunitinib",
+              "data": {
+                "intervention": {
+                  "text": "75.8%",
+                  "percent": 75.8
+                },
+                "comparator": {
+                  "text": "70.6%",
+                  "percent": 70.6
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        }
+      ],
+      "exclusion_reason": "The trial did not study pembrolizumab plus lenvatinib. The G-BA did not use its results in the indirect comparison because the similarity of the relevant subpopulations with those of CLEAR could not be established."
+    }
+  ],
+  "additional_evidence": [
+    {
+      "evidence_id": "ITC-01",
+      "type": "indirect_comparison",
+      "type_detail": "adjusted indirect comparison (Bucher method)",
+      "question": "Does pembrolizumab plus lenvatinib have an added benefit over pembrolizumab plus axitinib in patients with a favourable risk profile (IMDC score 0)?",
+      "population": "Adults with previously untreated advanced renal cell carcinoma and a favourable risk profile (IMDC score 0)",
+      "period": null,
+      "intervention": "Pembrolizumab plus lenvatinib",
+      "comparator": "Pembrolizumab plus axitinib",
+      "methodology": {
+        "method": "Adjusted indirect comparison according to Bucher et al.",
+        "common_comparator": "Sunitinib",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "contributing_studies": [
+        {
+          "trial_id": "CLEAR",
+          "role": "Pembrolizumab plus lenvatinib (110 patients in this risk group) versus sunitinib (124 patients)",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "KEYNOTE-426",
+          "role": "Pembrolizumab plus axitinib (138 patients in this risk group) versus sunitinib (131 patients)",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "gba_acceptance": {
+        "status": "rejected",
+        "reason": "The similarity of the relevant subpopulations of CLEAR and KEYNOTE-426 could not be established, so the indirect comparison was not suitable for assessing the added benefit.",
+        "limitations": [
+          "The company checked similarity only in the whole trial populations and gave no patient characteristics for this risk group.",
+          "Data on treatment and observation times and on previous and subsequent therapies were missing for this risk group."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "group_ids": [
+        "DE-GBA-2021-12-15-D-763-01"
+      ],
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "MORTALITY",
+          "label": "Mortality",
+          "analyses": [
+            {
+              "id": "GBA_MORTALITY_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5520/2022-07-07_AM-RL-XII_Pembrolizumab_D-763_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2021-12-15-D-763-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA reports no results for this comparison, so no cutoff applies.",
+              "population": "Patients with a favourable risk profile (IMDC score 0)",
+              "measurement": "Mortality (whole category)",
+              "status": "unusable",
+              "intervention": "Pembrolizumab plus lenvatinib",
+              "comparator": "Pembrolizumab plus axitinib",
+              "data": null,
+              "gap_reason": "The similarity of the relevant subpopulations of CLEAR and KEYNOTE-426 could not be established, so the indirect comparison was not suitable for assessing the added benefit."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORBIDITY",
+          "label": "Morbidity",
+          "analyses": [
+            {
+              "id": "GBA_MORBIDITY_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5520/2022-07-07_AM-RL-XII_Pembrolizumab_D-763_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2021-12-15-D-763-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA reports no results for this comparison, so no cutoff applies.",
+              "population": "Patients with a favourable risk profile (IMDC score 0)",
+              "measurement": "Morbidity (whole category)",
+              "status": "unusable",
+              "intervention": "Pembrolizumab plus lenvatinib",
+              "comparator": "Pembrolizumab plus axitinib",
+              "data": null,
+              "gap_reason": "The similarity of the relevant subpopulations of CLEAR and KEYNOTE-426 could not be established, so the indirect comparison was not suitable for assessing the added benefit."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "HRQOL",
+          "label": "Health-related quality of life (HRQoL)",
+          "analyses": [
+            {
+              "id": "GBA_HRQOL_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5520/2022-07-07_AM-RL-XII_Pembrolizumab_D-763_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2021-12-15-D-763-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA reports no results for this comparison, so no cutoff applies.",
+              "population": "Patients with a favourable risk profile (IMDC score 0)",
+              "measurement": "Health-related quality of life (whole category)",
+              "status": "unusable",
+              "intervention": "Pembrolizumab plus lenvatinib",
+              "comparator": "Pembrolizumab plus axitinib",
+              "data": null,
+              "gap_reason": "The similarity of the relevant subpopulations of CLEAR and KEYNOTE-426 could not be established, so the indirect comparison was not suitable for assessing the added benefit."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SIDE_EFFECTS",
+          "label": "Side effects",
+          "analyses": [
+            {
+              "id": "GBA_SIDE_EFFECTS_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5520/2022-07-07_AM-RL-XII_Pembrolizumab_D-763_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2021-12-15-D-763-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA reports no results for this comparison, so no cutoff applies.",
+              "population": "Patients with a favourable risk profile (IMDC score 0)",
+              "measurement": "Side effects (whole category)",
+              "status": "unusable",
+              "intervention": "Pembrolizumab plus lenvatinib",
+              "comparator": "Pembrolizumab plus axitinib",
+              "data": null,
+              "gap_reason": "The similarity of the relevant subpopulations of CLEAR and KEYNOTE-426 could not be established, so the indirect comparison was not suitable for assessing the added benefit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "evidence_id": "ITC-02",
+      "type": "indirect_comparison",
+      "type_detail": "adjusted indirect comparison (Bucher method)",
+      "question": "Does pembrolizumab plus lenvatinib have an added benefit over pembrolizumab plus axitinib in patients with an intermediate (IMDC score 1-2) or poor (IMDC score 3 or higher) risk profile?",
+      "population": "Adults with previously untreated advanced renal cell carcinoma and an intermediate (IMDC score 1-2) or poor (IMDC score 3 or higher) risk profile",
+      "period": null,
+      "intervention": "Pembrolizumab plus lenvatinib",
+      "comparator": "Pembrolizumab plus axitinib",
+      "methodology": {
+        "method": "Adjusted indirect comparison according to Bucher et al.",
+        "common_comparator": "Sunitinib",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "contributing_studies": [
+        {
+          "trial_id": "CLEAR",
+          "role": "Pembrolizumab plus lenvatinib (243 patients in this risk group) versus sunitinib (229 patients)",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "KEYNOTE-426",
+          "role": "Pembrolizumab plus axitinib (294 patients in this risk group) versus sunitinib (298 patients)",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "gba_acceptance": {
+        "status": "rejected",
+        "reason": "The similarity of the relevant subpopulations of CLEAR and KEYNOTE-426 could not be established, so the indirect comparison was not suitable for assessing the added benefit.",
+        "limitations": [
+          "The company checked similarity only in the whole trial populations and gave no patient characteristics for this risk group.",
+          "Data on treatment and observation times and on previous and subsequent therapies were missing for this risk group."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "group_ids": [
+        "DE-GBA-2021-12-15-D-763-02"
+      ],
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "MORTALITY",
+          "label": "Mortality",
+          "analyses": [
+            {
+              "id": "GBA_MORTALITY_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5520/2022-07-07_AM-RL-XII_Pembrolizumab_D-763_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2021-12-15-D-763-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA reports no results for this comparison, so no cutoff applies.",
+              "population": "Patients with an intermediate (IMDC score 1-2) or poor (IMDC score 3 or higher) risk profile",
+              "measurement": "Mortality (whole category)",
+              "status": "unusable",
+              "intervention": "Pembrolizumab plus lenvatinib",
+              "comparator": "Pembrolizumab plus axitinib",
+              "data": null,
+              "gap_reason": "The similarity of the relevant subpopulations of CLEAR and KEYNOTE-426 could not be established, so the indirect comparison was not suitable for assessing the added benefit."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORBIDITY",
+          "label": "Morbidity",
+          "analyses": [
+            {
+              "id": "GBA_MORBIDITY_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5520/2022-07-07_AM-RL-XII_Pembrolizumab_D-763_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2021-12-15-D-763-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA reports no results for this comparison, so no cutoff applies.",
+              "population": "Patients with an intermediate (IMDC score 1-2) or poor (IMDC score 3 or higher) risk profile",
+              "measurement": "Morbidity (whole category)",
+              "status": "unusable",
+              "intervention": "Pembrolizumab plus lenvatinib",
+              "comparator": "Pembrolizumab plus axitinib",
+              "data": null,
+              "gap_reason": "The similarity of the relevant subpopulations of CLEAR and KEYNOTE-426 could not be established, so the indirect comparison was not suitable for assessing the added benefit."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "HRQOL",
+          "label": "Health-related quality of life (HRQoL)",
+          "analyses": [
+            {
+              "id": "GBA_HRQOL_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5520/2022-07-07_AM-RL-XII_Pembrolizumab_D-763_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2021-12-15-D-763-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA reports no results for this comparison, so no cutoff applies.",
+              "population": "Patients with an intermediate (IMDC score 1-2) or poor (IMDC score 3 or higher) risk profile",
+              "measurement": "Health-related quality of life (whole category)",
+              "status": "unusable",
+              "intervention": "Pembrolizumab plus lenvatinib",
+              "comparator": "Pembrolizumab plus axitinib",
+              "data": null,
+              "gap_reason": "The similarity of the relevant subpopulations of CLEAR and KEYNOTE-426 could not be established, so the indirect comparison was not suitable for assessing the added benefit."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SIDE_EFFECTS",
+          "label": "Side effects",
+          "analyses": [
+            {
+              "id": "GBA_SIDE_EFFECTS_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5520/2022-07-07_AM-RL-XII_Pembrolizumab_D-763_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2021-12-15-D-763-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "The G-BA reports no results for this comparison, so no cutoff applies.",
+              "population": "Patients with an intermediate (IMDC score 1-2) or poor (IMDC score 3 or higher) risk profile",
+              "measurement": "Side effects (whole category)",
+              "status": "unusable",
+              "intervention": "Pembrolizumab plus lenvatinib",
+              "comparator": "Pembrolizumab plus axitinib",
+              "data": null,
+              "gap_reason": "The similarity of the relevant subpopulations of CLEAR and KEYNOTE-426 could not be established, so the indirect comparison was not suitable for assessing the added benefit."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-12-15-D-763-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-06-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab plus lenvatinib",
+            "amount": 134093.15,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Pembrolizumab plus axitinib",
+            "amount": 146585.87,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-15-D-763-02",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-06-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab plus lenvatinib",
+            "amount": 134093.15,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Avelumab plus axitinib (only for patients with a poor risk profile)",
+            "amount": 129079.04,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Nivolumab plus ipilimumab",
+            "low": 92328.57,
+            "high": 96708.9,
+            "note": "Initial treatment with both medicines plus follow-on treatment with nivolumab alone.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab plus axitinib",
+            "amount": 146585.87,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/769/",
+      "sha256": "cfde25eedfc284715000672d99cd3cdb830efbf3a76b19013315c0899ab4eba6"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5520/2022-07-07_AM-RL-XII_Pembrolizumab_D-763_BAnz.pdf",
+      "sha256": "a34632683e3897f50a949451b0db1cc4583ce4755cca3d97177c2a9be46f594f",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8639/2022-07-07_AM-RL-XII_Pembrolizumab_D-763_TrG.pdf",
+      "sha256": "61be33e5becd3d48b3526d8936c539c1e1ee3182be0c641da76110c2340a6f05",
+      "pages": 19
+    },
+    "publication": {
+      "url": "https://doi.org/10.1056/nejmoa2035716",
+      "sha256": "a05e326f29636079771eb3584d4a437d88d22925a89e73d574aa8fe3711f53d8",
+      "sha256_scope": "Europe PMC indexed abstract only, exact UTF-8 abstractText field. The original extraction file was not supplied.",
+      "abstract_lookup_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1056/nejmoa2035716&format=json&resultType=core",
+      "abstract_id": "MED:33616314",
+      "trial_ids": [
+        "CLEAR"
+      ]
+    },
+    "publication2": {
+      "url": "https://doi.org/10.1056/nejmoa1816714",
+      "sha256": "1b7a1a5a5c23df224864cab9457d274512651bf4e143967ebdba13d6dcee8f57",
+      "sha256_scope": "Europe PMC indexed abstract only, exact UTF-8 abstractText field. The original extraction file was not supplied.",
+      "abstract_lookup_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1056/nejmoa1816714&format=json&resultType=core",
+      "abstract_id": "MED:30779529",
+      "trial_ids": [
+        "KEYNOTE-426"
+      ]
+    }
+  }
+}

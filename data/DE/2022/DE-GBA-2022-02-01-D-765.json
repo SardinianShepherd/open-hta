@@ -1,0 +1,1004 @@
+{
+  "record_id": "DE-GBA-2022-02-01-D-765",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Sedaconda",
+    "indication": "Mechanically ventilated adults who need sedation during intensive care",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Sedaconda",
+    "active_substance": "Isoflurane",
+    "active_substance_de": "Isofluran",
+    "company": "Sedana Medical AB",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Need for sedation during mechanical ventilation in intensive care",
+    "regimen": "Isoflurane, inhaled through the Sedaconda Anaesthetic Conserving Device (ACD)",
+    "population": "Mechanically ventilated adults who need sedation during intensive care",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "approved_wording_de": "Sedaconda wird zur Sedierung mechanisch beatmeter erwachsener Patienten während der Intensivtherapie angewendet.",
+    "decision_scope_de": "siehe Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "authorisation_date": "2021-09-24",
+    "indication_extension_date": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-02-01-D-765",
+    "procedure_start": "2022-02-01",
+    "decision_date": "2022-07-21",
+    "decision_url": "https://www.g-ba.de/beschluesse/5532/",
+    "scope": "Initial assessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "Initial assessment",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Mechanically ventilated adults who need sedation during intensive care",
+    "split_by_agency": false,
+    "number_of_groups": 1,
+    "group_ids": [
+      "DE-GBA-2022-02-01-D-765-01"
+    ],
+    "segmentation_criteria": [],
+    "segmentation_rationale": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2022-02-01-D-765-01",
+      "label": "a",
+      "short_label": "Ventilated adults needing sedation",
+      "population": "Mechanically ventilated adults for whom sedation is indicated",
+      "population_de": "Erwachsene mechanisch beatmete Patienten, für die eine Sedierung angezeigt ist",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population, based on the company's estimate. The G-BA finds the derivation plausible but uncertain: procedure codes may be counted more than once or may not relate to ventilation, and the share of ventilated patients who are sedated is uncertain. It considers the lower limit uncertain and the upper limit rather too high.",
+        "low": 146000,
+        "high": 219000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Therapy chosen by the physician from propofol, midazolam and dexmedetomidine",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0",
+            "/economic_evidence/0/comparator_cost/options/1",
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "SED001"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The company based its claim on SED001, a randomised open-label study of isoflurane against propofol. The G-BA judged the study unsuitable for the benefit assessment.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Therapy chosen by the physician from propofol, midazolam and dexmedetomidine",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of isoflurane is not proven compared with a therapy chosen by the physician from propofol, midazolam and dexmedetomidine. The only study submitted, SED001, compared isoflurane with propofol but limited the study drug to 48 hours (± 6 hours), although many patients probably needed sedation for longer. The G-BA therefore had no suitable data on benefits or harms.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "SED001",
+          "analysis_ids": [
+            "GBA_MORTALITY"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on mortality. It did not use SED001, because the study drug was limited to 48 hours (± 6 hours) and patients who still needed sedation were then switched to local standard treatment.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "SED001",
+          "analysis_ids": [
+            "GBA_MORBIDITY"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on morbidity. It did not use SED001, because the study drug was limited to 48 hours (± 6 hours) and patients who still needed sedation were then switched to local standard treatment.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "SED001",
+          "analysis_ids": [
+            "GBA_HRQOL"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA states that no data are available on health-related quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ],
+              "role": "context_only",
+              "locator": "Lack of suitable comparative data. The decision addresses the absence of quality of life results."
+            }
+          ],
+          "tag": "Not usable"
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "SED001",
+          "analysis_ids": [
+            "GBA_SIDE_EFFECTS"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on side effects. It did not use SED001, because the study drug was limited to 48 hours (± 6 hours) and patients who still needed sedation were then switched to local standard treatment.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "tag": "Not usable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "SED001 limited the study drug to 48 hours (± 6 hours), which covered only part of the actual sedation period for a relevant share of patients.",
+          "Patients who still needed sedation were switched to local standard treatment without a recognisable reason, which the G-BA does not consider to reflect routine care.",
+          "The company submitted no usable study data in its written comments."
+        ],
+        "limitations": [
+          "The company did not show how many patients were sedated beyond the study drug period, or for how long."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Submitted study",
+            "text": "The company submitted SED001, a randomised, open-label study of isoflurane against propofol. It included 301 mechanically ventilated adults who had received propofol for up to 48 hours before randomisation and were expected to need sedation for at least another 24 hours. The primary endpoint was the share of time at the prescribed sedation depth.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Treatment period too short",
+            "text": "The study drug was given for no more than 48 hours (± 6 hours). By the end of that period only 55 patients in the isoflurane arm and 63 in the propofol arm had been extubated. The G-BA concluded that a relevant share of patients still needed ventilation, and in most cases sedation, so the study drug covered only part of their actual sedation period.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Switch to local standard treatment",
+            "text": "Patients who needed further sedation then received the local standard treatment, which meant a change of sedative for some of them. The G-BA was critical of this above all in the isoflurane arm, because the product information does not limit isoflurane sedation to a set period. It does not expect a change of sedative without a recognisable reason to reflect routine care.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Consequence for the rating",
+            "text": "The G-BA did not use SED001 and found no assessable data on mortality, morbidity or side effects. There were no data on health-related quality of life. It would have needed data on use of the study drug over the whole sedation period until extubation, with sufficiently long follow-up of patient-relevant endpoints. The added benefit is therefore not proven.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "SIDE_EFFECTS",
+              "HRQOL"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          3
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "SED001",
+      "registry_id": "EudraCT 2016-004551-67",
+      "role": "Study submitted by the company; not used by the G-BA",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "open-label",
+        "population": "Invasively ventilated adults in intensive care units in Germany and Slovenia",
+        "eligibility": "Adults who had received propofol for up to 48 hours before randomisation, were likely to need sedation for at least another 24 hours, and had a target sedation depth of −1 to −4 on the Richmond Agitation-Sedation Scale (RASS)",
+        "interventions": [
+          "Isoflurane inhaled through the Sedaconda anaesthetic conserving device for 48 hours (± 6 hours)"
+        ],
+        "trial_control_arms": [
+          "Propofol by intravenous infusion for 48 hours (± 6 hours)"
+        ],
+        "randomised_n": 301,
+        "randomised_by_arm": [
+          {
+            "arm": "Isoflurane",
+            "n": 150
+          },
+          {
+            "arm": "Propofol",
+            "n": 151
+          }
+        ],
+        "treated_by_arm": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods and Findings"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1016/s2213-2600(21)00323-4",
+        "publication_title": "Inhaled isoflurane via the anaesthetic conserving device versus propofol for sedation of invasively ventilated patients in intensive care units in Germany and Slovenia: an open-label, phase 3, randomised controlled, non-inferiority trial.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "TIME_IN_SEDATION_TARGET"
+      ],
+      "secondary_endpoints": [
+        "OPIOID_DOSE_INTENSITY",
+        "SPONTANEOUS_BREATHING",
+        "TIME_TO_WAKE_UP"
+      ],
+      "hierarchy_gap": "Only the abstract was available. It names time to extubation and adverse events as further key secondary endpoints, but gives no figures for time to extubation and only the most common single adverse events, not overall adverse event rates.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "TIME_IN_SEDATION_TARGET",
+          "label": "Time at target sedation depth",
+          "source_term": "percentage of time in Richmond Agitation-Sedation Scale (RASS) range -1 to -4",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_SEDATION_PP",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s2213-2600(21)00323-4",
+              "locator": "Abstract, Findings",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff date.",
+              "population": "Per-protocol population (at least 12 hours of sedation, five or more RASS measurements, no major protocol violations)",
+              "measurement": "Least-squares mean percentage of time in RASS range -1 to -4; non-inferiority margin 15%",
+              "status": "reported",
+              "intervention": "Isoflurane (inhaled)",
+              "comparator": "Propofol (intravenous)",
+              "data": {
+                "intervention": {
+                  "text": "mean 90.7 % of time",
+                  "n": 146,
+                  "mean": 90.7,
+                  "unit": "% of time",
+                  "ci95": [
+                    86.8,
+                    94.6
+                  ]
+                },
+                "comparator": {
+                  "text": "mean 91.1 % of time",
+                  "n": 148,
+                  "mean": 91.1,
+                  "unit": "% of time",
+                  "ci95": [
+                    87.2,
+                    95.1
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "The abstract gives the least-squares means per arm but no difference between them."
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "OPIOID_DOSE_INTENSITY",
+          "label": "Opioid dose intensity",
+          "source_term": "opioid dose intensity",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_OPIOID",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s2213-2600(21)00323-4",
+              "locator": "Abstract, Findings",
+              "role": "key_secondary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff date.",
+              "population": "Analysis population not stated in the abstract",
+              "measurement": "Morphine equivalent dose in mg/kg per hour over the whole sedation period",
+              "status": "reported",
+              "intervention": "Isoflurane (inhaled)",
+              "comparator": "Propofol (intravenous)",
+              "data": {
+                "intervention": {
+                  "text": "0.22 [0.12 to 0.34] mg/kg per h"
+                },
+                "comparator": {
+                  "text": "0.32 [0.21 to 0.42] mg/kg per h"
+                },
+                "effect": {
+                  "measure": "Relative difference",
+                  "estimate": null,
+                  "text": "29% lower with isoflurane, p = 0.0036",
+                  "p_operator": "=",
+                  "p_value": 0.0036
+                }
+              },
+              "data_note": "The abstract does not say which statistic the values and the bracketed ranges are."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "SPONTANEOUS_BREATHING",
+          "label": "Spontaneous breathing",
+          "source_term": "spontaneous breathing",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_SPONT_BREATH",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s2213-2600(21)00323-4",
+              "locator": "Abstract, Findings",
+              "role": "key_secondary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff date.",
+              "population": "Analysis population not stated in the abstract",
+              "measurement": "Spontaneous breathing on day 1, as estimated share of observations (not of patients); generalised mixed linear model",
+              "status": "reported",
+              "intervention": "Isoflurane (inhaled)",
+              "comparator": "Propofol (intravenous)",
+              "data": {
+                "intervention": {
+                  "text": "50% of observations"
+                },
+                "comparator": {
+                  "text": "37% of observations"
+                },
+                "effect": {
+                  "text": "OR 1.72 [1.12 to 2.64], p = 0.013",
+                  "measure": "OR",
+                  "estimate": 1.72,
+                  "p_operator": "=",
+                  "p_value": 0.013
+                }
+              },
+              "data_note": "The abstract prints the bracketed range after the odds ratio without saying what kind of interval it is or its confidence level."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "TIME_TO_WAKE_UP",
+          "label": "Time to wake-up",
+          "source_term": "wake-up",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_WAKE_UP",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s2213-2600(21)00323-4",
+              "locator": "Abstract, Findings",
+              "role": "key_secondary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no data cutoff date.",
+              "population": "Analysis population not stated in the abstract",
+              "measurement": "Median time to wake-up on day 2, with interquartile range",
+              "status": "reported",
+              "intervention": "Isoflurane (inhaled)",
+              "comparator": "Propofol (intravenous)",
+              "data": {
+                "intervention": {
+                  "text": "median 20 min",
+                  "median": 20,
+                  "unit": "min",
+                  "iqr": [
+                    10,
+                    30
+                  ]
+                },
+                "comparator": {
+                  "text": "median 30 min",
+                  "median": 30,
+                  "unit": "min",
+                  "iqr": [
+                    11,
+                    120
+                  ]
+                },
+                "effect": {
+                  "measure": "Cox regression",
+                  "estimate": null,
+                  "text": "Faster with isoflurane; Cox regression p = 0.0011",
+                  "p_operator": "=",
+                  "p_value": 0.0011
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORTALITY",
+          "label": "Mortality",
+          "analyses": [
+            {
+              "id": "GBA_MORTALITY",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5532/2022-07-21_AM-RL-XII_Isofluran_D-765_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2022-02-01-D-765-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Mechanically ventilated adults in SED001",
+              "measurement": "Mortality",
+              "status": "unusable",
+              "intervention": "Isoflurane (inhaled)",
+              "comparator": "Propofol (intravenous)",
+              "data": null,
+              "gap_reason": "SED001, the only study submitted, stopped the study drug after 48 hours (± 6 hours), which covered only part of the actual sedation period for a relevant share of patients. The G-BA therefore did not use its data."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORBIDITY",
+          "label": "Morbidity",
+          "analyses": [
+            {
+              "id": "GBA_MORBIDITY",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5532/2022-07-21_AM-RL-XII_Isofluran_D-765_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2022-02-01-D-765-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Mechanically ventilated adults in SED001",
+              "measurement": "Morbidity",
+              "status": "unusable",
+              "intervention": "Isoflurane (inhaled)",
+              "comparator": "Propofol (intravenous)",
+              "data": null,
+              "gap_reason": "SED001, the only study submitted, stopped the study drug after 48 hours (± 6 hours), which covered only part of the actual sedation period for a relevant share of patients. The G-BA therefore did not use its data."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SIDE_EFFECTS",
+          "label": "Side effects",
+          "analyses": [
+            {
+              "id": "GBA_SIDE_EFFECTS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5532/2022-07-21_AM-RL-XII_Isofluran_D-765_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2022-02-01-D-765-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Mechanically ventilated adults in SED001",
+              "measurement": "Side effects",
+              "status": "unusable",
+              "intervention": "Isoflurane (inhaled)",
+              "comparator": "Propofol (intravenous)",
+              "data": null,
+              "gap_reason": "SED001, the only study submitted, stopped the study drug after 48 hours (± 6 hours), which covered only part of the actual sedation period for a relevant share of patients. The G-BA therefore did not use its data."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "HRQOL",
+          "label": "Health-related quality of life (HRQoL)",
+          "analyses": [
+            {
+              "id": "GBA_HRQOL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5532/2022-07-21_AM-RL-XII_Isofluran_D-765_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2022-02-01-D-765-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Mechanically ventilated adults in SED001",
+              "measurement": "Health-related quality of life",
+              "status": "unavailable",
+              "intervention": "Isoflurane (inhaled)",
+              "comparator": "Propofol (intravenous)",
+              "data": null,
+              "gap_reason": "The results table in the decision states that no data are available for health-related quality of life."
+            }
+          ]
+        }
+      ],
+      "exclusion_reason": "The study drug was limited to 48 hours (± 6 hours) and followed by a switch to local standard treatment, so for a relevant share of patients it covered only part of the actual sedation period."
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2022-02-01-D-765-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-07-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Isoflurane",
+            "low": 291.17,
+            "high": 1261.73,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Additionally required statutory health insurance services with isoflurane",
+            "note": "Cannot be quantified",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Propofol",
+            "low": 39.55,
+            "high": 504.23,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dexmedetomidine",
+            "low": 119.0,
+            "high": 773.5,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Midazolam",
+            "low": 19.06,
+            "high": 123.55,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "The costs of the medicines and of additionally required services are reimbursed through the hospital's diagnosis-related group (DRG) flat rates."
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2022-02-01-D-765-S01",
+      "level": 1,
+      "category": "economic",
+      "action": "audit",
+      "issue": "Additional service costs are described in two ways.",
+      "note": "The annual cost table says the additionally required services for isoflurane cannot be quantified (\"Nicht bezifferbar\"), while the line below the table says such costs do not apply (\"entfällt\"). The reasons explain that the application system may cause extra hospital costs that cannot be quantified here.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "field_paths": [
+        "/economic_evidence/0/intervention/options/1"
+      ],
+      "handling": "The entry in the cost table is kept. The medicine costs are not affected."
+    }
+  ],
+  "extraction_errors": [
+    {
+      "origin": "extraction_error",
+      "scope": "SED001 spontaneous breathing, interval label",
+      "id": "DE-GBA-2022-02-01-D-765-edit-1",
+      "status": "corrected",
+      "handling": "The interval was labelled as a 95% confidence interval. The abstract prints only 'odds ratio [OR] 1·72 [1·12-2·64]' without naming the type or level of the interval, so the bracket is now shown as printed.",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/2/analyses/0/data/effect"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/2/analyses/0/data/effect": {
+          "text": "OR 1.72 (95% CI 1.12 to 2.64), p = 0.013",
+          "measure": "OR",
+          "estimate": 1.72,
+          "ci95": [
+            1.12,
+            2.64
+          ],
+          "p_operator": "=",
+          "p_value": 0.013
+        }
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/2/analyses/0/data/effect": {
+          "text": "OR 1.72 [1.12 to 2.64], p = 0.013",
+          "measure": "OR",
+          "estimate": 1.72,
+          "p_operator": "=",
+          "p_value": 0.013
+        }
+      },
+      "references": [
+        {
+          "source": "publication",
+          "locator": "Abstract, Findings"
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "SED001 spontaneous breathing, note on the interval",
+      "id": "DE-GBA-2022-02-01-D-765-edit-2",
+      "status": "corrected",
+      "handling": "Note brought into line with the corrected interval label.",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/2/analyses/0/data_note"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/2/analyses/0/data_note": "The abstract prints the interval without naming its confidence level at this place."
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/2/analyses/0/data_note": "The abstract prints the bracketed range after the odds ratio without saying what kind of interval it is or its confidence level."
+      },
+      "references": [
+        {
+          "source": "publication",
+          "locator": "Abstract, Findings"
+        }
+      ]
+    }
+  ],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/787/",
+      "sha256": "88792a2745584d6323f94fccacd738ecf602d82005fdecf289a3f7e65d40650c"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5532/2022-07-21_AM-RL-XII_Isofluran_D-765_BAnz.pdf",
+      "sha256": "f4594b933ea77fd787d98f585c9b741b86f11588fd68b6a093ecbf2e14960943",
+      "pages": 4
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8662/2022-07-21_AM-RL-XII_Isofluran_D-765_TrG.pdf",
+      "sha256": "2386fb6008db8cb02fcda23d7d33ee2e41deed5cd294403c3748747abae5646c",
+      "pages": 13
+    },
+    "publication": {
+      "url": "https://doi.org/10.1016/s2213-2600(21)00323-4",
+      "sha256": "774efc8bb878ccfde3b7f17b5fe8bd4350511b36c05239a418a1347fca095a23",
+      "sha256_scope": "Europe PMC indexed abstract only, exact UTF-8 abstractText field. The original extraction file was not supplied.",
+      "abstract_lookup_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fs2213-2600%2821%2900323-4%22&format=json&resultType=core",
+      "abstract_id": "MED:34454654",
+      "trial_ids": [
+        "SED001"
+      ]
+    }
+  }
+}
