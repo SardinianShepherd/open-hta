@@ -1,0 +1,4198 @@
+{
+  "record_id": "DE-GBA-2021-12-01-D-756",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Steglatro",
+    "indication": "Adults with inadequately controlled type 2 diabetes, in addition to diet and exercise",
+    "patient_groups": 8,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Steglatro",
+    "active_substance": "Ertugliflozin",
+    "active_substance_de": "Ertugliflozin",
+    "company": "MSD Sharp & Dohme GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Type 2 diabetes mellitus",
+    "regimen": "Monotherapy, or in addition to other medicines for diabetes",
+    "population": "Adults with inadequately controlled type 2 diabetes, in addition to diet and exercise",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": "Monotherapy only when metformin is unsuitable because of intolerance or contraindications",
+    "approved_wording_de": "Steglatro ist zur Behandlung von Erwachsenen mit unzureichend kontrolliertem Typ 2 Diabetes mellitus als Ergänzung zu Diät und Bewegung angezeigt: − Als Monotherapie, wenn Metformin aufgrund von Unverträglichkeit oder Gegenanzeigen nicht geeignet ist. − Zusätzlich zu anderen Arzneimitteln zur Behandlung von Diabetes.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "authorisation_date": "2021-10-22",
+    "indication_extension_date": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-12-01-D-756",
+    "procedure_start": "2021-12-01",
+    "decision_date": "2022-05-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/5429/",
+    "scope": "Initial assessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "Initial assessment",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults with inadequately controlled type 2 diabetes, in addition to diet and exercise",
+    "split_by_agency": true,
+    "number_of_groups": 8,
+    "group_ids": [
+      "DE-GBA-2021-12-01-D-756-01",
+      "DE-GBA-2021-12-01-D-756-02",
+      "DE-GBA-2021-12-01-D-756-03",
+      "DE-GBA-2021-12-01-D-756-04",
+      "DE-GBA-2021-12-01-D-756-05",
+      "DE-GBA-2021-12-01-D-756-06",
+      "DE-GBA-2021-12-01-D-756-07",
+      "DE-GBA-2021-12-01-D-756-08"
+    ],
+    "segmentation_criteria": [
+      "Previous insulin treatment",
+      "Number of previous glucose-lowering medicines",
+      "Indication for insulin therapy",
+      "Manifest cardiovascular disease"
+    ],
+    "segmentation_rationale": "The G-BA separates patients with and without manifest cardiovascular disease because cardiovascular outcome studies and the guideline show the most reliable data for people with diabetes and existing cardiovascular disease.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3,
+          4,
+          5,
+          7
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-01",
+      "label": "a1",
+      "short_label": "One prior medicine, without cardiovascular disease",
+      "population": "Insulin-naive adults with type 2 diabetes without manifest cardiovascular disease whose previous treatment with one glucose-lowering medicine, in addition to diet and exercise, has not controlled their blood sugar adequately",
+      "population_de": "Insulin-naive Erwachsene mit Diabetes mellitus Typ 2 ohne manifeste kardiovaskuläre Erkrankung, die mit ihrer bisherigen medikamentösen Therapie bestehend aus einem blutzuckersenkenden Arzneimittel zusätzlich zu Diät und Bewegung keine ausreichende Blutzuckerkontrolle erreicht haben",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate number of patients in the German statutory health insurance. The figures come from the company's comments and the IQWiG addendum. The G-BA considers the estimate uncertain.",
+        "low": 334000,
+        "high": 437000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Individualised therapy chosen from metformin + a sulfonylurea (glibenclamide or glimepiride), metformin + sitagliptin, metformin + empagliflozin, or metformin + liraglutide, depending on the individual treatment goal, comorbidities, duration of diabetes and possible risks of hypoglycaemia",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0",
+            "/economic_evidence/0/comparator_cost/options/1",
+            "/economic_evidence/0/comparator_cost/options/2",
+            "/economic_evidence/0/comparator_cost/options/3",
+            "/economic_evidence/0/comparator_cost/options/4"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "VERTIS-SU"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "VERTIS SU was submitted for this group, but the G-BA found it unsuitable for the assessment.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Individualised therapy with metformin plus a sulfonylurea, sitagliptin, empagliflozin or liraglutide",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              14
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA ruled that an added benefit of ertugliflozin over the appropriate comparator is not proven. The company submitted the VERTIS SU study, which compared ertugliflozin with glimepiride, each added to metformin. The G-BA found it unsuitable, because all control patients received the same medicine instead of an individually chosen one and the glimepiride dose followed a fixed schedule that did not match its approval. Benefits and harms could therefore not be assessed.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "VERTIS-SU",
+          "analysis_ids": [
+            "GBA_MORTALITY_SU"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on mortality. The study was not suitable for the assessment: every patient in the control arm received glimepiride plus metformin, although the appropriate comparator was an individualised choice, and glimepiride was increased by a fixed schedule that did not match its German approval or the guideline.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "VERTIS-SU",
+          "analysis_ids": [
+            "GBA_MORBIDITY_SU"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on morbidity. The study was not suitable for the assessment: every patient in the control arm received glimepiride plus metformin, although the appropriate comparator was an individualised choice, and glimepiride was increased by a fixed schedule that did not match its German approval or the guideline.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "VERTIS-SU",
+          "analysis_ids": [
+            "GBA_HRQOL_SU"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA states that no data are available for health-related quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "VERTIS-SU",
+          "analysis_ids": [
+            "GBA_SIDE_EFFECTS_SU"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on side effects. The study was not suitable for the assessment: every patient in the control arm received glimepiride plus metformin, although the appropriate comparator was an individualised choice, and glimepiride was increased by a fixed schedule that did not match its German approval or the guideline.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "The single-comparator design did not reflect the individualised appropriate comparator.",
+          "The fixed dose schedule for glimepiride matched neither its German prescribing information nor the guideline's individual treatment goals."
+        ],
+        "limitations": [
+          "The company did not show that glimepiride plus metformin was the most suitable option for every patient in the study."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Study submitted",
+            "text": "The company submitted VERTIS SU, a randomised, double-blind study with three arms. It compared two doses of ertugliflozin (5 mg and 15 mg) with glimepiride, each added to metformin, over 104 weeks. The G-BA states that 1,316 adults were treated. Their blood sugar was not adequately controlled on metformin and they had no manifest cardiovascular disease.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Choice of comparator",
+            "text": "The appropriate comparator for this group is an individual choice between several metformin combinations. It depends on the treatment goal, comorbidities, duration of diabetes and possible risks of hypoglycaemia. This calls for a study that offers several comparators. In VERTIS SU all control patients received glimepiride regardless of these criteria, and the company did not show that this was the best option for every patient.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Dosing of glimepiride",
+            "text": "Glimepiride was increased by a fixed schedule up to a maximum of 6 mg or 8 mg, instead of being adjusted to individual blood sugar goals. The German prescribing information recommends stepwise increases only up to 4 mg a day, because 6 mg improves the effect only in individual cases. The G-BA judged this approach inappropriate.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14,
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall conclusion",
+            "text": "For these reasons the G-BA found VERTIS SU unsuitable. It rated mortality, morbidity and side effects as not assessable, and there were no data on health-related quality of life. An added benefit is not proven.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          3
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13,
+              14,
+              17,
+              18
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-02",
+      "label": "a2",
+      "short_label": "One prior medicine, with cardiovascular disease",
+      "population": "Insulin-naive adults with type 2 diabetes with manifest cardiovascular disease whose previous treatment with one glucose-lowering medicine, in addition to diet and exercise, has not controlled their blood sugar adequately",
+      "population_de": "Insulin-naive Erwachsene mit Diabetes mellitus Typ 2 mit manifester kardiovaskulärer Erkrankung, die mit ihrer bisherigen medikamentösen Therapie bestehend aus einem blutzuckersenkenden Arzneimittel zusätzlich zu Diät und Bewegung keine ausreichende Blutzuckerkontrolle erreicht haben",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate number of patients in the German statutory health insurance. The figures come from the company's comments and the IQWiG addendum. The G-BA considers the estimate uncertain.",
+        "low": 205000,
+        "high": 308000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Metformin + empagliflozin",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Metformin + liraglutide",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Metformin + dapagliflozin",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/2"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "VERTIS-CV"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "VERTIS CV was submitted for this group and judged jointly for groups a2, b2, c2 and d2. The G-BA did not use it for the assessment.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Metformin + empagliflozin or Metformin + liraglutide or Metformin + dapagliflozin",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              14
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA ruled that an added benefit of ertugliflozin over the appropriate comparator is not proven. The company submitted the VERTIS CV study, which compared ertugliflozin with placebo, each added to standard treatment. The G-BA found it unsuitable, because the control arm largely went without the SGLT2 inhibitors and GLP-1 receptor agonists that guidelines recommend for these patients. Benefits and harms could therefore not be assessed.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_MORTALITY_CV"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on mortality. The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_MORBIDITY_CV"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on morbidity. The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_HRQOL_CV"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA states that no data are available for health-related quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_SIDE_EFFECTS_CV"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on side effects. The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "The appropriate comparator was not implemented in VERTIS CV.",
+          "Guidelines expressly recommend an SGLT2 inhibitor or a GLP-1 receptor agonist for these patients, but the control arm largely did without them."
+        ],
+        "limitations": [
+          "Patients in VERTIS CV could not be assigned to the G-BA's patient groups and their comparator options.",
+          "The company did not present separate results for the groups with manifest cardiovascular disease."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Study submitted",
+            "text": "The company submitted VERTIS CV, a randomised, double-blind study with three arms. It compared ertugliflozin 5 mg or 15 mg with placebo, each added to existing treatment for diabetes and cardiovascular risk factors. The study randomised 8,246 adults with type 2 diabetes and atherosclerosis of the coronary, cerebral or peripheral vessels. The G-BA judged the study jointly for groups a2, b2, c2 and d2.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Assignment to patient groups",
+            "text": "Patients entered the study at different stages of treatment. Almost all control patients were already taking one, two, or three or more glucose-lowering medicines, and just under half of the study participants received insulin or insulin analogues. They could not be assigned to the G-BA's patient groups or to the matching comparators. The company did not provide separate results for each group.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Treatment in the control arm",
+            "text": "The study protocol did not allow SGLT2 inhibitors. In the control arm only one person was taking one at the start. GLP-1 receptor agonists were used by 3.1% of control patients at the start and 5.6% at the final visit. National and European guidelines expressly recommend these two classes for such patients, and the appropriate comparator includes medicines from them. The G-BA therefore considered the treatment of the control arm inadequate.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16,
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall conclusion",
+            "text": "The G-BA did not use VERTIS CV for the assessment. It rated mortality, morbidity and side effects as not assessable, and there were no data on health-related quality of life. An added benefit is not proven.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          3
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15,
+              16,
+              17,
+              18
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-03",
+      "label": "b1",
+      "short_label": "Two prior medicines, no insulin needed, without cardiovascular disease",
+      "population": "Insulin-naive adults with type 2 diabetes without manifest cardiovascular disease whose previous treatment with two glucose-lowering medicines, in addition to diet and exercise, has not controlled their blood sugar adequately and who have no indication for insulin therapy",
+      "population_de": "Insulin-naive Erwachsene mit Diabetes mellitus Typ 2 ohne manifeste kardiovaskuläre Erkrankung, die mit ihrer bisherigen medikamentösen Therapie bestehend aus zwei blutzuckersenkenden Arzneimitteln zusätzlich zu Diät und Bewegung keine ausreichende Blutzuckerkontrolle erreicht haben, und für die keine Indikation für eine Insulintherapie besteht",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate number of patients in the German statutory health insurance. The figures come from the company's comments and the IQWiG addendum. The G-BA considers the estimate uncertain.",
+        "low": 42000,
+        "high": 54000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Metformin + empagliflozin + sitagliptin",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/2/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Metformin + empagliflozin + liraglutide",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/2/comparator_cost/options/1"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No study was submitted for this group.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Metformin + empagliflozin + sitagliptin or Metformin + empagliflozin + liraglutide",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              14
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA ruled that an added benefit of ertugliflozin over the appropriate comparator is not proven. The company submitted no data for this group. Benefits and harms could therefore not be compared.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No data were submitted against the appropriate comparator."
+        ],
+        "limitations": [],
+        "decision_rationale": [
+          {
+            "topic": "No data submitted",
+            "text": "The company submitted no data for this group. The G-BA therefore had nothing on mortality, morbidity, health-related quality of life or side effects with which to compare ertugliflozin with the appropriate comparator. It concluded that an added benefit is not proven.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  18
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              18
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The company submitted no data for this group.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-04",
+      "label": "b2",
+      "short_label": "Two prior medicines, no insulin needed, with cardiovascular disease",
+      "population": "Insulin-naive adults with type 2 diabetes with manifest cardiovascular disease whose previous treatment with two glucose-lowering medicines, in addition to diet and exercise, has not controlled their blood sugar adequately and who have no indication for insulin therapy",
+      "population_de": "Insulin-naive Erwachsene mit Diabetes mellitus Typ 2 mit manifester kardiovaskulärer Erkrankung, die mit ihrer bisherigen medikamentösen Therapie bestehend aus zwei blutzuckersenkenden Arzneimitteln zusätzlich zu Diät und Bewegung keine ausreichende Blutzuckerkontrolle erreicht haben, und für die keine Indikation für eine Insulintherapie besteht",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate number of patients in the German statutory health insurance. The figures come from the company's comments and the IQWiG addendum. The G-BA considers the estimate uncertain.",
+        "low": 25000,
+        "high": 38000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Metformin + empagliflozin + liraglutide",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/3/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Metformin + dapagliflozin + liraglutide",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/3/comparator_cost/options/1"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "VERTIS-CV"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "VERTIS CV was submitted for this group and judged jointly for groups a2, b2, c2 and d2. The G-BA did not use it for the assessment.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Metformin + empagliflozin + liraglutide or Metformin + dapagliflozin + liraglutide",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              14
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA ruled that an added benefit of ertugliflozin over the appropriate comparator is not proven. The company submitted the VERTIS CV study, which compared ertugliflozin with placebo, each added to standard treatment. The G-BA found it unsuitable, because the control arm largely went without the SGLT2 inhibitors and GLP-1 receptor agonists that guidelines recommend for these patients. Benefits and harms could therefore not be assessed.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_MORTALITY_CV"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on mortality. The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_MORBIDITY_CV"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on morbidity. The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_HRQOL_CV"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA states that no data are available for health-related quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_SIDE_EFFECTS_CV"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on side effects. The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "The appropriate comparator was not implemented in VERTIS CV.",
+          "Guidelines expressly recommend an SGLT2 inhibitor or a GLP-1 receptor agonist for these patients, but the control arm largely did without them."
+        ],
+        "limitations": [
+          "Patients in VERTIS CV could not be assigned to the G-BA's patient groups and their comparator options.",
+          "The company did not present separate results for the groups with manifest cardiovascular disease."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Study submitted",
+            "text": "The company submitted VERTIS CV, a randomised, double-blind study with three arms. It compared ertugliflozin 5 mg or 15 mg with placebo, each added to existing treatment for diabetes and cardiovascular risk factors. The study randomised 8,246 adults with type 2 diabetes and atherosclerosis of the coronary, cerebral or peripheral vessels. The G-BA judged the study jointly for groups a2, b2, c2 and d2.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Assignment to patient groups",
+            "text": "Patients entered the study at different stages of treatment. Almost all control patients were already taking one, two, or three or more glucose-lowering medicines, and just under half of the study participants received insulin or insulin analogues. They could not be assigned to the G-BA's patient groups or to the matching comparators. The company did not provide separate results for each group.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Treatment in the control arm",
+            "text": "The study protocol did not allow SGLT2 inhibitors. In the control arm only one person was taking one at the start. GLP-1 receptor agonists were used by 3.1% of control patients at the start and 5.6% at the final visit. National and European guidelines expressly recommend these two classes for such patients, and the appropriate comparator includes medicines from them. The G-BA therefore considered the treatment of the control arm inadequate.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16,
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall conclusion",
+            "text": "The G-BA did not use VERTIS CV for the assessment. It rated mortality, morbidity and side effects as not assessable, and there were no data on health-related quality of life. An added benefit is not proven.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          3
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15,
+              16,
+              17,
+              19
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-05",
+      "label": "c1",
+      "short_label": "Two or more prior medicines, insulin needed, without cardiovascular disease",
+      "population": "Insulin-naive adults with type 2 diabetes without manifest cardiovascular disease whose previous treatment with at least two glucose-lowering medicines, in addition to diet and exercise, has not controlled their blood sugar adequately and who have an indication for insulin therapy",
+      "population_de": "Insulin-naive Erwachsene mit Diabetes mellitus Typ 2 ohne manifeste kardiovaskuläre Erkrankung, die mit ihrer bisherigen medikamentösen Therapie bestehend aus mindestens zwei blutzuckersenkenden Arzneimitteln zusätzlich zu Diät und Bewegung keine ausreichende Blutzuckerkontrolle erreicht haben, und für die eine Indikation für eine Insulintherapie besteht",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate number of patients in the German statutory health insurance. The figures come from the company's comments and the IQWiG addendum. The G-BA considers the estimate uncertain.",
+        "low": 186000,
+        "high": 243000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Human insulin + metformin",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/4/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No study was submitted for this group.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Human insulin + metformin",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              15
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA ruled that an added benefit of ertugliflozin over the appropriate comparator is not proven. The company submitted no data for this group. Benefits and harms could therefore not be compared.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No data were submitted against the appropriate comparator."
+        ],
+        "limitations": [],
+        "decision_rationale": [
+          {
+            "topic": "No data submitted",
+            "text": "The company submitted no data for this group. The G-BA therefore had nothing on mortality, morbidity, health-related quality of life or side effects with which to compare ertugliflozin with the appropriate comparator. It concluded that an added benefit is not proven.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  19
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              19
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The company submitted no data for this group.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-06",
+      "label": "c2",
+      "short_label": "Two or more prior medicines, insulin needed, with cardiovascular disease",
+      "population": "Insulin-naive adults with type 2 diabetes with manifest cardiovascular disease whose previous treatment with at least two glucose-lowering medicines, in addition to diet and exercise, has not controlled their blood sugar adequately and who have an indication for insulin therapy",
+      "population_de": "Insulin-naive Erwachsene mit Diabetes mellitus Typ 2 mit manifester kardiovaskulärer Erkrankung, die mit ihrer bisherigen medikamentösen Therapie bestehend aus mindestens zwei blutzuckersenkenden Arzneimitteln zusätzlich zu Diät und Bewegung keine ausreichende Blutzuckerkontrolle erreicht haben, und für die eine Indikation für eine Insulintherapie besteht",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate number of patients in the German statutory health insurance. The figures come from the company's comments and the IQWiG addendum. The G-BA considers the estimate uncertain.",
+        "low": 114000,
+        "high": 172000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Human insulin + metformin + empagliflozin",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/5/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Human insulin + metformin + dapagliflozin",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/5/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Human insulin + metformin + liraglutide",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/5/comparator_cost/options/2"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "VERTIS-CV"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "VERTIS CV was submitted for this group and judged jointly for groups a2, b2, c2 and d2. The G-BA did not use it for the assessment.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Human insulin + metformin + empagliflozin or Human insulin + metformin + dapagliflozin or Human insulin + metformin + liraglutide",
+        "source_page": 4,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              15
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA ruled that an added benefit of ertugliflozin over the appropriate comparator is not proven. The company submitted the VERTIS CV study, which compared ertugliflozin with placebo, each added to standard treatment. The G-BA found it unsuitable, because the control arm largely went without the SGLT2 inhibitors and GLP-1 receptor agonists that guidelines recommend for these patients. Benefits and harms could therefore not be assessed.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_MORTALITY_CV"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on mortality. The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_MORBIDITY_CV"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on morbidity. The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_HRQOL_CV"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA states that no data are available for health-related quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_SIDE_EFFECTS_CV"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on side effects. The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "The appropriate comparator was not implemented in VERTIS CV.",
+          "Guidelines expressly recommend an SGLT2 inhibitor or a GLP-1 receptor agonist for these patients, but the control arm largely did without them."
+        ],
+        "limitations": [
+          "Patients in VERTIS CV could not be assigned to the G-BA's patient groups and their comparator options.",
+          "The company did not present separate results for the groups with manifest cardiovascular disease."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Study submitted",
+            "text": "The company submitted VERTIS CV, a randomised, double-blind study with three arms. It compared ertugliflozin 5 mg or 15 mg with placebo, each added to existing treatment for diabetes and cardiovascular risk factors. The study randomised 8,246 adults with type 2 diabetes and atherosclerosis of the coronary, cerebral or peripheral vessels. The G-BA judged the study jointly for groups a2, b2, c2 and d2.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Assignment to patient groups",
+            "text": "Patients entered the study at different stages of treatment. Almost all control patients were already taking one, two, or three or more glucose-lowering medicines, and just under half of the study participants received insulin or insulin analogues. They could not be assigned to the G-BA's patient groups or to the matching comparators. The company did not provide separate results for each group.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Treatment in the control arm",
+            "text": "The study protocol did not allow SGLT2 inhibitors. In the control arm only one person was taking one at the start. GLP-1 receptor agonists were used by 3.1% of control patients at the start and 5.6% at the final visit. National and European guidelines expressly recommend these two classes for such patients, and the appropriate comparator includes medicines from them. The G-BA therefore considered the treatment of the control arm inadequate.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16,
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall conclusion",
+            "text": "The G-BA did not use VERTIS CV for the assessment. It rated mortality, morbidity and side effects as not assessable, and there were no data on health-related quality of life. An added benefit is not proven.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          3
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              16,
+              17,
+              19,
+              20
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-07",
+      "label": "d1",
+      "short_label": "Insulin-experienced, without cardiovascular disease",
+      "population": "Insulin-experienced adults with type 2 diabetes without manifest cardiovascular disease whose previous insulin regimen, in addition to diet and exercise, has not controlled their blood sugar adequately",
+      "population_de": "Insulin-erfahrene Erwachsene mit Diabetes mellitus Typ 2 ohne manifeste kardiovaskuläre Erkrankung, die mit ihrem bisherigen Insulinregime zusätzlich zu Diät und Bewegung keine ausreichende Blutzuckerkontrolle erreicht haben",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate number of patients in the German statutory health insurance. The figures come from the company's comments and the IQWiG addendum. The G-BA considers the estimate uncertain.",
+        "low": 344000,
+        "high": 451000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Escalation of insulin therapy: conventional insulin therapy, with metformin or dulaglutide if appropriate, or intensified insulin therapy",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/6/comparator_cost/options/0",
+            "/economic_evidence/6/comparator_cost/options/1",
+            "/economic_evidence/6/comparator_cost/options/2",
+            "/economic_evidence/6/comparator_cost/options/3"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No study was submitted for this group.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Escalation of insulin therapy: conventional insulin therapy, with metformin or dulaglutide if appropriate, or intensified insulin therapy",
+        "source_page": 4,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              15
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA ruled that an added benefit of ertugliflozin over the appropriate comparator is not proven. The company submitted no data for this group. Benefits and harms could therefore not be compared.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No data were submitted against the appropriate comparator."
+        ],
+        "limitations": [],
+        "decision_rationale": [
+          {
+            "topic": "No data submitted",
+            "text": "The company submitted no data for this group. The G-BA therefore had nothing on mortality, morbidity, health-related quality of life or side effects with which to compare ertugliflozin with the appropriate comparator. It concluded that an added benefit is not proven.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  20
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              20
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The company submitted no data for this group.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-08",
+      "label": "d2",
+      "short_label": "Insulin-experienced, with cardiovascular disease",
+      "population": "Insulin-experienced adults with type 2 diabetes with manifest cardiovascular disease whose previous insulin regimen, in addition to diet and exercise, has not controlled their blood sugar adequately",
+      "population_de": "Insulin-erfahrene Erwachsene mit Diabetes mellitus Typ 2 mit manifester kardiovaskulärer Erkrankung, die mit ihrem bisherigen Insulinregime zusätzlich zu Diät und Bewegung keine ausreichende Blutzuckerkontrolle erreicht haben",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate number of patients in the German statutory health insurance. The figures come from the company's comments and the IQWiG addendum. The G-BA considers the estimate uncertain.",
+        "low": 211000,
+        "high": 318000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Escalation of insulin therapy: conventional insulin therapy, with metformin, empagliflozin, liraglutide or dapagliflozin if appropriate, or intensified insulin therapy",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/7/comparator_cost/options/0",
+            "/economic_evidence/7/comparator_cost/options/1",
+            "/economic_evidence/7/comparator_cost/options/2",
+            "/economic_evidence/7/comparator_cost/options/3",
+            "/economic_evidence/7/comparator_cost/options/4",
+            "/economic_evidence/7/comparator_cost/options/5"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "VERTIS-CV"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "VERTIS CV was submitted for this group and judged jointly for groups a2, b2, c2 and d2. The G-BA did not use it for the assessment.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Escalation of insulin therapy: conventional insulin therapy, with metformin, empagliflozin, liraglutide or dapagliflozin if appropriate, or intensified insulin therapy",
+        "source_page": 4,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              15
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA ruled that an added benefit of ertugliflozin over the appropriate comparator is not proven. The company submitted the VERTIS CV study, which compared ertugliflozin with placebo, each added to standard treatment. The G-BA found it unsuitable, because the control arm largely went without the SGLT2 inhibitors and GLP-1 receptor agonists that guidelines recommend for these patients. Benefits and harms could therefore not be assessed.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_MORTALITY_CV"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on mortality. The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_MORBIDITY_CV"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on morbidity. The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_HRQOL_CV"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA states that no data are available for health-related quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "VERTIS-CV",
+          "analysis_ids": [
+            "GBA_SIDE_EFFECTS_CV"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA had no assessable data on side effects. The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16,
+                17
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "The appropriate comparator was not implemented in VERTIS CV.",
+          "Guidelines expressly recommend an SGLT2 inhibitor or a GLP-1 receptor agonist for these patients, but the control arm largely did without them."
+        ],
+        "limitations": [
+          "Patients in VERTIS CV could not be assigned to the G-BA's patient groups and their comparator options.",
+          "The company did not present separate results for the groups with manifest cardiovascular disease."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Study submitted",
+            "text": "The company submitted VERTIS CV, a randomised, double-blind study with three arms. It compared ertugliflozin 5 mg or 15 mg with placebo, each added to existing treatment for diabetes and cardiovascular risk factors. The study randomised 8,246 adults with type 2 diabetes and atherosclerosis of the coronary, cerebral or peripheral vessels. The G-BA judged the study jointly for groups a2, b2, c2 and d2.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Assignment to patient groups",
+            "text": "Patients entered the study at different stages of treatment. Almost all control patients were already taking one, two, or three or more glucose-lowering medicines, and just under half of the study participants received insulin or insulin analogues. They could not be assigned to the G-BA's patient groups or to the matching comparators. The company did not provide separate results for each group.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Treatment in the control arm",
+            "text": "The study protocol did not allow SGLT2 inhibitors. In the control arm only one person was taking one at the start. GLP-1 receptor agonists were used by 3.1% of control patients at the start and 5.6% at the final visit. National and European guidelines expressly recommend these two classes for such patients, and the appropriate comparator includes medicines from them. The G-BA therefore considered the treatment of the control arm inadequate.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16,
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall conclusion",
+            "text": "The G-BA did not use VERTIS CV for the assessment. It rated mortality, morbidity and side effects as not assessable, and there were no data on health-related quality of life. An added benefit is not proven.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          3
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              16,
+              17,
+              20
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "VERTIS-SU",
+      "registry_id": "NCT01999218",
+      "role": "Submitted by the company for group a1; found unsuitable by the G-BA",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "double-blind",
+        "population": "Adults with type 2 diabetes inadequately controlled on metformin, without manifest cardiovascular disease according to the G-BA",
+        "eligibility": "Aged at least 18 years, HbA1c from 7.0% to 9.0%, stable metformin of at least 1500 mg a day",
+        "interventions": [
+          "Ertugliflozin 15 mg once daily plus metformin",
+          "Ertugliflozin 5 mg once daily plus metformin"
+        ],
+        "trial_control_arms": [
+          "Glimepiride, titrated from 1 mg up to 6 mg or 8 mg once daily, plus metformin"
+        ],
+        "randomised_n": 1326,
+        "randomised_by_arm": [],
+        "treated_by_arm": [
+          {
+            "arm": "Ertugliflozin 15 mg",
+            "n": 440
+          },
+          {
+            "arm": "Ertugliflozin 5 mg",
+            "n": 448
+          },
+          {
+            "arm": "Glimepiride",
+            "n": 437
+          }
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Methods, Results, Table 1"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1007/s13300-017-0354-4",
+        "publication_title": "Ertugliflozin Compared with Glimepiride in Patients with Type 2 Diabetes Mellitus Inadequately Controlled on Metformin: The VERTIS SU Randomized Study.",
+        "verification_access": "open-access full text"
+      },
+      "primary_endpoints": [
+        "HBA1C"
+      ],
+      "secondary_endpoints": [
+        "BODY_WEIGHT",
+        "SBP"
+      ],
+      "hierarchy_gap": "Endpoints were tested in a fixed order, which stopped when ertugliflozin 5 mg missed non-inferiority for HbA1c. Symptomatic hypoglycaemia was also among the comparisons tested for significance; the paper reports it as an adverse event of special interest.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "HBA1C",
+          "label": "Blood sugar control (HbA1c)",
+          "source_term": "Blood sugar control (HbA1c)",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_HBA1C_15",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1007/s13300-017-0354-4",
+              "locator": "Results, Primary and Key Secondary Endpoints",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "Week 52 results (phase A of the study).",
+              "population": "Full analysis set: randomised patients who took at least one dose and had at least one measurement of the endpoint",
+              "measurement": "Change in HbA1c from baseline to week 52",
+              "status": "reported",
+              "intervention": "Ertugliflozin 15 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": {
+                "intervention": {
+                  "text": "mean change -7 mmol/mol",
+                  "mean_change": -7.0,
+                  "ci95": [
+                    -7.9,
+                    -6.0
+                  ],
+                  "unit": "mmol/mol"
+                },
+                "comparator": {
+                  "text": "mean change -8.1 mmol/mol",
+                  "mean_change": -8.1,
+                  "ci95": [
+                    -9.0,
+                    -7.1
+                  ],
+                  "unit": "mmol/mol"
+                },
+                "effect": {
+                  "text": "Least squares mean difference (mmol/mol) 1.1 (95% CI -0.2 to 2.5)",
+                  "measure": "Least squares mean difference (mmol/mol)",
+                  "estimate": 1.1,
+                  "ci95": [
+                    -0.2,
+                    2.5
+                  ]
+                }
+              },
+              "testing_note": "Ertugliflozin 15 mg met the non-inferiority criterion (upper limit of the 95% CI below 3.3 mmol/mol, or 0.3%). In percentage terms the difference was 0.1% (95% CI -0.0 to 0.2)."
+            },
+            {
+              "id": "P_HBA1C_5",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1007/s13300-017-0354-4",
+              "locator": "Results, Primary and Key Secondary Endpoints",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "Week 52 results (phase A of the study).",
+              "population": "Full analysis set: randomised patients who took at least one dose and had at least one measurement of the endpoint",
+              "measurement": "Change in HbA1c from baseline to week 52",
+              "status": "reported",
+              "intervention": "Ertugliflozin 5 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": {
+                "intervention": {
+                  "text": "mean change -6.1 mmol/mol",
+                  "mean_change": -6.1,
+                  "ci95": [
+                    -7.1,
+                    -5.1
+                  ],
+                  "unit": "mmol/mol"
+                },
+                "comparator": {
+                  "text": "mean change -8.1 mmol/mol",
+                  "mean_change": -8.1,
+                  "ci95": [
+                    -9.0,
+                    -7.1
+                  ],
+                  "unit": "mmol/mol"
+                },
+                "effect": {
+                  "text": "Least squares mean difference (mmol/mol) 2 (95% CI 0.6 to 3.3)",
+                  "measure": "Least squares mean difference (mmol/mol)",
+                  "estimate": 2.0,
+                  "ci95": [
+                    0.6,
+                    3.3
+                  ]
+                }
+              },
+              "testing_note": "The primary hypothesis of the study covered only the 15 mg dose; this comparison of the 5 mg dose came later in the testing order. Ertugliflozin 5 mg did not meet the non-inferiority criterion (upper limit of the 95% CI below 3.3 mmol/mol, or 0.3%). In percentage terms the difference was 0.2% (95% CI 0.1 to 0.3). The ordered testing procedure stopped here."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "BODY_WEIGHT",
+          "label": "Body weight",
+          "source_term": "Body weight",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_BODY_WEIGHT_15",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1007/s13300-017-0354-4",
+              "locator": "Results, Primary and Key Secondary Endpoints",
+              "role": "key_secondary",
+              "data_cutoff": null,
+              "cutoff_note": "Week 52 results (phase A of the study).",
+              "population": "Full analysis set: randomised patients who took at least one dose and had at least one measurement of the endpoint",
+              "measurement": "Change in body weight from baseline to week 52",
+              "status": "reported",
+              "intervention": "Ertugliflozin 15 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": {
+                "intervention": {
+                  "text": "mean change -3.4 kg",
+                  "mean_change": -3.4,
+                  "ci95": [
+                    -3.7,
+                    -3.0
+                  ],
+                  "unit": "kg"
+                },
+                "comparator": {
+                  "text": "mean change 0.9 kg",
+                  "mean_change": 0.9,
+                  "ci95": [
+                    0.6,
+                    1.3
+                  ],
+                  "unit": "kg"
+                },
+                "effect": {
+                  "text": "Least squares mean difference (kg) -4.3 (95% CI -4.8 to -3.8), p < 0.001",
+                  "measure": "Least squares mean difference (kg)",
+                  "estimate": -4.3,
+                  "ci95": [
+                    -4.8,
+                    -3.8
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "P_BODY_WEIGHT_5",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1007/s13300-017-0354-4",
+              "locator": "Results, Primary and Key Secondary Endpoints",
+              "role": "key_secondary",
+              "data_cutoff": null,
+              "cutoff_note": "Week 52 results (phase A of the study).",
+              "population": "Full analysis set: randomised patients who took at least one dose and had at least one measurement of the endpoint",
+              "measurement": "Change in body weight from baseline to week 52",
+              "status": "reported",
+              "intervention": "Ertugliflozin 5 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": {
+                "intervention": {
+                  "text": "mean change -3 kg",
+                  "mean_change": -3.0,
+                  "ci95": [
+                    -3.3,
+                    -2.6
+                  ],
+                  "unit": "kg"
+                },
+                "comparator": {
+                  "text": "mean change 0.9 kg",
+                  "mean_change": 0.9,
+                  "ci95": [
+                    0.6,
+                    1.3
+                  ],
+                  "unit": "kg"
+                },
+                "effect": {
+                  "text": "Least squares mean difference (kg) -3.9 (95% CI -4.4 to -3.4), p < 0.001",
+                  "measure": "Least squares mean difference (kg)",
+                  "estimate": -3.9,
+                  "ci95": [
+                    -4.4,
+                    -3.4
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "testing_note": "Provided for descriptive purposes only, because the ordered testing procedure had already stopped."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "SBP",
+          "label": "Systolic blood pressure",
+          "source_term": "Systolic blood pressure",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_SBP_15",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1007/s13300-017-0354-4",
+              "locator": "Results, Primary and Key Secondary Endpoints",
+              "role": "key_secondary",
+              "data_cutoff": null,
+              "cutoff_note": "Week 52 results (phase A of the study).",
+              "population": "Full analysis set: randomised patients who took at least one dose and had at least one measurement of the endpoint",
+              "measurement": "Change in systolic blood pressure from baseline to week 52",
+              "status": "reported",
+              "intervention": "Ertugliflozin 15 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": {
+                "intervention": {
+                  "text": "mean change -3.8 mmHg",
+                  "mean_change": -3.8,
+                  "ci95": [
+                    -4.9,
+                    -2.7
+                  ],
+                  "unit": "mmHg"
+                },
+                "comparator": {
+                  "text": "mean change 1 mmHg",
+                  "mean_change": 1.0,
+                  "ci95": [
+                    -0.1,
+                    2.1
+                  ],
+                  "unit": "mmHg"
+                },
+                "effect": {
+                  "text": "Least squares mean difference (mmHg) -4.8 (95% CI -6.3 to -3.2), p < 0.001",
+                  "measure": "Least squares mean difference (mmHg)",
+                  "estimate": -4.8,
+                  "ci95": [
+                    -6.3,
+                    -3.2
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "testing_note": "Provided for descriptive purposes only, because the ordered testing procedure had already stopped."
+            },
+            {
+              "id": "P_SBP_5",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1007/s13300-017-0354-4",
+              "locator": "Results, Primary and Key Secondary Endpoints",
+              "role": "key_secondary",
+              "data_cutoff": null,
+              "cutoff_note": "Week 52 results (phase A of the study).",
+              "population": "Full analysis set: randomised patients who took at least one dose and had at least one measurement of the endpoint",
+              "measurement": "Change in systolic blood pressure from baseline to week 52",
+              "status": "reported",
+              "intervention": "Ertugliflozin 5 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": {
+                "intervention": {
+                  "text": "mean change -2.2 mmHg",
+                  "mean_change": -2.2,
+                  "ci95": [
+                    -3.4,
+                    -1.1
+                  ],
+                  "unit": "mmHg"
+                },
+                "comparator": {
+                  "text": "mean change 1 mmHg",
+                  "mean_change": 1.0,
+                  "ci95": [
+                    -0.1,
+                    2.1
+                  ],
+                  "unit": "mmHg"
+                },
+                "effect": {
+                  "text": "Least squares mean difference (mmHg) -3.2 (95% CI -4.7 to -1.7), p < 0.001",
+                  "measure": "Least squares mean difference (mmHg)",
+                  "estimate": -3.2,
+                  "ci95": [
+                    -4.7,
+                    -1.7
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "testing_note": "Provided for descriptive purposes only, because the ordered testing procedure had already stopped."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "P_AE_15",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1007/s13300-017-0354-4",
+              "locator": "Table 3",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Week 52 results (phase A of the study).",
+              "population": "All randomised and treated patients",
+              "measurement": "Patients with at least one adverse event, without events after the start of rescue medication",
+              "status": "reported",
+              "intervention": "Ertugliflozin 15 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": {
+                "intervention": {
+                  "text": "262/440 (59.5%)",
+                  "events": 262,
+                  "n": 440,
+                  "percent": 59.5
+                },
+                "comparator": {
+                  "text": "269/437 (61.6%)",
+                  "events": 269,
+                  "n": 437,
+                  "percent": 61.6
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "P_AE_5",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1007/s13300-017-0354-4",
+              "locator": "Table 3",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Week 52 results (phase A of the study).",
+              "population": "All randomised and treated patients",
+              "measurement": "Patients with at least one adverse event, without events after the start of rescue medication",
+              "status": "reported",
+              "intervention": "Ertugliflozin 5 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": {
+                "intervention": {
+                  "text": "263/448 (58.7%)",
+                  "events": 263,
+                  "n": 448,
+                  "percent": 58.7
+                },
+                "comparator": {
+                  "text": "269/437 (61.6%)",
+                  "events": 269,
+                  "n": 437,
+                  "percent": 61.6
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "P_SAE_15",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1007/s13300-017-0354-4",
+              "locator": "Table 3",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Week 52 results (phase A of the study).",
+              "population": "All randomised and treated patients",
+              "measurement": "Patients with at least one serious adverse event, including events after the start of rescue medication",
+              "status": "reported",
+              "intervention": "Ertugliflozin 15 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": {
+                "intervention": {
+                  "text": "17/440 (3.9%)",
+                  "events": 17,
+                  "n": 440,
+                  "percent": 3.9
+                },
+                "comparator": {
+                  "text": "12/437 (2.7%)",
+                  "events": 12,
+                  "n": 437,
+                  "percent": 2.7
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "P_SAE_5",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1007/s13300-017-0354-4",
+              "locator": "Table 3",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Week 52 results (phase A of the study).",
+              "population": "All randomised and treated patients",
+              "measurement": "Patients with at least one serious adverse event, including events after the start of rescue medication",
+              "status": "reported",
+              "intervention": "Ertugliflozin 5 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": {
+                "intervention": {
+                  "text": "28/448 (6.3%)",
+                  "events": 28,
+                  "n": 448,
+                  "percent": 6.3
+                },
+                "comparator": {
+                  "text": "12/437 (2.7%)",
+                  "events": 12,
+                  "n": 437,
+                  "percent": 2.7
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "P_AE_STOP_15",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1007/s13300-017-0354-4",
+              "locator": "Table 3",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Week 52 results (phase A of the study).",
+              "population": "All randomised and treated patients",
+              "measurement": "Patients with adverse events leading to discontinuation, including events after the start of rescue medication",
+              "status": "reported",
+              "intervention": "Ertugliflozin 15 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": {
+                "intervention": {
+                  "text": "25/440 (5.7%)",
+                  "events": 25,
+                  "n": 440,
+                  "percent": 5.7
+                },
+                "comparator": {
+                  "text": "17/437 (3.9%)",
+                  "events": 17,
+                  "n": 437,
+                  "percent": 3.9
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "P_AE_STOP_5",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1007/s13300-017-0354-4",
+              "locator": "Table 3",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Week 52 results (phase A of the study).",
+              "population": "All randomised and treated patients",
+              "measurement": "Patients with adverse events leading to discontinuation, including events after the start of rescue medication",
+              "status": "reported",
+              "intervention": "Ertugliflozin 5 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": {
+                "intervention": {
+                  "text": "18/448 (4%)",
+                  "events": 18,
+                  "n": 448,
+                  "percent": 4.0
+                },
+                "comparator": {
+                  "text": "17/437 (3.9%)",
+                  "events": 17,
+                  "n": 437,
+                  "percent": 3.9
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "analyses": [
+            {
+              "id": "P_AE_FATAL_15",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1007/s13300-017-0354-4",
+              "locator": "Table 3",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Week 52 results (phase A of the study).",
+              "population": "All randomised and treated patients",
+              "measurement": "Deaths as listed in the safety table, including events after the start of rescue medication",
+              "status": "reported",
+              "intervention": "Ertugliflozin 15 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": {
+                "intervention": {
+                  "text": "1/440 (0.2%)",
+                  "events": 1,
+                  "n": 440,
+                  "percent": 0.2
+                },
+                "comparator": {
+                  "text": "0/437 (0%)",
+                  "events": 0,
+                  "n": 437,
+                  "percent": 0
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              },
+              "note": "The text of the paper also counts one death (0.2%) in the glimepiride group, from heart failure that started during the post-treatment period."
+            },
+            {
+              "id": "P_AE_FATAL_5",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1007/s13300-017-0354-4",
+              "locator": "Table 3",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Week 52 results (phase A of the study).",
+              "population": "All randomised and treated patients",
+              "measurement": "Deaths as listed in the safety table, including events after the start of rescue medication",
+              "status": "reported",
+              "intervention": "Ertugliflozin 5 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": {
+                "intervention": {
+                  "text": "5/448 (1.1%)",
+                  "events": 5,
+                  "n": 448,
+                  "percent": 1.1
+                },
+                "comparator": {
+                  "text": "0/437 (0%)",
+                  "events": 0,
+                  "n": 437,
+                  "percent": 0
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              },
+              "note": "The text of the paper also counts one death (0.2%) in the glimepiride group, from heart failure that started during the post-treatment period."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORTALITY",
+          "label": "Mortality",
+          "analyses": [
+            {
+              "id": "GBA_MORTALITY_SU",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5429/2022-05-19_AM-RL-XII_Ertugliflozin_D-756_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-12-01-D-756-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "VERTIS SU, submitted for group a1",
+              "measurement": "Mortality",
+              "status": "unusable",
+              "intervention": "Ertugliflozin 5 mg or 15 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": null,
+              "gap_reason": "The study was not suitable for the assessment: every patient in the control arm received glimepiride plus metformin, although the appropriate comparator was an individualised choice, and glimepiride was increased by a fixed schedule that did not match its German approval or the guideline."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORBIDITY",
+          "label": "Morbidity",
+          "analyses": [
+            {
+              "id": "GBA_MORBIDITY_SU",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5429/2022-05-19_AM-RL-XII_Ertugliflozin_D-756_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-12-01-D-756-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "VERTIS SU, submitted for group a1",
+              "measurement": "Morbidity",
+              "status": "unusable",
+              "intervention": "Ertugliflozin 5 mg or 15 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": null,
+              "gap_reason": "The study was not suitable for the assessment: every patient in the control arm received glimepiride plus metformin, although the appropriate comparator was an individualised choice, and glimepiride was increased by a fixed schedule that did not match its German approval or the guideline."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "HRQOL",
+          "label": "Health-related quality of life (HRQoL)",
+          "analyses": [
+            {
+              "id": "GBA_HRQOL_SU",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5429/2022-05-19_AM-RL-XII_Ertugliflozin_D-756_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-12-01-D-756-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "VERTIS SU, submitted for group a1",
+              "measurement": "Health-related quality of life",
+              "status": "unavailable",
+              "intervention": "Ertugliflozin 5 mg or 15 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": null,
+              "gap_reason": "The G-BA states that no data are available for health-related quality of life."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SIDE_EFFECTS",
+          "label": "Side effects",
+          "analyses": [
+            {
+              "id": "GBA_SIDE_EFFECTS_SU",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5429/2022-05-19_AM-RL-XII_Ertugliflozin_D-756_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-12-01-D-756-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "VERTIS SU, submitted for group a1",
+              "measurement": "Side effects",
+              "status": "unusable",
+              "intervention": "Ertugliflozin 5 mg or 15 mg plus metformin",
+              "comparator": "Glimepiride plus metformin",
+              "data": null,
+              "gap_reason": "The study was not suitable for the assessment: every patient in the control arm received glimepiride plus metformin, although the appropriate comparator was an individualised choice, and glimepiride was increased by a fixed schedule that did not match its German approval or the guideline."
+            }
+          ]
+        }
+      ],
+      "exclusion_reason": "The study was not suitable for the assessment: every patient in the control arm received glimepiride plus metformin, although the appropriate comparator was an individualised choice, and glimepiride was increased by a fixed schedule that did not match its German approval or the guideline."
+    },
+    {
+      "trial_id": "VERTIS-CV",
+      "registry_id": "NCT01986881",
+      "role": "Submitted by the company for groups a2, b2, c2 and d2; not used by the G-BA",
+      "design": {
+        "phase": null,
+        "randomised": true,
+        "masking": "double-blind",
+        "population": "Adults with type 2 diabetes and atherosclerotic cardiovascular disease",
+        "eligibility": "Aged at least 40 years, HbA1c from 7.0% to 10.5%, atherosclerosis of the coronary, cerebral or peripheral vessels",
+        "interventions": [
+          "Ertugliflozin 5 mg once daily plus existing treatment",
+          "Ertugliflozin 15 mg once daily plus existing treatment"
+        ],
+        "trial_control_arms": [
+          "Placebo plus existing treatment for type 2 diabetes, cardiovascular risk factors and comorbidities"
+        ],
+        "randomised_n": 8246,
+        "randomised_by_arm": [
+          {
+            "arm": "Ertugliflozin 5 mg",
+            "n": 2752
+          },
+          {
+            "arm": "Ertugliflozin 15 mg",
+            "n": 2747
+          },
+          {
+            "arm": "Placebo",
+            "n": 2747
+          }
+        ],
+        "treated_by_arm": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1056/nejmoa2004967",
+        "publication_title": "Cardiovascular Outcomes with Ertugliflozin in Type 2 Diabetes.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "MACE"
+      ],
+      "secondary_endpoints": [
+        "CV_DEATH_HHF"
+      ],
+      "hierarchy_gap": "Only the abstract of the main results paper was available. It names the primary and the first key secondary outcome, but not the full order of testing, and gives no figures for overall adverse events.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "MACE",
+          "label": "Major adverse cardiovascular events (MACE)",
+          "source_term": "Death from cardiovascular causes, non-fatal myocardial infarction or non-fatal stroke",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_MACE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2004967",
+              "locator": "Abstract",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no calendar cutoff; mean follow-up was 3.5 years.",
+              "population": "Patients who received at least one dose",
+              "measurement": "Death from cardiovascular causes, non-fatal myocardial infarction or non-fatal stroke",
+              "status": "reported",
+              "intervention": "Ertugliflozin (5 mg and 15 mg pooled) plus standard treatment",
+              "comparator": "Placebo plus standard treatment",
+              "data": {
+                "intervention": {
+                  "text": "653/5493 (11.9%)",
+                  "events": 653,
+                  "n": 5493,
+                  "percent": 11.9
+                },
+                "comparator": {
+                  "text": "327/2745 (11.9%)",
+                  "events": 327,
+                  "n": 2745,
+                  "percent": 11.9
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.97,
+                  "ci": [
+                    0.85,
+                    1.11
+                  ],
+                  "ci_level": 95.6,
+                  "text": "HR 0.97 (95.6% CI 0.85 to 1.11), p < 0.001 for non-inferiority",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "CV_DEATH_HHF",
+          "label": "Cardiovascular death or hospitalisation for heart failure",
+          "source_term": "Death from cardiovascular causes or hospitalisation for heart failure",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_CV_DEATH_HHF",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2004967",
+              "locator": "Abstract",
+              "role": "key_secondary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no calendar cutoff; mean follow-up was 3.5 years.",
+              "population": "All randomised patients",
+              "measurement": "Death from cardiovascular causes or hospitalisation for heart failure",
+              "status": "reported",
+              "intervention": "Ertugliflozin (5 mg and 15 mg pooled) plus standard treatment",
+              "comparator": "Placebo plus standard treatment",
+              "data": {
+                "intervention": {
+                  "text": "444/5499 (8.1%)",
+                  "events": 444,
+                  "n": 5499,
+                  "percent": 8.1
+                },
+                "comparator": {
+                  "text": "250/2747 (9.1%)",
+                  "events": 250,
+                  "n": 2747,
+                  "percent": 9.1
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.88,
+                  "ci": [
+                    0.75,
+                    1.03
+                  ],
+                  "ci_level": 95.8,
+                  "text": "HR 0.88 (95.8% CI 0.75 to 1.03), p = 0.11 for superiority",
+                  "p_operator": "=",
+                  "p_value": 0.11
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORTALITY",
+          "label": "Mortality",
+          "analyses": [
+            {
+              "id": "GBA_MORTALITY_CV",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5429/2022-05-19_AM-RL-XII_Ertugliflozin_D-756_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 6, 7, 8",
+              "group_ids": [
+                "DE-GBA-2021-12-01-D-756-02",
+                "DE-GBA-2021-12-01-D-756-04",
+                "DE-GBA-2021-12-01-D-756-06",
+                "DE-GBA-2021-12-01-D-756-08"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6,
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15,
+                    16,
+                    17
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "VERTIS CV, judged jointly for groups a2, b2, c2 and d2",
+              "measurement": "Mortality",
+              "status": "unusable",
+              "intervention": "Ertugliflozin 5 mg or 15 mg plus standard treatment",
+              "comparator": "Placebo plus standard treatment",
+              "data": null,
+              "gap_reason": "The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORBIDITY",
+          "label": "Morbidity",
+          "analyses": [
+            {
+              "id": "GBA_MORBIDITY_CV",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5429/2022-05-19_AM-RL-XII_Ertugliflozin_D-756_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 6, 7, 8",
+              "group_ids": [
+                "DE-GBA-2021-12-01-D-756-02",
+                "DE-GBA-2021-12-01-D-756-04",
+                "DE-GBA-2021-12-01-D-756-06",
+                "DE-GBA-2021-12-01-D-756-08"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6,
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15,
+                    16,
+                    17
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "VERTIS CV, judged jointly for groups a2, b2, c2 and d2",
+              "measurement": "Morbidity",
+              "status": "unusable",
+              "intervention": "Ertugliflozin 5 mg or 15 mg plus standard treatment",
+              "comparator": "Placebo plus standard treatment",
+              "data": null,
+              "gap_reason": "The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "HRQOL",
+          "label": "Health-related quality of life (HRQoL)",
+          "analyses": [
+            {
+              "id": "GBA_HRQOL_CV",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5429/2022-05-19_AM-RL-XII_Ertugliflozin_D-756_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 6, 7, 8",
+              "group_ids": [
+                "DE-GBA-2021-12-01-D-756-02",
+                "DE-GBA-2021-12-01-D-756-04",
+                "DE-GBA-2021-12-01-D-756-06",
+                "DE-GBA-2021-12-01-D-756-08"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6,
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "VERTIS CV, judged jointly for groups a2, b2, c2 and d2",
+              "measurement": "Health-related quality of life",
+              "status": "unavailable",
+              "intervention": "Ertugliflozin 5 mg or 15 mg plus standard treatment",
+              "comparator": "Placebo plus standard treatment",
+              "data": null,
+              "gap_reason": "The G-BA states that no data are available for health-related quality of life."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SIDE_EFFECTS",
+          "label": "Side effects",
+          "analyses": [
+            {
+              "id": "GBA_SIDE_EFFECTS_CV",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5429/2022-05-19_AM-RL-XII_Ertugliflozin_D-756_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 6, 7, 8",
+              "group_ids": [
+                "DE-GBA-2021-12-01-D-756-02",
+                "DE-GBA-2021-12-01-D-756-04",
+                "DE-GBA-2021-12-01-D-756-06",
+                "DE-GBA-2021-12-01-D-756-08"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6,
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15,
+                    16,
+                    17
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "VERTIS CV, judged jointly for groups a2, b2, c2 and d2",
+              "measurement": "Side effects",
+              "status": "unusable",
+              "intervention": "Ertugliflozin 5 mg or 15 mg plus standard treatment",
+              "comparator": "Placebo plus standard treatment",
+              "data": null,
+              "gap_reason": "The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups."
+            }
+          ]
+        }
+      ],
+      "exclusion_reason": "The study was not suitable for the assessment: the appropriate comparator was not implemented. Hardly any control patients received an SGLT2 inhibitor and only a few a GLP-1 receptor agonist, although guidelines expressly recommend them, and patients could not be assigned to the G-BA's patient groups."
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-05-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Ertugliflozin",
+            "amount": 445.52,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + metformin",
+            "low": 479.36,
+            "high": 547.05,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + glibenclamide",
+            "low": 458.85,
+            "high": 525.52,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + glimepiride",
+            "low": 475.79,
+            "high": 598.37,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + sitagliptin",
+            "amount": 951.64,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + liraglutide",
+            "low": 1755.09,
+            "high": 2409.88,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Metformin + glibenclamide",
+            "low": 47.17,
+            "high": 181.53,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Metformin + glimepiride",
+            "low": 64.11,
+            "high": 254.38,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Metformin + sitagliptin",
+            "low": 539.96,
+            "high": 607.65,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Metformin + empagliflozin",
+            "low": 693.87,
+            "high": 761.56,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Metformin + liraglutide",
+            "low": 1343.41,
+            "high": 2065.89,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "The ertugliflozin combinations are examples chosen by the G-BA. No costs for additionally required statutory health insurance services apply."
+    },
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-02",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-05-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Ertugliflozin",
+            "amount": 445.52,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + metformin",
+            "low": 479.36,
+            "high": 547.05,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + liraglutide",
+            "low": 1755.09,
+            "high": 2409.88,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Metformin + empagliflozin",
+            "low": 693.87,
+            "high": 761.56,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Metformin + liraglutide",
+            "low": 1343.41,
+            "high": 2065.89,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Metformin + dapagliflozin",
+            "low": 978.56,
+            "high": 1046.25,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "The ertugliflozin combinations are examples chosen by the G-BA. No costs for additionally required statutory health insurance services apply."
+    },
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-03",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-05-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Ertugliflozin",
+            "amount": 445.52,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + metformin + sitagliptin",
+            "low": 985.48,
+            "high": 1053.17,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + metformin + liraglutide",
+            "low": 1788.93,
+            "high": 2511.41,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Metformin + empagliflozin + sitagliptin",
+            "low": 1199.99,
+            "high": 1267.68,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Metformin + empagliflozin + liraglutide",
+            "low": 2003.44,
+            "high": 2725.92,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "The ertugliflozin combinations are examples chosen by the G-BA. No costs for additionally required statutory health insurance services apply."
+    },
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-04",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-05-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Ertugliflozin",
+            "amount": 445.52,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + metformin + liraglutide",
+            "low": 1788.93,
+            "high": 2511.41,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Metformin + empagliflozin + liraglutide",
+            "low": 2003.44,
+            "high": 2725.92,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Metformin + dapagliflozin + liraglutide",
+            "low": 2288.13,
+            "high": 3010.61,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "The ertugliflozin combination is an example chosen by the G-BA. No costs for additionally required statutory health insurance services apply."
+    },
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-05",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-05-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Ertugliflozin",
+            "amount": 445.52,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + human insulin (NPH insulin)",
+            "low": 829.39,
+            "high": 1213.26,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + human insulin (NPH insulin) + metformin",
+            "low": 863.23,
+            "high": 1314.79,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Human insulin (NPH insulin) + metformin",
+            "low": 417.71,
+            "high": 869.26,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Insulin is costed as basal-supported oral therapy. The ertugliflozin combinations are examples chosen by the G-BA. No costs for additionally required statutory health insurance services apply."
+    },
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-06",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-05-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Ertugliflozin",
+            "amount": 445.52,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + metformin + human insulin (NPH insulin)",
+            "low": 863.23,
+            "high": 1314.78,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Human insulin (NPH insulin) + metformin + empagliflozin",
+            "low": 1077.74,
+            "high": 1529.29,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Human insulin (NPH insulin) + metformin + dapagliflozin",
+            "low": 1362.43,
+            "high": 1813.98,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Human insulin (NPH insulin) + metformin + liraglutide",
+            "low": 1727.28,
+            "high": 2833.62,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Insulin is costed as basal-supported oral therapy. The ertugliflozin combination is an example chosen by the G-BA. The decision lists the cost of pen needles for liraglutide separately; it is not included here."
+    },
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-07",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-05-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Ertugliflozin",
+            "amount": 445.52,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + human insulin (premixed insulin)",
+            "low": 829.39,
+            "high": 1213.25,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Conventional insulin therapy (premixed insulin)",
+            "low": 383.87,
+            "high": 767.73,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Premixed insulin + metformin",
+            "low": 417.71,
+            "high": 869.26,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Premixed insulin + dulaglutide",
+            "low": 1558.94,
+            "high": 1942.8,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Intensified insulin therapy (NPH insulin + bolus insulin)",
+            "low": 383.87,
+            "high": 767.73,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "The ertugliflozin combination is an example chosen by the G-BA. The decision lists the costs of test strips, lancets and needles for intensified insulin therapy separately; they are not included here."
+    },
+    {
+      "group_id": "DE-GBA-2021-12-01-D-756-08",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-05-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Ertugliflozin",
+            "amount": 445.52,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ertugliflozin + human insulin (premixed insulin)",
+            "low": 829.39,
+            "high": 1213.25,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Conventional insulin therapy (premixed insulin)",
+            "low": 383.87,
+            "high": 767.73,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Premixed insulin + metformin",
+            "low": 417.71,
+            "high": 869.26,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Premixed insulin + empagliflozin",
+            "low": 1043.9,
+            "high": 1427.76,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Premixed insulin + liraglutide",
+            "low": 1693.44,
+            "high": 2732.09,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Premixed insulin + dapagliflozin",
+            "low": 1328.59,
+            "high": 1712.45,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Intensified insulin therapy (NPH insulin + bolus insulin)",
+            "low": 383.87,
+            "high": 767.73,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "The ertugliflozin combination is an example chosen by the G-BA. The decision lists the costs of test strips, lancets and needles for intensified insulin therapy, and of needles for liraglutide, separately; they are not included here."
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2021-12-01-D-756-S01",
+      "level": 1,
+      "category": "economic",
+      "action": "audit",
+      "issue": "The upper limits of two ertugliflozin combinations differ by one cent between groups.",
+      "note": "Ertugliflozin plus human insulin is printed as 1,213.26 euros in group c1 and 1,213.25 euros in groups d1 and d2. The combination with metformin and human insulin is printed as 1,314.79 euros in group c1 and 1,314.78 euros in group c2.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            14,
+            15,
+            16
+          ]
+        }
+      ],
+      "field_paths": [
+        "/economic_evidence/4/intervention/options/1/high",
+        "/economic_evidence/4/intervention/options/2/high",
+        "/economic_evidence/5/intervention/options/1/high",
+        "/economic_evidence/6/intervention/options/1/high",
+        "/economic_evidence/7/intervention/options/1/high"
+      ],
+      "handling": "Each figure is kept as printed for its group."
+    }
+  ],
+  "extraction_errors": [
+    {
+      "origin": "extraction_error",
+      "scope": "VERTIS SU, HbA1c, ertugliflozin 5 mg",
+      "id": "DE-GBA-2021-12-01-D-756-edit-1",
+      "status": "corrected",
+      "handling": "The entry carries the role 'primary' without saying that the primary hypothesis concerned ertugliflozin 15 mg only. The paper states this in the abstract and the introduction.",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/0/analyses/1/testing_note"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/0/analyses/1/testing_note": "Ertugliflozin 5 mg did not meet the non-inferiority criterion (upper limit of the 95% CI below 3.3 mmol/mol, or 0.3%). In percentage terms the difference was 0.2% (95% CI 0.1 to 0.3). The ordered testing procedure stopped here."
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/0/analyses/1/testing_note": "The primary hypothesis of the study covered only the 15 mg dose; this comparison of the 5 mg dose came later in the testing order. Ertugliflozin 5 mg did not meet the non-inferiority criterion (upper limit of the 95% CI below 3.3 mmol/mol, or 0.3%). In percentage terms the difference was 0.2% (95% CI 0.1 to 0.3). The ordered testing procedure stopped here."
+      },
+      "references": [
+        {
+          "source": "publication",
+          "locator": "Abstract, Introduction, Results"
+        }
+      ]
+    }
+  ],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/759/",
+      "sha256": "859a21583507fc4105afead356ed4a00a5c32361db0489733804ef761d72aeaa"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5429/2022-05-19_AM-RL-XII_Ertugliflozin_D-756_BAnz.pdf",
+      "sha256": "e40d2918be33b6722c73a1e06b33ec7a09faf83ec24fc2c129cd82fb55f36b8b",
+      "pages": 18
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8511/2022-05-19_AM-RL-XII_Ertugliflozin_D-756_TrG.pdf",
+      "sha256": "88cc518374d7008eb3438cc831bb84a763f038361b164e228b8c63e82ef39756",
+      "pages": 40
+    }
+  }
+}

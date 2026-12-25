@@ -1,0 +1,4363 @@
+{
+  "record_id": "DE-GBA-2021-04-01-D-665",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Veklury",
+    "indication": "Adults and adolescents (aged 12 years or older and weighing at least 40 kg) with COVID-19 and pneumonia who need supplemental oxygen (low-flow or high-flow oxygen or other non-invasive ventilation at the start of treatment)",
+    "patient_groups": 3,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 2,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Veklury",
+    "active_substance": "Remdesivir",
+    "active_substance_de": "Remdesivir",
+    "company": "Gilead Sciences GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Coronavirus disease 2019 (COVID-19) with pneumonia",
+    "regimen": "Remdesivir",
+    "population": "Adults and adolescents (aged 12 years or older and weighing at least 40 kg) with COVID-19 and pneumonia who need supplemental oxygen (low-flow or high-flow oxygen or other non-invasive ventilation at the start of treatment)",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "approved_wording_de": "Veklury wird angewendet zur Behandlung der Coronavirus-Krankheit 2019 (COVID-19) bei Erwachsenen und Jugendlichen (im Alter von mindestens 12 Jahren und mit einem Körpergewicht von mindestens 40 kg) mit einer Pneumonie, die eine zusätzliche Sauerstoffzufuhr erfordert (Low- oder High-Flow Sauerstofftherapie oder eine andere nicht-invasive Beatmung zu Therapiebeginn)",
+    "decision_scope_de": "siehe Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "authorisation_date": "2020-07-03",
+    "indication_extension_date": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-04-01-D-665",
+    "procedure_start": "2021-04-01",
+    "decision_date": "2021-09-16",
+    "decision_url": "https://www.g-ba.de/beschluesse/5021/",
+    "scope": "Initial assessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "Initial assessment",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults and adolescents (aged 12 years or older and weighing at least 40 kg) with COVID-19 and pneumonia who need supplemental oxygen (low-flow or high-flow oxygen or other non-invasive ventilation at the start of treatment)",
+    "split_by_agency": true,
+    "number_of_groups": 3,
+    "group_ids": [
+      "DE-GBA-2021-04-01-D-665-01",
+      "DE-GBA-2021-04-01-D-665-02",
+      "DE-GBA-2021-04-01-D-665-03"
+    ],
+    "segmentation_criteria": [
+      "Age (adults or adolescents)",
+      "Oxygen support at the start of treatment (low-flow oxygen, or high-flow oxygen or non-invasive ventilation)"
+    ],
+    "segmentation_rationale": "The G-BA separated adults by type of oxygen support, because disease severity and therefore the role of dexamethasone differ clearly between them. Adolescents were rated separately, because the trials included none.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          6,
+          7,
+          12,
+          13
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2021-04-01-D-665-01",
+      "label": "a",
+      "short_label": "Adults on low-flow oxygen",
+      "population": "Adults with COVID-19 and pneumonia who need supplemental oxygen and receive low-flow oxygen at the start of treatment",
+      "population_de": "An COVID-19 erkrankte Erwachsene mit einer Pneumonie mit Bedarf an zusätzlicher Sauerstoffversorgung, die zu Therapiebeginn Low-Flow-Sauerstoff erhalten",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. This is one joint figure for groups a, b and c together and must not be added up. The G-BA regards it as extremely uncertain, because it depends on the course of the pandemic, protective measures, vaccination progress and new virus variants.",
+        "low": 45000,
+        "high": 79000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Treatment of physician's choice (Therapie nach ärztlicher Maßgabe)",
+          "conditions": "The best possible treatment of COVID-19, tailored to the patient. Depending on severity and where indicated, this includes medicines (for example painkillers, fever reducers, dexamethasone, anticoagulation or thrombosis prevention, antibiotics) and other measures (for example oxygen, type of ventilation, fluid therapy).",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ACTT-1",
+        "CAP-2",
+        "GS5774-A",
+        "SOLIDARITY"
+      ],
+      "additional_evidence_ids": [
+        "META-LFO"
+      ],
+      "lead_trial_basis": "The G-BA pooled the low-flow oxygen subgroups of ACTT-1 and GS5774-A and added the whole CAP-2 trial, in which 83% of patients were on low-flow oxygen. It did not use SOLIDARITY.",
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen geringen Zusatznutzen",
+        "extent": "minor",
+        "certainty_grade": "hint",
+        "comparator": "Treatment of physician's choice",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA found a hint of a minor added benefit of remdesivir over treatment of physician's choice in adults with COVID-19 pneumonia on low-flow oxygen. More patients recovered with remdesivir, while the mortality results differed too much between the trials to be used and side effects could not be assessed. The certainty is low because the trials date from the start of the pandemic, the use of dexamethasone in them is unclear, and hospital discharge, a main part of the recovery endpoint, varies between regions.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "ALL_CAUSE_MORTALITY",
+          "evidence_id": "META-LFO",
+          "analysis_ids": [
+            "GBA_META_OS_a",
+            "GBA_META_OS3_a"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "reduces",
+          "agency_reason": "Pooled results of ACTT-1 and GS5774-A favoured remdesivir, but CAP-2 showed no advantage. Because the trials differed so much and the use of the comparator treatment was uncertain, the G-BA could not use the mortality data. It named these conflicting results as one of the uncertainties in its overall assessment.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                11,
+                13,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "RECOVERY",
+          "evidence_id": "META-LFO",
+          "analysis_ids": [
+            "GBA_META_REC14_a",
+            "GBA_META_REC14_3_a",
+            "GBA_META_RECEND_a",
+            "GBA_META_RECEND_3_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "The G-BA derived an advantage for remdesivir. With all three trials the result was still statistically significant at the end of the study, but not at day 14 or 15.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "META-LFO",
+          "analysis_ids": [
+            "GBA_META_HRQOL_a"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The included studies did not record health-related quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "META-LFO",
+          "analysis_ids": [
+            "GBA_META_AE_a"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The decision reports no usable data, because many recorded events were caused by COVID-19 itself.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "META-LFO",
+          "analysis_ids": [
+            "GBA_META_SAE_a"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "reduces",
+          "agency_reason": "The G-BA could not use the overall rate, because many recorded events were caused by COVID-19 itself, such as respiratory failure. It did not expect harms large enough to call the added benefit into question, but the missing assessment made the evidence less certain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "META-LFO",
+          "analysis_ids": [
+            "GBA_META_STOP_a"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "reduces",
+          "agency_reason": "The G-BA could not use the overall rate, because many recorded events were caused by COVID-19 itself, such as respiratory failure. It did not expect harms large enough to call the added benefit into question, but the missing assessment made the evidence less certain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "More patients on low-flow oxygen recovered with remdesivir than with the control treatment."
+        ],
+        "limitations": [
+          "It is unclear whether standard care in the trials, above all the use of dexamethasone, matched the comparator treatment.",
+          "The mortality results of the three trials were too different to be assessed.",
+          "Side effects could not be assessed.",
+          "The trials ran at the start of the pandemic, and care has improved since, so the results apply only in part to current care.",
+          "Hospital discharge is a main part of the recovery endpoint and varies between regions."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence used",
+            "text": "The G-BA pooled two randomised trials with high certainty of results, ACTT-1 and GS5774-A, using only adults on low-flow oxygen. It added CAP-2 as a whole, because that trial had no separate results by oxygen support but 83% of its patients were on low-flow oxygen. The SOLIDARITY trial was not used, because it also lacked separate results by oxygen support.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Mortality",
+            "text": "In ACTT-1 and GS5774-A together, the risk of death by the end of the study was lower with remdesivir (relative risk 0.28; 95% confidence interval 0.14 to 0.56). CAP-2 showed no advantage (relative risk 1.09; 95% confidence interval 0.54 to 2.18). The results of the three trials differed markedly, so the G-BA did not use mortality in its assessment.",
+            "endpoint_codes": [
+              "ALL_CAUSE_MORTALITY"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Recovery",
+            "text": "In ACTT-1 and GS5774-A together, more patients had recovered with remdesivir, both by day 14 or 15 (relative risk 1.22) and by the end of the study (relative risk 1.18). When CAP-2 was added, the difference was no longer statistically significant at day 14 or 15, but it remained so at the end of the study (relative risk 1.17; 95% confidence interval 1.01 to 1.36). The G-BA concluded that remdesivir has an advantage in recovery.",
+            "endpoint_codes": [
+              "RECOVERY"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Quality of life and side effects",
+            "text": "The trials did not record quality of life. Overall rates of serious adverse events and of stopping treatment because of adverse events were not usable, because they included many events caused by COVID-19 itself. From the frequent events, the G-BA did not expect harms large enough to call the added benefit into question.",
+            "endpoint_codes": [
+              "HRQOL",
+              "SAE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Certainty of the evidence",
+            "text": "The G-BA rated the certainty as a hint, although there were several randomised trials. Treatment of COVID-19 has improved since these early trials, and it is unclear whether patients received enough dexamethasone. The missing assessment of side effects and regional differences in hospital discharge, a main part of the recovery endpoint, added to the uncertainty.",
+            "endpoint_codes": [
+              "RECOVERY"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          3,
+          5
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-04-01-D-665-02",
+      "label": "b",
+      "short_label": "Adults on high-flow oxygen or non-invasive ventilation",
+      "population": "Adults with COVID-19 and pneumonia who need supplemental oxygen and receive high-flow oxygen or non-invasive ventilation at the start of treatment",
+      "population_de": "An COVID-19 erkrankte Erwachsene mit einer Pneumonie mit Bedarf an zusätzlicher Sauerstoffversorgung, die zu Therapiebeginn High-Flow-Sauerstoff bzw. eine nicht-invasive Beatmung erhalten",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. This is one joint figure for groups a, b and c together and must not be added up. The G-BA regards it as extremely uncertain, because it depends on the course of the pandemic, protective measures, vaccination progress and new virus variants.",
+        "low": 45000,
+        "high": 79000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Treatment of physician's choice (Therapie nach ärztlicher Maßgabe)",
+          "conditions": "The best possible treatment of COVID-19, tailored to the patient. Depending on severity and where indicated, this includes medicines (for example painkillers, fever reducers, dexamethasone, anticoagulation or thrombosis prevention, antibiotics) and other measures (for example oxygen, type of ventilation, fluid therapy).",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ACTT-1",
+        "GS5774-A",
+        "SOLIDARITY"
+      ],
+      "additional_evidence_ids": [
+        "META-HFO"
+      ],
+      "lead_trial_basis": "The G-BA showed the pooled results of the matching subgroups of ACTT-1 (95 and 98 patients per arm) and GS5774-A (3 and 2 patients per arm), but did not use them for its assessment.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Treatment of physician's choice",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of remdesivir over treatment of physician's choice is not proven for adults with COVID-19 pneumonia on high-flow oxygen or non-invasive ventilation. Dexamethasone is an essential part of treatment for these patients, and it was highly uncertain whether enough of them received it in the trials, so the G-BA did not use the results. Even if they were taken at face value, they would show neither a positive nor a negative effect on mortality or recovery; side effects could not be assessed.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "ALL_CAUSE_MORTALITY",
+          "evidence_id": "ACTT-1",
+          "analysis_ids": [
+            "GBA_ACTT1_OS_b"
+          ],
+          "status": "unusable",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA showed the results but did not use them, because it was highly uncertain whether patients received enough dexamethasone. There was no statistically significant difference.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "RECOVERY",
+          "evidence_id": "ACTT-1",
+          "analysis_ids": [
+            "GBA_ACTT1_REC15_b",
+            "GBA_ACTT1_RECEND_b"
+          ],
+          "status": "unusable",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA showed the results but did not use them, because it was highly uncertain whether patients received enough dexamethasone. There was no statistically significant difference at day 14 or 15 or at the end of the study.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "META-HFO",
+          "analysis_ids": [
+            "GBA_META_HRQOL_b"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The included studies did not record health-related quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "META-HFO",
+          "analysis_ids": [
+            "GBA_META_AE_b"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The decision reports no usable data, because many recorded events were caused by COVID-19 itself.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "META-HFO",
+          "analysis_ids": [
+            "GBA_META_SAE_b"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA could not use the overall rate, because many recorded events were caused by COVID-19 itself, such as respiratory failure.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "META-HFO",
+          "analysis_ids": [
+            "GBA_META_STOP_b"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA could not use the overall rate, because many recorded events were caused by COVID-19 itself, such as respiratory failure.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "The trial results were not used, because it was highly uncertain whether the comparator treatment was properly given.",
+          "Even at face value, the results show neither positive nor negative effects of remdesivir."
+        ],
+        "limitations": [
+          "Data on dexamethasone use exist only for the whole trial populations, not for this group.",
+          "Side effects could not be assessed."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Use of the comparator treatment",
+            "text": "These patients are usually more severely ill, and dexamethasone is an essential part of their treatment. The trials reported its use only for all patients together, so the share of this group who received it is unclear. The G-BA assumed that more of these patients would receive it today than in ACTT-1 and GS5774-A. It therefore showed the results but did not use them.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Mortality and recovery",
+            "text": "By the end of the study there was no statistically significant difference in deaths (relative risk 0.98; 95% confidence interval 0.56 to 1.72). The same was true for recovery by day 14 or 15 (relative risk 1.20) and by the end of the study (relative risk 0.94). The G-BA noted that, even at face value, the results show neither positive nor negative effects.",
+            "endpoint_codes": [
+              "ALL_CAUSE_MORTALITY",
+              "RECOVERY"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Quality of life and side effects",
+            "text": "The trials did not record quality of life. Overall rates of serious adverse events and of stopping treatment because of adverse events were not usable, because they included many events caused by COVID-19 itself.",
+            "endpoint_codes": [
+              "HRQOL",
+              "SAE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-04-01-D-665-03",
+      "label": "c",
+      "short_label": "Adolescents",
+      "population": "Adolescents aged 12 years or older and weighing at least 40 kg with COVID-19 and pneumonia who need supplemental oxygen and receive low-flow oxygen, high-flow oxygen or non-invasive ventilation at the start of treatment",
+      "population_de": "An COVID-19 erkrankte Jugendliche mit einer Pneumonie mit Bedarf an zusätzlicher Sauerstoffversorgung, die zu Therapiebeginn Low- oder High-Flow-Sauerstoff bzw. eine nicht-invasive Beatmung erhalten",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. This is one joint figure for groups a, b and c together and must not be added up. The G-BA regards it as extremely uncertain, because it depends on the course of the pandemic, protective measures, vaccination progress and new virus variants.",
+        "low": 45000,
+        "high": 79000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Treatment of physician's choice (Therapie nach ärztlicher Maßgabe)",
+          "conditions": "The best possible treatment of COVID-19, tailored to the patient. Depending on severity and where indicated, this includes medicines (for example painkillers, fever reducers, dexamethasone, anticoagulation or thrombosis prevention, antibiotics) and other measures (for example oxygen, type of ventilation, fluid therapy).",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/2/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No trial evidence for adolescents. The relevant parts of the trials included adults only.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Treatment of physician's choice",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of remdesivir over treatment of physician's choice is not proven for adolescents, because there are no usable data. The relevant trial populations included no adolescents, and the company submitted no data to support applying the adult results to them. The G-BA did not transfer the adult results, because the risk of dying from COVID-19 differs clearly with age.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "There are no usable data for adolescents.",
+          "The adult results cannot be transferred, because the risk of death from COVID-19 differs clearly by age."
+        ],
+        "limitations": [],
+        "decision_rationale": [
+          {
+            "topic": "No data for adolescents",
+            "text": "The trial populations relevant to the assessment included no adolescents. The company also submitted no data to support applying the adult results to them. The G-BA ruled out such a transfer, because the risk of dying from COVID-19 differs clearly with age.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "There are no data for adolescents. The trial populations relevant to the assessment included none, and the company submitted no data for transferring the adult results.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              13
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "ACTT-1",
+      "registry_id": "NCT04280705",
+      "role": "Main trial for adults; the G-BA used the subgroups by oxygen support at the start of treatment",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "double-blind",
+        "population": "Adults in hospital with confirmed COVID-19 and evidence of lower respiratory tract infection",
+        "eligibility": "Adults in hospital with laboratory-confirmed COVID-19 and a defined minimum severity of disease, with or without a need for oxygen",
+        "interventions": [
+          "Remdesivir intravenously, 200 mg on day 1, then 100 mg daily on days 2 to 10 or until discharge or death, plus standard care"
+        ],
+        "trial_control_arms": [
+          "Placebo plus standard care under local guidelines"
+        ],
+        "randomised_n": 1062,
+        "randomised_by_arm": [
+          {
+            "arm": "Remdesivir plus standard care",
+            "n": 541
+          },
+          {
+            "arm": "Placebo plus standard care",
+            "n": 521
+          }
+        ],
+        "treated_by_arm": [
+          {
+            "arm": "Remdesivir plus standard care",
+            "n": 532
+          },
+          {
+            "arm": "Placebo plus standard care",
+            "n": 516
+          }
+        ],
+        "relevant_subpopulation": "The G-BA used the 59% of patients who needed oxygen without invasive ventilation.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Methods, Results"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1056/nejmoa2007764",
+        "publication_title": "Remdesivir for the Treatment of Covid-19 - Final Report.",
+        "verification_access": "open-access full text"
+      },
+      "primary_endpoints": [
+        "RECOVERY"
+      ],
+      "secondary_endpoints": [
+        "CLINICAL_STATUS",
+        "ALL_CAUSE_MORTALITY",
+        "TIME_TO_CLINICAL_IMPROVEMENT",
+        "SAE",
+        "SEVERE_AE",
+        "AE_STOP"
+      ],
+      "hierarchy_gap": null,
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "RECOVERY",
+          "label": "Recovery",
+          "definition": "In the paper: first day on which a patient was discharged or was in hospital without needing oxygen or ongoing medical care. The G-BA used the share of patients who had recovered.",
+          "source_term": "Erholung",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_ACTT1_REC_ALL",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2007764",
+              "locator": "Abstract; Results; Table 2",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. Analysis after complete follow-up (day 29).",
+              "population": "All randomised patients (all levels of respiratory support, including no oxygen and invasive ventilation)",
+              "measurement": "Median time to recovery and rate ratio for recovery up to day 29 (above 1 favours remdesivir)",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "399/541 · median 10 days",
+                  "events": 399,
+                  "n": 541,
+                  "median": 10,
+                  "unit": "days",
+                  "median_ci95": [
+                    9,
+                    11
+                  ]
+                },
+                "comparator": {
+                  "text": "352/521 · median 15 days",
+                  "events": 352,
+                  "n": 521,
+                  "median": 15,
+                  "unit": "days",
+                  "median_ci95": [
+                    13,
+                    18
+                  ]
+                },
+                "effect": {
+                  "text": "Rate ratio 1.29 (95% CI 1.12 to 1.49), p < 0.001",
+                  "measure": "Rate ratio",
+                  "estimate": 1.29,
+                  "ci95": [
+                    1.12,
+                    1.49
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "P_ACTT1_REC_S5",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2007764",
+              "locator": "Table 2",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. Analysis after complete follow-up (day 29).",
+              "population": "Patients receiving supplemental oxygen at baseline (ordinal score 5)",
+              "measurement": "Median time to recovery and rate ratio for recovery up to day 29 (above 1 favours remdesivir)",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "206/232 · median 7 days",
+                  "events": 206,
+                  "n": 232,
+                  "median": 7,
+                  "unit": "days",
+                  "median_ci95": [
+                    6,
+                    8
+                  ]
+                },
+                "comparator": {
+                  "text": "156/203 · median 9 days",
+                  "events": 156,
+                  "n": 203,
+                  "median": 9,
+                  "unit": "days",
+                  "median_ci95": [
+                    7,
+                    10
+                  ]
+                },
+                "effect": {
+                  "text": "Rate ratio 1.45 (95% CI 1.18 to 1.79)",
+                  "measure": "Rate ratio",
+                  "estimate": 1.45,
+                  "ci95": [
+                    1.18,
+                    1.79
+                  ]
+                }
+              }
+            },
+            {
+              "id": "P_ACTT1_REC_S6",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2007764",
+              "locator": "Table 2",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. Analysis after complete follow-up (day 29).",
+              "population": "Patients on non-invasive ventilation or high-flow oxygen at baseline (ordinal score 6)",
+              "measurement": "Median time to recovery and rate ratio for recovery up to day 29 (above 1 favours remdesivir)",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "57/95 · median 15 days",
+                  "events": 57,
+                  "n": 95,
+                  "median": 15,
+                  "unit": "days",
+                  "median_ci95": [
+                    10,
+                    27
+                  ]
+                },
+                "comparator": {
+                  "text": "61/98 · median 20 days",
+                  "events": 61,
+                  "n": 98,
+                  "median": 20,
+                  "unit": "days",
+                  "median_ci95": [
+                    14,
+                    26
+                  ]
+                },
+                "effect": {
+                  "text": "Rate ratio 1.09 (95% CI 0.76 to 1.57)",
+                  "measure": "Rate ratio",
+                  "estimate": 1.09,
+                  "ci95": [
+                    0.76,
+                    1.57
+                  ]
+                }
+              }
+            },
+            {
+              "id": "GBA_ACTT1_REC15_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment",
+              "measurement": "Recovery by day 15",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "166/232 (71.6%)",
+                  "events": 166,
+                  "n": 232,
+                  "percent": 71.6
+                },
+                "comparator": {
+                  "text": "124/203 (61.1%)",
+                  "events": 124,
+                  "n": 203,
+                  "percent": 61.1
+                },
+                "effect": {
+                  "text": "RR 1.17 (95% CI 1.02 to 1.34), p = 0.021",
+                  "measure": "RR",
+                  "estimate": 1.17,
+                  "ci95": [
+                    1.02,
+                    1.34
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.021
+                }
+              },
+              "testing_note": "p value from an unconditional exact test (CSZ method) calculated by IQWiG"
+            },
+            {
+              "id": "GBA_ACTT1_RECEND_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment",
+              "measurement": "Recovery by the end of the study",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "206/232 (88.8%)",
+                  "events": 206,
+                  "n": 232,
+                  "percent": 88.8
+                },
+                "comparator": {
+                  "text": "156/203 (76.8%)",
+                  "events": 156,
+                  "n": 203,
+                  "percent": 76.8
+                },
+                "effect": {
+                  "text": "RR 1.16 (95% CI 1.06 to 1.26), p < 0.001",
+                  "measure": "RR",
+                  "estimate": 1.16,
+                  "ci95": [
+                    1.06,
+                    1.26
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "testing_note": "p value from an unconditional exact test (CSZ method) calculated by IQWiG"
+            },
+            {
+              "id": "GBA_ACTT1_REC15_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on high-flow oxygen or non-invasive ventilation at the start of treatment",
+              "measurement": "Recovery by day 15",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "40/95 (42.1%)",
+                  "events": 40,
+                  "n": 95,
+                  "percent": 42.1
+                },
+                "comparator": {
+                  "text": "33/98 (33.7%)",
+                  "events": 33,
+                  "n": 98,
+                  "percent": 33.7
+                },
+                "effect": {
+                  "text": "RR 1.25 (95% CI 0.87 to 1.8), p = 0.246",
+                  "measure": "RR",
+                  "estimate": 1.25,
+                  "ci95": [
+                    0.87,
+                    1.8
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.246
+                }
+              },
+              "testing_note": "p value from an unconditional exact test (CSZ method) calculated by IQWiG"
+            },
+            {
+              "id": "GBA_ACTT1_RECEND_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on high-flow oxygen or non-invasive ventilation at the start of treatment",
+              "measurement": "Recovery by the end of the study",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "57/95 (60%)",
+                  "events": 57,
+                  "n": 95,
+                  "percent": 60.0
+                },
+                "comparator": {
+                  "text": "61/98 (62.2%)",
+                  "events": 61,
+                  "n": 98,
+                  "percent": 62.2
+                },
+                "effect": {
+                  "text": "RR 0.96 (95% CI 0.77 to 1.21), p = 0.808",
+                  "measure": "RR",
+                  "estimate": 0.96,
+                  "ci95": [
+                    0.77,
+                    1.21
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.808
+                }
+              },
+              "testing_note": "p value from an unconditional exact test (CSZ method) calculated by IQWiG"
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "ALL_CAUSE_MORTALITY",
+          "label": "All-cause mortality",
+          "analyses": [
+            {
+              "id": "P_ACTT1_OS_ALL",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2007764",
+              "locator": "Abstract; Results; Table 2",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. Analysis after complete follow-up (day 29).",
+              "population": "All randomised patients (all levels of respiratory support, including no oxygen and invasive ventilation)",
+              "measurement": "Deaths by day 29 (percentages are Kaplan-Meier estimates)",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "11.4%",
+                  "events": 59,
+                  "percent": 11.4
+                },
+                "comparator": {
+                  "text": "15.2%",
+                  "events": 77,
+                  "percent": 15.2
+                },
+                "effect": {
+                  "text": "HR 0.73 (95% CI 0.52 to 1.03)",
+                  "measure": "HR",
+                  "estimate": 0.73,
+                  "ci95": [
+                    0.52,
+                    1.03
+                  ]
+                }
+              }
+            },
+            {
+              "id": "P_ACTT1_OS_S5",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2007764",
+              "locator": "Table 2",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. Analysis after complete follow-up (day 29).",
+              "population": "Patients receiving supplemental oxygen at baseline (ordinal score 5)",
+              "measurement": "Deaths by day 29 (percentages are Kaplan-Meier estimates)",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "4%",
+                  "events": 9,
+                  "percent": 4.0
+                },
+                "comparator": {
+                  "text": "12.7%",
+                  "events": 25,
+                  "percent": 12.7
+                },
+                "effect": {
+                  "text": "HR 0.3 (95% CI 0.14 to 0.64)",
+                  "measure": "HR",
+                  "estimate": 0.3,
+                  "ci95": [
+                    0.14,
+                    0.64
+                  ]
+                }
+              }
+            },
+            {
+              "id": "P_ACTT1_OS_S6",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2007764",
+              "locator": "Table 2",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. Analysis after complete follow-up (day 29).",
+              "population": "Patients on non-invasive ventilation or high-flow oxygen at baseline (ordinal score 6)",
+              "measurement": "Deaths by day 29 (percentages are Kaplan-Meier estimates)",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "21.2%",
+                  "events": 19,
+                  "percent": 21.2
+                },
+                "comparator": {
+                  "text": "20.4%",
+                  "events": 20,
+                  "percent": 20.4
+                },
+                "effect": {
+                  "text": "HR 1.02 (95% CI 0.54 to 1.91)",
+                  "measure": "HR",
+                  "estimate": 1.02,
+                  "ci95": [
+                    0.54,
+                    1.91
+                  ]
+                }
+              }
+            },
+            {
+              "id": "GBA_ACTT1_OS_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment",
+              "measurement": "Deaths from any cause by the end of the study",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "9/232 (3.9%)",
+                  "events": 9,
+                  "n": 232,
+                  "percent": 3.9
+                },
+                "comparator": {
+                  "text": "25/203 (12.3%)",
+                  "events": 25,
+                  "n": 203,
+                  "percent": 12.3
+                },
+                "effect": {
+                  "text": "RR 0.32 (95% CI 0.15 to 0.66), p = 0.001",
+                  "measure": "RR",
+                  "estimate": 0.32,
+                  "ci95": [
+                    0.15,
+                    0.66
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.001
+                }
+              },
+              "testing_note": "p value from an unconditional exact test (CSZ method) calculated by IQWiG"
+            },
+            {
+              "id": "GBA_ACTT1_OS_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on high-flow oxygen or non-invasive ventilation at the start of treatment",
+              "measurement": "Deaths from any cause by the end of the study",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "19/95 (20%)",
+                  "events": 19,
+                  "n": 95,
+                  "percent": 20.0
+                },
+                "comparator": {
+                  "text": "20/98 (20.4%)",
+                  "events": 20,
+                  "n": 98,
+                  "percent": 20.4
+                },
+                "effect": {
+                  "text": "RR 0.98 (95% CI 0.56 to 1.72), p = 0.997",
+                  "measure": "RR",
+                  "estimate": 0.98,
+                  "ci95": [
+                    0.56,
+                    1.72
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.997
+                }
+              },
+              "testing_note": "p value from an unconditional exact test (CSZ method) calculated by IQWiG"
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "CLINICAL_STATUS",
+          "label": "Clinical status on an ordinal scale",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_ACTT1_STATUS",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2007764",
+              "locator": "Abstract; Table 2",
+              "role": "key_secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. Analysis after complete follow-up (day 29).",
+              "population": "All randomised patients (all levels of respiratory support, including no oxygen and invasive ventilation)",
+              "measurement": "Eight-category ordinal scale at day 15, odds of improvement (above 1 favours remdesivir)",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "effect": {
+                  "text": "OR 1.5 (95% CI 1.2 to 1.9)",
+                  "measure": "OR",
+                  "estimate": 1.5,
+                  "ci95": [
+                    1.2,
+                    1.9
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "TIME_TO_CLINICAL_IMPROVEMENT",
+          "label": "Time to clinical improvement",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_ACTT1_TTI2",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2007764",
+              "locator": "Table 3",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. Analysis after complete follow-up (day 29).",
+              "population": "All randomised patients (all levels of respiratory support, including no oxygen and invasive ventilation)",
+              "measurement": "Median time to improvement of two categories on the ordinal scale",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "median 11 days",
+                  "median": 11.0,
+                  "unit": "days",
+                  "median_ci95": [
+                    10.0,
+                    13.0
+                  ]
+                },
+                "comparator": {
+                  "text": "median 14 days",
+                  "median": 14.0,
+                  "unit": "days",
+                  "median_ci95": [
+                    13.0,
+                    15.0
+                  ]
+                },
+                "effect": {
+                  "text": "Rate ratio 1.29 (95% CI 1.12 to 1.48)",
+                  "measure": "Rate ratio",
+                  "estimate": 1.29,
+                  "ci95": [
+                    1.12,
+                    1.48
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "P_ACTT1_SAE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2007764",
+              "locator": "Abstract; Safety Outcomes",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. Analysis after complete follow-up (day 29).",
+              "population": "As-treated population",
+              "measurement": "Patients with a serious adverse event",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "131/532 (24.6%)",
+                  "events": 131,
+                  "n": 532,
+                  "percent": 24.6
+                },
+                "comparator": {
+                  "text": "163/516 (31.6%)",
+                  "events": 163,
+                  "n": 516,
+                  "percent": 31.6
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "P_ACTT1_SEVERE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2007764",
+              "locator": "Safety Outcomes",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. Analysis after complete follow-up (day 29).",
+              "population": "As-treated population",
+              "measurement": "Patients with a grade 3 or 4 adverse event on or before day 29",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "51.3%",
+                  "events": 273,
+                  "percent": 51.3
+                },
+                "comparator": {
+                  "text": "57.2%",
+                  "events": 295,
+                  "percent": 57.2
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "P_ACTT1_STOP",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa2007764",
+              "locator": "Results, Patients",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. Analysis after complete follow-up (day 29).",
+              "population": "Patients who received the assigned treatment",
+              "measurement": "Treatment stopped before day 10 because of an adverse event or serious adverse event other than death; the paper gives no percentage",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "52 patients",
+                  "events": 52
+                },
+                "comparator": {
+                  "text": "70 patients",
+                  "events": 70
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "trial_id": "CAP-2",
+      "registry_id": "NCT04257656",
+      "role": "Supporting trial for adults on low-flow oxygen, with moderate certainty of results because there is no analysis by oxygen support",
+      "design": {
+        "phase": null,
+        "randomised": true,
+        "masking": "double-blind",
+        "population": "Adults in hospital with severe COVID-19 and pneumonia",
+        "eligibility": "Confirmed COVID-19 pneumonia, and oxygen saturation of 94% or less on room air or a low ratio of arterial to inspired oxygen; within 12 days of symptom onset",
+        "interventions": [
+          "Remdesivir intravenously, 200 mg on day 1, then 100 mg daily on days 2 to 10, plus standard care"
+        ],
+        "trial_control_arms": [
+          "Placebo plus standard care"
+        ],
+        "randomised_n": 237,
+        "randomised_by_arm": [
+          {
+            "arm": "Remdesivir plus standard care",
+            "n": 158
+          },
+          {
+            "arm": "Placebo plus standard care",
+            "n": 79
+          }
+        ],
+        "treated_by_arm": [
+          {
+            "arm": "Remdesivir plus standard care",
+            "n": 155
+          },
+          {
+            "arm": "Placebo plus standard care",
+            "n": 78
+          }
+        ],
+        "early_termination": "Stopped before the planned 453 patients were enrolled, because new infections declined.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Methods, Results"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1016/s0140-6736(20)31022-9",
+        "publication_title": "Remdesivir in adults with severe COVID-19: a randomised, double-blind, placebo-controlled, multicentre trial.",
+        "verification_access": "open-access full text"
+      },
+      "primary_endpoints": [
+        "TIME_TO_CLINICAL_IMPROVEMENT"
+      ],
+      "secondary_endpoints": [
+        "CLINICAL_STATUS",
+        "ALL_CAUSE_MORTALITY",
+        "AE",
+        "SAE",
+        "AE_STOP"
+      ],
+      "hierarchy_gap": null,
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "TIME_TO_CLINICAL_IMPROVEMENT",
+          "label": "Time to clinical improvement",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_CAP2_TTI",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s0140-6736(20)31022-9",
+              "locator": "Abstract; Table 3",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is stated for the analysis. Final follow-up was on 10 April 2020 (day 28).",
+              "population": "Intention-to-treat population",
+              "measurement": "Median time to a two-point improvement on a six-point scale or discharge alive, up to day 28 (hazard ratio above 1 favours remdesivir)",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "median 21 days",
+                  "n": 158,
+                  "median": 21.0,
+                  "unit": "days",
+                  "iqr": [
+                    13.0,
+                    28.0
+                  ]
+                },
+                "comparator": {
+                  "text": "median 23 days",
+                  "n": 78,
+                  "median": 23.0,
+                  "unit": "days",
+                  "iqr": [
+                    15.0,
+                    28.0
+                  ]
+                },
+                "effect": {
+                  "text": "HR 1.23 (95% CI 0.87 to 1.75)",
+                  "measure": "HR",
+                  "estimate": 1.23,
+                  "ci95": [
+                    0.87,
+                    1.75
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "ALL_CAUSE_MORTALITY",
+          "label": "All-cause mortality",
+          "analyses": [
+            {
+              "id": "P_CAP2_OS",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s0140-6736(20)31022-9",
+              "locator": "Table 3",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is stated for the analysis. Final follow-up was on 10 April 2020 (day 28).",
+              "population": "Intention-to-treat population",
+              "measurement": "Deaths by day 28",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "22/158 (14%)",
+                  "events": 22,
+                  "n": 158,
+                  "percent": 14
+                },
+                "comparator": {
+                  "text": "10/78 (13%)",
+                  "events": 10,
+                  "n": 78,
+                  "percent": 13
+                },
+                "effect": {
+                  "text": "Difference in percentage points 1.1 (95% CI -8.1 to 10.3)",
+                  "measure": "Difference in percentage points",
+                  "estimate": 1.1,
+                  "ci95": [
+                    -8.1,
+                    10.3
+                  ]
+                }
+              }
+            },
+            {
+              "id": "GBA_CAP2_OS_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Whole CAP-2 population, used by the G-BA for adults on low-flow oxygen (83% of patients were on low-flow oxygen)",
+              "measurement": "Deaths from any cause by the end of the study",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "22/158 (13.9%)",
+                  "events": 22,
+                  "n": 158,
+                  "percent": 13.9
+                },
+                "comparator": {
+                  "text": "10/78 (12.8%)",
+                  "events": 10,
+                  "n": 78,
+                  "percent": 12.8
+                },
+                "effect": {
+                  "text": "RR 1.09 (95% CI 0.54 to 2.18), p = 0.87",
+                  "measure": "RR",
+                  "estimate": 1.09,
+                  "ci95": [
+                    0.54,
+                    2.18
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.87
+                }
+              },
+              "testing_note": "p value from an unconditional exact test (CSZ method) calculated by IQWiG"
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "RECOVERY",
+          "label": "Recovery",
+          "source_term": "Erholung",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_CAP2_REC14_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Whole CAP-2 population, used by the G-BA for adults on low-flow oxygen (83% of patients were on low-flow oxygen)",
+              "measurement": "Recovery by day 14",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "60/153 (39.2%)",
+                  "events": 60,
+                  "n": 153,
+                  "percent": 39.2
+                },
+                "comparator": {
+                  "text": "28/78 (35.9%)",
+                  "events": 28,
+                  "n": 78,
+                  "percent": 35.9
+                },
+                "effect": {
+                  "text": "RR 1.09 (95% CI 0.77 to 1.56), p = 0.652",
+                  "measure": "RR",
+                  "estimate": 1.09,
+                  "ci95": [
+                    0.77,
+                    1.56
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.652
+                }
+              },
+              "testing_note": "p value from an unconditional exact test (CSZ method) calculated by IQWiG"
+            },
+            {
+              "id": "GBA_CAP2_RECEND_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Whole CAP-2 population, used by the G-BA for adults on low-flow oxygen (83% of patients were on low-flow oxygen)",
+              "measurement": "Recovery by the end of the study",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "106/150 (70.7%)",
+                  "events": 106,
+                  "n": 150,
+                  "percent": 70.7
+                },
+                "comparator": {
+                  "text": "49/77 (63.6%)",
+                  "events": 49,
+                  "n": 77,
+                  "percent": 63.6
+                },
+                "effect": {
+                  "text": "RR 1.11 (95% CI 0.91 to 1.35), p = 0.322",
+                  "measure": "RR",
+                  "estimate": 1.11,
+                  "ci95": [
+                    0.91,
+                    1.35
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.322
+                }
+              },
+              "testing_note": "p value from an unconditional exact test (CSZ method) calculated by IQWiG"
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "CLINICAL_STATUS",
+          "label": "Clinical status on an ordinal scale",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_CAP2_ST14",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s0140-6736(20)31022-9",
+              "locator": "Table 3",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is stated for the analysis. Final follow-up was on 10 April 2020 (day 28).",
+              "population": "Intention-to-treat population",
+              "measurement": "Six-category ordinal scale at day 14",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "effect": {
+                  "text": "OR 1.25 (95% CI 0.76 to 2.04)",
+                  "measure": "OR",
+                  "estimate": 1.25,
+                  "ci95": [
+                    0.76,
+                    2.04
+                  ]
+                }
+              }
+            },
+            {
+              "id": "P_CAP2_ST28",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s0140-6736(20)31022-9",
+              "locator": "Table 3",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is stated for the analysis. Final follow-up was on 10 April 2020 (day 28).",
+              "population": "Intention-to-treat population",
+              "measurement": "Six-category ordinal scale at day 28",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "effect": {
+                  "text": "OR 1.15 (95% CI 0.67 to 1.96)",
+                  "measure": "OR",
+                  "estimate": 1.15,
+                  "ci95": [
+                    0.67,
+                    1.96
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "P_CAP2_AE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s0140-6736(20)31022-9",
+              "locator": "Abstract; Table 4",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is stated for the analysis. Final follow-up was on 10 April 2020 (day 28).",
+              "population": "Safety population",
+              "measurement": "Patients with any adverse event",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "102/155 (66%)",
+                  "events": 102,
+                  "n": 155,
+                  "percent": 66
+                },
+                "comparator": {
+                  "text": "50/78 (64%)",
+                  "events": 50,
+                  "n": 78,
+                  "percent": 64
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "P_CAP2_SAE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s0140-6736(20)31022-9",
+              "locator": "Table 4",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is stated for the analysis. Final follow-up was on 10 April 2020 (day 28).",
+              "population": "Safety population",
+              "measurement": "Patients with a serious adverse event",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "28/155 (18%)",
+                  "events": 28,
+                  "n": 155,
+                  "percent": 18
+                },
+                "comparator": {
+                  "text": "20/78 (26%)",
+                  "events": 20,
+                  "n": 78,
+                  "percent": 26
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "P_CAP2_STOP",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s0140-6736(20)31022-9",
+              "locator": "Abstract; Table 4",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is stated for the analysis. Final follow-up was on 10 April 2020 (day 28).",
+              "population": "Safety population",
+              "measurement": "Patients who stopped treatment because of adverse events",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care",
+              "data": {
+                "intervention": {
+                  "text": "18/155 (12%)",
+                  "events": 18,
+                  "n": 155,
+                  "percent": 12
+                },
+                "comparator": {
+                  "text": "4/78 (5%)",
+                  "events": 4,
+                  "n": 78,
+                  "percent": 5
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "trial_id": "GS5774-A",
+      "registry_id": "NCT04292730",
+      "role": "Second trial with high certainty of results; the G-BA used the small subgroups of adults who needed oxygen",
+      "design": {
+        "phase": null,
+        "randomised": true,
+        "masking": "open-label",
+        "population": "Adults in hospital with moderate COVID-19 pneumonia",
+        "eligibility": "Confirmed COVID-19, oxygen saturation above 94% on room air, lung infiltrates on imaging, no mechanical ventilation",
+        "interventions": [
+          "Remdesivir for 5 days plus standard care",
+          "Remdesivir for up to 10 days plus standard care"
+        ],
+        "trial_control_arms": [
+          "Standard care alone, no placebo"
+        ],
+        "randomised_n": 596,
+        "randomised_by_arm": [
+          {
+            "arm": "Remdesivir for 5 days",
+            "n": 199
+          },
+          {
+            "arm": "Remdesivir for 10 days",
+            "n": 197
+          },
+          {
+            "arm": "Standard care alone",
+            "n": 200
+          }
+        ],
+        "treated_by_arm": [],
+        "relevant_subpopulation": "The G-BA used the 16% of patients who needed oxygen at the start of the study.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          },
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1001/jama.2020.16349",
+        "publication_title": "Effect of Remdesivir vs Standard Care on Clinical Status at 11 Days in Patients With Moderate COVID-19: A Randomized Clinical Trial.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "CLINICAL_STATUS"
+      ],
+      "secondary_endpoints": [],
+      "hierarchy_gap": "Only the abstract was available. It names the primary endpoint but not the order of the secondary endpoints.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "CLINICAL_STATUS",
+          "label": "Clinical status on an ordinal scale",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_GS_ST5",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1001/jama.2020.16349",
+              "locator": "Abstract",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is stated for the analysis. Final follow-up was on 20 May 2020.",
+              "population": "Randomised patients with moderate COVID-19 pneumonia (oxygen saturation above 94% on room air)",
+              "measurement": "Seven-point ordinal scale at day 11, 5-day course (above 1 favours remdesivir)",
+              "status": "reported",
+              "intervention": "Remdesivir for 5 days plus standard care",
+              "comparator": "Standard care alone",
+              "data": {
+                "effect": {
+                  "text": "OR 1.65 (95% CI 1.09 to 2.48), p = 0.02",
+                  "measure": "OR",
+                  "estimate": 1.65,
+                  "ci95": [
+                    1.09,
+                    2.48
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.02
+                }
+              }
+            },
+            {
+              "id": "P_GS_ST10",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1001/jama.2020.16349",
+              "locator": "Abstract",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is stated for the analysis. Final follow-up was on 20 May 2020.",
+              "population": "Randomised patients with moderate COVID-19 pneumonia (oxygen saturation above 94% on room air)",
+              "measurement": "Seven-point ordinal scale at day 11, 10-day course",
+              "status": "reported",
+              "intervention": "Remdesivir for 10 days plus standard care",
+              "comparator": "Standard care alone",
+              "data": {
+                "effect": {
+                  "measure": "OR",
+                  "estimate": null,
+                  "text": "No odds ratio reported, p = 0.18 (Wilcoxon rank sum test)",
+                  "p_operator": "=",
+                  "p_value": 0.18
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "ALL_CAUSE_MORTALITY",
+          "label": "All-cause mortality",
+          "analyses": [
+            {
+              "id": "P_GS_OS5",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1001/jama.2020.16349",
+              "locator": "Abstract",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is stated for the analysis. Final follow-up was on 20 May 2020.",
+              "population": "Randomised patients with moderate COVID-19 pneumonia (oxygen saturation above 94% on room air)",
+              "measurement": "Deaths by day 28, 5-day course",
+              "status": "reported",
+              "intervention": "Remdesivir for 5 days plus standard care",
+              "comparator": "Standard care alone",
+              "data": {
+                "intervention": {
+                  "text": "1%",
+                  "events": 2,
+                  "percent": 1
+                },
+                "comparator": {
+                  "text": "2%",
+                  "events": 4,
+                  "percent": 2
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "P_GS_OS10",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1001/jama.2020.16349",
+              "locator": "Abstract",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is stated for the analysis. Final follow-up was on 20 May 2020.",
+              "population": "Randomised patients with moderate COVID-19 pneumonia (oxygen saturation above 94% on room air)",
+              "measurement": "Deaths by day 28, 10-day course",
+              "status": "reported",
+              "intervention": "Remdesivir for 10 days plus standard care",
+              "comparator": "Standard care alone",
+              "data": {
+                "intervention": {
+                  "text": "2%",
+                  "events": 3,
+                  "percent": 2
+                },
+                "comparator": {
+                  "text": "2%",
+                  "events": 4,
+                  "percent": 2
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_GS_OS_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment",
+              "measurement": "Deaths from any cause by the end of the study",
+              "status": "reported",
+              "intervention": "Remdesivir for 5 or 10 days (combined) plus standard care",
+              "comparator": "Standard care alone",
+              "data": {
+                "intervention": {
+                  "text": "0/52 (0%)",
+                  "events": 0,
+                  "n": 52,
+                  "percent": 0
+                },
+                "comparator": {
+                  "text": "4/36 (11.1%)",
+                  "events": 4,
+                  "n": 36,
+                  "percent": 11.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.08,
+                  "ci95": [
+                    null,
+                    1.4
+                  ],
+                  "ci95_lower_text": "<0.01",
+                  "text": "RR 0.08 (95% CI <0.01 to 1.40), p = 0.016",
+                  "p_operator": "=",
+                  "p_value": 0.016
+                }
+              },
+              "testing_note": "p value from an unconditional exact test (CSZ method) calculated by IQWiG"
+            },
+            {
+              "id": "GBA_GS_OS_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=7",
+              "locator": "Decision p. 7, 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on high-flow oxygen or non-invasive ventilation at the start of treatment",
+              "measurement": "Deaths from any cause by the end of the study",
+              "status": "reported",
+              "intervention": "Remdesivir for 5 or 10 days (combined) plus standard care",
+              "comparator": "Standard care alone",
+              "data": {
+                "intervention": {
+                  "text": "0/3 (0%)",
+                  "events": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "comparator": {
+                  "text": "0/2 (0%)",
+                  "events": 0,
+                  "n": 2,
+                  "percent": 0
+                },
+                "effect": null,
+                "effect_gap": "No effect estimate is printed, as nobody died in either arm."
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "RECOVERY",
+          "label": "Recovery",
+          "source_term": "Erholung",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_GS_REC14_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment",
+              "measurement": "Recovery by day 14",
+              "status": "reported",
+              "intervention": "Remdesivir for 5 or 10 days (combined) plus standard care",
+              "comparator": "Standard care alone",
+              "data": {
+                "intervention": {
+                  "text": "46/52 (88.5%)",
+                  "events": 46,
+                  "n": 52,
+                  "percent": 88.5
+                },
+                "comparator": {
+                  "text": "22/36 (61.1%)",
+                  "events": 22,
+                  "n": 36,
+                  "percent": 61.1
+                },
+                "effect": {
+                  "text": "RR 1.45 (95% CI 1.1 to 1.91), p = 0.003",
+                  "measure": "RR",
+                  "estimate": 1.45,
+                  "ci95": [
+                    1.1,
+                    1.91
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.003
+                }
+              },
+              "testing_note": "p value from an unconditional exact test (CSZ method) calculated by IQWiG"
+            },
+            {
+              "id": "GBA_GS_RECEND_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment",
+              "measurement": "Recovery by the end of the study",
+              "status": "reported",
+              "intervention": "Remdesivir for 5 or 10 days (combined) plus standard care",
+              "comparator": "Standard care alone",
+              "data": {
+                "intervention": {
+                  "text": "51/52 (98.1%)",
+                  "events": 51,
+                  "n": 52,
+                  "percent": 98.1
+                },
+                "comparator": {
+                  "text": "27/36 (75%)",
+                  "events": 27,
+                  "n": 36,
+                  "percent": 75.0
+                },
+                "effect": {
+                  "text": "RR 1.31 (95% CI 1.08 to 1.59), p < 0.001",
+                  "measure": "RR",
+                  "estimate": 1.31,
+                  "ci95": [
+                    1.08,
+                    1.59
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "testing_note": "p value from an unconditional exact test (CSZ method) calculated by IQWiG"
+            },
+            {
+              "id": "GBA_GS_REC14_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=7",
+              "locator": "Decision p. 7, 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on high-flow oxygen or non-invasive ventilation at the start of treatment",
+              "measurement": "Recovery by day 14",
+              "status": "reported",
+              "intervention": "Remdesivir for 5 or 10 days (combined) plus standard care",
+              "comparator": "Standard care alone",
+              "data": {
+                "intervention": {
+                  "text": "0/3 (0%)",
+                  "events": 0,
+                  "n": 3,
+                  "percent": 0
+                },
+                "comparator": {
+                  "text": "1/2 (50%)",
+                  "events": 1,
+                  "n": 2,
+                  "percent": 50.0
+                },
+                "effect": {
+                  "text": "RR 0.25 (95% CI 0.01 to 4.23), p = 0.375",
+                  "measure": "RR",
+                  "estimate": 0.25,
+                  "ci95": [
+                    0.01,
+                    4.23
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.375
+                }
+              },
+              "testing_note": "p value from an unconditional exact test (CSZ method) calculated by IQWiG"
+            },
+            {
+              "id": "GBA_GS_RECEND_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=8",
+              "locator": "Decision p. 8, 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on high-flow oxygen or non-invasive ventilation at the start of treatment",
+              "measurement": "Recovery by the end of the study",
+              "status": "reported",
+              "intervention": "Remdesivir for 5 or 10 days (combined) plus standard care",
+              "comparator": "Standard care alone",
+              "data": {
+                "intervention": {
+                  "text": "1/3 (33.3%)",
+                  "events": 1,
+                  "n": 3,
+                  "percent": 33.3
+                },
+                "comparator": {
+                  "text": "2/2 (100%)",
+                  "events": 2,
+                  "n": 2,
+                  "percent": 100
+                },
+                "effect": {
+                  "text": "RR 0.45 (95% CI 0.12 to 1.76), p = 0.25",
+                  "measure": "RR",
+                  "estimate": 0.45,
+                  "ci95": [
+                    0.12,
+                    1.76
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.25
+                }
+              },
+              "testing_note": "p value from an unconditional exact test (CSZ method) calculated by IQWiG"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "trial_id": "SOLIDARITY",
+      "registry_id": null,
+      "role": "Submitted by the company but not used by the G-BA",
+      "design": {
+        "phase": null,
+        "randomised": true,
+        "masking": "open-label",
+        "population": "Adults in hospital with COVID-19",
+        "eligibility": "Adults in hospital with COVID-19",
+        "interventions": [
+          "Remdesivir"
+        ],
+        "trial_control_arms": [
+          "Not described in the G-BA documents"
+        ],
+        "randomised_n": null,
+        "randomised_by_arm": [],
+        "treated_by_arm": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "verification_access": null
+      },
+      "paper_gap": "The paper was not extracted, because the G-BA did not use this trial.",
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "hierarchy_gap": "The G-BA documents do not describe the order of the endpoints.",
+      "endpoints": [],
+      "exclusion_reason": "There were no analyses by type of oxygen support, which the assessment needed. The trial ran at 405 centres in 30 countries, some without care comparable to that in Germany, which further limited transferability."
+    }
+  ],
+  "additional_evidence": [
+    {
+      "evidence_id": "META-LFO",
+      "type": "meta_analysis",
+      "question": "Does remdesivir improve survival and recovery in adults on low-flow oxygen?",
+      "population": "Adults on low-flow oxygen at the start of treatment",
+      "period": null,
+      "intervention": "Remdesivir plus standard care",
+      "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+      "methodology": {
+        "method": "Fixed-effect meta-analysis (Mantel-Haenszel) of ACTT-1 and GS5774-A, with CAP-2 added as a trial with moderate certainty of results. Results were summarised in words where pooling was not appropriate.",
+        "common_comparator": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "contributing_studies": [
+        {
+          "trial_id": "ACTT-1",
+          "role": "High certainty of results",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "GS5774-A",
+          "role": "High certainty of results; 5-day and 10-day arms combined",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "CAP-2",
+          "role": "Moderate certainty of results; whole trial used, as 17% of patients were wrongly included",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "gba_acceptance": {
+        "status": "accepted_with_limitations",
+        "reason": "The G-BA derived an advantage in recovery from the pooled results. It could not use the mortality results, because the three trials were too different.",
+        "limitations": [
+          "It is uncertain whether standard care in the trials matched current care, above all in the use of dexamethasone.",
+          "CAP-2 has no analysis by type of oxygen support."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-665-01"
+      ],
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "ALL_CAUSE_MORTALITY",
+          "label": "All-cause mortality",
+          "analyses": [
+            {
+              "id": "GBA_META_OS_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment, trials with high certainty of results (ACTT-1 and GS5774-A)",
+              "measurement": "Deaths from any cause by the end of the study",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": {
+                "effect": {
+                  "text": "RR 0.28 (95% CI 0.14 to 0.56), p < 0.001",
+                  "measure": "RR",
+                  "estimate": 0.28,
+                  "ci95": [
+                    0.14,
+                    0.56
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "pooling_note": "Pooled result; the decision prints no combined patient counts."
+            },
+            {
+              "id": "GBA_META_OS3_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment, all three trials (ACTT-1, GS5774-A and CAP-2)",
+              "measurement": "Deaths from any cause by the end of the study",
+              "status": "unusable",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": null,
+              "gap_reason": "No pooled estimate, because the results of the three trials differ markedly (heterogeneity p = 0.021)."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "RECOVERY",
+          "label": "Recovery",
+          "source_term": "Erholung",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_META_REC14_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment, trials with high certainty of results (ACTT-1 and GS5774-A)",
+              "measurement": "Recovery by day 14 or 15",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": {
+                "effect": {
+                  "text": "RR 1.22 (95% CI 1.08 to 1.38), p = 0.002",
+                  "measure": "RR",
+                  "estimate": 1.22,
+                  "ci95": [
+                    1.08,
+                    1.38
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.002
+                }
+              },
+              "pooling_note": "Pooled result; the decision prints no combined patient counts."
+            },
+            {
+              "id": "GBA_META_REC14_3_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment, all three trials (ACTT-1, GS5774-A and CAP-2)",
+              "measurement": "Recovery by day 14 or 15",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": {
+                "effect": {
+                  "measure": "RR",
+                  "estimate": null,
+                  "text": "Not statistically significant; no pooled estimate printed"
+                }
+              },
+              "pooling_note": "Pooled result; the decision prints no combined patient counts."
+            },
+            {
+              "id": "GBA_META_RECEND_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment, trials with high certainty of results (ACTT-1 and GS5774-A)",
+              "measurement": "Recovery by the end of the study",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": {
+                "effect": {
+                  "text": "RR 1.18 (95% CI 1.09 to 1.28), p < 0.001",
+                  "measure": "RR",
+                  "estimate": 1.18,
+                  "ci95": [
+                    1.09,
+                    1.28
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "pooling_note": "Pooled result; the decision prints no combined patient counts."
+            },
+            {
+              "id": "GBA_META_RECEND_3_a",
+              "source": "reasons",
+              "source_url": "https://www.g-ba.de/downloads/40-268-7846/2021-09-16_AM-RL-XII_Remdesivir_D-665_TrG.pdf#page=9",
+              "locator": "Reasons p. 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment, all three trials (ACTT-1, GS5774-A and CAP-2)",
+              "measurement": "Recovery by the end of the study",
+              "status": "reported",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": {
+                "effect": {
+                  "text": "RR 1.17 (95% CI 1.01 to 1.36)",
+                  "measure": "RR",
+                  "estimate": 1.17,
+                  "ci95": [
+                    1.01,
+                    1.36
+                  ]
+                }
+              },
+              "pooling_note": "Pooled result; the decision prints no combined patient counts.",
+              "testing_note": "Described as statistically significant; no p value is printed."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "HRQOL",
+          "label": "Health-related quality of life (HRQoL)",
+          "analyses": [
+            {
+              "id": "GBA_META_HRQOL_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment",
+              "measurement": "Health-related quality of life",
+              "status": "unavailable",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": null,
+              "gap_reason": "Quality of life was not recorded in the included studies."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "GBA_META_AE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=8",
+              "locator": "Decision p. 8, 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment",
+              "measurement": "Patients with any adverse event",
+              "status": "unusable",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": null,
+              "gap_reason": "No usable data. The studies recorded many events caused by COVID-19 itself, such as respiratory failure, as adverse events."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "GBA_META_SAE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment",
+              "measurement": "Patients with a serious adverse event",
+              "status": "unusable",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": null,
+              "gap_reason": "No usable data. The studies recorded many events caused by COVID-19 itself, such as respiratory failure, as adverse events."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "GBA_META_STOP_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on low-flow oxygen at the start of treatment",
+              "measurement": "Patients who stopped treatment because of adverse events",
+              "status": "unusable",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": null,
+              "gap_reason": "No usable data. The studies recorded many events caused by COVID-19 itself, such as respiratory failure, as adverse events."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "evidence_id": "META-HFO",
+      "type": "meta_analysis",
+      "question": "Does remdesivir improve survival and recovery in adults on high-flow oxygen or non-invasive ventilation?",
+      "population": "Adults on high-flow oxygen or non-invasive ventilation at the start of treatment",
+      "period": null,
+      "intervention": "Remdesivir plus standard care",
+      "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+      "methodology": {
+        "method": "Meta-analysis of ACTT-1 and GS5774-A; for recovery with a fixed effect (Mantel-Haenszel). GS5774-A contributed only 3 and 2 patients per arm.",
+        "common_comparator": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "contributing_studies": [
+        {
+          "trial_id": "ACTT-1",
+          "role": "Almost all patients",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "GS5774-A",
+          "role": "3 patients on remdesivir and 2 on standard care alone",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "gba_acceptance": {
+        "status": "rejected",
+        "reason": "The results were shown but not used for the assessment. Dexamethasone is an essential part of treatment in these patients, and it is highly uncertain whether enough of them received it.",
+        "limitations": [
+          "Data on dexamethasone use exist only for the whole trial populations."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-665-02"
+      ],
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "ALL_CAUSE_MORTALITY",
+          "label": "All-cause mortality",
+          "analyses": [
+            {
+              "id": "GBA_META_OS_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on high-flow oxygen or non-invasive ventilation at the start of treatment",
+              "measurement": "Deaths from any cause by the end of the study",
+              "status": "unusable",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": null,
+              "gap_reason": "The G-BA showed this result but did not use it, because it was highly uncertain whether patients received enough dexamethasone."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "RECOVERY",
+          "label": "Recovery",
+          "source_term": "Erholung",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_META_REC14_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on high-flow oxygen or non-invasive ventilation at the start of treatment",
+              "measurement": "Recovery by day 14 or 15",
+              "status": "unusable",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": null,
+              "gap_reason": "The G-BA showed this result but did not use it, because it was highly uncertain whether patients received enough dexamethasone."
+            },
+            {
+              "id": "GBA_META_RECEND_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on high-flow oxygen or non-invasive ventilation at the start of treatment",
+              "measurement": "Recovery by the end of the study",
+              "status": "unusable",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": null,
+              "gap_reason": "The G-BA showed this result but did not use it, because it was highly uncertain whether patients received enough dexamethasone."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "HRQOL",
+          "label": "Health-related quality of life (HRQoL)",
+          "analyses": [
+            {
+              "id": "GBA_META_HRQOL_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on high-flow oxygen or non-invasive ventilation at the start of treatment",
+              "measurement": "Health-related quality of life",
+              "status": "unavailable",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": null,
+              "gap_reason": "Quality of life was not recorded in the included studies."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "GBA_META_AE_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=8",
+              "locator": "Decision p. 8, 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on high-flow oxygen or non-invasive ventilation at the start of treatment",
+              "measurement": "Patients with any adverse event",
+              "status": "unusable",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": null,
+              "gap_reason": "No usable data. The studies recorded many events caused by COVID-19 itself, such as respiratory failure, as adverse events."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "GBA_META_SAE_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on high-flow oxygen or non-invasive ventilation at the start of treatment",
+              "measurement": "Patients with a serious adverse event",
+              "status": "unusable",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": null,
+              "gap_reason": "No usable data. The studies recorded many events caused by COVID-19 itself, such as respiratory failure, as adverse events."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "GBA_META_STOP_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2021-04-01-D-665-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "meta_analysis",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff is given. The study end was day 28 (CAP-2, GS5774-A) or day 29 (ACTT-1).",
+              "population": "Adults on high-flow oxygen or non-invasive ventilation at the start of treatment",
+              "measurement": "Patients who stopped treatment because of adverse events",
+              "status": "unusable",
+              "intervention": "Remdesivir plus standard care",
+              "comparator": "Placebo plus standard care, or standard care alone (GS5774-A)",
+              "data": null,
+              "gap_reason": "No usable data. The studies recorded many events caused by COVID-19 itself, such as respiratory failure, as adverse events."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-04-01-D-665-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": null,
+      "intervention": {
+        "options": [
+          {
+            "name": "Remdesivir",
+            "low": 3284.4,
+            "high": 6021.4,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Treatment of physician's choice",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Treatment of physician's choice",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Remdesivir is sold only as a hospital pack. The cost is based on the hospital purchase price of that pack, as stated by the company, plus 19% value added tax, with no statutory rebates. The decision gives no price date."
+    },
+    {
+      "group_id": "DE-GBA-2021-04-01-D-665-02",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": null,
+      "intervention": {
+        "options": [
+          {
+            "name": "Remdesivir",
+            "low": 3284.4,
+            "high": 6021.4,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Treatment of physician's choice",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Treatment of physician's choice",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Remdesivir is sold only as a hospital pack. The cost is based on the hospital purchase price of that pack, as stated by the company, plus 19% value added tax, with no statutory rebates. The decision gives no price date."
+    },
+    {
+      "group_id": "DE-GBA-2021-04-01-D-665-03",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": null,
+      "intervention": {
+        "options": [
+          {
+            "name": "Remdesivir",
+            "low": 3284.4,
+            "high": 6021.4,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Treatment of physician's choice",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Treatment of physician's choice",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Remdesivir is sold only as a hospital pack. The cost is based on the hospital purchase price of that pack, as stated by the company, plus 19% value added tax, with no statutory rebates. The decision gives no price date."
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2021-04-01-D-665-S01",
+      "level": 1,
+      "category": "clinical",
+      "action": "audit",
+      "issue": "Pooled result for recovery at the end of the study is reported differently",
+      "note": "For all three trials together, the decision states only that the result was summarised qualitatively. The reasons give a pooled relative risk of 1.17 (95% confidence interval 1.01 to 1.36).",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "field_paths": [],
+      "handling": "The pooled figure is stored with the reasons as its source. It does not conflict with the ruling."
+    },
+    {
+      "id": "DE-GBA-2021-04-01-D-665-S02",
+      "level": 1,
+      "category": "editorial",
+      "action": "audit",
+      "issue": "Trial name misspelt",
+      "note": "The reasons once write ATCC-1 where the trial ACTT-1 is meant.",
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "field_paths": [],
+      "handling": "Recorded as ACTT-1 throughout."
+    }
+  ],
+  "extraction_errors": [
+    {
+      "origin": "extraction_error",
+      "scope": "Group a, mortality: impact on the rating",
+      "id": "DE-GBA-2021-04-01-D-665-edit-1",
+      "status": "corrected",
+      "handling": "Was not_stated. The G-BA names the heterogeneous mortality data as one of the uncertainties behind the hint, in the same sentence as the unusable side-effect data, which the record already marks as reduces. The tag stays Not usable.",
+      "field_paths": [
+        "/patient_groups/0/endpoint_assessments/0/rating_impact"
+      ],
+      "before": {
+        "/patient_groups/0/endpoint_assessments/0/rating_impact": "not_stated"
+      },
+      "after": {
+        "/patient_groups/0/endpoint_assessments/0/rating_impact": "reduces"
+      },
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "Group a, mortality: reason",
+      "id": "DE-GBA-2021-04-01-D-665-edit-2",
+      "status": "corrected",
+      "handling": "The reason left out that the G-BA counted the heterogeneous mortality results among the uncertainties of its overall assessment.",
+      "field_paths": [
+        "/patient_groups/0/endpoint_assessments/0/agency_reason"
+      ],
+      "before": {
+        "/patient_groups/0/endpoint_assessments/0/agency_reason": "Pooled results of ACTT-1 and GS5774-A favoured remdesivir, but CAP-2 showed no advantage. Because the trials differed so much and the use of the comparator treatment was uncertain, the G-BA could not use the mortality data."
+      },
+      "after": {
+        "/patient_groups/0/endpoint_assessments/0/agency_reason": "Pooled results of ACTT-1 and GS5774-A favoured remdesivir, but CAP-2 showed no advantage. Because the trials differed so much and the use of the comparator treatment was uncertain, the G-BA could not use the mortality data. It named these conflicting results as one of the uncertainties in its overall assessment."
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "Group a, mortality: pages",
+      "id": "DE-GBA-2021-04-01-D-665-edit-3",
+      "status": "corrected",
+      "handling": "Pages 13 and 14 of the reasons, which support the corrected impact, were missing.",
+      "field_paths": [
+        "/patient_groups/0/endpoint_assessments/0/references"
+      ],
+      "before": {
+        "/patient_groups/0/endpoint_assessments/0/references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "after": {
+        "/patient_groups/0/endpoint_assessments/0/references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11,
+              13,
+              14
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "Group a, cost note",
+      "id": "DE-GBA-2021-04-01-D-665-edit-4",
+      "status": "corrected",
+      "handling": "The note called it the company's purchase price. The source means the purchase price of the hospital pack as reported by the company.",
+      "field_paths": [
+        "/economic_evidence/0/note"
+      ],
+      "before": {
+        "/economic_evidence/0/note": "Remdesivir is sold only as a hospital pack. The cost is based on the company's purchase price for that pack plus 19% value added tax, with no statutory rebates. The decision gives no price date."
+      },
+      "after": {
+        "/economic_evidence/0/note": "Remdesivir is sold only as a hospital pack. The cost is based on the hospital purchase price of that pack, as stated by the company, plus 19% value added tax, with no statutory rebates. The decision gives no price date."
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "Group b, cost note",
+      "id": "DE-GBA-2021-04-01-D-665-edit-5",
+      "status": "corrected",
+      "handling": "The note called it the company's purchase price. The source means the purchase price of the hospital pack as reported by the company.",
+      "field_paths": [
+        "/economic_evidence/1/note"
+      ],
+      "before": {
+        "/economic_evidence/1/note": "Remdesivir is sold only as a hospital pack. The cost is based on the company's purchase price for that pack plus 19% value added tax, with no statutory rebates. The decision gives no price date."
+      },
+      "after": {
+        "/economic_evidence/1/note": "Remdesivir is sold only as a hospital pack. The cost is based on the hospital purchase price of that pack, as stated by the company, plus 19% value added tax, with no statutory rebates. The decision gives no price date."
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "Group c, cost note",
+      "id": "DE-GBA-2021-04-01-D-665-edit-6",
+      "status": "corrected",
+      "handling": "The note called it the company's purchase price. The source means the purchase price of the hospital pack as reported by the company.",
+      "field_paths": [
+        "/economic_evidence/2/note"
+      ],
+      "before": {
+        "/economic_evidence/2/note": "Remdesivir is sold only as a hospital pack. The cost is based on the company's purchase price for that pack plus 19% value added tax, with no statutory rebates. The decision gives no price date."
+      },
+      "after": {
+        "/economic_evidence/2/note": "Remdesivir is sold only as a hospital pack. The cost is based on the hospital purchase price of that pack, as stated by the company, plus 19% value added tax, with no statutory rebates. The decision gives no price date."
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15
+          ]
+        }
+      ]
+    }
+  ],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/671/",
+      "sha256": "baccd06ca8c4e7a23f95870a640fcfe33dd752576730ec2f4841f7ad0f1f27d3"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5021/2021-09-16_AM-RL-XII_Remdesivir_D-665_BAnz.pdf",
+      "sha256": "0d58d85538c4e3ff6d2a01772948609232a38e59c86445435b454f19cf27ce98",
+      "pages": 11
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7846/2021-09-16_AM-RL-XII_Remdesivir_D-665_TrG.pdf",
+      "sha256": "a705ac177e404844673f249c626e20911a757cdaef203e3bbad464aea3dd113f",
+      "pages": 18
+    }
+  }
+}

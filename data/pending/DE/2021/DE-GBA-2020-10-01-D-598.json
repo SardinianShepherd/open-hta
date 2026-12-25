@@ -1,0 +1,3494 @@
+{
+  "record_id": "DE-GBA-2020-10-01-D-598",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Imbruvica",
+    "indication": "Adults with previously untreated chronic lymphocytic leukaemia (CLL)",
+    "patient_groups": 3,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 3,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Imbruvica",
+    "active_substance": "Ibrutinib",
+    "active_substance_de": "Ibrutinib",
+    "company": "Janssen-Cilag GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Chronic lymphocytic leukaemia",
+    "regimen": "Ibrutinib in combination with rituximab",
+    "population": "Adults with previously untreated chronic lymphocytic leukaemia (CLL)",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": "Previously untreated",
+    "approved_wording_de": "IMBRUVICA als Einzelsubstanz oder in Kombination mit Rituximab oder Obinutuzumab ist indiziert zur Behandlung erwachsener Patienten mit nicht vorbehandelter chronischer lymphatischer Leukämie (CLL)",
+    "decision_scope_de": "IMBRUVICA in Kombination mit Rituximab ist indiziert zur Behandlung erwachsener Patienten mit nicht vorbehandelter chronischer lymphatischer Leukämie (CLL)",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "authorisation_date": "2020-08-28",
+    "indication_extension_date": "2020-08-28"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2020-10-01-D-598",
+    "procedure_start": "2020-10-01",
+    "decision_date": "2021-04-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4771/",
+    "scope": "indication_extension",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication",
+    "amendments": [
+      {
+        "date": "2024-01-18",
+        "effective_date": "2024-01-18",
+        "change": "The time limit of 1 April 2024 for group a was removed, so the decision now applies without a time limit. Suitability for FCR is now also judged by IGHV status and complex karyotype. This would leave fewer than 30 patients per arm of ECOG-E1912, too few for meaningful survival data. The rating itself did not change.",
+        "references": [
+          {
+            "source": "amendment",
+            "pdf_pages": [
+              1,
+              2
+            ]
+          },
+          {
+            "source": "amendment_reasons",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults with previously untreated chronic lymphocytic leukaemia (CLL)",
+    "split_by_agency": true,
+    "number_of_groups": 3,
+    "group_ids": [
+      "DE-GBA-2020-10-01-D-598-01",
+      "DE-GBA-2020-10-01-D-598-02",
+      "DE-GBA-2020-10-01-D-598-03"
+    ],
+    "segmentation_criteria": [
+      "Suitability for fludarabine plus cyclophosphamide and rituximab (FCR)",
+      "17p deletion or TP53 mutation",
+      "Chemoimmunotherapy unsuitable for other reasons"
+    ],
+    "segmentation_rationale": "Guidelines recommend FCR for physically fit patients without 17p deletion or TP53 mutation, and a chemotherapy drug plus a CD20 antibody when FCR is not an option. Patients with 17p deletion or TP53 mutation generally respond poorly to chemoimmunotherapy, so the guidelines clearly recommend ibrutinib. The G-BA also considers ibrutinib appropriate when chemoimmunotherapy is unsuitable for other reasons.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2020-10-01-D-598-01",
+      "label": "a",
+      "short_label": "Suitable for FCR",
+      "population": "Adults with previously untreated chronic lymphocytic leukaemia for whom fludarabine plus cyclophosphamide and rituximab (FCR) is an option",
+      "population_de": "Erwachsene Patienten mit nicht vorbehandelter chronischer lymphatischer Leukämie, für die eine Therapie mit Fludarabin in Kombination mit Cyclophosphamid und Rituximab (FCR) infrage kommt",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "The G-BA calls the derivation uncertain. The figure for this group tends to be too high.",
+        "low": 1810,
+        "high": 1810,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ECOG-E1912"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA used a subpopulation of ECOG-E1912 that was suitable for FCR: 141 patients on ibrutinib plus rituximab and 65 on FCR.",
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen beträchtlichen Zusatznutzen",
+        "extent": "considerable",
+        "certainty_grade": "hint",
+        "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              10
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA found a hint of a considerable added benefit of ibrutinib plus rituximab over fludarabine plus cyclophosphamide and rituximab (FCR). Overall survival was clearly better, and advantages predominated in side effects, although bleeding was a disadvantage. The certainty is only a hint because very few patients had died, side effects could be compared only for the first 9 months, and the arms of the subpopulation differed in disease duration.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "ECOG-E1912",
+          "analysis_ids": [
+            "GBA_OS_MAIN_2",
+            "GBA_OS_SENS_2",
+            "GBA_OS_MAIN_1"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "The G-BA rated the survival advantage as a clear therapeutic improvement because of the size of the effect, although very few deaths had occurred.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "PFS",
+          "evidence_id": "ECOG-E1912",
+          "analysis_ids": [
+            "GBA_PFS"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "The result favoured ibrutinib plus rituximab. It did not count towards the rating because members of the G-BA hold different views on whether this endpoint matters to patients.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "FACT_LEU_TOI",
+          "evidence_id": "ECOG-E1912",
+          "analysis_ids": [
+            "GBA_FACT_LEU_TOI",
+            "GBA_FACT_PWB",
+            "GBA_FACT_FWB",
+            "GBA_FACT_LEU"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "There was no statistically significant difference between the arms, so the G-BA saw neither an advantage nor a disadvantage. Questionnaire return rates differed between the arms, which adds uncertainty.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "ECOG-E1912",
+          "analysis_ids": [
+            "GBA_HRQOL"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No quality-of-life data were available. The G-BA assigned the FACT-Leu Trial Outcome Index to morbidity because the social and emotional modules had been left out.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "ECOG-E1912",
+          "analysis_ids": [
+            "GBA_SEVERE_AE"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "The time-to-event analysis showed a statistically significant advantage. The G-BA counted it among the advantages in side effects, but only for the first 9 months after randomisation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "ECOG-E1912",
+          "analysis_ids": [
+            "GBA_AE_STOP"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "The time-to-event analysis showed a statistically significant advantage, which the G-BA counted among the advantages in side effects. The comparison holds only for the first 9 months.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SPECIFIC_AE",
+          "evidence_id": "ECOG-E1912",
+          "analysis_ids": [
+            "GBA_URTI",
+            "GBA_NAUSEA",
+            "GBA_CONSTIPATION",
+            "GBA_VOMITING",
+            "GBA_APPETITE",
+            "GBA_POLLAKIURIA",
+            "GBA_LYMPHO_DOWN",
+            "GBA_LEUKO_DOWN",
+            "GBA_FEBRILE_NEUTROPENIA",
+            "GBA_PLATELETS_DOWN",
+            "GBA_HYPERGLYCAEMIA"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Eleven specific adverse events showed statistically significant advantages, including nausea, vomiting and febrile neutropenia. The G-BA concluded that advantages predominated among the specific adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "BLEEDING",
+          "evidence_id": "ECOG-E1912",
+          "analysis_ids": [
+            "GBA_BLEEDING",
+            "GBA_CONTUSION"
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated",
+          "agency_reason": "Bleeding and contusion showed statistically significant disadvantages for ibrutinib plus rituximab. The G-BA still found that advantages predominated in side effects overall.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_WHITE_CELL_INCREASE",
+          "evidence_id": "ECOG-E1912",
+          "analysis_ids": [
+            "GBA_LEUKOCYTOSIS",
+            "GBA_LYMPHO_UP"
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated",
+          "agency_reason": "Severe leukocytosis and severe increases in lymphocyte count showed statistically significant disadvantages. The G-BA still found that advantages predominated in side effects overall.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "INFECTIONS",
+          "evidence_id": "ECOG-E1912",
+          "analysis_ids": [
+            "GBA_INFECTIONS"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "The decision table shows no statistically significant difference for infections and infestations as a whole. The reasons do not comment on it.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_BLEEDING",
+          "evidence_id": "ECOG-E1912",
+          "analysis_ids": [
+            "GBA_SEVERE_BLEEDING"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No time-to-event analysis was possible because no patient in the FCR arm had an event.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_CARDIAC_DISORDERS",
+          "evidence_id": "ECOG-E1912",
+          "analysis_ids": [
+            "GBA_CARDIAC"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No time-to-event analysis was possible because no patient in the FCR arm had an event. Eleven patients in the ibrutinib arm did.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "ECOG-E1912",
+          "analysis_ids": [
+            "GBA_SAE"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No analyses of serious adverse events were available.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "ECOG-E1912",
+          "analysis_ids": [
+            "GBA_AE"
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Total adverse events are shown for information only. Every patient in both arms had at least one, so the result favoured neither arm and did not count towards the rating.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "Clear advantage in overall survival, rated as a clear therapeutic improvement because of the size of the effect.",
+          "Advantages predominated in side effects: severe adverse events, treatment discontinuation because of adverse events, and most specific adverse events."
+        ],
+        "limitations": [
+          "The survival result rests on very few deaths.",
+          "Side effects could be compared only for the first 9 months after randomisation because observation in the FCR arm was short.",
+          "The open-label design leads to a high risk of bias for all endpoints except overall survival and severe adverse events.",
+          "Questionnaire return rates for the FACT-Leu Trial Outcome Index differed between the arms.",
+          "Forming the subpopulation left the arms unbalanced in disease duration at study entry."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall survival (OS)",
+            "text": "By the second data cutoff in August 2019, none of the 141 patients on ibrutinib plus rituximab had died, compared with 7 of 65 on FCR. A hazard ratio could be calculated only by simulating one event in the ibrutinib arm (hazard ratio 0.06, 95% confidence interval 0.01 to 0.48). The G-BA pointed out that few events had occurred. Because of the size of the effect, it still rated the advantage as a clear therapeutic improvement.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Progression-free survival (PFS)",
+            "text": "Progression-free survival was the primary endpoint of the study and favoured ibrutinib plus rituximab (hazard ratio 0.25). Progression was judged mainly by laboratory, imaging and blood tests. Members of the G-BA hold different views on whether this endpoint matters to patients, so it did not affect the overall conclusion.",
+            "endpoint_codes": [
+              "PFS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Side effects",
+            "text": "Severe adverse events occurred later with ibrutinib plus rituximab (hazard ratio 0.71), and the analysis of treatment discontinuation because of adverse events also favoured it (hazard ratio 0.29). Eleven specific adverse events, such as nausea, vomiting and febrile neutropenia, showed advantages. Bleeding, contusion, severe leukocytosis and severe increases in lymphocyte count showed disadvantages. Overall, the G-BA found that advantages predominated.",
+            "endpoint_codes": [
+              "SEVERE_AE",
+              "AE_STOP",
+              "SPECIFIC_AE",
+              "BLEEDING",
+              "SEVERE_WHITE_CELL_INCREASE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Symptoms and quality of life",
+            "text": "The FACT-Leu Trial Outcome Index, a questionnaire on physical, functional and leukaemia-related well-being, showed no statistically significant difference. The G-BA counted it as morbidity because the social and emotional modules had not been used. No data on quality of life were therefore available.",
+            "endpoint_codes": [
+              "FACT_LEU_TOI",
+              "HRQOL"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Certainty of the evidence",
+            "text": "The G-BA graded the certainty as a hint. The survival result rests on very few events. Median observation of side effects was 34.1 months with ibrutinib plus rituximab but only 4.8 months with FCR, so comparisons hold only for the first 9 months. The arms of the subpopulation also differed in disease duration at study entry, and the study was open-label.",
+            "endpoint_codes": [
+              "OS",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          3,
+          5
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2020-10-01-D-598-02",
+      "label": "b",
+      "short_label": "Not suitable for FCR",
+      "population": "Adults with previously untreated chronic lymphocytic leukaemia for whom fludarabine plus cyclophosphamide and rituximab (FCR) is not an option",
+      "population_de": "Erwachsene Patienten mit nicht vorbehandelter chronischer lymphatischer Leukämie, für die eine Therapie mit FCR nicht infrage kommt",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "The G-BA calls the derivation uncertain. The figure for this group tends to be too low, because the figure for the FCR-suitable group tends to be too high.",
+        "low": 810,
+        "high": 810,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Bendamustine plus rituximab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Chlorambucil plus rituximab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Chlorambucil plus obinutuzumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/2"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The company submitted no data suitable for assessing this group.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Bendamustine plus rituximab, or chlorambucil plus rituximab or obinutuzumab",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of ibrutinib plus rituximab is not proven for patients who cannot have fludarabine plus cyclophosphamide and rituximab. The appropriate comparator was bendamustine plus rituximab, or chlorambucil plus rituximab or obinutuzumab. The company submitted no data suitable for this comparison, so neither benefits nor harms could be assessed.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No data suitable for a comparison with the appropriate comparator were submitted."
+        ],
+        "limitations": [],
+        "decision_rationale": [
+          {
+            "topic": "No suitable data",
+            "text": "The company submitted no data that could be used to compare ibrutinib plus rituximab with the appropriate comparator, bendamustine plus rituximab, or chlorambucil plus rituximab or obinutuzumab. The decision therefore reports no results for mortality, morbidity, quality of life or side effects. An added benefit is not proven.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  12
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The company submitted no data suitable for assessing the added benefit against the appropriate comparator. The decision states that no data are available for mortality, morbidity, quality of life or side effects.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              12
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2020-10-01-D-598-03",
+      "label": "c",
+      "short_label": "17p deletion, TP53 mutation or chemoimmunotherapy unsuitable",
+      "population": "Adults with previously untreated chronic lymphocytic leukaemia who have a 17p deletion or TP53 mutation (or both), or for whom chemoimmunotherapy is unsuitable for other reasons",
+      "population_de": "Erwachsene Patienten mit nicht vorbehandelter chronischer lymphatischer Leukämie mit 17p-Deletion und/oder TP53-Mutation oder für die eine Chemo-Immuntherapie aus anderen Gründen nicht angezeigt ist",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "The G-BA calls the derivation uncertain. The figure for this group tends to be too low, because the figure for the FCR-suitable group tends to be too high.",
+        "low": 470,
+        "high": 470,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Ibrutinib",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/2/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The company submitted no data suitable for assessing this group.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Ibrutinib alone",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of ibrutinib plus rituximab is not proven for patients with a 17p deletion or TP53 mutation, or for whom chemoimmunotherapy is unsuitable for other reasons. The appropriate comparator was ibrutinib alone. The company submitted no data suitable for this comparison, so neither benefits nor harms could be assessed.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No data suitable for a comparison with the appropriate comparator were submitted."
+        ],
+        "limitations": [],
+        "decision_rationale": [
+          {
+            "topic": "No suitable data",
+            "text": "The company submitted no data that could be used to compare ibrutinib plus rituximab with the appropriate comparator, ibrutinib alone. The decision therefore reports no results for mortality, morbidity, quality of life or side effects. An added benefit is not proven.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The company submitted no data suitable for assessing the added benefit against the appropriate comparator. The decision states that no data are available for mortality, morbidity, quality of life or side effects.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              13
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "ECOG-E1912",
+      "registry_id": "NCT02048813",
+      "role": "Pivotal trial for group a; the G-BA used the subpopulation suitable for FCR",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "open-label",
+        "population": "Adults with previously untreated chronic lymphocytic leukaemia or small lymphocytic lymphoma who needed treatment",
+        "eligibility": "Patients were 70 years of age or younger. A 17p deletion was an exclusion criterion. The G-BA's subpopulation had to have unmutated TP53, creatinine clearance of at least 70 ml/min, age up to 65 years, ECOG performance status below 2, a Cumulative Illness Rating Scale score of up to 6, at least 100,000 platelets per microlitre and haemoglobin of at least 10 g/dl.",
+        "interventions": [
+          "Ibrutinib until disease progression or unacceptable toxicity, plus rituximab in cycles 2 to 7"
+        ],
+        "trial_control_arms": [
+          "Fludarabine plus cyclophosphamide and rituximab for 6 cycles"
+        ],
+        "randomised_n": 529,
+        "randomised_by_arm": [
+          {
+            "arm": "Ibrutinib plus rituximab",
+            "n": 354
+          },
+          {
+            "arm": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+            "n": 175
+          }
+        ],
+        "treated_by_arm": [
+          {
+            "arm": "Ibrutinib plus rituximab",
+            "n": 352
+          },
+          {
+            "arm": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+            "n": 158
+          }
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods and Results"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1056/nejmoa1817073",
+        "publication_title": "Ibrutinib-Rituximab or Chemoimmunotherapy for Chronic Lymphocytic Leukemia.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "OS"
+      ],
+      "hierarchy_gap": "Only the abstract of the main publication was available. It names progression-free survival as the primary endpoint and overall survival as a secondary endpoint; further secondary endpoints are not listed.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "PFS",
+          "label": "Progression-free survival (PFS)",
+          "analyses": [
+            {
+              "id": "P_PFS_ALL",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1817073",
+              "locator": "Abstract, Results",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "Planned interim analysis; median follow-up 33.6 months. The abstract gives no calendar cutoff.",
+              "population": "All randomised patients",
+              "measurement": "Progression-free survival at 3 years; progression or death",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "89.4%",
+                  "n": 354,
+                  "percent": 89.4
+                },
+                "comparator": {
+                  "text": "72.9%",
+                  "n": 175,
+                  "percent": 72.9
+                },
+                "effect": {
+                  "text": "HR 0.35 (95% CI 0.22 to 0.56), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.35,
+                  "ci95": [
+                    0.22,
+                    0.56
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "P_PFS_IGHV_UNMUT",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1817073",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Planned interim analysis; median follow-up 33.6 months. The abstract gives no calendar cutoff.",
+              "population": "Patients without IGHV mutation (subgroup)",
+              "measurement": "Progression-free survival at 3 years; progression or death",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "90.7%",
+                  "percent": 90.7
+                },
+                "comparator": {
+                  "text": "62.5%",
+                  "percent": 62.5
+                },
+                "effect": {
+                  "text": "HR 0.26 (95% CI 0.14 to 0.5)",
+                  "measure": "HR",
+                  "estimate": 0.26,
+                  "ci95": [
+                    0.14,
+                    0.5
+                  ]
+                }
+              }
+            },
+            {
+              "id": "P_PFS_IGHV_MUT",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1817073",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Planned interim analysis; median follow-up 33.6 months. The abstract gives no calendar cutoff.",
+              "population": "Patients with IGHV mutation (subgroup)",
+              "measurement": "Progression-free survival at 3 years; progression or death",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "87.7%",
+                  "percent": 87.7
+                },
+                "comparator": {
+                  "text": "88%",
+                  "percent": 88.0
+                },
+                "effect": {
+                  "text": "HR 0.44 (95% CI 0.14 to 1.36)",
+                  "measure": "HR",
+                  "estimate": 0.44,
+                  "ci95": [
+                    0.14,
+                    1.36
+                  ]
+                }
+              }
+            },
+            {
+              "id": "GBA_PFS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-02",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Time from randomisation to disease progression or death from any cause",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "17/141 (12.1%) · median not reached",
+                  "events": 17,
+                  "n": 141,
+                  "percent": 12.1,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "23/65 (35.4%) · median 57.3 months",
+                  "events": 23,
+                  "n": 65,
+                  "percent": 35.4,
+                  "median": 57.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    43.99,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.25 (95% CI 0.14 to 0.48), p < 0.0001",
+                  "measure": "HR",
+                  "estimate": 0.25,
+                  "ci95": [
+                    0.14,
+                    0.48
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.0001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "analyses": [
+            {
+              "id": "P_OS_ALL",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1817073",
+              "locator": "Abstract, Results",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "Planned interim analysis; median follow-up 33.6 months. The abstract gives no calendar cutoff.",
+              "population": "All randomised patients",
+              "measurement": "Overall survival at 3 years; death",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "98.8%",
+                  "n": 354,
+                  "percent": 98.8
+                },
+                "comparator": {
+                  "text": "91.5%",
+                  "n": 175,
+                  "percent": 91.5
+                },
+                "effect": {
+                  "text": "HR 0.17 (95% CI 0.05 to 0.54), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.17,
+                  "ci95": [
+                    0.05,
+                    0.54
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_OS_MAIN_2",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-02",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Main analysis, second data cutoff: deaths and time to death",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "0/141 (0%) · median not reached",
+                  "events": 0,
+                  "n": 141,
+                  "percent": 0,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "7/65 (10.8%) · median not reached",
+                  "events": 7,
+                  "n": 65,
+                  "percent": 10.8,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": null,
+                  "text": "HR not calculable, p < 0.001",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_OS_SENS_2",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 7",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-02",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Sensitivity analysis, second data cutoff: one event was simulated in the ibrutinib arm so that a hazard ratio could be calculated",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "1/141 (0.7%) · median not reached",
+                  "events": 1,
+                  "n": 141,
+                  "percent": 0.7,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "7/65 (10.8%) · median not reached",
+                  "events": 7,
+                  "n": 65,
+                  "percent": 10.8,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.06 (95% CI 0.01 to 0.48), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.06,
+                  "ci95": [
+                    0.01,
+                    0.48
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_OS_MAIN_1",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=3",
+              "locator": "Decision p. 3, 4",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Main analysis, first data cutoff: deaths and time to death",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "0/141 (0%) · median not reached",
+                  "events": 0,
+                  "n": 141,
+                  "percent": 0,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "6/65 (9.2%) · median not reached",
+                  "events": 6,
+                  "n": 65,
+                  "percent": 9.2,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": null,
+                  "text": "HR not calculable, p < 0.001",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "FACT_LEU_TOI",
+          "label": "Physical, functional and leukaemia-related well-being (FACT-Leu TOI)",
+          "instrument": "FACT-Leu TOI",
+          "source_term": "FACT-Leu-TOI",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_FACT_LEU_TOI",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "FACT-Leu Trial Outcome Index (total): mean change from baseline over the course of the study; higher values mean better well-being",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "mean change 6",
+                  "n": 139,
+                  "baseline_mean": 93.2,
+                  "baseline_sd": 19.0,
+                  "mean_change": 6.0,
+                  "se": 1.0
+                },
+                "comparator": {
+                  "text": "mean change 8.1",
+                  "n": 64,
+                  "baseline_mean": 93.5,
+                  "baseline_sd": 17.4,
+                  "mean_change": 8.1,
+                  "se": 1.5
+                },
+                "effect": {
+                  "text": "mean difference -2.04 (95% CI -5.58 to 1.5), p = 0.258",
+                  "measure": "mean difference",
+                  "estimate": -2.04,
+                  "ci95": [
+                    -5.58,
+                    1.5
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.258
+                }
+              }
+            },
+            {
+              "id": "GBA_FACT_PWB",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Physical well-being module: mean change from baseline over the course of the study; higher values mean better well-being",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "mean change 0.4",
+                  "n": 140,
+                  "baseline_mean": 22.8,
+                  "baseline_sd": 5.4,
+                  "mean_change": 0.4,
+                  "se": 0.3
+                },
+                "comparator": {
+                  "text": "mean change 0.5",
+                  "n": 65,
+                  "baseline_mean": 23.5,
+                  "baseline_sd": 4.2,
+                  "mean_change": 0.5,
+                  "se": 0.4
+                },
+                "effect": {
+                  "text": "mean difference -0.08 (95% CI -1.11 to 0.95)",
+                  "measure": "mean difference",
+                  "estimate": -0.08,
+                  "ci95": [
+                    -1.11,
+                    0.95
+                  ]
+                }
+              }
+            },
+            {
+              "id": "GBA_FACT_FWB",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Functional well-being module: mean change from baseline over the course of the study; higher values mean better well-being",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "mean change 1.1",
+                  "n": 140,
+                  "baseline_mean": 20.6,
+                  "baseline_sd": 5.7,
+                  "mean_change": 1.1,
+                  "se": 0.3
+                },
+                "comparator": {
+                  "text": "mean change 1.8",
+                  "n": 65,
+                  "baseline_mean": 20.3,
+                  "baseline_sd": 5.5,
+                  "mean_change": 1.8,
+                  "se": 0.4
+                },
+                "effect": {
+                  "text": "mean difference -0.74 (95% CI -1.77 to 0.3)",
+                  "measure": "mean difference",
+                  "estimate": -0.74,
+                  "ci95": [
+                    -1.77,
+                    0.3
+                  ]
+                }
+              }
+            },
+            {
+              "id": "GBA_FACT_LEU",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Leukaemia-specific module: mean change from baseline over the course of the study; higher values mean better well-being",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "mean change 4.5",
+                  "n": 139,
+                  "baseline_mean": 49.6,
+                  "baseline_sd": 9.9,
+                  "mean_change": 4.5,
+                  "se": 0.5
+                },
+                "comparator": {
+                  "text": "mean change 5.9",
+                  "n": 64,
+                  "baseline_mean": 49.8,
+                  "baseline_sd": 9.5,
+                  "mean_change": 5.9,
+                  "se": 0.8
+                },
+                "effect": {
+                  "text": "mean difference -1.41 (95% CI -3.27 to 0.46)",
+                  "measure": "mean difference",
+                  "estimate": -1.41,
+                  "ci95": [
+                    -3.27,
+                    0.46
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "HRQOL",
+          "label": "Health-related quality of life (HRQoL)",
+          "analyses": [
+            {
+              "id": "GBA_HRQOL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=3",
+              "locator": "Decision p. 3, 4",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No result reported.",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Health-related quality of life",
+              "status": "unavailable",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": null,
+              "gap_reason": "Not collected in the study. The FACT-Leu Trial Outcome Index was assigned to morbidity because the social and emotional modules were not used."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "GBA_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "141/141 (100%) · median 1 months",
+                  "events": 141,
+                  "n": 141,
+                  "percent": 100.0,
+                  "median": 1.0,
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "65/65 (100%) · median 1 months",
+                  "events": 65,
+                  "n": 65,
+                  "percent": 100.0,
+                  "median": 1.0,
+                  "unit": "months"
+                },
+                "effect": null,
+                "effect_gap": "The G-BA shows total adverse events for information only, without a comparative estimate."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "GBA_SAE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "No result reported.",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Serious adverse events",
+              "status": "unavailable",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": null,
+              "gap_reason": "No analyses of serious adverse events were available."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "P_SEVERE_AE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1817073",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Planned interim analysis; median follow-up 33.6 months. The abstract gives no calendar cutoff.",
+              "population": "Patients who received study treatment",
+              "measurement": "Adverse events of grade 3 or higher, regardless of attribution",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "282/352 (80.1%)",
+                  "events": 282,
+                  "n": 352,
+                  "percent": 80.1
+                },
+                "comparator": {
+                  "text": "126/158 (79.7%)",
+                  "events": 126,
+                  "n": 158,
+                  "percent": 79.7
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_SEVERE_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "CTCAE grade 3 or higher: patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "126/141 (89.4%) · median 1.9 months",
+                  "events": 126,
+                  "n": 141,
+                  "percent": 89.4,
+                  "median": 1.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.0,
+                    1.9
+                  ]
+                },
+                "comparator": {
+                  "text": "59/65 (90.8%) · median 1 months",
+                  "events": 59,
+                  "n": 65,
+                  "percent": 90.8,
+                  "median": 1.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.0,
+                    1.9
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.71 (95% CI 0.52 to 0.97), p = 0.035",
+                  "measure": "HR",
+                  "estimate": 0.71,
+                  "ci95": [
+                    0.52,
+                    0.97
+                  ],
+                  "absolute_difference": "+0.9 months",
+                  "p_operator": "=",
+                  "p_value": 0.035
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "GBA_AE_STOP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Discontinuation of at least one treatment component because of adverse events: patients with an event and time to event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "15/141 (10.6%) · median not reached",
+                  "events": 15,
+                  "n": 141,
+                  "percent": 10.6,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "8/65 (12.3%) · median not reached",
+                  "events": 8,
+                  "n": 65,
+                  "percent": 12.3,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.29 (95% CI 0.1 to 0.86), p = 0.025",
+                  "measure": "HR",
+                  "estimate": 0.29,
+                  "ci95": [
+                    0.1,
+                    0.86
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.025
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SPECIFIC_AE",
+          "label": "Specific adverse events favouring ibrutinib plus rituximab",
+          "source_term": "Spezifische unerwünschte Ereignisse",
+          "analyses": [
+            {
+              "id": "GBA_URTI",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Upper respiratory tract infection (preferred term, any grade): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "50/141 (35.5%) · median not reached",
+                  "events": 50,
+                  "n": 141,
+                  "percent": 35.5,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    40.5,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "17/65 (26.2%) · median not reached",
+                  "events": 17,
+                  "n": 65,
+                  "percent": 26.2,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.31 (95% CI 0.15 to 0.63), p = 0.001",
+                  "measure": "HR",
+                  "estimate": 0.31,
+                  "ci95": [
+                    0.15,
+                    0.63
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_NAUSEA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Nausea (preferred term, any grade): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "69/141 (48.9%) · median 37.8 months",
+                  "events": 69,
+                  "n": 141,
+                  "percent": 48.9,
+                  "median": 37.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    12.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "45/65 (69.2%) · median 1 months",
+                  "events": 45,
+                  "n": 65,
+                  "percent": 69.2,
+                  "median": 1.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.0,
+                    2.8
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.42 (95% CI 0.28 to 0.62), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.42,
+                  "ci95": [
+                    0.28,
+                    0.62
+                  ],
+                  "absolute_difference": "+36.8 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_CONSTIPATION",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Constipation (preferred term, any grade): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "29/141 (20.6%) · median not reached",
+                  "events": 29,
+                  "n": 141,
+                  "percent": 20.6,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "22/65 (33.8%) · median not reached",
+                  "events": 22,
+                  "n": 65,
+                  "percent": 33.8,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.33 (95% CI 0.18 to 0.61), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.33,
+                  "ci95": [
+                    0.18,
+                    0.61
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_VOMITING",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Vomiting (preferred term, any grade): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "28/141 (19.9%) · median not reached",
+                  "events": 28,
+                  "n": 141,
+                  "percent": 19.9,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "20/65 (30.8%) · median not reached",
+                  "events": 20,
+                  "n": 65,
+                  "percent": 30.8,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.3 (95% CI 0.15 to 0.58), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.3,
+                  "ci95": [
+                    0.15,
+                    0.58
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_APPETITE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Decreased appetite (preferred term, any grade): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "21/141 (14.9%) · median not reached",
+                  "events": 21,
+                  "n": 141,
+                  "percent": 14.9,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "17/65 (26.2%) · median not reached",
+                  "events": 17,
+                  "n": 65,
+                  "percent": 26.2,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.37 (95% CI 0.18 to 0.74), p = 0.005",
+                  "measure": "HR",
+                  "estimate": 0.37,
+                  "ci95": [
+                    0.18,
+                    0.74
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.005
+                }
+              }
+            },
+            {
+              "id": "GBA_POLLAKIURIA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Frequent urination (pollakiuria; preferred term, any grade): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "8/141 (5.7%) · median not reached",
+                  "events": 8,
+                  "n": 141,
+                  "percent": 5.7,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "8/65 (12.3%) · median not reached",
+                  "events": 8,
+                  "n": 65,
+                  "percent": 12.3,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.18 (95% CI 0.05 to 0.63), p = 0.007",
+                  "measure": "HR",
+                  "estimate": 0.18,
+                  "ci95": [
+                    0.05,
+                    0.63
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.007
+                }
+              }
+            },
+            {
+              "id": "GBA_LYMPHO_DOWN",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Decreased lymphocyte count (preferred term, CTCAE grade 3 or higher): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "12/141 (8.5%) · median not reached",
+                  "events": 12,
+                  "n": 141,
+                  "percent": 8.5,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "49/65 (75.4%) · median 2.8 months",
+                  "events": 49,
+                  "n": 65,
+                  "percent": 75.4,
+                  "median": 2.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.9,
+                    3.7
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.03 (95% CI 0.01 to 0.08), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.03,
+                  "ci95": [
+                    0.01,
+                    0.08
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_LEUKO_DOWN",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Decreased white blood cell count (preferred term, CTCAE grade 3 or higher): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "11/141 (7.8%) · median not reached",
+                  "events": 11,
+                  "n": 141,
+                  "percent": 7.8,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "25/65 (38.5%) · median not reached",
+                  "events": 25,
+                  "n": 65,
+                  "percent": 38.5,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    5.6,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "HR 0.06 (95% CI 0.02 to 0.17), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.06,
+                  "ci95": [
+                    0.02,
+                    0.17
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_FEBRILE_NEUTROPENIA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Febrile neutropenia (preferred term, CTCAE grade 3 or higher): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "1/141 (0.7%) · median not reached",
+                  "events": 1,
+                  "n": 141,
+                  "percent": 0.7,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "8/65 (12.3%) · median not reached",
+                  "events": 8,
+                  "n": 65,
+                  "percent": 12.3,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.05 (95% CI 0.01 to 0.41), p = 0.005",
+                  "measure": "HR",
+                  "estimate": 0.05,
+                  "ci95": [
+                    0.01,
+                    0.41
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.005
+                }
+              }
+            },
+            {
+              "id": "GBA_PLATELETS_DOWN",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Decreased platelet count (preferred term, CTCAE grade 3 or higher): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "2/141 (1.4%) · median not reached",
+                  "events": 2,
+                  "n": 141,
+                  "percent": 1.4,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "4/65 (6.2%) · median not reached",
+                  "events": 4,
+                  "n": 65,
+                  "percent": 6.2,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.11 (95% CI 0.01 to 0.97), p = 0.047",
+                  "measure": "HR",
+                  "estimate": 0.11,
+                  "ci95": [
+                    0.01,
+                    0.97
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.047
+                }
+              }
+            },
+            {
+              "id": "GBA_HYPERGLYCAEMIA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Hyperglycaemia (preferred term, CTCAE grade 3 or higher): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "6/141 (4.3%) · median not reached",
+                  "events": 6,
+                  "n": 141,
+                  "percent": 4.3,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "4/65 (6.2%) · median not reached",
+                  "events": 4,
+                  "n": 65,
+                  "percent": 6.2,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.15 (95% CI 0.02 to 0.96), p = 0.045",
+                  "measure": "HR",
+                  "estimate": 0.15,
+                  "ci95": [
+                    0.02,
+                    0.96
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.045
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "BLEEDING",
+          "label": "Bleeding and contusion",
+          "source_term": "Blutungen (SMQ); Kontusion (PT)",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_BLEEDING",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Bleeding (standardised MedDRA query, excluding laboratory terms, any grade): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "66/141 (46.8%) · median 37.7 months",
+                  "events": 66,
+                  "n": 141,
+                  "percent": 46.8,
+                  "median": 37.7,
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "6/65 (9.2%) · median not reached",
+                  "events": 6,
+                  "n": 65,
+                  "percent": 9.2,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 3.46 (95% CI 1.47 to 8.12), p = 0.0044",
+                  "measure": "HR",
+                  "estimate": 3.46,
+                  "ci95": [
+                    1.47,
+                    8.12
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0044
+                }
+              }
+            },
+            {
+              "id": "GBA_CONTUSION",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Contusion (preferred term, any grade): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "41/141 (29.1%) · median not reached",
+                  "events": 41,
+                  "n": 141,
+                  "percent": 29.1,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "3/65 (4.6%) · median not reached",
+                  "events": 3,
+                  "n": 65,
+                  "percent": 4.6,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 4.47 (95% CI 1.36 to 14.7), p = 0.014",
+                  "measure": "HR",
+                  "estimate": 4.47,
+                  "ci95": [
+                    1.36,
+                    14.7
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.014
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_WHITE_CELL_INCREASE",
+          "label": "Severe leukocytosis and increased lymphocyte count",
+          "source_term": "Leukozytose; Lymphozytenzahl erhöht (schwere UEs)",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_LEUKOCYTOSIS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Leukocytosis (preferred term, CTCAE grade 3 or higher): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "21/141 (14.9%) · median not reached",
+                  "events": 21,
+                  "n": 141,
+                  "percent": 14.9,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "1/65 (1.5%) · median not reached",
+                  "events": 1,
+                  "n": 65,
+                  "percent": 1.5,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 8.02 (95% CI 1.07 to 60.28), p = 0.043",
+                  "measure": "HR",
+                  "estimate": 8.02,
+                  "ci95": [
+                    1.07,
+                    60.28
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.043
+                }
+              }
+            },
+            {
+              "id": "GBA_LYMPHO_UP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Increased lymphocyte count (preferred term, CTCAE grade 3 or higher): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "78/141 (55.3%) · median 1.9 months",
+                  "events": 78,
+                  "n": 141,
+                  "percent": 55.3,
+                  "median": 1.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "17/65 (26.2%) · median not reached",
+                  "events": 17,
+                  "n": 65,
+                  "percent": 26.2,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 2.16 (95% CI 1.28 to 3.66), p = 0.004",
+                  "measure": "HR",
+                  "estimate": 2.16,
+                  "ci95": [
+                    1.28,
+                    3.66
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.004
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "INFECTIONS",
+          "label": "Infections and infestations",
+          "source_term": "Infektionen und parasitäre Erkrankungen (SOC)",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_INFECTIONS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Infections and infestations (system organ class, any grade): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "90/141 (63.8%) · median 21.2 months",
+                  "events": 90,
+                  "n": 141,
+                  "percent": 63.8,
+                  "median": 21.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    12.9,
+                    26.7
+                  ]
+                },
+                "comparator": {
+                  "text": "24/65 (36.9%) · median not reached",
+                  "events": 24,
+                  "n": 65,
+                  "percent": 36.9,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    5.6,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "HR 0.78 (95% CI 0.48 to 1.28), p = 0.323",
+                  "measure": "HR",
+                  "estimate": 0.78,
+                  "ci95": [
+                    0.48,
+                    1.28
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.323
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_BLEEDING",
+          "label": "Severe bleeding",
+          "source_term": "Schwere Blutungen (SMQ)",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_SEVERE_BLEEDING",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Severe bleeding (standardised MedDRA query, excluding laboratory terms, CTCAE grade 3 or higher): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "1/141 (0.7%) · median not reached",
+                  "events": 1,
+                  "n": 141,
+                  "percent": 0.7,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "0/65 (0%) · median not reached",
+                  "events": 0,
+                  "n": 65,
+                  "percent": 0,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": null,
+                  "text": "HR not calculable"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_CARDIAC_DISORDERS",
+          "label": "Severe cardiac disorders",
+          "source_term": "Herzerkrankungen (SOC, schwere UEs)",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_CARDIAC",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-10-01-D-598-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-07-17",
+              "population": "Subpopulation suitable for FCR (206 patients)",
+              "measurement": "Cardiac disorders (system organ class, CTCAE grade 3 or higher): patients with an event and time to first event",
+              "status": "reported",
+              "intervention": "Ibrutinib plus rituximab",
+              "comparator": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+              "data": {
+                "intervention": {
+                  "text": "11/141 (7.8%) · median not reached",
+                  "events": 11,
+                  "n": 141,
+                  "percent": 7.8,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "0/65 (0%) · median not reached",
+                  "events": 0,
+                  "n": 65,
+                  "percent": 0,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": null,
+                  "text": "HR not calculable, p = 0.266",
+                  "p_operator": "=",
+                  "p_value": 0.266
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2020-10-01-D-598-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2021-03-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Ibrutinib plus rituximab",
+            "amount": 95096.16,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Fludarabine plus cyclophosphamide and rituximab (FCR)",
+            "amount": 21963.7,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2020-10-01-D-598-02",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2021-03-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Ibrutinib plus rituximab",
+            "amount": 95096.16,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Bendamustine plus rituximab",
+            "amount": 25119.16,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Chlorambucil plus rituximab",
+            "amount": 20023.31,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Chlorambucil plus obinutuzumab",
+            "amount": 28210.94,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2020-10-01-D-598-03",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2021-03-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Ibrutinib plus rituximab",
+            "amount": 95096.16,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Ibrutinib",
+            "amount": 75238.55,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2020-10-01-D-598-S01",
+      "level": 2,
+      "category": "administrative",
+      "action": "applied_amendment",
+      "issue": "The original decision limits the findings for group a to 1 April 2024; the decision of 18 January 2024 removes this limit.",
+      "note": "The findings for group a now apply without a time limit.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            12
+          ]
+        },
+        {
+          "source": "amendment",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "amendment_reasons",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "field_paths": [
+        "/assessment/amendments/0"
+      ],
+      "handling": "The later decision is recorded as an amendment."
+    },
+    {
+      "id": "DE-GBA-2020-10-01-D-598-S02",
+      "level": 1,
+      "category": "clinical",
+      "action": "audit",
+      "issue": "In the results table, the footnote about one imputed event in the ibrutinib arm is attached to progression-free survival. The reasons describe this step for overall survival.",
+      "note": "Progression-free survival had 17 events in the ibrutinib arm, whereas overall survival had none.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "field_paths": [],
+      "handling": "The imputed event is described with the overall survival sensitivity analysis, as in the reasons."
+    },
+    {
+      "id": "DE-GBA-2020-10-01-D-598-S03",
+      "level": 1,
+      "category": "clinical",
+      "action": "audit",
+      "issue": "For groups b and c, one passage says that no suitable data were submitted and the short summary says that no data were submitted.",
+      "note": "Both lead to the same rating.",
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "field_paths": [],
+      "handling": "The wording from the main assessment is used."
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/595/",
+      "sha256": "9484ae417ee3eeb94ec03ba331fea50c76129c41f6ed2d9b9b78df31ebbd3594"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4771/2021-04-01_AM-RL-XII_Ibrutinib_D-598_BAnz.pdf",
+      "sha256": "aaaca837a20c9ebdd86ae7d456e082139c5ab864c99717430647a62369e83878",
+      "pages": 12
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7422/2021-04-01_AM-RL-XII_Ibrutinib_D-598_TrG.pdf",
+      "sha256": "3e867487ece514d799cd62c7857b3430f4f115d0fd183e3435f4a167856e40f4",
+      "pages": 20
+    },
+    "amendment": {
+      "url": "https://www.g-ba.de/downloads/39-261-6413/2024-01-18_AM-RL-XII_Ibrutinib_D-598_Geltungsdauer_BAnz.pdf",
+      "sha256": "5138907021f0269b427e390e78832a9595aa136e5f93a04a5ec076806c073a1d",
+      "pages": 2
+    },
+    "amendment_reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10149/2024-01-18_AM-RL-XII_Ibrutinib_D-598_Geltungsdauer_TrG.pdf",
+      "sha256": "e0f2b83e20883d9a2769ef0cc005af084b18ea2d954abfe3df3d688a414e8091",
+      "pages": 4
+    }
+  }
+}

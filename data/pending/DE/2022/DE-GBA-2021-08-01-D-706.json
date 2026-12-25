@@ -1,0 +1,2380 @@
+{
+  "record_id": "DE-GBA-2021-08-01-D-706",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Libtayo",
+    "indication": "Adults with locally advanced or metastatic basal cell carcinoma whose disease has progressed on a hedgehog pathway inhibitor or who do not tolerate one",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 2,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Libtayo",
+    "active_substance": "Cemiplimab",
+    "active_substance_de": "Cemiplimab",
+    "company": "Sanofi-Aventis Deutschland GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Basal cell carcinoma",
+    "regimen": "Cemiplimab monotherapy",
+    "population": "Adults with locally advanced or metastatic basal cell carcinoma whose disease has progressed on a hedgehog pathway inhibitor or who do not tolerate one",
+    "biomarker": null,
+    "stage": "Locally advanced or metastatic",
+    "prior_therapy_condition": "Progression on, or intolerance to, a hedgehog pathway inhibitor",
+    "approved_wording_de": "Libtayo ist indiziert als Monotherapie für die Behandlung von erwachsenen Patienten mit lokal fortgeschrittenem oder metastasiertem Basalzellkarzinom (locally advanced basal cell carcinoma, laBCC, oder metastatic basal cell carcinoma, mBCC), bei denen eine Krankheitsprogression unter einem Hedgehog-Signalweg-Inhibitor (hedgehog pathway inhibitor, HHI) aufgetreten ist oder die eine Unverträglichkeit gegen einen HHI haben.",
+    "decision_scope_de": "siehe neues Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "authorisation_date": "2021-06-21",
+    "indication_extension_date": "2021-06-21"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-08-01-D-706",
+    "procedure_start": "2021-08-01",
+    "decision_date": "2022-01-20",
+    "decision_url": "https://www.g-ba.de/beschluesse/5234/",
+    "scope": "indication_extension",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults with locally advanced or metastatic basal cell carcinoma whose disease has progressed on a hedgehog pathway inhibitor or who do not tolerate one",
+    "split_by_agency": true,
+    "number_of_groups": 2,
+    "group_ids": [
+      "DE-GBA-2021-08-01-D-706-01",
+      "DE-GBA-2021-08-01-D-706-02"
+    ],
+    "segmentation_criteria": [
+      "Disease stage (locally advanced or metastatic)"
+    ],
+    "segmentation_rationale": "The results on clinical response only allow conclusions for locally advanced disease. No assessable data were available for metastatic disease, so the G-BA split the population.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2021-08-01-D-706-01",
+      "label": "a",
+      "short_label": "Locally advanced disease",
+      "population": "Adults with locally advanced basal cell carcinoma who were previously treated with a hedgehog inhibitor and had disease progression on it or did not tolerate it",
+      "population_de": "Erwachsene mit lokal fortgeschrittenem Basalzellkarzinom (laBCC), die zuvor mit einem Hedgehog-Inhibitor behandelt wurden und während dieser Behandlung eine Krankheitsprogression oder eine Unverträglichkeit gegen diese aufzeigen.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "The G-BA finds the company's method broadly understandable, but the estimate is uncertain because several calculation steps are uncertain. The split between locally advanced and metastatic disease is an approximation.",
+        "low": 80,
+        "high": 150,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Best supportive care",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "R2810-ONC-1620"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The single-arm study included patients with locally advanced disease and reported their clinical response separately. It has no comparison with best supportive care; the G-BA assumed that no relevant clinical response occurs under best supportive care.",
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen geringen Zusatznutzen",
+        "extent": "minor",
+        "certainty_grade": "hint",
+        "comparator": "Best supportive care",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA found a hint of a minor added benefit of cemiplimab over best supportive care in adults with locally advanced basal cell carcinoma after a hedgehog inhibitor. The rating rests on clinical tumour response, seen in 24 of 81 patients (30%), because the G-BA assumed that best supportive care does not lead to a relevant response. Side effects occurred but could not be assessed without comparative data. The certainty is only a hint because the target population is small, the study had no control group and the data on endpoints that matter to patients are limited.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "CLINICAL_RESPONSE",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_CLINRESP_a",
+            "GBA_CLINRESP_COMPLETE_a",
+            "GBA_CLINRESP_LARGE_a",
+            "GBA_CLINRESP_SMALL_a",
+            "GBA_LESION_SIZE_LARGE_a",
+            "GBA_LESION_SIZE_SMALL_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "The G-BA saw a relevant reduction of visible tumours and ulceration as an advantage that matters to patients. It assumed with sufficient certainty that best supportive care achieves no relevant clinical response.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "ORR",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_ORR_a"
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The combined clinical and radiological response is shown only as supplementary information and was judged neither favourable nor unfavourable. The G-BA based its rating on the clinical response component instead.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_OS_POOLED"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No conclusion on mortality was possible because there are no comparative data. The pooled result for both groups is shown only as supplementary information.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "PFS",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_PFS_POOLED"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No conclusion was possible because there are no comparative data. The G-BA also could not clearly judge the relevance to patients of this combined endpoint.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EORTC_QLQ_C30_SYMPTOMS",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_SYMPTOMS"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Symptoms were recorded, but the G-BA could not assess them because there are no comparative data.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_HRQOL"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Quality of life was recorded with two questionnaires, but the G-BA could not assess the results because there are no comparative data.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_AE"
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Nearly all participants had an adverse event. The G-BA shows the total only as supplementary information and judged it neither favourable nor unfavourable, because there are no comparative data.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_SAE"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No conclusion on side effects was possible because there are no comparative data. The figures are supplementary.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_SEVERE_AE"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No conclusion on side effects was possible because there are no comparative data. The figures are supplementary.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_AE_STOP"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No conclusion on side effects was possible because there are no comparative data. The figures are supplementary.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AESI",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_AESI_IMMUNE",
+            "GBA_AESI_INFUSION",
+            "GBA_AESI_ALLERGIC",
+            "GBA_AESI_PI3K"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No conclusion on immune, infusion-related or allergic reactions was possible because there are no comparative data. The figures are supplementary.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "Relevant clinical response of visible tumours and ulceration in patients with locally advanced disease",
+          "Sufficiently certain assumption that best supportive care brings no spontaneous remission or relevant clinical response"
+        ],
+        "limitations": [
+          "No control group, so there is no comparison with best supportive care",
+          "Small number of patients in the target population",
+          "Limited data on endpoints that matter to patients",
+          "Survival, symptoms, quality of life and side effects could not be assessed"
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Clinical tumour response",
+            "text": "Clinical response was judged from the visible tumour lesions, using the definition from the earlier vismodegib assessment. It was seen in 24 of 81 patients (30%). In 9 patients (11%) the lesions disappeared completely, including the ulceration. Response was seen in 23% of patients with a lesion larger than 50 mm and in 44% of patients with smaller lesions only.",
+            "endpoint_codes": [
+              "CLINICAL_RESPONSE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Why a single-arm result counted",
+            "text": "The G-BA regards locally advanced basal cell carcinoma as a special case. The tumours and ulcers are visible, can disfigure and may smell, so a relevant reduction matters to patients. Clinical experts said that tumours do not shrink on their own under best supportive care, and the literature contains no such reports. The G-BA therefore concluded that cemiplimab increases clinical response compared with best supportive care.",
+            "endpoint_codes": [
+              "CLINICAL_RESPONSE"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Combined objective response",
+            "text": "The company first submitted only the objective response rate (ORR), which combines clinical and radiological response. It was 28.6% in locally advanced disease. Results for the clinical component were missing and were submitted later, during the comment procedure.",
+            "endpoint_codes": [
+              "ORR"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall survival and progression-free survival",
+            "text": "Both endpoints were reported only for locally advanced and metastatic disease together. The G-BA drew no conclusion from them because there was no comparison group. It also could not clearly judge how relevant progression-free survival (PFS) is to patients, because it combines events of differing importance.",
+            "endpoint_codes": [
+              "OS",
+              "PFS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Quality of life, symptoms and side effects",
+            "text": "Symptoms, quality of life and side effects could not be assessed without comparative data. Nearly all participants had an adverse event, and 42 of 132 (31.8%) had a serious one. The G-BA noted that adverse events stand against the positive effect on clinical response, but it could not determine what they mean for the added benefit.",
+            "endpoint_codes": [
+              "EORTC_QLQ_C30_SYMPTOMS",
+              "HRQOL",
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP",
+              "AESI"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Extent and certainty",
+            "text": "The G-BA rated the added benefit as minor overall. It gave only a hint because the target population is small, the data on endpoints that matter to patients are limited and there was no control group.",
+            "endpoint_codes": [
+              "CLINICAL_RESPONSE"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          5
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-08-01-D-706-02",
+      "label": "b",
+      "short_label": "Metastatic disease",
+      "population": "Adults with metastatic basal cell carcinoma who were previously treated with a hedgehog inhibitor and had disease progression on it or did not tolerate it",
+      "population_de": "Erwachsene mit metastasiertem Basalzellkarzinom (mBCC), die zuvor mit einem Hedgehog-Inhibitor behandelt wurden und während dieser Behandlung eine Krankheitsprogression oder eine Unverträglichkeit gegen diese aufzeigen.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "The G-BA finds the company's method broadly understandable, but the estimate is uncertain because several calculation steps are uncertain. The split between locally advanced and metastatic disease is an approximation.",
+        "low": 3,
+        "high": 5,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Best supportive care",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "R2810-ONC-1620"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The company submitted the same single-arm study, which also included patients with metastatic disease. The G-BA found no data in it that were suitable for deriving an added benefit for this group.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Best supportive care",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of cemiplimab over best supportive care is not proven in adults with metastatic basal cell carcinoma after a hedgehog inhibitor. The only study had no control group, and the G-BA found no assessable data on mortality, morbidity, quality of life or side effects for this group. Unlike in locally advanced disease, clinical response of visible tumours could not be used, because distant metastases also need radiological assessment.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "ORR",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_ORR_b"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The combined response rate is shown only as supplementary information. The G-BA found no assessable data on morbidity for metastatic disease.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_OS_POOLED"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No conclusion on mortality was possible because there are no comparative data. The pooled result for both groups is shown only as supplementary information.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "PFS",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_PFS_POOLED"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No conclusion was possible because there are no comparative data. The G-BA also could not clearly judge the relevance to patients of this combined endpoint.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EORTC_QLQ_C30_SYMPTOMS",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_SYMPTOMS"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Symptoms were recorded, but the G-BA could not assess them because there are no comparative data.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_HRQOL"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Quality of life was recorded with two questionnaires, but the G-BA could not assess the results because there are no comparative data.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_AE"
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Nearly all participants had an adverse event. The G-BA shows the total only as supplementary information and judged it neither favourable nor unfavourable, because there are no comparative data.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_SAE"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No conclusion on side effects was possible because there are no comparative data. The figures are supplementary.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_SEVERE_AE"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No conclusion on side effects was possible because there are no comparative data. The figures are supplementary.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_AE_STOP"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No conclusion on side effects was possible because there are no comparative data. The figures are supplementary.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AESI",
+          "evidence_id": "R2810-ONC-1620",
+          "analysis_ids": [
+            "GBA_AESI_IMMUNE",
+            "GBA_AESI_INFUSION",
+            "GBA_AESI_ALLERGIC",
+            "GBA_AESI_PI3K"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "No conclusion on immune, infusion-related or allergic reactions was possible because there are no comparative data. The figures are supplementary.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "No data suitable for deriving an added benefit in metastatic disease"
+        ],
+        "limitations": [
+          "No control group, so there are no comparative data",
+          "Clinical response alone is not meaningful in metastatic disease, because distant metastases need radiological assessment"
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Tumour response",
+            "text": "The objective response rate (ORR), which combines clinical and radiological response, was 21.4% in 28 patients with metastatic disease. The G-BA shows this figure only as supplementary information. The later analyses of clinical response covered locally advanced disease only, because distant metastases also need radiological assessment. The G-BA therefore had no assessable data for this group.",
+            "endpoint_codes": [
+              "ORR"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Survival, quality of life and side effects",
+            "text": "Survival and side effects were reported only for locally advanced and metastatic disease together. Without comparative data, the G-BA could not assess overall survival, progression-free survival, symptoms, quality of life or side effects.",
+            "endpoint_codes": [
+              "OS",
+              "PFS",
+              "EORTC_QLQ_C30_SYMPTOMS",
+              "HRQOL",
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP",
+              "AESI"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              9,
+              10
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "R2810-ONC-1620",
+      "registry_id": "NCT03132636",
+      "role": "Single-arm pivotal study submitted for both patient groups",
+      "design": {
+        "phase": 2,
+        "randomised": false,
+        "masking": "open-label",
+        "population": "Adults with locally advanced or metastatic basal cell carcinoma who had progressed on, or did not tolerate, a hedgehog inhibitor",
+        "eligibility": "At least one measurable lesion of 10 mm or more and an Eastern Cooperative Oncology Group performance status of 0 or 1. Locally advanced tumours had to be inoperable and unsuitable for radiotherapy.",
+        "interventions": [
+          "Cemiplimab 350 mg intravenously every 3 weeks for up to 93 weeks or until progression or unacceptable toxicity"
+        ],
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "randomised_by_arm": [],
+        "treated_by_arm": [],
+        "enrolled_n": 132,
+        "enrolled_by_group": [
+          {
+            "group": "Locally advanced disease",
+            "n": 84
+          },
+          {
+            "group": "Metastatic disease",
+            "n": 48
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1016/s1470-2045(21)00126-1",
+        "publication_title": "Cemiplimab in locally advanced basal cell carcinoma after hedgehog inhibitor therapy: an open-label, multi-centre, single-arm, phase 2 trial.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "ORR"
+      ],
+      "secondary_endpoints": [
+        "OS",
+        "PFS",
+        "HRQOL"
+      ],
+      "hierarchy_gap": "Only the abstract of the main results paper was available. It covers locally advanced disease only, names objective response as the primary endpoint and does not list the secondary endpoints. The secondary endpoints shown here come from the G-BA documents.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "ORR",
+          "label": "Objective response rate (ORR)",
+          "source_term": "Objektive Ansprechrate (ORR)",
+          "analyses": [
+            {
+              "id": "P_ORR",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s1470-2045(21)00126-1",
+              "locator": "Abstract, Findings",
+              "role": "primary",
+              "data_cutoff": "2020-02-17",
+              "population": "All 84 enrolled and treated patients with locally advanced basal cell carcinoma",
+              "measurement": "Confirmed objective response by independent central review",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "26/84 (31%)",
+                  "events": 26,
+                  "n": 84,
+                  "percent": 31,
+                  "ci95": [
+                    21,
+                    42
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_ORR_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Patients with locally advanced basal cell carcinoma",
+              "measurement": "Composite objective response (clinical and radiological) by independent central review",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "24/84 (28.6%)",
+                  "events": 24,
+                  "n": 84,
+                  "percent": 28.6,
+                  "ci95": [
+                    19.2,
+                    39.5
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              },
+              "note": "Shown as supplementary information."
+            },
+            {
+              "id": "GBA_ORR_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Patients with metastatic basal cell carcinoma",
+              "measurement": "Composite objective response (clinical and radiological) by independent central review",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "6/28 (21.4%)",
+                  "events": 6,
+                  "n": 28,
+                  "percent": 21.4,
+                  "ci95": [
+                    8.3,
+                    40.95
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              },
+              "note": "Shown as supplementary information."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "CR",
+          "label": "Complete response or remission (CR)",
+          "analyses": [
+            {
+              "id": "P_CR",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s1470-2045(21)00126-1",
+              "locator": "Abstract, Findings",
+              "role": "reported",
+              "data_cutoff": "2020-02-17",
+              "population": "All 84 enrolled and treated patients with locally advanced basal cell carcinoma",
+              "measurement": "Complete response as best overall response, independent central review",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "5/84 (6%)",
+                  "events": 5,
+                  "n": 84,
+                  "percent": 6
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "CLINICAL_RESPONSE",
+          "label": "Clinical tumour response",
+          "definition": "Visible change in tumour lesions and ulceration, assessed with the three-level definition from the ERIVANCE study of vismodegib.",
+          "source_term": "Klinisches Ansprechen",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_CLINRESP_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 7",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Patients with locally advanced basal cell carcinoma with available data (information was missing for 3 patients)",
+              "measurement": "Clinical response of any level, all lesion sizes",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "24/81 (30%)",
+                  "events": 24,
+                  "n": 81,
+                  "percent": 30
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_CLINRESP_COMPLETE_a",
+              "source": "reasons",
+              "source_url": "https://www.g-ba.de/downloads/40-268-8181/2022-01-20_AM-RL-XII_Cemiplimab_D-706_TrG.pdf#page=8",
+              "locator": "Reasons p. 8",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01"
+              ],
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Patients with locally advanced basal cell carcinoma with available data",
+              "measurement": "Complete remission of the lesions with elimination of ulceration (level 1)",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "9/81 (11%)",
+                  "events": 9,
+                  "n": 81,
+                  "percent": 11
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_CLINRESP_LARGE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 7",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Patients with locally advanced basal cell carcinoma with at least one target lesion larger than 50 mm (category 1)",
+              "measurement": "Clinical response of any level",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "7/31 (23%)",
+                  "events": 7,
+                  "n": 31,
+                  "percent": 23
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_CLINRESP_SMALL_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 7",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Patients with locally advanced basal cell carcinoma whose target lesions were all 50 mm or smaller (category 2)",
+              "measurement": "Clinical response of any level",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "17/39 (44%)",
+                  "events": 17,
+                  "n": 39,
+                  "percent": 44
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_LESION_SIZE_LARGE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 7",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Responders with at least one target lesion larger than 50 mm",
+              "measurement": "Mean sum of target lesion sizes per patient, study start to response",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "Mean 96.4 mm at study start, 58.7 mm at response (reduction 39.1%)",
+                  "n": 7,
+                  "mean_baseline": 96.4,
+                  "mean_at_response": 58.7,
+                  "mean_reduction_percent": 39.1,
+                  "unit": "mm"
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_LESION_SIZE_SMALL_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 7",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Responders whose target lesions were all 50 mm or smaller",
+              "measurement": "Mean sum of target lesion sizes per patient, study start to response",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "Mean 30.5 mm at study start, 10.7 mm at response (reduction 64.8%)",
+                  "n": 17,
+                  "mean_baseline": 30.5,
+                  "mean_at_response": 10.7,
+                  "mean_reduction_percent": 64.8,
+                  "unit": "mm"
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "source_term": "Gesamtüberleben",
+          "analyses": [
+            {
+              "id": "GBA_OS_POOLED",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01",
+                "DE-GBA-2021-08-01-D-706-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Pooled patients with locally advanced or metastatic basal cell carcinoma",
+              "measurement": "Time from start of treatment to death from any cause",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "17/112 (15.2%) · median 25.7 months",
+                  "events": 17,
+                  "n": 112,
+                  "percent": 15.2,
+                  "median": 25.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    25.7,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              },
+              "note": "Shown as supplementary information, not separately for the two groups."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "PFS",
+          "label": "Progression-free survival (PFS)",
+          "source_term": "Progressionsfreies Überleben (PFS)",
+          "analyses": [
+            {
+              "id": "GBA_PFS_POOLED",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01",
+                "DE-GBA-2021-08-01-D-706-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Pooled patients with locally advanced or metastatic basal cell carcinoma",
+              "measurement": "Time from start of treatment to recurrence, progression or death, by blinded independent central review",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "55/112 (49.1%) · median 13.1 months",
+                  "events": 55,
+                  "n": 112,
+                  "percent": 49.1,
+                  "median": 13.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.3,
+                    21.3
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              },
+              "note": "Shown as supplementary information, not separately for the two groups."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EORTC_QLQ_C30_SYMPTOMS",
+          "label": "Symptoms (EORTC QLQ-C30)",
+          "analyses": [
+            {
+              "id": "GBA_SYMPTOMS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01",
+                "DE-GBA-2021-08-01-D-706-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Pooled patients with locally advanced or metastatic basal cell carcinoma",
+              "measurement": "EORTC QLQ-C30 symptom scales",
+              "status": "unusable",
+              "intervention": "Cemiplimab",
+              "data": null,
+              "gap_reason": "No comparative data are available, so the G-BA could not assess these results."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "HRQOL",
+          "label": "Health-related quality of life (HRQoL)",
+          "source_term": "Gesundheitsbezogene Lebensqualität",
+          "analyses": [
+            {
+              "id": "GBA_HRQOL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01",
+                "DE-GBA-2021-08-01-D-706-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Pooled patients with locally advanced or metastatic basal cell carcinoma",
+              "measurement": "EORTC QLQ-C30 global health status and functioning scales, and SKINDEX-16",
+              "status": "unusable",
+              "intervention": "Cemiplimab",
+              "data": null,
+              "gap_reason": "No comparative data are available, so the G-BA could not assess these results."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "GBA_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01",
+                "DE-GBA-2021-08-01-D-706-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Pooled patients with locally advanced or metastatic basal cell carcinoma",
+              "measurement": "Any adverse event",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "125/132 (94.7%)",
+                  "events": 125,
+                  "n": 132,
+                  "percent": 94.7,
+                  "ci95": [
+                    89.4,
+                    97.8
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "P_SAE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s1470-2045(21)00126-1",
+              "locator": "Abstract, Findings",
+              "role": "reported",
+              "data_cutoff": "2020-02-17",
+              "population": "All 84 enrolled and treated patients with locally advanced basal cell carcinoma",
+              "measurement": "Serious treatment-emergent adverse events",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "29/84 (35%)",
+                  "events": 29,
+                  "n": 84,
+                  "percent": 35
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_SAE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01",
+                "DE-GBA-2021-08-01-D-706-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Pooled patients with locally advanced or metastatic basal cell carcinoma",
+              "measurement": "Serious adverse events",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "42/132 (31.8%)",
+                  "events": 42,
+                  "n": 132,
+                  "percent": 31.8,
+                  "ci95": [
+                    24.0,
+                    40.5
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "P_SEVERE_AE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s1470-2045(21)00126-1",
+              "locator": "Abstract, Findings",
+              "role": "reported",
+              "data_cutoff": "2020-02-17",
+              "population": "All 84 enrolled and treated patients with locally advanced basal cell carcinoma",
+              "measurement": "Grade 3-4 treatment-emergent adverse events",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "40/84 (48%)",
+                  "events": 40,
+                  "n": 84,
+                  "percent": 48
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_SEVERE_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01",
+                "DE-GBA-2021-08-01-D-706-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Pooled patients with locally advanced or metastatic basal cell carcinoma",
+              "measurement": "Severe adverse events (CTCAE grade 3 or 4)",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "59/132 (44.7%)",
+                  "events": 59,
+                  "n": 132,
+                  "percent": 44.7,
+                  "ci95": [
+                    36.0,
+                    53.6
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "GBA_AE_STOP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01",
+                "DE-GBA-2021-08-01-D-706-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Pooled patients with locally advanced or metastatic basal cell carcinoma",
+              "measurement": "Treatment discontinuation due to adverse events",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "17/132 (12.9%)",
+                  "events": 17,
+                  "n": 132,
+                  "percent": 12.9,
+                  "ci95": [
+                    7.7,
+                    19.8
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AESI",
+          "label": "Adverse events of special interest",
+          "source_term": "Unerwünschte Ereignisse von besonderem Interesse",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_AESI_IMMUNE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01",
+                "DE-GBA-2021-08-01-D-706-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Pooled patients with locally advanced or metastatic basal cell carcinoma",
+              "measurement": "Immune reactions of grade 3 or higher",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "15/132 (11.4%)",
+                  "events": 15,
+                  "n": 132,
+                  "percent": 11.4,
+                  "ci95": [
+                    6.5,
+                    18.0
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_AESI_INFUSION",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01",
+                "DE-GBA-2021-08-01-D-706-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Pooled patients with locally advanced or metastatic basal cell carcinoma",
+              "measurement": "Infusion-related reactions of grade 2 or higher",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "4/132 (3%)",
+                  "events": 4,
+                  "n": 132,
+                  "percent": 3.0,
+                  "ci95": [
+                    0.8,
+                    7.6
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_AESI_ALLERGIC",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01",
+                "DE-GBA-2021-08-01-D-706-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Pooled patients with locally advanced or metastatic basal cell carcinoma",
+              "measurement": "Allergic reactions of grade 2 or higher",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "1/132 (0.8%)",
+                  "events": 1,
+                  "n": 132,
+                  "percent": 0.8,
+                  "ci95": [
+                    0.0,
+                    4.1
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_AESI_PI3K",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-08-01-D-706-01",
+                "DE-GBA-2021-08-01-D-706-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": "2020-02-17",
+              "population": "Pooled patients with locally advanced or metastatic basal cell carcinoma",
+              "measurement": "Immune reactions of any grade after previous treatment with a PI3K inhibitor",
+              "status": "reported",
+              "intervention": "Cemiplimab",
+              "data": {
+                "intervention": {
+                  "text": "0/132",
+                  "events": 0,
+                  "n": 132
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-08-01-D-706-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-01-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Cemiplimab",
+            "amount": 74660.27,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Best supportive care",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Best supportive care",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-08-01-D-706-02",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-01-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Cemiplimab",
+            "amount": 74660.27,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Best supportive care",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Best supportive care",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2021-08-01-D-706-S01",
+      "level": 1,
+      "category": "clinical",
+      "action": "audit",
+      "issue": "The decision labels severe adverse events as CTCAE grade 3 or 4, while the reasons define them as CTCAE grade 3 or higher.",
+      "note": "The result was supplementary and did not affect the rating.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "field_paths": [],
+      "handling": "The wording of the results table in the decision is used."
+    },
+    {
+      "id": "DE-GBA-2021-08-01-D-706-S02",
+      "level": 1,
+      "category": "clinical",
+      "action": "audit",
+      "issue": "The reasons list progression-free survival under morbidity, but say that it allows no conclusion for the mortality category.",
+      "note": "The endpoint was not used for the rating.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "field_paths": [],
+      "handling": "Progression-free survival is recorded as a morbidity endpoint without a usable result."
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/722/",
+      "sha256": "5ae05dd2ff1f018ffe07a2c9b124287f16fc11cdaf8264ea7e596d43b0726d4d"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5234/2022-01-20_AM-RL-XII_Cemiplimab_D-706_BAnz.pdf",
+      "sha256": "a75f30941ffc4a96c128c67b6ac5a842a0d356257f86713713a6904e2b03e8fd",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8181/2022-01-20_AM-RL-XII_Cemiplimab_D-706_TrG.pdf",
+      "sha256": "bb1f39c364a9a34c4290c9b3a800cda512646467e61f25b42a4585e7f783dfe9",
+      "pages": 16
+    }
+  }
+}

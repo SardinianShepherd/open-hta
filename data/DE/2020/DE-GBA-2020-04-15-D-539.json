@@ -1,0 +1,748 @@
+{
+  "record_id": "DE-GBA-2020-04-15-D-539",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Suliqua®",
+    "indication": "Adults with insufficiently controlled type 2 diabetes mellitus, in addition to diet and exercise",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Suliqua®",
+    "active_substance": "Insulin glargine/lixisenatide",
+    "active_substance_de": "Insulin glargin/Lixisenatid",
+    "company": "Sanofi-Aventis Deutschland GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Type 2 diabetes mellitus",
+    "regimen": "Insulin glargine/lixisenatide (fixed combination) plus metformin and an SGLT-2 inhibitor",
+    "population": "Adults with insufficiently controlled type 2 diabetes mellitus, in addition to diet and exercise",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": "Insufficient control with at least two blood-glucose-lowering medicines other than insulin (group a), or with insulin, with or without another blood-glucose-lowering medicine (group b)",
+    "approved_wording_de": "Suliqua wird als Ergänzung zu Diät und Bewegung zusätzlich zu Metformin mit oder ohne SGLT-2-Inhibitoren zur Behandlung von erwachsenen Patienten mit unzureichend kontrolliertem Diabetes mellitus Typ 2 zur Verbesserung der Blutzuckerkontrolle angewendet. (Zu Studienergebnissen hinsichtlich Wirkung auf die Blutzuckerkontrolle sowie der untersuchten Populationen siehe Abschnitt 4.4 und 5.1).",
+    "decision_scope_de": "Der vorliegende Beschluss bezieht sich auf die neue Kombinationstherapie bestehend aus Insulin glargin/Lixisenatid + Metformin + SGLT-2-Inhibitoren.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "authorisation_date": "2020-03-09",
+    "indication_extension_date": "2020-03-09"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2020-04-15-D-539",
+    "procedure_start": "2020-04-15",
+    "decision_date": "2020-10-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/4495/",
+    "scope": "indication_extension",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults with insufficiently controlled type 2 diabetes mellitus, in addition to diet and exercise",
+    "split_by_agency": true,
+    "number_of_groups": 2,
+    "group_ids": [
+      "DE-GBA-2020-04-15-D-539-01",
+      "DE-GBA-2020-04-15-D-539-02"
+    ],
+    "segmentation_criteria": [
+      "Previous treatment: at least two blood-glucose-lowering medicines other than insulin, or insulin with or without another blood-glucose-lowering medicine"
+    ],
+    "segmentation_rationale": "The appropriate comparator depends on previous treatment. Patients not controlled on at least two medicines other than insulin need insulin, usually combined with one other medicine. For patients already on insulin, optimising the human insulin regimen is recommended.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8,
+          9
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2020-04-15-D-539-01",
+      "label": "a",
+      "short_label": "Not controlled on two or more medicines other than insulin",
+      "population": "Adults with type 2 diabetes mellitus that is not sufficiently controlled by treatment with at least two blood-glucose-lowering medicines other than insulin",
+      "population_de": "Erwachsene Patienten mit Diabetes mellitus Typ 2, die durch die Behandlung mit mindestens zwei blutzuckersenkenden Arzneimitteln (außer Insulin) nicht ausreichend kontrolliert sind",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate number of people with statutory health insurance. The G-BA says it may be an overestimate, because not all patients treated with the fixed combination are expected to receive it together with both metformin and an SGLT-2 inhibitor.",
+        "low": 261000,
+        "high": 261000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Human insulin plus metformin",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Human insulin plus empagliflozin",
+          "conditions": "Only for patients with established cardiovascular disease who receive further medication for their cardiovascular risk factors, in particular antihypertensives, anticoagulants and/or lipid-lowering drugs.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Human insulin plus liraglutide",
+          "conditions": "Only for patients with established cardiovascular disease who receive further medication for their cardiovascular risk factors, in particular antihypertensives, anticoagulants and/or lipid-lowering drugs.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Human insulin alone",
+          "conditions": "Only if the specified combination partners are not tolerated or are contraindicated according to the product information, or are not effective enough because of advanced type 2 diabetes.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/3"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The company submitted no data against the appropriate comparator, so no trial supports this group.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Human insulin plus metformin, empagliflozin or liraglutide, or human insulin alone",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA found that an added benefit of insulin glargine/lixisenatide plus metformin and a sodium-glucose co-transporter-2 (SGLT-2) inhibitor is not proven in adults whose type 2 diabetes is not controlled on at least two medicines other than insulin. The comparator was human insulin with metformin, empagliflozin or liraglutide, or human insulin alone. The company submitted no data against any of these options, so benefits and harms could not be compared.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No data were submitted that compared insulin glargine/lixisenatide plus metformin and an SGLT-2 inhibitor with the appropriate comparator."
+        ],
+        "limitations": [
+          "No usable data on mortality, morbidity, health-related quality of life or side effects."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "No data against the comparator",
+            "text": "The company submitted no data comparing insulin glargine/lixisenatide plus metformin and an SGLT-2 inhibitor with human insulin, either alone or with metformin, empagliflozin or liraglutide. The G-BA therefore had no results it could use on deaths, symptoms and complications, quality of life or side effects. It concluded that an added benefit is not proven.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Choice of comparator",
+            "text": "The G-BA considered only situations in which insulin is indicated. It chose human insulin plus metformin as a standard treatment after two oral medicines have failed. Empagliflozin and liraglutide are further options for patients with established cardiovascular disease, because the EMPA-REG Outcome and LEADER trials showed positive cardiovascular results. Continuing an inadequate treatment does not count as the appropriate comparator. The G-BA would also accept insulin glargine as a suitable comparator.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The company submitted no data comparing the combination with the appropriate comparator. There are no relevant results on mortality, morbidity, quality of life or side effects.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2020-04-15-D-539-02",
+      "label": "b",
+      "short_label": "Not controlled on insulin",
+      "population": "Adults with type 2 diabetes mellitus that is not sufficiently controlled by treatment with insulin, with or without another blood-glucose-lowering medicine",
+      "population_de": "Erwachsene Patienten mit Diabetes mellitus Typ 2, die durch die Behandlung mit Insulin (mit oder ohne einem anderen blutzuckersenkenden Arzneimittel) nicht ausreichend kontrolliert sind",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate number of people with statutory health insurance. The G-BA says it may be an overestimate, because not all patients treated with the fixed combination are expected to receive it together with both metformin and an SGLT-2 inhibitor.",
+        "low": 271000,
+        "high": 271000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Optimisation of the human insulin regimen (with metformin, empagliflozin or liraglutide if appropriate)",
+          "conditions": "Empagliflozin or liraglutide: only for patients with established cardiovascular disease who receive further medication for their cardiovascular risk factors, in particular antihypertensives, anticoagulants and/or lipid-lowering drugs.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/1",
+            "/economic_evidence/1/comparator_cost/options/2",
+            "/economic_evidence/1/comparator_cost/options/3",
+            "/economic_evidence/1/comparator_cost/options/4"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The company submitted no data against the appropriate comparator, so no trial supports this group.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Optimisation of the human insulin regimen, with metformin, empagliflozin or liraglutide if appropriate",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA found that an added benefit of insulin glargine/lixisenatide plus metformin and a sodium-glucose co-transporter-2 (SGLT-2) inhibitor is not proven in adults whose type 2 diabetes is not controlled on insulin. The comparator was an optimised human insulin regimen, with metformin, empagliflozin or liraglutide if appropriate. The company submitted no data against this comparator, so benefits and harms could not be compared.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No data were submitted that compared insulin glargine/lixisenatide plus metformin and an SGLT-2 inhibitor with the appropriate comparator."
+        ],
+        "limitations": [
+          "No usable data on mortality, morbidity, health-related quality of life or side effects."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "No data against the comparator",
+            "text": "The company submitted no data comparing insulin glargine/lixisenatide plus metformin and an SGLT-2 inhibitor with an optimised human insulin regimen. The G-BA therefore had no results it could use on deaths, symptoms and complications, quality of life or side effects. It concluded that an added benefit is not proven.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Choice of comparator",
+            "text": "For patients not controlled on insulin, optimising the human insulin regimen is recommended. This can be done with conventional or intensified insulin therapy. During intensified therapy, an additional blood-glucose-lowering medicine is not routinely indicated. Continuing an inadequate treatment does not count as the appropriate comparator. The G-BA would also accept insulin glargine as a suitable comparator.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The company submitted no data comparing the combination with the appropriate comparator. There are no relevant results on mortality, morbidity, quality of life or side effects.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2020-04-15-D-539-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2020-09-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Insulin glargine/lixisenatide plus metformin and empagliflozin",
+            "low": 1315.5,
+            "high": 2021.94,
+            "note": "Empagliflozin is shown as an example of an SGLT-2 inhibitor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Human insulin (NPH insulin) plus metformin",
+            "low": 404.54,
+            "high": 841.46,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Human insulin (NPH insulin) plus empagliflozin",
+            "low": 1013.61,
+            "high": 1385.77,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Human insulin (NPH insulin) plus liraglutide",
+            "low": 1646.13,
+            "high": 2655.27,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Human insulin alone (conventional insulin therapy with premixed insulin)",
+            "low": 372.16,
+            "high": 744.31,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2020-04-15-D-539-02",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2020-09-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Insulin glargine/lixisenatide plus metformin and empagliflozin",
+            "low": 1315.5,
+            "high": 2021.94,
+            "note": "Empagliflozin is shown as an example of an SGLT-2 inhibitor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Conventional insulin therapy (premixed insulin)",
+            "low": 372.16,
+            "high": 744.31,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Conventional insulin therapy (premixed insulin) plus metformin",
+            "low": 404.54,
+            "high": 841.46,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Conventional insulin therapy (premixed insulin) plus empagliflozin",
+            "low": 1013.61,
+            "high": 1385.77,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Conventional insulin therapy (premixed insulin) plus liraglutide",
+            "low": 1646.13,
+            "high": 2655.27,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Intensified conventional insulin therapy (NPH insulin plus bolus insulin)",
+            "low": 372.16,
+            "high": 744.31,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2020-04-15-D-539-S01",
+      "level": 3,
+      "category": "economic",
+      "action": "warning",
+      "issue": "Cost figures and row names are out of line in the table for group b",
+      "note": "The table is split across two pages. EUR 404.54 to 841.46 stands beside the heading for premixed insulin with an optional partner, EUR 1,013.61 to 1,385.77 stands beside premixed insulin plus metformin, and the row for premixed insulin plus empagliflozin has no figure beside it. In the table for group a, the same totals belong to human insulin plus metformin and human insulin plus empagliflozin.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "field_paths": [
+        "/economic_evidence/1/comparator_cost/options/1",
+        "/economic_evidence/1/comparator_cost/options/2"
+      ],
+      "handling": "The three totals are assigned in printed order to the three combinations (metformin, empagliflozin, liraglutide), which matches the table for group a. No figure was changed."
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2020-04-15-D-539-S01"
+    ],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/545/",
+      "sha256": "0e39705a6d73d3690c347cb52578844c6fe8abeb2920ff9ee06c560b06bfe93a"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4495/2020-10-15_AM-RL-XII_Insulin-glargin-Lixisenatid_D-539_BAnz.pdf",
+      "sha256": "f0547bb904faf2b10b224ee4bf32268a0654497b7f6e3fc7dac2653bc114bbe0",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-6932/2020-10-15_AM-RL-XII_Insulin-glargin-Lixisenatid_D-539_TrG.pdf",
+      "sha256": "8b6a4b3ed2583051f5ece8f829c915b4a833b2b73caf2ffdda30aa7187802baa",
+      "pages": 19
+    }
+  }
+}

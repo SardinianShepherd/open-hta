@@ -1,0 +1,4819 @@
+{
+  "record_id": "DE-GBA-2020-05-01-D-542",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Alunbrig®",
+    "indication": "Adults with ALK-positive advanced non-small cell lung cancer not previously treated with an ALK inhibitor",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 2,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Alunbrig®",
+    "active_substance": "Brigatinib",
+    "active_substance_de": "Brigatinib",
+    "company": "Takeda GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Non-small cell lung cancer (NSCLC)",
+    "regimen": "Brigatinib monotherapy",
+    "population": "Adults with ALK-positive advanced non-small cell lung cancer not previously treated with an ALK inhibitor",
+    "biomarker": "Anaplastic lymphoma kinase (ALK)-positive",
+    "stage": "Advanced",
+    "prior_therapy_condition": "No previous ALK inhibitor",
+    "approved_wording_de": "Alunbrig ist als Monotherapie bei erwachsenen Patienten mit anaplastischer-Lymphomkinase (ALK)-positivem, fortgeschrittenem, nicht-kleinzelligem Lungenkarzinom (NSCLC) angezeigt, die zuvor nicht mit einem ALK-Inhibitor behandelt wurden.",
+    "decision_scope_de": "Erwachsene Patienten mit Anaplastische-Lymphomkinase (ALK)-positivem, fortgeschrittenen, nichtkleinzelligen Lungenkarzinom, die zuvor nicht mit einem ALK-Inhibitor behandelt wurden",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "authorisation_date": "2020-04-01",
+    "indication_extension_date": "2020-04-01"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2020-05-01-D-542",
+    "procedure_start": "2020-05-01",
+    "decision_date": "2020-10-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/4498/",
+    "scope": "indication_extension",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults with ALK-positive advanced non-small cell lung cancer not previously treated with an ALK inhibitor",
+    "split_by_agency": true,
+    "number_of_groups": 2,
+    "group_ids": [
+      "DE-GBA-2020-05-01-D-542-01",
+      "DE-GBA-2020-05-01-D-542-02"
+    ],
+    "segmentation_criteria": [
+      "Brain metastases at the start of treatment (yes or no)"
+    ],
+    "segmentation_rationale": "The effect of brigatinib on overall survival differed between patients with and without brain metastases (interaction p = 0.024). The G-BA also considers brain metastases highly relevant in this disease because they clearly worsen the prognosis.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          7,
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2020-05-01-D-542-01",
+      "label": "a",
+      "short_label": "With brain metastases",
+      "population": "Adults with ALK-positive advanced non-small cell lung cancer with brain metastases who have not previously been treated with an ALK inhibitor",
+      "population_de": "Erwachsene Patienten mit Anaplastische-Lymphomkinase (ALK)-positivem, fortgeschrittenen, nichtkleinzelligen Lungenkarzinom mit Hirnmetastasen, die zuvor nicht mit einem ALK-Inhibitor behandelt wurden",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Joint figure for groups a and b together; it must not be added up. The company gave no split by brain metastases.",
+        "low": 420,
+        "high": 910,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Crizotinib",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Alectinib",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ALTA-1L"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "Randomised comparison with crizotinib, one of the two appropriate comparators. Survival results for patients with brain metastases come from a subgroup of the trial; the other results come from the whole trial population.",
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen beträchtlichen Zusatznutzen",
+        "extent": "considerable",
+        "certainty_grade": "hint",
+        "comparator": "Crizotinib",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              11
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA found a hint of a considerable added benefit of brigatinib over crizotinib in patients with brain metastases. They lived significantly longer, several symptoms and aspects of quality of life worsened later, and side effects showed no overall advantage or disadvantage. The certainty is only a hint because the trial was open-label and the survival estimate for this group has a wide confidence interval.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_OS_ALL",
+            "GBA_OS_BM"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Patients with brain metastases at the start of the study lived significantly longer with brigatinib. The G-BA rated this as a clear improvement. The wide confidence interval makes the size of the effect uncertain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                11,
+                12,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "PFS",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_PFS"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "Progression-free survival was significantly longer with brigatinib in the whole trial population, a favourable result. It did not count because progression was measured by imaging, not by symptoms. G-BA members disagree on whether the endpoint matters to patients, and the overall rating is unaffected.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "CNS_PROGRESSION",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_CNS_UNCENSORED",
+            "GBA_CNS_CENSORED"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA considers progression in the central nervous system relevant to these patients in principle. However, it was measured by imaging only, without symptoms, and follow-up was incomplete. The endpoint was therefore not suitable for the assessment and is shown only as supplementary information.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EORTC_QLQ_C30_SYMPTOMS",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_FATIGUE",
+            "GBA_NAUSEA",
+            "GBA_PAIN",
+            "GBA_DYSPNOEA",
+            "GBA_INSOMNIA",
+            "GBA_APPETITE",
+            "GBA_CONSTIPATION",
+            "GBA_DIARRHOEA"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Nausea and vomiting, constipation, fatigue and appetite loss worsened significantly later with brigatinib in the whole trial population. The other scales showed no significant difference overall, although pain favoured brigatinib in women. The G-BA saw a relevant improvement in symptoms, which it applied to patients with and without brain metastases.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EORTC_QLQ_LC13_SYMPTOMS",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_LC_DYSPNOEA",
+            "GBA_LC_CHEST",
+            "GBA_LC_ARM",
+            "GBA_LC_OTHERPAIN",
+            "GBA_LC_COUGH",
+            "GBA_LC_HAEMOPTYSIS",
+            "GBA_LC_ALOPECIA",
+            "GBA_LC_DYSPHAGIA",
+            "GBA_LC_MOUTH",
+            "GBA_LC_NEUROPATHY"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Arm or shoulder pain and peripheral neuropathy worsened significantly later with brigatinib. The questionnaire was introduced late, so about half of the patients were not covered. The G-BA still used the results, because it regarded those covered as a random and representative part of the trial population.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EORTC_QLQ_C30_FUNCTION",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_GHS",
+            "GBA_PHYSICAL",
+            "GBA_ROLE",
+            "GBA_EMOTIONAL",
+            "GBA_COGNITIVE",
+            "GBA_SOCIAL"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Global health status, emotional functioning and social functioning worsened significantly later with brigatinib. For social functioning the effect was significant in women but not in men. The G-BA saw an advantage in health-related quality of life for patients with and without brain metastases.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_AE"
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The decision shows total adverse events only as supplementary information and the G-BA does not judge them. Nearly every patient in both arms had an adverse event, so the result is neither clearly favourable nor unfavourable.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_SAE"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "Serious adverse events did not differ significantly between the arms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_SEVERE_AE"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "Severe adverse events of grade 3 or higher did not differ significantly between the arms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_AE_STOP"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "Treatment discontinuation due to adverse events did not differ significantly between the arms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SPECIFIC_AE",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_AE_EYE",
+            "GBA_AE_GI",
+            "GBA_AE_OEDEMA"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "Eye disorders, gastrointestinal disorders and peripheral oedema occurred significantly less often or later with brigatinib, a favourable result. It did not count because the G-BA saw both positive and negative effects among specific events and found no advantage or disadvantage in side effects overall.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SPECIFIC_AE",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_AE_SKIN",
+            "GBA_AE_CPK",
+            "GBA_AE_HYPERTENSION"
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "Skin disorders, severe increases in creatine phosphokinase and severe high blood pressure were significantly more frequent or earlier with brigatinib, an unfavourable result. The disadvantage in skin disorders was significant only in patients aged 65 or older. These harms did not change the rating because the G-BA found no advantage or disadvantage in side effects overall.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "Longer overall survival in patients with brain metastases, rated as a clear improvement",
+          "Relevant improvement in symptoms",
+          "Advantage in health-related quality of life"
+        ],
+        "limitations": [
+          "Open-label design, with a high risk of bias for symptoms and quality of life",
+          "Questionnaire return rates fell sharply and differed between the arms",
+          "The lung cancer questionnaire covered only part of the trial population",
+          "Wide confidence interval for overall survival in this group",
+          "Median survival not reached; final survival analysis pending"
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence base",
+            "text": "ALTA-1L is an open-label randomised trial comparing brigatinib with crizotinib in 275 patients who had not received an ALK inhibitor. The effect on survival depended on whether patients had brain metastases at the start. The G-BA therefore rated patients with and without brain metastases separately. Only survival is reported separately for the two groups. All other results come from the whole trial.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall survival (OS)",
+            "text": "Among patients with brain metastases, 10 of 41 (24.4%) died with brigatinib and 18 of 40 (45.0%) with crizotinib. The hazard ratio was 0.45 (95% confidence interval 0.21 to 0.99). The G-BA rated this as a clear improvement. Median survival had not been reached in either arm and the final analysis was still to come.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Disease progression",
+            "text": "Median progression-free survival was 24.0 months with brigatinib and 11.0 months with crizotinib. Progression was measured only by imaging and G-BA members disagree on its relevance to patients, so it did not affect the rating. Progression in the central nervous system was also measured by imaging only and was not followed up completely. The G-BA did not use it.",
+            "endpoint_codes": [
+              "PFS",
+              "CNS_PROGRESSION"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Symptoms and quality of life",
+            "text": "Several symptoms worsened later with brigatinib. The median time to worsening of nausea and vomiting was 12.0 months compared with 2.8 months, and for fatigue it was 15.6 compared with 4.8 months. Constipation, appetite loss, arm or shoulder pain and peripheral neuropathy also favoured brigatinib. Global health status, emotional functioning and social functioning worsened later too. The G-BA saw a relevant improvement in symptoms and an advantage in quality of life.",
+            "endpoint_codes": [
+              "EORTC_QLQ_C30_SYMPTOMS",
+              "EORTC_QLQ_LC13_SYMPTOMS",
+              "EORTC_QLQ_C30_FUNCTION"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Side effects",
+            "text": "Serious adverse events, severe adverse events and discontinuations due to adverse events did not differ significantly. Eye disorders, gastrointestinal disorders and peripheral oedema favoured brigatinib. Skin disorders, severe high blood pressure and severe increases in creatine phosphokinase, a muscle enzyme, favoured crizotinib. The enzyme increase affected 24.3% of patients on brigatinib and 1.5% on crizotinib. Overall, the G-BA saw neither an advantage nor a disadvantage.",
+            "endpoint_codes": [
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP",
+              "SPECIFIC_AE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Certainty of the evidence",
+            "text": "The G-BA rated the risk of bias as low for the trial and for overall survival. However, the wide confidence interval for survival in this group makes the size of the effect uncertain. Results on symptoms and quality of life have a high risk of bias. Patients knew which treatment they received, and questionnaire return rates fell sharply and differed between the arms. The added benefit is therefore only a hint.",
+            "endpoint_codes": [
+              "OS",
+              "EORTC_QLQ_C30_SYMPTOMS",
+              "EORTC_QLQ_LC13_SYMPTOMS",
+              "EORTC_QLQ_C30_FUNCTION"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12,
+              14
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2020-05-01-D-542-02",
+      "label": "b",
+      "short_label": "Without brain metastases",
+      "population": "Adults with ALK-positive advanced non-small cell lung cancer without brain metastases who have not previously been treated with an ALK inhibitor",
+      "population_de": "Erwachsene Patienten mit Anaplastische-Lymphomkinase (ALK)-positivem, fortgeschrittenen, nichtkleinzelligen Lungenkarzinom ohne Hirnmetastasen, die zuvor nicht mit einem ALK-Inhibitor behandelt wurden",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Joint figure for groups a and b together; it must not be added up. The company gave no split by brain metastases.",
+        "low": 420,
+        "high": 910,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Crizotinib",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Alectinib",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ALTA-1L"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "Randomised comparison with crizotinib, one of the two appropriate comparators. Survival results for patients without brain metastases come from a subgroup of the trial; the other results come from the whole trial population.",
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen geringen Zusatznutzen",
+        "extent": "minor",
+        "certainty_grade": "hint",
+        "comparator": "Crizotinib",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              12
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA found a hint of a minor added benefit of brigatinib over crizotinib in patients without brain metastases. Several symptoms and aspects of quality of life worsened later with brigatinib, while survival did not differ significantly and side effects showed no overall advantage or disadvantage. The certainty is only a hint because the trial was open-label, questionnaire return rates fell sharply and the survival estimate pointed in the opposite direction to that in patients with brain metastases.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_OS_ALL",
+            "GBA_OS_NOBM"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "reduces",
+          "agency_reason": "Survival did not differ significantly in patients without brain metastases. The estimate pointed in the opposite direction to that in patients with brain metastases, which the G-BA took into account when it graded the certainty.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                11,
+                12,
+                13,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "PFS",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_PFS"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "Progression-free survival was significantly longer with brigatinib in the whole trial population, a favourable result. It did not count because progression was measured by imaging, not by symptoms. G-BA members disagree on whether the endpoint matters to patients, and the overall rating is unaffected.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "CNS_PROGRESSION",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_CNS_UNCENSORED",
+            "GBA_CNS_CENSORED"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA considers progression in the central nervous system relevant to these patients in principle. However, it was measured by imaging only, without symptoms, and follow-up was incomplete. The endpoint was therefore not suitable for the assessment and is shown only as supplementary information.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EORTC_QLQ_C30_SYMPTOMS",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_FATIGUE",
+            "GBA_NAUSEA",
+            "GBA_PAIN",
+            "GBA_DYSPNOEA",
+            "GBA_INSOMNIA",
+            "GBA_APPETITE",
+            "GBA_CONSTIPATION",
+            "GBA_DIARRHOEA"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Nausea and vomiting, constipation, fatigue and appetite loss worsened significantly later with brigatinib in the whole trial population. The other scales showed no significant difference overall, although pain favoured brigatinib in women. The G-BA saw a relevant improvement in symptoms, which it applied to patients with and without brain metastases.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EORTC_QLQ_LC13_SYMPTOMS",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_LC_DYSPNOEA",
+            "GBA_LC_CHEST",
+            "GBA_LC_ARM",
+            "GBA_LC_OTHERPAIN",
+            "GBA_LC_COUGH",
+            "GBA_LC_HAEMOPTYSIS",
+            "GBA_LC_ALOPECIA",
+            "GBA_LC_DYSPHAGIA",
+            "GBA_LC_MOUTH",
+            "GBA_LC_NEUROPATHY"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Arm or shoulder pain and peripheral neuropathy worsened significantly later with brigatinib. The questionnaire was introduced late, so about half of the patients were not covered. The G-BA still used the results, because it regarded those covered as a random and representative part of the trial population.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EORTC_QLQ_C30_FUNCTION",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_GHS",
+            "GBA_PHYSICAL",
+            "GBA_ROLE",
+            "GBA_EMOTIONAL",
+            "GBA_COGNITIVE",
+            "GBA_SOCIAL"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Global health status, emotional functioning and social functioning worsened significantly later with brigatinib. For social functioning the effect was significant in women but not in men. The G-BA saw an advantage in health-related quality of life for patients with and without brain metastases.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_AE"
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The decision shows total adverse events only as supplementary information and the G-BA does not judge them. Nearly every patient in both arms had an adverse event, so the result is neither clearly favourable nor unfavourable.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_SAE"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "Serious adverse events did not differ significantly between the arms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_SEVERE_AE"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "Severe adverse events of grade 3 or higher did not differ significantly between the arms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_AE_STOP"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "Treatment discontinuation due to adverse events did not differ significantly between the arms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SPECIFIC_AE",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_AE_EYE",
+            "GBA_AE_GI",
+            "GBA_AE_OEDEMA"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "Eye disorders, gastrointestinal disorders and peripheral oedema occurred significantly less often or later with brigatinib, a favourable result. It did not count because the G-BA saw both positive and negative effects among specific events and found no advantage or disadvantage in side effects overall.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SPECIFIC_AE",
+          "evidence_id": "ALTA-1L",
+          "analysis_ids": [
+            "GBA_AE_SKIN",
+            "GBA_AE_CPK",
+            "GBA_AE_HYPERTENSION"
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "Skin disorders, severe increases in creatine phosphokinase and severe high blood pressure were significantly more frequent or earlier with brigatinib, an unfavourable result. The disadvantage in skin disorders was significant only in patients aged 65 or older. These harms did not change the rating because the G-BA found no advantage or disadvantage in side effects overall.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12,
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "Relevant improvement in symptoms",
+          "Advantage in health-related quality of life"
+        ],
+        "limitations": [
+          "Open-label design, with a high risk of bias for symptoms and quality of life",
+          "Questionnaire return rates fell sharply and differed between the arms",
+          "The lung cancer questionnaire covered only part of the trial population",
+          "Survival estimate in the opposite direction to that in patients with brain metastases",
+          "Median survival not reached; final survival analysis pending"
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence base",
+            "text": "ALTA-1L is an open-label randomised trial comparing brigatinib with crizotinib in 275 patients who had not received an ALK inhibitor. The effect on survival depended on whether patients had brain metastases at the start. The G-BA therefore rated patients with and without brain metastases separately. Only survival is reported separately for the two groups. All other results come from the whole trial.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall survival (OS)",
+            "text": "Among patients without brain metastases, 23 of 96 (24.0%) died with brigatinib and 19 of 98 (19.4%) with crizotinib. The hazard ratio was 1.41 (95% confidence interval 0.77 to 2.60), which is not a statistically significant difference. Median survival had not been reached in either arm and the final analysis was still to come.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Disease progression",
+            "text": "Median progression-free survival was 24.0 months with brigatinib and 11.0 months with crizotinib. Progression was measured only by imaging and G-BA members disagree on its relevance to patients, so it did not affect the rating. Progression in the central nervous system was also measured by imaging only and was not followed up completely. The G-BA did not use it.",
+            "endpoint_codes": [
+              "PFS",
+              "CNS_PROGRESSION"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Symptoms and quality of life",
+            "text": "Several symptoms worsened later with brigatinib. The median time to worsening of nausea and vomiting was 12.0 months compared with 2.8 months, and for fatigue it was 15.6 compared with 4.8 months. Constipation, appetite loss, arm or shoulder pain and peripheral neuropathy also favoured brigatinib. Global health status, emotional functioning and social functioning worsened later too. The G-BA saw a relevant improvement in symptoms and an advantage in quality of life.",
+            "endpoint_codes": [
+              "EORTC_QLQ_C30_SYMPTOMS",
+              "EORTC_QLQ_LC13_SYMPTOMS",
+              "EORTC_QLQ_C30_FUNCTION"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Side effects",
+            "text": "Serious adverse events, severe adverse events and discontinuations due to adverse events did not differ significantly. Eye disorders, gastrointestinal disorders and peripheral oedema favoured brigatinib. Skin disorders, severe high blood pressure and severe increases in creatine phosphokinase, a muscle enzyme, favoured crizotinib. The enzyme increase affected 24.3% of patients on brigatinib and 1.5% on crizotinib. Overall, the G-BA saw neither an advantage nor a disadvantage.",
+            "endpoint_codes": [
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP",
+              "SPECIFIC_AE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Certainty of the evidence",
+            "text": "The G-BA rated the risk of bias as low for the trial and for overall survival. However, the survival estimate pointed in the opposite direction to that in patients with brain metastases, although it was not statistically significant. Results on symptoms and quality of life have a high risk of bias. Patients knew which treatment they received, and questionnaire return rates fell sharply and differed between the arms. The added benefit is therefore only a hint.",
+            "endpoint_codes": [
+              "OS",
+              "EORTC_QLQ_C30_SYMPTOMS",
+              "EORTC_QLQ_LC13_SYMPTOMS",
+              "EORTC_QLQ_C30_FUNCTION"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13,
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12,
+              13,
+              14
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "ALTA-1L",
+      "registry_id": "NCT02737501",
+      "role": "Pivotal randomised trial for both patient groups",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "open-label",
+        "population": "Adults with ALK-positive, locally advanced, recurrent or metastatic non-small cell lung cancer who had not received an ALK inhibitor",
+        "eligibility": "No more than one previous systemic therapy for advanced or metastatic disease and no previous tyrosine kinase inhibitor. Eastern Cooperative Oncology Group (ECOG) performance status of 2 or lower. Asymptomatic metastases in the central nervous system were allowed, symptomatic ones were not.",
+        "interventions": [
+          "Brigatinib 180 mg once daily, after a 7-day lead-in at 90 mg once daily"
+        ],
+        "trial_control_arms": [
+          "Crizotinib 250 mg twice daily"
+        ],
+        "randomised_n": 275,
+        "randomised_by_arm": [
+          {
+            "arm": "Brigatinib",
+            "n": 137
+          },
+          {
+            "arm": "Crizotinib",
+            "n": 138
+          }
+        ],
+        "treated_by_arm": [],
+        "stratification": "Brain metastases at baseline and previous chemotherapy for advanced or metastatic disease",
+        "crossover": "Patients in the crizotinib arm could receive brigatinib after progression at the investigator's discretion",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods and Results"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1056/nejmoa1810171",
+        "publication_title": "Brigatinib versus Crizotinib in ALK-Positive Non-Small-Cell Lung Cancer.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "ORR",
+        "INTRACRANIAL_ORR"
+      ],
+      "hierarchy_gap": "Only the abstract of the main paper was available. It names the primary endpoint and two secondary endpoints but not the testing order. It gives no figures for safety or patient-reported outcomes.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "PFS",
+          "label": "Progression-free survival (PFS)",
+          "analyses": [
+            {
+              "id": "P_PFS",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1810171",
+              "locator": "Abstract, Results",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "First interim analysis (99 events); no calendar date in the abstract.",
+              "population": "All randomised patients",
+              "measurement": "Progression-free survival by blinded independent central review; estimated 12-month rate",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "n": 137,
+                  "rate_12_months_percent": 67,
+                  "rate_ci95": [
+                    56,
+                    75
+                  ]
+                },
+                "comparator": {
+                  "n": 138,
+                  "rate_12_months_percent": 43,
+                  "rate_ci95": [
+                    32,
+                    53
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.49 (95% CI 0.33 to 0.74), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.49,
+                  "ci95": [
+                    0.33,
+                    0.74
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "follow_up": "Median 11.0 months with brigatinib and 9.3 months with crizotinib"
+            },
+            {
+              "id": "GBA_PFS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "All randomised patients, with and without brain metastases",
+              "measurement": "Median progression-free survival, time from randomisation to progression (RECIST 1.1) or death",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "63/137 (46%) · median 24 months",
+                  "events": 63,
+                  "n": 137,
+                  "percent": 46.0,
+                  "median": 24.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    18.5,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "87/138 (63%) · median 11 months",
+                  "events": 87,
+                  "n": 138,
+                  "percent": 63.0,
+                  "median": 11.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    9.2,
+                    12.9
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.48 (95% CI 0.35 to 0.68), p < 0.0001",
+                  "measure": "HR",
+                  "estimate": 0.48,
+                  "ci95": [
+                    0.35,
+                    0.68
+                  ],
+                  "absolute_difference": "13.0 months",
+                  "p_operator": "<",
+                  "p_value": 0.0001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "analyses": [
+            {
+              "id": "GBA_OS_ALL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "All randomised patients, with and without brain metastases",
+              "measurement": "Overall survival, time from randomisation to death from any cause",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "33/137 (24.1%) · median not reached",
+                  "events": 33,
+                  "n": 137,
+                  "percent": 24.1,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "37/138 (26.8%) · median not reached",
+                  "events": 37,
+                  "n": 138,
+                  "percent": 26.8,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "effect": {
+                  "text": "HR 0.91 (95% CI 0.57 to 1.47), p = 0.771",
+                  "measure": "HR",
+                  "estimate": 0.91,
+                  "ci95": [
+                    0.57,
+                    1.47
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.771
+                }
+              },
+              "testing_note": "Interaction test for brain metastases at baseline: p = 0.024"
+            },
+            {
+              "id": "GBA_OS_BM",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients with brain metastases at baseline",
+              "measurement": "Overall survival, time from randomisation to death from any cause",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "10/41 (24.4%) · median not reached",
+                  "events": 10,
+                  "n": 41,
+                  "percent": 24.4,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    28.1,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "18/40 (45%) · median not reached",
+                  "events": 18,
+                  "n": 40,
+                  "percent": 45.0,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    18.5,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.45 (95% CI 0.21 to 0.99), p = 0.046",
+                  "measure": "HR",
+                  "estimate": 0.45,
+                  "ci95": [
+                    0.21,
+                    0.99
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.046
+                }
+              }
+            },
+            {
+              "id": "GBA_OS_NOBM",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients without brain metastases at baseline",
+              "measurement": "Overall survival, time from randomisation to death from any cause",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "23/96 (24%) · median not reached",
+                  "events": 23,
+                  "n": 96,
+                  "percent": 24.0,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "19/98 (19.4%) · median not reached",
+                  "events": 19,
+                  "n": 98,
+                  "percent": 19.4,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "effect": {
+                  "text": "HR 1.41 (95% CI 0.77 to 2.6), p = 0.272",
+                  "measure": "HR",
+                  "estimate": 1.41,
+                  "ci95": [
+                    0.77,
+                    2.6
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.272
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "CNS_PROGRESSION",
+          "label": "Time to progression in the central nervous system (CNS)",
+          "source_term": "Zeit bis zum ZNS-Progress",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_CNS_UNCENSORED",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "All randomised patients, with and without brain metastases",
+              "measurement": "Time to CNS progression, without censoring for progression outside the CNS",
+              "status": "unusable",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": null,
+              "gap_reason": "Progression was measured by imaging only and follow-up for CNS progression was incomplete. Shown as supplementary information."
+            },
+            {
+              "id": "GBA_CNS_CENSORED",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "All randomised patients, with and without brain metastases",
+              "measurement": "Time to CNS progression, with censoring for progression outside the CNS",
+              "status": "unusable",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": null,
+              "gap_reason": "Progression was measured by imaging only and follow-up for CNS progression was incomplete. Shown as supplementary information."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "ORR",
+          "label": "Objective response rate (ORR)",
+          "analyses": [
+            {
+              "id": "P_ORR",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1810171",
+              "locator": "Abstract, Results",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "First interim analysis (99 events); no calendar date in the abstract.",
+              "population": "Patients assigned to each arm; the abstract does not define the analysis set",
+              "measurement": "Confirmed objective response rate",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "71%",
+                  "percent": 71,
+                  "percent_ci95": [
+                    62,
+                    78
+                  ]
+                },
+                "comparator": {
+                  "text": "60%",
+                  "percent": 60,
+                  "percent_ci95": [
+                    51,
+                    68
+                  ]
+                },
+                "effect": {
+                  "text": "Difference in response rate not reported",
+                  "measure": "Difference in response rate",
+                  "estimate": null
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "INTRACRANIAL_ORR",
+          "label": "Intracranial response",
+          "source_term": "Intracranial response",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_ICORR",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1810171",
+              "locator": "Abstract, Results",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "First interim analysis (99 events); no calendar date in the abstract.",
+              "population": "Patients with measurable intracranial lesions",
+              "measurement": "Confirmed rate of intracranial response",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "78%",
+                  "percent": 78,
+                  "percent_ci95": [
+                    52,
+                    94
+                  ]
+                },
+                "comparator": {
+                  "text": "29%",
+                  "percent": 29,
+                  "percent_ci95": [
+                    11,
+                    52
+                  ]
+                },
+                "effect": {
+                  "text": "Difference in response rate not reported",
+                  "measure": "Difference in response rate",
+                  "estimate": null
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EORTC_QLQ_C30_SYMPTOMS",
+          "label": "Symptoms (EORTC QLQ-C30)",
+          "analyses": [
+            {
+              "id": "GBA_FATIGUE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the EORTC QLQ-C30 analysis, with and without brain metastases",
+              "measurement": "Fatigue (EORTC QLQ-C30), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "66/131 (50.4%) · median 15.6 months",
+                  "events": 66,
+                  "n": 131,
+                  "percent": 50.4,
+                  "median": 15.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.5,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "83/131 (63.4%) · median 4.8 months",
+                  "events": 83,
+                  "n": 131,
+                  "percent": 63.4,
+                  "median": 4.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.3,
+                    8.6
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.67 (95% CI 0.48 to 0.93), p = 0.013",
+                  "measure": "HR",
+                  "estimate": 0.67,
+                  "ci95": [
+                    0.48,
+                    0.93
+                  ],
+                  "absolute_difference": "10.8 months",
+                  "p_operator": "=",
+                  "p_value": 0.013
+                }
+              }
+            },
+            {
+              "id": "GBA_NAUSEA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the EORTC QLQ-C30 analysis, with and without brain metastases",
+              "measurement": "Nausea and vomiting (EORTC QLQ-C30), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "67/131 (51.1%) · median 12 months",
+                  "events": 67,
+                  "n": 131,
+                  "percent": 51.1,
+                  "median": 12.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.0,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "92/131 (70.2%) · median 2.8 months",
+                  "events": 92,
+                  "n": 131,
+                  "percent": 70.2,
+                  "median": 2.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.9,
+                    5.6
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.55 (95% CI 0.4 to 0.76), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.55,
+                  "ci95": [
+                    0.4,
+                    0.76
+                  ],
+                  "absolute_difference": "9.2 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_PAIN",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the EORTC QLQ-C30 analysis, with and without brain metastases",
+              "measurement": "Pain (EORTC QLQ-C30), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "69/131 (52.7%) · median 12.1 months",
+                  "events": 69,
+                  "n": 131,
+                  "percent": 52.7,
+                  "median": 12.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.4,
+                    23.2
+                  ]
+                },
+                "comparator": {
+                  "text": "75/131 (57.3%) · median 8.1 months",
+                  "events": 75,
+                  "n": 131,
+                  "percent": 57.3,
+                  "median": 8.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.7,
+                    11.6
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.82 (95% CI 0.59 to 1.15), p = 0.301",
+                  "measure": "HR",
+                  "estimate": 0.82,
+                  "ci95": [
+                    0.59,
+                    1.15
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.301
+                }
+              }
+            },
+            {
+              "id": "GBA_DYSPNOEA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the EORTC QLQ-C30 analysis, with and without brain metastases",
+              "measurement": "Shortness of breath (EORTC QLQ-C30), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "58/131 (44.3%) · median 28.6 months",
+                  "events": 58,
+                  "n": 131,
+                  "percent": 44.3,
+                  "median": 28.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    10.2,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "53/131 (40.5%) · median 16.8 months",
+                  "events": 53,
+                  "n": 131,
+                  "percent": 40.5,
+                  "median": 16.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    10.2,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.98 (95% CI 0.67 to 1.43), p = 0.839",
+                  "measure": "HR",
+                  "estimate": 0.98,
+                  "ci95": [
+                    0.67,
+                    1.43
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.839
+                }
+              }
+            },
+            {
+              "id": "GBA_INSOMNIA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the EORTC QLQ-C30 analysis, with and without brain metastases",
+              "measurement": "Insomnia (EORTC QLQ-C30), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "52/131 (39.7%) · median not reached",
+                  "events": 52,
+                  "n": 131,
+                  "percent": 39.7,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    18.6,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "48/131 (36.6%) · median 22.1 months",
+                  "events": 48,
+                  "n": 131,
+                  "percent": 36.6,
+                  "median": 22.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    12.7,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.91 (95% CI 0.61 to 1.35), p = 0.736",
+                  "measure": "HR",
+                  "estimate": 0.91,
+                  "ci95": [
+                    0.61,
+                    1.35
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.736
+                }
+              }
+            },
+            {
+              "id": "GBA_APPETITE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the EORTC QLQ-C30 analysis, with and without brain metastases",
+              "measurement": "Appetite loss (EORTC QLQ-C30), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "52/131 (39.7%) · median not reached",
+                  "events": 52,
+                  "n": 131,
+                  "percent": 39.7,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    17.5,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "63/131 (48.1%) · median 9.2 months",
+                  "events": 63,
+                  "n": 131,
+                  "percent": 48.1,
+                  "median": 9.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.3,
+                    24.9
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.62 (95% CI 0.43 to 0.9), p = 0.009",
+                  "measure": "HR",
+                  "estimate": 0.62,
+                  "ci95": [
+                    0.43,
+                    0.9
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.009
+                }
+              }
+            },
+            {
+              "id": "GBA_CONSTIPATION",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the EORTC QLQ-C30 analysis, with and without brain metastases",
+              "measurement": "Constipation (EORTC QLQ-C30), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "65/131 (49.6%) · median 12 months",
+                  "events": 65,
+                  "n": 131,
+                  "percent": 49.6,
+                  "median": 12.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.5,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "84/131 (64.1%) · median 2.8 months",
+                  "events": 84,
+                  "n": 131,
+                  "percent": 64.1,
+                  "median": 2.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.9,
+                    3.9
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.52 (95% CI 0.38 to 0.73), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.52,
+                  "ci95": [
+                    0.38,
+                    0.73
+                  ],
+                  "absolute_difference": "9.2 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_DIARRHOEA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the EORTC QLQ-C30 analysis, with and without brain metastases",
+              "measurement": "Diarrhoea (EORTC QLQ-C30), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "91/131 (69.5%) · median 2.1 months",
+                  "events": 91,
+                  "n": 131,
+                  "percent": 69.5,
+                  "median": 2.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.9,
+                    3.8
+                  ]
+                },
+                "comparator": {
+                  "text": "90/131 (68.7%) · median 2.8 months",
+                  "events": 90,
+                  "n": 131,
+                  "percent": 68.7,
+                  "median": 2.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.9,
+                    3.8
+                  ]
+                },
+                "effect": {
+                  "text": "HR 1 (95% CI 0.75 to 1.34), p = 0.968",
+                  "measure": "HR",
+                  "estimate": 1.0,
+                  "ci95": [
+                    0.75,
+                    1.34
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.968
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EORTC_QLQ_LC13_SYMPTOMS",
+          "label": "Lung cancer symptoms (EORTC QLQ-LC13)",
+          "source_term": "Symptomskalen des EORTC QLQ-LC13",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_LC_DYSPNOEA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients enrolled after the QLQ-LC13 was introduced, with and without brain metastases",
+              "measurement": "Shortness of breath (EORTC QLQ-LC13), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "27/63 (42.9%) · median 24 months",
+                  "events": 27,
+                  "n": 63,
+                  "percent": 42.9,
+                  "median": 24.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.4,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "42/78 (53.8%) · median 8.3 months",
+                  "events": 42,
+                  "n": 78,
+                  "percent": 53.8,
+                  "median": 8.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.5,
+                    19.3
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.64 (95% CI 0.39 to 1.05), p = 0.076",
+                  "measure": "HR",
+                  "estimate": 0.64,
+                  "ci95": [
+                    0.39,
+                    1.05
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.076
+                }
+              }
+            },
+            {
+              "id": "GBA_LC_CHEST",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients enrolled after the QLQ-LC13 was introduced, with and without brain metastases",
+              "measurement": "Chest pain (EORTC QLQ-LC13), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "23/63 (36.5%) · median not reached",
+                  "events": 23,
+                  "n": 63,
+                  "percent": 36.5,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    15.8,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "31/78 (39.7%) · median 13.9 months",
+                  "events": 31,
+                  "n": 78,
+                  "percent": 39.7,
+                  "median": 13.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.7,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.77 (95% CI 0.44 to 1.32), p = 0.307",
+                  "measure": "HR",
+                  "estimate": 0.77,
+                  "ci95": [
+                    0.44,
+                    1.32
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.307
+                }
+              }
+            },
+            {
+              "id": "GBA_LC_ARM",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients enrolled after the QLQ-LC13 was introduced, with and without brain metastases",
+              "measurement": "Arm or shoulder pain (EORTC QLQ-LC13), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "21/63 (33.3%) · median not reached",
+                  "events": 21,
+                  "n": 63,
+                  "percent": 33.3,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    13.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "38/78 (48.7%) · median 12.1 months",
+                  "events": 38,
+                  "n": 78,
+                  "percent": 48.7,
+                  "median": 12.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.5,
+                    16.7
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.51 (95% CI 0.3 to 0.88), p = 0.011",
+                  "measure": "HR",
+                  "estimate": 0.51,
+                  "ci95": [
+                    0.3,
+                    0.88
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.011
+                }
+              }
+            },
+            {
+              "id": "GBA_LC_OTHERPAIN",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients enrolled after the QLQ-LC13 was introduced, with and without brain metastases",
+              "measurement": "Pain in other parts (EORTC QLQ-LC13), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "29/63 (46%) · median 15.9 months",
+                  "events": 29,
+                  "n": 63,
+                  "percent": 46.0,
+                  "median": 15.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "37/78 (47.4%) · median 11.5 months",
+                  "events": 37,
+                  "n": 78,
+                  "percent": 47.4,
+                  "median": 11.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.7,
+                    27.8
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.88 (95% CI 0.54 to 1.45), p = 0.62",
+                  "measure": "HR",
+                  "estimate": 0.88,
+                  "ci95": [
+                    0.54,
+                    1.45
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.62
+                }
+              }
+            },
+            {
+              "id": "GBA_LC_COUGH",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients enrolled after the QLQ-LC13 was introduced, with and without brain metastases",
+              "measurement": "Cough (EORTC QLQ-LC13), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "25/63 (39.7%) · median not reached",
+                  "events": 25,
+                  "n": 63,
+                  "percent": 39.7,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    7.4,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "29/78 (37.2%) · median 24.2 months",
+                  "events": 29,
+                  "n": 78,
+                  "percent": 37.2,
+                  "median": 24.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.8,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.97 (95% CI 0.57 to 1.67), p = 0.971",
+                  "measure": "HR",
+                  "estimate": 0.97,
+                  "ci95": [
+                    0.57,
+                    1.67
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.971
+                }
+              }
+            },
+            {
+              "id": "GBA_LC_HAEMOPTYSIS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients enrolled after the QLQ-LC13 was introduced, with and without brain metastases",
+              "measurement": "Coughing up blood (EORTC QLQ-LC13), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "8/63 (12.7%) · median not reached",
+                  "events": 8,
+                  "n": 63,
+                  "percent": 12.7,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "6/78 (7.7%) · median not reached",
+                  "events": 6,
+                  "n": 78,
+                  "percent": 7.7,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "effect": {
+                  "text": "HR 1.45 (95% CI 0.5 to 4.2), p = 0.507",
+                  "measure": "HR",
+                  "estimate": 1.45,
+                  "ci95": [
+                    0.5,
+                    4.2
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.507
+                }
+              }
+            },
+            {
+              "id": "GBA_LC_ALOPECIA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients enrolled after the QLQ-LC13 was introduced, with and without brain metastases",
+              "measurement": "Hair loss (EORTC QLQ-LC13), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "19/63 (30.2%) · median not reached",
+                  "events": 19,
+                  "n": 63,
+                  "percent": 30.2,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    18.5,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "25/78 (32.1%) · median not reached",
+                  "events": 25,
+                  "n": 78,
+                  "percent": 32.1,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    9.5,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.76 (95% CI 0.42 to 1.39), p = 0.452",
+                  "measure": "HR",
+                  "estimate": 0.76,
+                  "ci95": [
+                    0.42,
+                    1.39
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.452
+                }
+              }
+            },
+            {
+              "id": "GBA_LC_DYSPHAGIA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients enrolled after the QLQ-LC13 was introduced, with and without brain metastases",
+              "measurement": "Difficulty swallowing (EORTC QLQ-LC13), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "26/63 (41.3%) · median 24.9 months",
+                  "events": 26,
+                  "n": 63,
+                  "percent": 41.3,
+                  "median": 24.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    12.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "27/78 (34.6%) · median 22.1 months",
+                  "events": 27,
+                  "n": 78,
+                  "percent": 34.6,
+                  "median": 22.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    13.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.98 (95% CI 0.57 to 1.69), p = 0.873",
+                  "measure": "HR",
+                  "estimate": 0.98,
+                  "ci95": [
+                    0.57,
+                    1.69
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.873
+                }
+              }
+            },
+            {
+              "id": "GBA_LC_MOUTH",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients enrolled after the QLQ-LC13 was introduced, with and without brain metastases",
+              "measurement": "Sore mouth (EORTC QLQ-LC13), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "32/63 (50.8%) · median 8.3 months",
+                  "events": 32,
+                  "n": 63,
+                  "percent": 50.8,
+                  "median": 8.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.1,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "35/78 (44.9%) · median 14.8 months",
+                  "events": 35,
+                  "n": 78,
+                  "percent": 44.9,
+                  "median": 14.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.5,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 1.14 (95% CI 0.7 to 1.84), p = 0.624",
+                  "measure": "HR",
+                  "estimate": 1.14,
+                  "ci95": [
+                    0.7,
+                    1.84
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.624
+                }
+              }
+            },
+            {
+              "id": "GBA_LC_NEUROPATHY",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients enrolled after the QLQ-LC13 was introduced, with and without brain metastases",
+              "measurement": "Peripheral neuropathy (EORTC QLQ-LC13), time to first deterioration (increase of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "24/63 (38.1%) · median not reached",
+                  "events": 24,
+                  "n": 63,
+                  "percent": 38.1,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    8.3,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "43/78 (55.1%) · median 7.4 months",
+                  "events": 43,
+                  "n": 78,
+                  "percent": 55.1,
+                  "median": 7.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.7,
+                    14.8
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.53 (95% CI 0.32 to 0.89), p = 0.017",
+                  "measure": "HR",
+                  "estimate": 0.53,
+                  "ci95": [
+                    0.32,
+                    0.89
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.017
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EORTC_QLQ_C30_FUNCTION",
+          "label": "Functioning and global health status (EORTC QLQ-C30)",
+          "analyses": [
+            {
+              "id": "GBA_GHS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the EORTC QLQ-C30 analysis, with and without brain metastases",
+              "measurement": "Global health status (EORTC QLQ-C30), time to first deterioration (decrease of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "57/131 (43.5%) · median 26.7 months",
+                  "events": 57,
+                  "n": 131,
+                  "percent": 43.5,
+                  "median": 26.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.3,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "70/131 (53.4%) · median 8.3 months",
+                  "events": 70,
+                  "n": 131,
+                  "percent": 53.4,
+                  "median": 8.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.7,
+                    13.5
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.7 (95% CI 0.49 to 1), p = 0.049",
+                  "measure": "HR",
+                  "estimate": 0.7,
+                  "ci95": [
+                    0.49,
+                    1.0
+                  ],
+                  "absolute_difference": "18.4 months",
+                  "p_operator": "=",
+                  "p_value": 0.049
+                }
+              }
+            },
+            {
+              "id": "GBA_PHYSICAL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the EORTC QLQ-C30 analysis, with and without brain metastases",
+              "measurement": "Physical functioning (EORTC QLQ-C30), time to first deterioration (decrease of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "55/131 (42%) · median not reached",
+                  "events": 55,
+                  "n": 131,
+                  "percent": 42.0,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    13.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "67/131 (51.1%) · median 10.3 months",
+                  "events": 67,
+                  "n": 131,
+                  "percent": 51.1,
+                  "median": 10.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.5,
+                    17.5
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.67 (95% CI 0.47 to 0.97), p = 0.051",
+                  "measure": "HR",
+                  "estimate": 0.67,
+                  "ci95": [
+                    0.47,
+                    0.97
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.051
+                }
+              }
+            },
+            {
+              "id": "GBA_ROLE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the EORTC QLQ-C30 analysis, with and without brain metastases",
+              "measurement": "Role functioning (EORTC QLQ-C30), time to first deterioration (decrease of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "72/131 (55%) · median 10.2 months",
+                  "events": 72,
+                  "n": 131,
+                  "percent": 55.0,
+                  "median": 10.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.3,
+                    21.2
+                  ]
+                },
+                "comparator": {
+                  "text": "77/131 (58.8%) · median 6.5 months",
+                  "events": 77,
+                  "n": 131,
+                  "percent": 58.8,
+                  "median": 6.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.9,
+                    9.5
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.84 (95% CI 0.61 to 1.17), p = 0.356",
+                  "measure": "HR",
+                  "estimate": 0.84,
+                  "ci95": [
+                    0.61,
+                    1.17
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.356
+                }
+              }
+            },
+            {
+              "id": "GBA_EMOTIONAL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the EORTC QLQ-C30 analysis, with and without brain metastases",
+              "measurement": "Emotional functioning (EORTC QLQ-C30), time to first deterioration (decrease of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "48/131 (36.6%) · median not reached",
+                  "events": 48,
+                  "n": 131,
+                  "percent": 36.6,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    22.2,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "68/131 (51.9%) · median 10.1 months",
+                  "events": 68,
+                  "n": 131,
+                  "percent": 51.9,
+                  "median": 10.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.6,
+                    14.8
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.56 (95% CI 0.38 to 0.81), p = 0.002",
+                  "measure": "HR",
+                  "estimate": 0.56,
+                  "ci95": [
+                    0.38,
+                    0.81
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.002
+                }
+              }
+            },
+            {
+              "id": "GBA_COGNITIVE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the EORTC QLQ-C30 analysis, with and without brain metastases",
+              "measurement": "Cognitive functioning (EORTC QLQ-C30), time to first deterioration (decrease of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "76/131 (58%) · median 9.3 months",
+                  "events": 76,
+                  "n": 131,
+                  "percent": 58.0,
+                  "median": 9.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.7,
+                    16.2
+                  ]
+                },
+                "comparator": {
+                  "text": "83/131 (63.4%) · median 4.5 months",
+                  "events": 83,
+                  "n": 131,
+                  "percent": 63.4,
+                  "median": 4.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.4,
+                    8.3
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.75 (95% CI 0.54 to 1.02), p = 0.066",
+                  "measure": "HR",
+                  "estimate": 0.75,
+                  "ci95": [
+                    0.54,
+                    1.02
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.066
+                }
+              }
+            },
+            {
+              "id": "GBA_SOCIAL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the EORTC QLQ-C30 analysis, with and without brain metastases",
+              "measurement": "Social functioning (EORTC QLQ-C30), time to first deterioration (decrease of at least 10 points)",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "58/131 (44.3%) · median 27.7 months",
+                  "events": 58,
+                  "n": 131,
+                  "percent": 44.3,
+                  "median": 27.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    14.3,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "74/131 (56.5%) · median 4.8 months",
+                  "events": 74,
+                  "n": 131,
+                  "percent": 56.5,
+                  "median": 4.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.9,
+                    12.7
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.59 (95% CI 0.42 to 0.85), p = 0.004",
+                  "measure": "HR",
+                  "estimate": 0.59,
+                  "ci95": [
+                    0.42,
+                    0.85
+                  ],
+                  "absolute_difference": "22.9 months",
+                  "p_operator": "=",
+                  "p_value": 0.004
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "GBA_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=7",
+              "locator": "Decision p. 7, 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the adverse event analysis, with and without brain metastases",
+              "measurement": "Total adverse events, time to first event",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "135/136 (99.3%) · median 0.2 months",
+                  "events": 135,
+                  "n": 136,
+                  "percent": 99.3,
+                  "median": 0.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.1,
+                    0.3
+                  ]
+                },
+                "comparator": {
+                  "text": "137/137 (100%) · median 0.03 months",
+                  "events": 137,
+                  "n": 137,
+                  "percent": 100,
+                  "median": 0.03,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.03,
+                    0.07
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": null,
+                  "text": "No effect estimate printed"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "GBA_SAE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the adverse event analysis, with and without brain metastases",
+              "measurement": "Serious adverse events, time to first event",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "45/136 (33.1%) · median not reached",
+                  "events": 45,
+                  "n": 136,
+                  "percent": 33.1,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "51/137 (37.2%) · median not reached",
+                  "events": 51,
+                  "n": 137,
+                  "percent": 37.2,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    27.6,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.68 (95% CI 0.44 to 1.06), p = 0.079",
+                  "measure": "HR",
+                  "estimate": 0.68,
+                  "ci95": [
+                    0.44,
+                    1.06
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.079
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "GBA_SEVERE_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the adverse event analysis, with and without brain metastases",
+              "measurement": "Severe adverse events (CTCAE grade 3 or higher), time to first event",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "99/136 (72.8%) · median 5.1 months",
+                  "events": 99,
+                  "n": 136,
+                  "percent": 72.8,
+                  "median": 5.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.8,
+                    8.4
+                  ]
+                },
+                "comparator": {
+                  "text": "84/137 (61.3%) · median 6.5 months",
+                  "events": 84,
+                  "n": 137,
+                  "percent": 61.3,
+                  "median": 6.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.0,
+                    12.1
+                  ]
+                },
+                "effect": {
+                  "text": "HR 1.25 (95% CI 0.94 to 1.68), p = 0.139",
+                  "measure": "HR",
+                  "estimate": 1.25,
+                  "ci95": [
+                    0.94,
+                    1.68
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.139
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "GBA_AE_STOP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the adverse event analysis, with and without brain metastases",
+              "measurement": "Treatment discontinuation due to adverse events, time to first event",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "17/136 (12.5%) · median not reached",
+                  "events": 17,
+                  "n": 136,
+                  "percent": 12.5,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "12/137 (8.8%) · median not reached",
+                  "events": 12,
+                  "n": 137,
+                  "percent": 8.8,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "effect": {
+                  "text": "HR 1.42 (95% CI 0.68 to 2.99), p = 0.297",
+                  "measure": "HR",
+                  "estimate": 1.42,
+                  "ci95": [
+                    0.68,
+                    2.99
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.297
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SPECIFIC_AE",
+          "label": "Specific adverse events",
+          "analyses": [
+            {
+              "id": "GBA_AE_EYE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the adverse event analysis, with and without brain metastases",
+              "measurement": "Eye disorders (system organ class, any grade), time to first event",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "22/136 (16.2%) · median not reached",
+                  "events": 22,
+                  "n": 136,
+                  "percent": 16.2,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "75/137 (54.7%) · median 2.8 months",
+                  "events": 75,
+                  "n": 137,
+                  "percent": 54.7,
+                  "median": 2.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.4,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.19 (95% CI 0.12 to 0.32), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.19,
+                  "ci95": [
+                    0.12,
+                    0.32
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_AE_GI",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the adverse event analysis, with and without brain metastases",
+              "measurement": "Gastrointestinal disorders (system organ class, any grade), time to first event",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "104/136 (76.5%) · median 1 months",
+                  "events": 104,
+                  "n": 136,
+                  "percent": 76.5,
+                  "median": 1.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.7,
+                    2.0
+                  ]
+                },
+                "comparator": {
+                  "text": "121/137 (88.3%) · median 0.1 months",
+                  "events": 121,
+                  "n": 137,
+                  "percent": 88.3,
+                  "median": 0.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.1,
+                    0.2
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.5 (95% CI 0.38 to 0.66), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.38,
+                    0.66
+                  ],
+                  "absolute_difference": "0.9 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_AE_OEDEMA",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the adverse event analysis, with and without brain metastases",
+              "measurement": "Peripheral oedema (preferred term, any grade), time to first event",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "9/136 (6.6%) · median not reached",
+                  "events": 9,
+                  "n": 136,
+                  "percent": 6.6,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "61/137 (44.5%) · median 17.9 months",
+                  "events": 61,
+                  "n": 137,
+                  "percent": 44.5,
+                  "median": 17.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    9.7,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR 0.1 (95% CI 0.05 to 0.22), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.1,
+                  "ci95": [
+                    0.05,
+                    0.22
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_AE_SKIN",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the adverse event analysis, with and without brain metastases",
+              "measurement": "Skin and subcutaneous tissue disorders (system organ class, any grade), time to first event",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "73/136 (53.7%) · median 8 months",
+                  "events": 73,
+                  "n": 136,
+                  "percent": 53.7,
+                  "median": 8.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.5,
+                    15.4
+                  ]
+                },
+                "comparator": {
+                  "text": "42/137 (30.7%) · median not reached",
+                  "events": 42,
+                  "n": 137,
+                  "percent": 30.7,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "effect": {
+                  "text": "HR 2.07 (95% CI 1.42 to 3.05), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 2.07,
+                  "ci95": [
+                    1.42,
+                    3.05
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_AE_CPK",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the adverse event analysis, with and without brain metastases",
+              "measurement": "Increased creatine phosphokinase (preferred term, CTCAE grade 3 or higher), time to first event",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "33/136 (24.3%) · median not reached",
+                  "events": 33,
+                  "n": 136,
+                  "percent": 24.3,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "2/137 (1.5%) · median not reached",
+                  "events": 2,
+                  "n": 137,
+                  "percent": 1.5,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "effect": {
+                  "text": "HR 18.26 (95% CI 4.38 to 76.13), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 18.26,
+                  "ci95": [
+                    4.38,
+                    76.13
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_AE_HYPERTENSION",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2020-05-01-D-542-01",
+                "DE-GBA-2020-05-01-D-542-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-06-28",
+              "population": "Patients in the adverse event analysis, with and without brain metastases",
+              "measurement": "High blood pressure (preferred term, CTCAE grade 3 or higher), time to first event",
+              "status": "reported",
+              "intervention": "Brigatinib",
+              "comparator": "Crizotinib",
+              "data": {
+                "intervention": {
+                  "text": "16/136 (11.8%) · median not reached",
+                  "events": 16,
+                  "n": 136,
+                  "percent": 11.8,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "4/137 (2.9%) · median not reached",
+                  "events": 4,
+                  "n": 137,
+                  "percent": 2.9,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "effect": {
+                  "text": "HR 4.19 (95% CI 1.4 to 12.57), p = 0.007",
+                  "measure": "HR",
+                  "estimate": 4.19,
+                  "ci95": [
+                    1.4,
+                    12.57
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.007
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2020-05-01-D-542-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2020-09-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Brigatinib",
+            "amount": 65322.09,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Crizotinib",
+            "amount": 64329.91,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Alectinib",
+            "amount": 71515.75,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2020-05-01-D-542-02",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2020-09-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Brigatinib",
+            "amount": 65322.09,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Crizotinib",
+            "amount": 64329.91,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Alectinib",
+            "amount": 71515.75,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2020-05-01-D-542-S01",
+      "level": 3,
+      "category": "clinical",
+      "action": "warning",
+      "issue": "The confidence interval and p value for physical functioning do not match.",
+      "note": "The decision prints a hazard ratio of 0.67 with a 95% confidence interval of 0.47 to 0.97, which suggests a significant difference, but a p value of 0.051. The G-BA does not list physical functioning among the advantages.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "field_paths": [],
+      "handling": "The figures are recorded as printed. Physical functioning is not described as an advantage."
+    },
+    {
+      "id": "DE-GBA-2020-05-01-D-542-S02",
+      "level": 1,
+      "category": "economic",
+      "action": "audit",
+      "issue": "The heading of the cost table for group a leaves out the words 'with brain metastases'.",
+      "note": "The heading describes all patients not previously treated with an ALK inhibitor. The table is labelled a) and shows the same amounts as the table for group b.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "field_paths": [],
+      "handling": "The table is assigned to group a by its label."
+    }
+  ],
+  "extraction_errors": [
+    {
+      "origin": "extraction_error",
+      "scope": "CNS progression, with censoring",
+      "id": "DE-GBA-2020-05-01-D-542-edit-1",
+      "status": "corrected",
+      "handling": "Leftover raw draft field with estimates on an analysis marked unusable. The G-BA found the endpoint not suitable for the assessment; an unusable analysis keeps only its design and the reason.",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/2/analyses/1/i"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/2/analyses/1/i": {
+          "events": 22,
+          "n": 137,
+          "percent": 16.1
+        }
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/2/analyses/1/i": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "CNS progression, with censoring",
+      "id": "DE-GBA-2020-05-01-D-542-edit-2",
+      "status": "corrected",
+      "handling": "Leftover raw draft field with estimates on an analysis marked unusable. The G-BA found the endpoint not suitable for the assessment; an unusable analysis keeps only its design and the reason.",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/2/analyses/1/effect"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/2/analyses/1/effect": {
+          "measure": "HR",
+          "estimate": 0.3,
+          "ci95": [
+            0.17,
+            0.53
+          ],
+          "p": "<0.001"
+        }
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/2/analyses/1/effect": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "CNS progression, with censoring",
+      "id": "DE-GBA-2020-05-01-D-542-edit-3",
+      "status": "corrected",
+      "handling": "Leftover raw draft field with estimates on an analysis marked unusable. The G-BA found the endpoint not suitable for the assessment; an unusable analysis keeps only its design and the reason.",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/2/analyses/1/c"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/2/analyses/1/c": {
+          "events": 36,
+          "n": 138,
+          "percent": 26.1
+        }
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/2/analyses/1/c": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "CNS progression, without censoring",
+      "id": "DE-GBA-2020-05-01-D-542-edit-4",
+      "status": "corrected",
+      "handling": "Leftover raw draft field with estimates on an analysis marked unusable. The G-BA found the endpoint not suitable for the assessment; an unusable analysis keeps only its design and the reason.",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/2/analyses/0/i"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/2/analyses/0/i": {
+          "events": 30,
+          "n": 137,
+          "percent": 21.9,
+          "median": 32.29,
+          "unit": "months"
+        }
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/2/analyses/0/i": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "CNS progression, without censoring",
+      "id": "DE-GBA-2020-05-01-D-542-edit-5",
+      "status": "corrected",
+      "handling": "Leftover raw draft field with estimates on an analysis marked unusable. The G-BA found the endpoint not suitable for the assessment; an unusable analysis keeps only its design and the reason.",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/2/analyses/0/effect"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/2/analyses/0/effect": {
+          "measure": "HR",
+          "estimate": 0.34,
+          "ci95": [
+            0.21,
+            0.56
+          ],
+          "p": "<0.001"
+        }
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/2/analyses/0/effect": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "CNS progression, without censoring",
+      "id": "DE-GBA-2020-05-01-D-542-edit-6",
+      "status": "corrected",
+      "handling": "Leftover raw draft field with estimates on an analysis marked unusable. The G-BA found the endpoint not suitable for the assessment; an unusable analysis keeps only its design and the reason.",
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/2/analyses/0/c"
+      ],
+      "before": {
+        "/pivotal_trials/0/endpoints/2/analyses/0/c": {
+          "events": 42,
+          "n": 138,
+          "percent": 30.4,
+          "median": null,
+          "median_status": "not_reached",
+          "unit": "months"
+        }
+      },
+      "after": {
+        "/pivotal_trials/0/endpoints/2/analyses/0/c": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ]
+    }
+  ],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2020-05-01-D-542-S01"
+    ],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/547/",
+      "sha256": "f6f739cf698b475e22daf378e6560e038d9f8901b2b34a1ae7921f0cba5ba291"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4498/2020-10-15_AM-RL_XII_Brigatinib_D-542_BAnz.pdf",
+      "sha256": "da4625562f173de27ea0a6a6ec91dc232a611146a9fe8a9844298431e57db6f9",
+      "pages": 12
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-6935/2020-10-15_AM-RL_XII_Brigatinib_D-542_TrG.pdf",
+      "sha256": "847e21235ec5fd2623dc8b47263c5dcd3069bf04c3f5536618412bf3acacf541",
+      "pages": 19
+    }
+  }
+}

@@ -1,0 +1,4482 @@
+{
+  "record_id": "DE-GBA-2020-12-01-D-603",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Tecentriq",
+    "indication": "Adults with advanced or unresectable hepatocellular carcinoma who have not received prior systemic therapy",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 3,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Tecentriq",
+    "active_substance": "Atezolizumab",
+    "active_substance_de": "Atezolizumab",
+    "company": "Roche Pharma AG",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Hepatocellular carcinoma (HCC)",
+    "regimen": "Atezolizumab plus bevacizumab",
+    "population": "Adults with advanced or unresectable hepatocellular carcinoma who have not received prior systemic therapy",
+    "biomarker": null,
+    "stage": "Advanced or unresectable",
+    "prior_therapy_condition": "No prior systemic therapy",
+    "approved_wording_de": "Tecentriq wird angewendet in Kombination mit Bevacizumab bei erwachsenen Patienten zur Behandlung des fortgeschrittenen oder nicht resezierbaren hepatozellulären Karzinoms (HCC – hepatocellular carcinoma), die keine vorherige systemische Behandlung erhalten haben.",
+    "decision_scope_de": "siehe neues Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "authorisation_date": "2020-10-27",
+    "indication_extension_date": "2020-10-27"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2020-12-01-D-603",
+    "procedure_start": "2020-12-01",
+    "decision_date": "2021-05-20",
+    "decision_url": "https://www.g-ba.de/beschluesse/4840/",
+    "scope": "indication_extension",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults with advanced or unresectable hepatocellular carcinoma who have not received prior systemic therapy",
+    "split_by_agency": true,
+    "number_of_groups": 2,
+    "group_ids": [
+      "DE-GBA-2020-12-01-D-603-01",
+      "DE-GBA-2020-12-01-D-603-02"
+    ],
+    "segmentation_criteria": [
+      "Liver function (Child-Pugh class A or no cirrhosis; Child-Pugh class B)"
+    ],
+    "segmentation_rationale": "Disease stage and liver function mainly determine first-line treatment. Guidelines support systemic therapy when liver function is preserved, but it cannot be recommended for patients with Child-Pugh class B cirrhosis.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2020-12-01-D-603-01",
+      "label": "a",
+      "short_label": "Child-Pugh A or no cirrhosis",
+      "population": "Adults with advanced hepatocellular carcinoma, with Child-Pugh class A or no liver cirrhosis, and no prior systemic therapy",
+      "population_de": "Erwachsene Patienten mit fortgeschrittenem HCC mit Child-Pugh A oder keiner Leberzirrhose ohne systemische Vortherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. The G-BA considers the lower and upper limits for the whole target population to be of a plausible size. The range is wide because the share of patients with stage C disease is uncertain.",
+        "low": 1300,
+        "high": 3770,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Sorafenib",
+          "condition": "One of two equally appropriate options (sorafenib or lenvatinib)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Lenvatinib",
+          "condition": "One of two equally appropriate options (sorafenib or lenvatinib)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "IMbrave150"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "IMbrave150 directly compared atezolizumab plus bevacizumab with sorafenib, one of the two appropriate comparators, in patients with Child-Pugh class A liver function.",
+      "hta_conclusion": {
+        "rating_de": "Hinweis auf einen beträchtlichen Zusatznutzen",
+        "extent": "considerable",
+        "certainty_grade": "indication",
+        "comparator": "Sorafenib",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "decision_basis": "The G-BA found an indication of a considerable added benefit of atezolizumab plus bevacizumab over sorafenib. Patients lived longer, and symptoms, health status and quality of life worsened later, while side effects showed neither an advantage nor a disadvantage overall. One open-label randomised trial allows an indication at most, and the G-BA kept this grade despite uncertainty about the survival effect, which differed by the cause of the cancer, and missing analyses of immune-mediated side effects.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_OS_a",
+            "GBA_OS_HBV_a",
+            "GBA_OS_HCV_a",
+            "GBA_OS_VIRAL_a",
+            "GBA_OS_NONVIRAL_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Survival was statistically significantly longer than with sorafenib, which the G-BA rated a clear improvement. The advantage was seen in viral but not in non-viral disease. The G-BA considered these subgroup results not robust enough for separate ratings.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "PFS",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_PFS_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "The result was favourable, but progression was measured only by imaging and not by symptoms. Members of the G-BA disagree on whether the endpoint is relevant to patients, and it did not change the extent of added benefit.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EORTC_QLQ_C30_SYMPTOMS",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_C30_FATIGUE_a",
+            "GBA_C30_NAUSEA_a",
+            "GBA_C30_PAIN_a",
+            "GBA_C30_DYSPNOEA_a",
+            "GBA_C30_INSOMNIA_a",
+            "GBA_C30_APPETITE_a",
+            "GBA_C30_CONSTIPATION_a",
+            "GBA_C30_DIARRHOEA_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Fatigue, nausea and vomiting, pain, shortness of breath, appetite loss, constipation and diarrhoea worsened significantly later than with sorafenib. There was no significant difference for insomnia. Across both questionnaires the G-BA saw a relevant improvement in symptoms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EORTC_QLQ_HCC18_SYMPTOMS",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_HCC18_FATIGUE_a",
+            "GBA_HCC18_JAUNDICE_a",
+            "GBA_HCC18_PAIN_a",
+            "GBA_HCC18_FEVER_a",
+            "GBA_HCC18_SWELLING_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Fatigue, jaundice, pain and abdominal swelling worsened significantly later than with sorafenib. There was no significant difference for fever. Across both questionnaires the G-BA saw a relevant improvement in symptoms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_VAS10_a",
+            "GBA_VAS15_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Health status worsened significantly later with both response criteria, 10 and 15 points. The G-BA called this a meaningful advantage.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EORTC_QLQ_C30_FUNCTION",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_C30_GHS_a",
+            "GBA_C30_PHYSICAL_a",
+            "GBA_C30_ROLE_a",
+            "GBA_C30_EMOTIONAL_a",
+            "GBA_C30_COGNITIVE_a",
+            "GBA_C30_SOCIAL_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Global health status and physical, role, emotional, cognitive and social functioning all worsened significantly later than with sorafenib. The G-BA derived a meaningful advantage in quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EORTC_QLQ_HCC18_FUNCTION",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_HCC18_BODY_IMAGE_a",
+            "GBA_HCC18_NUTRITION_a",
+            "GBA_HCC18_SEXUAL_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Body image and nutrition worsened significantly later than with sorafenib. There was no significant difference for sex life. These results contributed to the meaningful advantage in quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_AE_a"
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Almost all patients in both arms had an adverse event. The G-BA shows the figures as supplementary information and does not judge them.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_SAE_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "There was no statistically significant difference. Overall, the G-BA found neither an advantage nor a disadvantage in side effects.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_SEVERE_AE_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "There was no statistically significant difference. Overall, the G-BA found neither an advantage nor a disadvantage in side effects.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_AE_STOP_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "There was no statistically significant difference. The open-label design contributes to a high risk of bias for this endpoint in particular.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "IMMUNE_MEDIATED_AE",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_IMMUNE_AE_a"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The company supplied results only for single immune-mediated events and no summary analysis. The G-BA could not reach a final judgement, and the gap lowers the certainty of its assessment of side effects.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "BLEEDING",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_BLEEDING_ANY_a",
+            "GBA_BLEEDING_SERIOUS_a",
+            "GBA_BLEEDING_SEVERE_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "There was no statistically significant difference in any, serious or severe bleeding events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SPECIFIC_AE",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_HAND_FOOT_a",
+            "GBA_ALOPECIA_a",
+            "GBA_DIARRHOEA_SEVERE_a",
+            "GBA_GENERAL_DISORDERS_a",
+            "GBA_BILIRUBIN_a",
+            "GBA_METABOLISM_a",
+            "GBA_RESPIRATORY_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "The results were favourable for hand-foot syndrome, hair loss, diarrhoea, raised bilirubin, and three broader groups of events. They did not count because the G-BA found both positive and negative effects among specific events and, overall, neither an advantage nor a disadvantage.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "INFECTIONS",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_INFECTIONS_a"
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "The result was unfavourable: infections were significantly more frequent than with sorafenib. It did not count because the G-BA found both positive and negative effects among specific events and, overall, neither an advantage nor a disadvantage.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "Overall survival was significantly longer than with sorafenib, a clear improvement in the G-BA's view.",
+          "Many symptom scales and health status showed relevant improvements.",
+          "Quality of life showed a meaningful advantage.",
+          "Side effects showed neither an advantage nor a disadvantage overall."
+        ],
+        "limitations": [
+          "Only one trial was available, so the certainty can be an indication at most.",
+          "The survival effect is uncertain because it differed by the cause of the cancer.",
+          "There was no suitable summary analysis of immune-mediated side effects, which lowers the certainty about harms.",
+          "The open-label design contributes to a high risk of bias for side effects, especially for treatment discontinuation due to adverse events.",
+          "No analyses by PD-L1 expression were submitted for the assessment, although the G-BA would have wished for them."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence",
+            "text": "IMbrave150 is an open-label, randomised phase 3 trial that compared atezolizumab plus bevacizumab with sorafenib. The company based its claim on the global cohort of 501 patients. The G-BA used the total study population, which adds 57 patients who were only in the Chinese cohort.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall survival (OS)",
+            "text": "Median survival was 19.4 months with atezolizumab plus bevacizumab and 13.4 months with sorafenib (hazard ratio 0.66). The G-BA rated this a clear improvement. Survival was longer in patients whose cancer had a viral cause, but not in those with a non-viral cause (hazard ratio 1.01). The G-BA considered these subgroup results relevant but not robust enough for separate ratings.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Progression-free survival (PFS)",
+            "text": "Median time to progression or death was 6.8 months with the combination and 4.3 months with sorafenib. Progression was assessed only by imaging. Members of the G-BA hold different views on whether this matters directly to patients, and the result did not change the extent of added benefit.",
+            "endpoint_codes": [
+              "PFS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Symptoms, health status and quality of life",
+            "text": "Most symptom scales worsened later with the combination; insomnia and fever showed no significant difference. Health status also worsened later. For quality of life, global health status and all scales except sex life favoured the combination. The G-BA saw relevant improvements in symptoms and a meaningful advantage in both health status and quality of life.",
+            "endpoint_codes": [
+              "EORTC_QLQ_C30_SYMPTOMS",
+              "EORTC_QLQ_HCC18_SYMPTOMS",
+              "EQ_5D_VAS",
+              "EORTC_QLQ_C30_FUNCTION",
+              "EORTC_QLQ_HCC18_FUNCTION"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Side effects",
+            "text": "Serious events, severe events and treatment discontinuation due to adverse events did not differ significantly. Some specific events, such as severe hand-foot syndrome and hair loss, favoured the combination, while infections favoured sorafenib. The data on immune-mediated events were not usable. Overall, the G-BA found neither an advantage nor a disadvantage.",
+            "endpoint_codes": [
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP",
+              "SPECIFIC_AE",
+              "INFECTIONS",
+              "IMMUNE_MEDIATED_AE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Certainty",
+            "text": "A single trial can support an indication at most. The risk of bias of the trial as a whole was low, and the G-BA saw high certainty for symptoms and quality of life because the positive effects were large and seen on very many items. Uncertainty remained about survival by cause of the cancer and about side effects. The G-BA still graded the certainty as an indication.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2020-12-01-D-603-02",
+      "label": "b",
+      "short_label": "Child-Pugh B",
+      "population": "Adults with advanced hepatocellular carcinoma, with Child-Pugh class B, and no prior systemic therapy",
+      "population_de": "Erwachsene Patienten mit fortgeschrittenem HCC mit Child-Pugh B ohne systemische Vortherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. The G-BA considers the lower and upper limits for the whole target population to be of a plausible size. The range is wide because the share of patients with stage C disease is uncertain.",
+        "low": 410,
+        "high": 1200,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Best supportive care",
+          "condition": "The best possible supportive treatment, optimised for the individual patient, to relieve symptoms and improve quality of life",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No data were available for this group. IMbrave150 included only patients with Child-Pugh class A.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Best supportive care",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              12,
+              14
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of atezolizumab plus bevacizumab over best supportive care is not proven for patients with Child-Pugh class B. No data were available on survival, symptoms, quality of life or side effects. The pivotal trial, IMbrave150, required Child-Pugh class A at entry.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No data were available for patients with Child-Pugh class B."
+        ],
+        "limitations": [
+          "IMbrave150 provides no data on which this group could be assessed."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "No data",
+            "text": "The appropriate comparator is best supportive care, because guidelines do not support systemic therapy for patients with Child-Pugh class B cirrhosis. IMbrave150 enrolled only patients with Child-Pugh class A and compared the combination with sorafenib. There were therefore no data to assess an added benefit in this group.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  12,
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              12,
+              14
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "There were no data for patients with Child-Pugh class B that would allow an assessment of added benefit.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              14
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "IMbrave150",
+      "registry_id": "NCT03434379",
+      "role": "Pivotal trial for patients with Child-Pugh class A or no cirrhosis",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "open-label",
+        "population": "Adults with locally advanced, metastatic and/or unresectable hepatocellular carcinoma and no prior systemic therapy",
+        "eligibility": "Child-Pugh class A and ECOG performance status 0 or 1",
+        "interventions": [
+          "Atezolizumab plus bevacizumab"
+        ],
+        "trial_control_arms": [
+          "Sorafenib"
+        ],
+        "randomised_n": 501,
+        "randomised_by_arm": [
+          {
+            "arm": "Atezolizumab plus bevacizumab",
+            "n": 336
+          },
+          {
+            "arm": "Sorafenib",
+            "n": 165
+          }
+        ],
+        "treated_by_arm": [
+          {
+            "arm": "Atezolizumab plus bevacizumab",
+            "n": 329
+          },
+          {
+            "arm": "Sorafenib",
+            "n": 156
+          }
+        ],
+        "note": "The randomised and treated numbers are for the global cohort. A Chinese cohort of 194 patients followed the same protocol; 137 of them were also in the global cohort.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1056/nejmoa1915745",
+        "publication_title": "Atezolizumab plus Bevacizumab in Unresectable Hepatocellular Carcinoma.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "OS",
+        "PFS"
+      ],
+      "secondary_endpoints": [],
+      "hierarchy_gap": "Only the abstract of the paper was available. It names the two co-primary endpoints but no secondary endpoints. The G-BA lists morbidity, quality of life and adverse events as secondary endpoints without a testing order.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "analyses": [
+            {
+              "id": "P_OS",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1915745",
+              "locator": "Abstract, Results",
+              "role": "primary",
+              "data_cutoff": "2019-08-29",
+              "population": "Intention-to-treat population (global cohort)",
+              "measurement": "Time to death from any cause",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "n": 336
+                },
+                "comparator": {
+                  "n": 165
+                },
+                "effect": {
+                  "text": "HR 0.58 (95% CI 0.42 to 0.79), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.58,
+                  "ci95": [
+                    0.42,
+                    0.79
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "P_OS_12M",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1915745",
+              "locator": "Abstract, Results",
+              "role": "primary",
+              "data_cutoff": "2019-08-29",
+              "population": "Intention-to-treat population (global cohort)",
+              "measurement": "Overall survival at 12 months",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "67.2%",
+                  "n": 336,
+                  "percent": 67.2,
+                  "ci95": [
+                    61.3,
+                    73.1
+                  ]
+                },
+                "comparator": {
+                  "text": "54.6%",
+                  "n": 165,
+                  "percent": 54.6,
+                  "ci95": [
+                    45.2,
+                    64.0
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_OS_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-08-31",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Median overall survival and time to death from any cause",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "196/375 (52.3%) · median 19.4 months",
+                  "events": 196,
+                  "n": 375,
+                  "percent": 52.3,
+                  "median": 19.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    17.1,
+                    23.7
+                  ]
+                },
+                "comparator": {
+                  "text": "110/183 (60.1%) · median 13.4 months",
+                  "events": 110,
+                  "n": 183,
+                  "percent": 60.1,
+                  "median": 13.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.4,
+                    16.9
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.66 (95% CI 0.52 to 0.83), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.66,
+                  "ci95": [
+                    0.52,
+                    0.83
+                  ],
+                  "absolute_difference": "+6.0 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_OS_HBV_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-08-31",
+              "population": "Subgroup with hepatitis B",
+              "measurement": "Median overall survival and time to death from any cause",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "median 19.1 months",
+                  "events": null,
+                  "n": 200,
+                  "percent": null,
+                  "median": 19.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    16.3,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable",
+                  "note": "The decision prints 86 (52.4%) for 200 patients. The two figures do not match, so neither is stored."
+                },
+                "comparator": {
+                  "text": "54/91 (59.3%) · median 12.7 months",
+                  "events": 54,
+                  "n": 91,
+                  "percent": 59.3,
+                  "median": 12.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.4,
+                    16.9
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.58,
+                  "ci95": [
+                    0.42,
+                    null
+                  ],
+                  "absolute_difference": "+6.4 months",
+                  "ci95_upper_status": "misprint_in_source",
+                  "text": "HR 0.58 (95% CI from 0.42; upper limit misprinted in the decision), p = 0.001",
+                  "p_operator": "=",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_OS_HCV_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-08-31",
+              "population": "Subgroup with hepatitis C",
+              "measurement": "Median overall survival and time to death from any cause",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "31/72 (43.1%) · median 24.6 months",
+                  "events": 31,
+                  "n": 72,
+                  "percent": 43.1,
+                  "median": 24.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    19.8,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "24/37 (64.9%) · median 13.1 months",
+                  "events": 24,
+                  "n": 37,
+                  "percent": 64.9,
+                  "median": 13.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.4,
+                    20.4
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.43 (95% CI 0.25 to 0.73), p = 0.002",
+                  "measure": "HR",
+                  "estimate": 0.43,
+                  "ci95": [
+                    0.25,
+                    0.73
+                  ],
+                  "absolute_difference": "+11.5 months",
+                  "p_operator": "=",
+                  "p_value": 0.002
+                }
+              }
+            },
+            {
+              "id": "GBA_OS_VIRAL_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 9",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-08-31",
+              "population": "Subgroup with a viral cause of the cancer (hepatitis B or C)",
+              "measurement": "Time to death from any cause, meta-analysis of the hepatitis B and hepatitis C subgroups",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "effect": {
+                  "text": "HR 0.53 (95% CI 0.4 to 0.71), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.53,
+                  "ci95": [
+                    0.4,
+                    0.71
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_OS_NONVIRAL_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 10",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2020-08-31",
+              "population": "Subgroup with a non-viral cause of the cancer",
+              "measurement": "Median overall survival and time to death from any cause",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "65/103 (63.1%) · median 17 months",
+                  "events": 65,
+                  "n": 103,
+                  "percent": 63.1,
+                  "median": 17.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.3,
+                    22.8
+                  ]
+                },
+                "comparator": {
+                  "text": "32/55 (58.2%) · median 15.7 months",
+                  "events": 32,
+                  "n": 55,
+                  "percent": 58.2,
+                  "median": 15.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.4,
+                    26.4
+                  ]
+                },
+                "effect": {
+                  "text": "HR 1.01 (95% CI 0.66 to 1.54), p = 0.943",
+                  "measure": "HR",
+                  "estimate": 1.01,
+                  "ci95": [
+                    0.66,
+                    1.54
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.943
+                }
+              },
+              "testing_note": "Test for interaction by cause of the cancer: p = 0.035."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "PFS",
+          "label": "Progression-free survival (PFS)",
+          "analyses": [
+            {
+              "id": "P_PFS",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1915745",
+              "locator": "Abstract, Methods and Results",
+              "role": "primary",
+              "data_cutoff": "2019-08-29",
+              "population": "Intention-to-treat population (global cohort)",
+              "measurement": "Progression or death, independent review facility, RECIST 1.1",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "median 6.8 months",
+                  "n": 336,
+                  "median": 6.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.7,
+                    8.3
+                  ]
+                },
+                "comparator": {
+                  "text": "median 4.3 months",
+                  "n": 165,
+                  "median": 4.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.0,
+                    5.6
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.59 (95% CI 0.47 to 0.76), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.59,
+                  "ci95": [
+                    0.47,
+                    0.76
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_PFS_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Global cohort",
+              "measurement": "Median time to progression (RECIST 1.1) or death",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "197/336 (58.6%) · median 6.8 months",
+                  "events": 197,
+                  "n": 336,
+                  "percent": 58.6,
+                  "median": 6.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.8,
+                    8.3
+                  ]
+                },
+                "comparator": {
+                  "text": "109/165 (66.1%) · median 4.3 months",
+                  "events": 109,
+                  "n": 165,
+                  "percent": 66.1,
+                  "median": 4.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.0,
+                    5.6
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.59 (95% CI 0.47 to 0.76), p < 0.0001",
+                  "measure": "HR",
+                  "estimate": 0.59,
+                  "ci95": [
+                    0.47,
+                    0.76
+                  ],
+                  "absolute_difference": "+2.5 months",
+                  "p_operator": "<",
+                  "p_value": 0.0001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EORTC_QLQ_C30_SYMPTOMS",
+          "label": "Symptoms (EORTC QLQ-C30)",
+          "analyses": [
+            {
+              "id": "GBA_C30_FATIGUE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Fatigue. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "253/375 (67.5%) · median 2.1 months",
+                  "events": 253,
+                  "n": 375,
+                  "percent": 67.5,
+                  "median": 2.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.48,
+                    2.2
+                  ]
+                },
+                "comparator": {
+                  "text": "129/183 (70.5%) · median 1.45 months",
+                  "events": 129,
+                  "n": 183,
+                  "percent": 70.5,
+                  "median": 1.45,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.08,
+                    1.51
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.71 (95% CI 0.57 to 0.89), p = 0.002",
+                  "measure": "HR",
+                  "estimate": 0.71,
+                  "ci95": [
+                    0.57,
+                    0.89
+                  ],
+                  "absolute_difference": "+0.65 months",
+                  "p_operator": "=",
+                  "p_value": 0.002
+                }
+              }
+            },
+            {
+              "id": "GBA_C30_NAUSEA_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Nausea and vomiting. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "144/375 (38.4%) · median 14.29 months",
+                  "events": 144,
+                  "n": 375,
+                  "percent": 38.4,
+                  "median": 14.29,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.31,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "88/183 (48.1%) · median 4.6 months",
+                  "events": 88,
+                  "n": 183,
+                  "percent": 48.1,
+                  "median": 4.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.48,
+                    5.62
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.49 (95% CI 0.37 to 0.64), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.49,
+                  "ci95": [
+                    0.37,
+                    0.64
+                  ],
+                  "absolute_difference": "+9.69 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_C30_PAIN_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Pain. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "234/375 (62.4%) · median 3.48 months",
+                  "events": 234,
+                  "n": 375,
+                  "percent": 62.4,
+                  "median": 3.48,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.79,
+                    4.27
+                  ]
+                },
+                "comparator": {
+                  "text": "119/183 (65%) · median 1.58 months",
+                  "events": 119,
+                  "n": 183,
+                  "percent": 65.0,
+                  "median": 1.58,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.31,
+                    2.33
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.62 (95% CI 0.49 to 0.79), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.62,
+                  "ci95": [
+                    0.49,
+                    0.79
+                  ],
+                  "absolute_difference": "+1.9 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_C30_DYSPNOEA_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Shortness of breath. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "162/375 (43.2%) · median 9.66 months",
+                  "events": 162,
+                  "n": 375,
+                  "percent": 43.2,
+                  "median": 9.66,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.67,
+                    11.93
+                  ]
+                },
+                "comparator": {
+                  "text": "91/183 (49.7%) · median 4.17 months",
+                  "events": 91,
+                  "n": 183,
+                  "percent": 49.7,
+                  "median": 4.17,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.27,
+                    5.32
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.59 (95% CI 0.45 to 0.78), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.59,
+                  "ci95": [
+                    0.45,
+                    0.78
+                  ],
+                  "absolute_difference": "+5.49 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_C30_INSOMNIA_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Insomnia. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "175/375 (46.7%) · median 7.16 months",
+                  "events": 175,
+                  "n": 375,
+                  "percent": 46.7,
+                  "median": 7.16,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.55,
+                    9.43
+                  ]
+                },
+                "comparator": {
+                  "text": "80/183 (43.7%) · median 4.86 months",
+                  "events": 80,
+                  "n": 183,
+                  "percent": 43.7,
+                  "median": 4.86,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.48,
+                    6.97
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.79 (95% CI 0.6 to 1.04), p = 0.096",
+                  "measure": "HR",
+                  "estimate": 0.79,
+                  "ci95": [
+                    0.6,
+                    1.04
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.096
+                }
+              }
+            },
+            {
+              "id": "GBA_C30_APPETITE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Appetite loss. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "197/375 (52.5%) · median 6.28 months",
+                  "events": 197,
+                  "n": 375,
+                  "percent": 52.5,
+                  "median": 6.28,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.76,
+                    8.51
+                  ]
+                },
+                "comparator": {
+                  "text": "108/183 (59%) · median 3.02 months",
+                  "events": 108,
+                  "n": 183,
+                  "percent": 59.0,
+                  "median": 3.02,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.14,
+                    3.98
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.57 (95% CI 0.45 to 0.73), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.57,
+                  "ci95": [
+                    0.45,
+                    0.73
+                  ],
+                  "absolute_difference": "+3.18 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_C30_CONSTIPATION_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Constipation. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "140/375 (37.3%) · median 11.3 months",
+                  "events": 140,
+                  "n": 375,
+                  "percent": 37.3,
+                  "median": 11.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    9.69,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "83/183 (45.4%) · median 4.17 months",
+                  "events": 83,
+                  "n": 183,
+                  "percent": 45.4,
+                  "median": 4.17,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.76,
+                    6.08
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.48 (95% CI 0.36 to 0.64), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.48,
+                  "ci95": [
+                    0.36,
+                    0.64
+                  ],
+                  "absolute_difference": "+7.13 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_C30_DIARRHOEA_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Diarrhoea. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "148/375 (39.5%) · median 10.71 months",
+                  "events": 148,
+                  "n": 375,
+                  "percent": 39.5,
+                  "median": 10.71,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.98,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "103/183 (56.3%) · median 2.83 months",
+                  "events": 103,
+                  "n": 183,
+                  "percent": 56.3,
+                  "median": 2.83,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.1,
+                    3.52
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.34 (95% CI 0.26 to 0.44), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.34,
+                  "ci95": [
+                    0.26,
+                    0.44
+                  ],
+                  "absolute_difference": "+7.88 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EORTC_QLQ_HCC18_SYMPTOMS",
+          "label": "Symptoms (EORTC QLQ-HCC18)",
+          "instrument": "EORTC QLQ-HCC18",
+          "source_term": "EORTC QLQ-HCC18 – Symptomskalen",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_HCC18_FATIGUE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Fatigue. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "238/375 (63.5%) · median 2.33 months",
+                  "events": 238,
+                  "n": 375,
+                  "percent": 63.5,
+                  "median": 2.33,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.07,
+                    3.52
+                  ]
+                },
+                "comparator": {
+                  "text": "126/183 (68.9%) · median 1.41 months",
+                  "events": 126,
+                  "n": 183,
+                  "percent": 68.9,
+                  "median": 1.41,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.85,
+                    1.58
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.64 (95% CI 0.51 to 0.81), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.64,
+                  "ci95": [
+                    0.51,
+                    0.81
+                  ],
+                  "absolute_difference": "+0.92 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_HCC18_JAUNDICE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Jaundice. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "203/375 (54.1%) · median 4.21 months",
+                  "events": 203,
+                  "n": 375,
+                  "percent": 54.1,
+                  "median": 4.21,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.52,
+                    5.55
+                  ]
+                },
+                "comparator": {
+                  "text": "103/183 (56.3%) · median 2.14 months",
+                  "events": 103,
+                  "n": 183,
+                  "percent": 56.3,
+                  "median": 2.14,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.58,
+                    3.48
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.66 (95% CI 0.52 to 0.85), p = 0.001",
+                  "measure": "HR",
+                  "estimate": 0.66,
+                  "ci95": [
+                    0.52,
+                    0.85
+                  ],
+                  "absolute_difference": "+2.07 months",
+                  "p_operator": "=",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_HCC18_PAIN_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Pain. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "205/375 (54.7%) · median 4.83 months",
+                  "events": 205,
+                  "n": 375,
+                  "percent": 54.7,
+                  "median": 4.83,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.84,
+                    5.59
+                  ]
+                },
+                "comparator": {
+                  "text": "98/183 (53.6%) · median 3.45 months",
+                  "events": 98,
+                  "n": 183,
+                  "percent": 53.6,
+                  "median": 3.45,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.1,
+                    4.86
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.71 (95% CI 0.55 to 0.91), p = 0.006",
+                  "measure": "HR",
+                  "estimate": 0.71,
+                  "ci95": [
+                    0.55,
+                    0.91
+                  ],
+                  "absolute_difference": "+1.38 months",
+                  "p_operator": "=",
+                  "p_value": 0.006
+                }
+              }
+            },
+            {
+              "id": "GBA_HCC18_FEVER_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Fever. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "192/375 (51.2%) · median 5.55 months",
+                  "events": 192,
+                  "n": 375,
+                  "percent": 51.2,
+                  "median": 5.55,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.91,
+                    7.75
+                  ]
+                },
+                "comparator": {
+                  "text": "86/183 (47%) · median 4.17 months",
+                  "events": 86,
+                  "n": 183,
+                  "percent": 47.0,
+                  "median": 4.17,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.02,
+                    7.29
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.87 (95% CI 0.67 to 1.13), p = 0.297",
+                  "measure": "HR",
+                  "estimate": 0.87,
+                  "ci95": [
+                    0.67,
+                    1.13
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.297
+                }
+              }
+            },
+            {
+              "id": "GBA_HCC18_SWELLING_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Abdominal swelling. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "159/375 (42.4%) · median 9.69 months",
+                  "events": 159,
+                  "n": 375,
+                  "percent": 42.4,
+                  "median": 9.69,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.62,
+                    11.04
+                  ]
+                },
+                "comparator": {
+                  "text": "69/183 (37.7%) · median 5.52 months",
+                  "events": 69,
+                  "n": 183,
+                  "percent": 37.7,
+                  "median": 5.52,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.29,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "HR 0.61 (95% CI 0.46 to 0.82), p = 0.001",
+                  "measure": "HR",
+                  "estimate": 0.61,
+                  "ci95": [
+                    0.46,
+                    0.82
+                  ],
+                  "absolute_difference": "+4.17 months",
+                  "p_operator": "=",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "analyses": [
+            {
+              "id": "GBA_VAS10_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Decrease of at least 10 points. Time to first deterioration from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "213/375 (56.8%) · median 4.21 months",
+                  "events": 213,
+                  "n": 375,
+                  "percent": 56.8,
+                  "median": 4.21,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.52,
+                    6.21
+                  ]
+                },
+                "comparator": {
+                  "text": "115/183 (62.8%) · median 1.64 months",
+                  "events": 115,
+                  "n": 183,
+                  "percent": 62.8,
+                  "median": 1.64,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.45,
+                    3.02
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.57,
+                  "ci95": [
+                    0.45,
+                    null
+                  ],
+                  "absolute_difference": "+2.57 months",
+                  "ci95_upper_status": "misprint_in_source",
+                  "text": "HR 0.57 (95% CI from 0.45; upper limit misprinted in the decision), p < 0.001",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_VAS15_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=6",
+              "locator": "Decision p. 6",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "336 and 165 analysed patients. These numbers match the global cohort, although the table does not name the population",
+              "measurement": "Deterioration by 15 points. Time to first deterioration from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "144/336 (42.9%) · median 9.8 months",
+                  "events": 144,
+                  "n": 336,
+                  "percent": 42.9,
+                  "median": 9.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.1,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "87/165 (52.7%) · median 3.5 months",
+                  "events": 87,
+                  "n": 165,
+                  "percent": 52.7,
+                  "median": 3.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.8,
+                    5.1
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.53 (95% CI 0.4 to 0.7), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.53,
+                  "ci95": [
+                    0.4,
+                    0.7
+                  ],
+                  "absolute_difference": "+6.3 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EORTC_QLQ_C30_FUNCTION",
+          "label": "Functioning and global health status (EORTC QLQ-C30)",
+          "analyses": [
+            {
+              "id": "GBA_C30_GHS_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Global health status. Time to first deterioration, defined as a decrease of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "222/375 (59.2%) · median 3.52 months",
+                  "events": 222,
+                  "n": 375,
+                  "percent": 59.2,
+                  "median": 3.52,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.73,
+                    4.21
+                  ]
+                },
+                "comparator": {
+                  "text": "119/183 (65%) · median 1.48 months",
+                  "events": 119,
+                  "n": 183,
+                  "percent": 65.0,
+                  "median": 1.48,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.38,
+                    2.17
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.62 (95% CI 0.49 to 0.78), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.62,
+                  "ci95": [
+                    0.49,
+                    0.78
+                  ],
+                  "absolute_difference": "+2.04 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_C30_PHYSICAL_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Physical functioning. Time to first deterioration, defined as a decrease of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "212/375 (56.5%) · median 4.53 months",
+                  "events": 212,
+                  "n": 375,
+                  "percent": 56.5,
+                  "median": 4.53,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.58,
+                    6.24
+                  ]
+                },
+                "comparator": {
+                  "text": "111/183 (60.7%) · median 2.1 months",
+                  "events": 111,
+                  "n": 183,
+                  "percent": 60.7,
+                  "median": 2.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.48,
+                    3.48
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.63 (95% CI 0.5 to 0.81), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.63,
+                  "ci95": [
+                    0.5,
+                    0.81
+                  ],
+                  "absolute_difference": "+2.43 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_C30_ROLE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Role functioning. Time to first deterioration, defined as a decrease of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "222/375 (59.2%) · median 4.17 months",
+                  "events": 222,
+                  "n": 375,
+                  "percent": 59.2,
+                  "median": 4.17,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.12,
+                    4.86
+                  ]
+                },
+                "comparator": {
+                  "text": "126/183 (68.9%) · median 1.61 months",
+                  "events": 126,
+                  "n": 183,
+                  "percent": 68.9,
+                  "median": 1.61,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.41,
+                    2.14
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.6 (95% CI 0.47 to 0.75), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.6,
+                  "ci95": [
+                    0.47,
+                    0.75
+                  ],
+                  "absolute_difference": "+2.56 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_C30_EMOTIONAL_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Emotional functioning. Time to first deterioration, defined as a decrease of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "129/375 (34.4%) · median not reached",
+                  "events": 129,
+                  "n": 375,
+                  "percent": 34.4,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    11.7,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "90/183 (49.2%) · median 4.86 months",
+                  "events": 90,
+                  "n": 183,
+                  "percent": 49.2,
+                  "median": 4.86,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.86,
+                    7.06
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.45 (95% CI 0.34 to 0.59), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.45,
+                  "ci95": [
+                    0.34,
+                    0.59
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_C30_COGNITIVE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Cognitive functioning. Time to first deterioration, defined as a decrease of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "195/375 (52%) · median 4.57 months",
+                  "events": 195,
+                  "n": 375,
+                  "percent": 52.0,
+                  "median": 4.57,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.48,
+                    9.0
+                  ]
+                },
+                "comparator": {
+                  "text": "102/183 (55.7%) · median 2.83 months",
+                  "events": 102,
+                  "n": 183,
+                  "percent": 55.7,
+                  "median": 2.83,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.87,
+                    4.17
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.66 (95% CI 0.52 to 0.85), p = 0.002",
+                  "measure": "HR",
+                  "estimate": 0.66,
+                  "ci95": [
+                    0.52,
+                    0.85
+                  ],
+                  "absolute_difference": "+1.74 months",
+                  "p_operator": "=",
+                  "p_value": 0.002
+                }
+              }
+            },
+            {
+              "id": "GBA_C30_SOCIAL_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Social functioning. Time to first deterioration, defined as a decrease of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "222/375 (59.2%) · median 3.61 months",
+                  "events": 222,
+                  "n": 375,
+                  "percent": 59.2,
+                  "median": 3.61,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.79,
+                    4.57
+                  ]
+                },
+                "comparator": {
+                  "text": "116/183 (63.4%) · median 2.1 months",
+                  "events": 116,
+                  "n": 183,
+                  "percent": 63.4,
+                  "median": 2.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.48,
+                    2.83
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.64 (95% CI 0.5 to 0.8), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.64,
+                  "ci95": [
+                    0.5,
+                    0.8
+                  ],
+                  "absolute_difference": "+1.51 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EORTC_QLQ_HCC18_FUNCTION",
+          "label": "Functioning (EORTC QLQ-HCC18)",
+          "instrument": "EORTC QLQ-HCC18",
+          "source_term": "EORTC QLQ-HCC18 – Funktionsskalen",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_HCC18_BODY_IMAGE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Body image. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "227/375 (60.5%) · median 3.58 months",
+                  "events": 227,
+                  "n": 375,
+                  "percent": 60.5,
+                  "median": 3.58,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.83,
+                    4.9
+                  ]
+                },
+                "comparator": {
+                  "text": "104/183 (56.8%) · median 2.53 months",
+                  "events": 104,
+                  "n": 183,
+                  "percent": 56.8,
+                  "median": 2.53,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.84,
+                    3.61
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.79 (95% CI 0.62 to 1), p = 0.0495",
+                  "measure": "HR",
+                  "estimate": 0.79,
+                  "ci95": [
+                    0.62,
+                    1.0
+                  ],
+                  "absolute_difference": "+1.05 months",
+                  "p_operator": "=",
+                  "p_value": 0.0495
+                }
+              }
+            },
+            {
+              "id": "GBA_HCC18_NUTRITION_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Nutrition. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "197/375 (52.5%) · median 5.65 months",
+                  "events": 197,
+                  "n": 375,
+                  "percent": 52.5,
+                  "median": 5.65,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.21,
+                    7.16
+                  ]
+                },
+                "comparator": {
+                  "text": "117/183 (63.9%) · median 2.17 months",
+                  "events": 117,
+                  "n": 183,
+                  "percent": 63.9,
+                  "median": 2.17,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.61,
+                    3.02
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.49 (95% CI 0.39 to 0.62), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.49,
+                  "ci95": [
+                    0.39,
+                    0.62
+                  ],
+                  "absolute_difference": "+3.48 months",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_HCC18_SEXUAL_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2019-08-29",
+              "population": "Total study population: the global cohort of 501 patients plus 57 patients who were only in the Chinese cohort",
+              "measurement": "Sex life. Time to first deterioration, defined as an increase of at least 10 points from baseline",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "142/375 (37.9%) · median not reached",
+                  "events": 142,
+                  "n": 375,
+                  "percent": 37.9,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    10.15,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "63/183 (34.4%) · median 6.74 months",
+                  "events": 63,
+                  "n": 183,
+                  "percent": 34.4,
+                  "median": 6.74,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.49,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "HR 0.85 (95% CI 0.63 to 1.15), p = 0.286",
+                  "measure": "HR",
+                  "estimate": 0.85,
+                  "ci95": [
+                    0.63,
+                    1.15
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.286
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "GBA_AE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Patients with at least one adverse event",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "361/368 (98.1%)",
+                  "events": 361,
+                  "n": 368,
+                  "percent": 98.1
+                },
+                "comparator": {
+                  "text": "171/174 (98.3%)",
+                  "events": 171,
+                  "n": 174,
+                  "percent": 98.3
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "GBA_SAE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Patients with at least one event and time to first event",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "146/368 (39.7%)",
+                  "events": 146,
+                  "n": 368,
+                  "percent": 39.7
+                },
+                "comparator": {
+                  "text": "52/174 (29.9%)",
+                  "events": 52,
+                  "n": 174,
+                  "percent": 29.9
+                },
+                "effect": {
+                  "text": "HR 1.1 (95% CI 0.8 to 1.51), p = 0.57",
+                  "measure": "HR",
+                  "estimate": 1.1,
+                  "ci95": [
+                    0.8,
+                    1.51
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.57
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "P_SEVERE_AE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1915745",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract does not state a cutoff for this result.",
+              "population": "Patients who received at least one dose of study treatment",
+              "measurement": "Grade 3 or 4 adverse events",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "56.5%",
+                  "n": 329,
+                  "percent": 56.5
+                },
+                "comparator": {
+                  "text": "55.1%",
+                  "n": 156,
+                  "percent": 55.1
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_SEVERE_AE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Patients with at least one event and time to first event, grade 3 or 4 (CTCAE)",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "236/368 (64.1%)",
+                  "events": 236,
+                  "n": 368,
+                  "percent": 64.1
+                },
+                "comparator": {
+                  "text": "104/174 (59.8%)",
+                  "events": 104,
+                  "n": 174,
+                  "percent": 59.8
+                },
+                "effect": {
+                  "text": "HR 0.8 (95% CI 0.63 to 1.01), p = 0.065",
+                  "measure": "HR",
+                  "estimate": 0.8,
+                  "ci95": [
+                    0.63,
+                    1.01
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.065
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "GBA_AE_STOP_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=8",
+              "locator": "Decision p. 8, 9",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Discontinuation of at least one drug because of an adverse event",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "62/368 (16.8%)",
+                  "events": 62,
+                  "n": 368,
+                  "percent": 16.8
+                },
+                "comparator": {
+                  "text": "19/174 (10.9%)",
+                  "events": 19,
+                  "n": 174,
+                  "percent": 10.9
+                },
+                "effect": {
+                  "text": "HR 1.06 (95% CI 0.63 to 1.79), p = 0.815",
+                  "measure": "HR",
+                  "estimate": 1.06,
+                  "ci95": [
+                    0.63,
+                    1.79
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.815
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "IMMUNE_MEDIATED_AE",
+          "label": "Immune-mediated adverse events",
+          "source_term": "Immunvermittelte UEs",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_IMMUNE_AE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=8",
+              "locator": "Decision p. 8, 9, 10",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Immune-mediated adverse events (any, serious and severe)",
+              "status": "unusable",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": null,
+              "gap_reason": "The company supplied only results for single immune-mediated events and no summary analysis. It is also unclear how these events of special interest were defined."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "BLEEDING",
+          "label": "Bleeding",
+          "source_term": "Blutungen",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_BLEEDING_ANY_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Bleeding, any adverse event",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "97/368 (26.4%)",
+                  "events": 97,
+                  "n": 368,
+                  "percent": 26.4
+                },
+                "comparator": {
+                  "text": "32/174 (18.4%)",
+                  "events": 32,
+                  "n": 174,
+                  "percent": 18.4
+                },
+                "effect": {
+                  "text": "HR 1.16 (95% CI 0.78 to 1.73), p = 0.473",
+                  "measure": "HR",
+                  "estimate": 1.16,
+                  "ci95": [
+                    0.78,
+                    1.73
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.473
+                }
+              }
+            },
+            {
+              "id": "GBA_BLEEDING_SERIOUS_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Bleeding, serious adverse events",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "36/368 (9.8%)",
+                  "events": 36,
+                  "n": 368,
+                  "percent": 9.8
+                },
+                "comparator": {
+                  "text": "15/174 (8.6%)",
+                  "events": 15,
+                  "n": 174,
+                  "percent": 8.6
+                },
+                "effect": {
+                  "text": "HR 0.76 (95% CI 0.41 to 1.4), p = 0.382",
+                  "measure": "HR",
+                  "estimate": 0.76,
+                  "ci95": [
+                    0.41,
+                    1.4
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.382
+                }
+              }
+            },
+            {
+              "id": "GBA_BLEEDING_SEVERE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Bleeding, severe adverse events",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "31/368 (8.4%)",
+                  "events": 31,
+                  "n": 368,
+                  "percent": 8.4
+                },
+                "comparator": {
+                  "text": "12/174 (6.9%)",
+                  "events": 12,
+                  "n": 174,
+                  "percent": 6.9
+                },
+                "effect": {
+                  "text": "HR 0.86 (95% CI 0.44 to 1.68), p = 0.652",
+                  "measure": "HR",
+                  "estimate": 0.86,
+                  "ci95": [
+                    0.44,
+                    1.68
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.652
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SPECIFIC_AE",
+          "label": "Specific adverse events",
+          "analyses": [
+            {
+              "id": "GBA_HAND_FOOT_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=8",
+              "locator": "Decision p. 8, 10",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Hand-foot syndrome, severe adverse events",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "0/368 (0%)",
+                  "events": 0,
+                  "n": 368,
+                  "percent": 0
+                },
+                "comparator": {
+                  "text": "15/174 (8.6%)",
+                  "events": 15,
+                  "n": 174,
+                  "percent": 8.6
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": null,
+                  "text": "HR not meaningfully interpretable, p < 0.001",
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_ALOPECIA_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Hair loss, any adverse event",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "4/368 (1.1%)",
+                  "events": 4,
+                  "n": 368,
+                  "percent": 1.1
+                },
+                "comparator": {
+                  "text": "24/174 (13.8%)",
+                  "events": 24,
+                  "n": 174,
+                  "percent": 13.8
+                },
+                "effect": {
+                  "text": "HR 0.06 (95% CI 0.02 to 0.17), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.06,
+                  "ci95": [
+                    0.02,
+                    0.17
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            },
+            {
+              "id": "GBA_DIARRHOEA_SEVERE_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Diarrhoea, severe adverse events",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "9/368 (2.4%)",
+                  "events": 9,
+                  "n": 368,
+                  "percent": 2.4
+                },
+                "comparator": {
+                  "text": "9/174 (5.2%)",
+                  "events": 9,
+                  "n": 174,
+                  "percent": 5.2
+                },
+                "effect": {
+                  "text": "HR 0.35 (95% CI 0.14 to 0.9), p = 0.023",
+                  "measure": "HR",
+                  "estimate": 0.35,
+                  "ci95": [
+                    0.14,
+                    0.9
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.023
+                }
+              }
+            },
+            {
+              "id": "GBA_GENERAL_DISORDERS_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "General disorders and administration site conditions, severe adverse events",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "18/368 (4.9%)",
+                  "events": 18,
+                  "n": 368,
+                  "percent": 4.9
+                },
+                "comparator": {
+                  "text": "15/174 (8.6%)",
+                  "events": 15,
+                  "n": 174,
+                  "percent": 8.6
+                },
+                "effect": {
+                  "text": "HR 0.42 (95% CI 0.21 to 0.82), p = 0.009",
+                  "measure": "HR",
+                  "estimate": 0.42,
+                  "ci95": [
+                    0.21,
+                    0.82
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.009
+                }
+              }
+            },
+            {
+              "id": "GBA_BILIRUBIN_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Increased blood bilirubin, severe adverse events",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "12/368 (3.3%)",
+                  "events": 12,
+                  "n": 368,
+                  "percent": 3.3
+                },
+                "comparator": {
+                  "text": "10/174 (5.7%)",
+                  "events": 10,
+                  "n": 174,
+                  "percent": 5.7
+                },
+                "effect": {
+                  "text": "HR 0.42 (95% CI 0.18 to 0.99), p = 0.041",
+                  "measure": "HR",
+                  "estimate": 0.42,
+                  "ci95": [
+                    0.18,
+                    0.99
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.041
+                }
+              }
+            },
+            {
+              "id": "GBA_METABOLISM_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Metabolism and nutrition disorders, severe adverse events",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "35/368 (9.5%)",
+                  "events": 35,
+                  "n": 368,
+                  "percent": 9.5
+                },
+                "comparator": {
+                  "text": "21/174 (12.1%)",
+                  "events": 21,
+                  "n": 174,
+                  "percent": 12.1
+                },
+                "effect": {
+                  "text": "HR 0.56 (95% CI 0.33 to 0.94), p = 0.028",
+                  "measure": "HR",
+                  "estimate": 0.56,
+                  "ci95": [
+                    0.33,
+                    0.94
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.028
+                }
+              }
+            },
+            {
+              "id": "GBA_RESPIRATORY_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Respiratory, thoracic and mediastinal disorders, severe adverse events",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "15/368 (4.1%)",
+                  "events": 15,
+                  "n": 368,
+                  "percent": 4.1
+                },
+                "comparator": {
+                  "text": "7/174 (4%)",
+                  "events": 7,
+                  "n": 174,
+                  "percent": 4.0
+                },
+                "effect": {
+                  "text": "HR 0.44 (95% CI 0.2 to 0.99), p = 0.041",
+                  "measure": "HR",
+                  "estimate": 0.44,
+                  "ci95": [
+                    0.2,
+                    0.99
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.041
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "INFECTIONS",
+          "label": "Infections and infestations",
+          "source_term": "Infektionen und parasitäre Erkrankungen",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "GBA_INFECTIONS_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf#page=9",
+              "locator": "Decision p. 9",
+              "group_ids": [
+                "DE-GBA-2020-12-01-D-603-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": null,
+              "cutoff_note": "Global cohort: 29 November 2019. Chinese cohort: 29 August 2019.",
+              "population": "Patients in the safety analysis of the global and Chinese cohorts",
+              "measurement": "Infections and infestations; the table row does not state a severity",
+              "status": "reported",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "data": {
+                "intervention": {
+                  "text": "26/368 (7.1%)",
+                  "events": 26,
+                  "n": 368,
+                  "percent": 7.1
+                },
+                "comparator": {
+                  "text": "3/174 (1.7%)",
+                  "events": 3,
+                  "n": 174,
+                  "percent": 1.7
+                },
+                "effect": {
+                  "text": "HR 3.6 (95% CI 1.1 to 11.83), p = 0.024",
+                  "measure": "HR",
+                  "estimate": 3.6,
+                  "ci95": [
+                    1.1,
+                    11.83
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.024
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2020-12-01-D-603-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2021-05-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Atezolizumab plus bevacizumab",
+            "amount": 144285.32,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Lenvatinib",
+            "amount": 56024.22,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Sorafenib",
+            "amount": 59931.83,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2020-12-01-D-603-02",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2021-05-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Atezolizumab plus bevacizumab",
+            "amount": 144285.32,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Best supportive care (in addition)",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Best supportive care",
+            "note": "Varies by patient",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2020-12-01-D-603-S01",
+      "level": 3,
+      "category": "clinical",
+      "action": "warning",
+      "issue": "The confidence interval for overall survival in the hepatitis B subgroup is misprinted.",
+      "note": "The decision prints a hazard ratio of 0.58 with an interval of 0.42 to 0.13. The upper limit is below both the lower limit and the estimate.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/0/analyses/3/data/effect/ci95/1"
+      ],
+      "handling": "The upper limit is left empty. The rating rests on the total study population and is not affected."
+    },
+    {
+      "id": "DE-GBA-2020-12-01-D-603-S02",
+      "level": 3,
+      "category": "clinical",
+      "action": "warning",
+      "issue": "The number and percentage of deaths in the hepatitis B subgroup do not match the number of patients.",
+      "note": "For atezolizumab plus bevacizumab the decision prints 86 deaths (52.4%) among 200 patients. 86 of 200 is not 52.4%.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/0/analyses/3/data/intervention/events",
+        "/pivotal_trials/0/endpoints/0/analyses/3/data/intervention/percent"
+      ],
+      "handling": "Both figures are left empty. The rating rests on the total study population and is not affected."
+    },
+    {
+      "id": "DE-GBA-2020-12-01-D-603-S03",
+      "level": 3,
+      "category": "clinical",
+      "action": "warning",
+      "issue": "The upper confidence limit for health status (10-point criterion) appears to be misprinted.",
+      "note": "The decision prints a hazard ratio of 0.57 with an interval of 0.45 to 0.872. The limit has three decimal places, unlike all others, and it does not fit the estimate, the lower limit and the p value below 0.001.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/endpoints/4/analyses/0/data/effect/ci95/1"
+      ],
+      "handling": "The upper limit is left empty. The direction and statistical significance of the result are not in doubt."
+    }
+  ],
+  "extraction_errors": [
+    {
+      "origin": "extraction_error",
+      "scope": "Decision basis, group a",
+      "id": "DE-GBA-2020-12-01-D-603-edit-1",
+      "status": "corrected",
+      "handling": "The record limited the uncertainty to non-viral disease. The G-BA says the overall survival effect itself is uncertain because it was modified by the cause of the cancer.",
+      "field_paths": [
+        "/patient_groups/0/decision_basis"
+      ],
+      "before": {
+        "/patient_groups/0/decision_basis": "The G-BA found an indication of a considerable added benefit of atezolizumab plus bevacizumab over sorafenib. Patients lived longer, and symptoms, health status and quality of life worsened later, while side effects showed neither an advantage nor a disadvantage overall. One open-label randomised trial allows an indication at most, and the G-BA kept this grade despite uncertainty about survival in non-viral disease and missing analyses of immune-mediated side effects."
+      },
+      "after": {
+        "/patient_groups/0/decision_basis": "The G-BA found an indication of a considerable added benefit of atezolizumab plus bevacizumab over sorafenib. Patients lived longer, and symptoms, health status and quality of life worsened later, while side effects showed neither an advantage nor a disadvantage overall. One open-label randomised trial allows an indication at most, and the G-BA kept this grade despite uncertainty about the survival effect, which differed by the cause of the cancer, and missing analyses of immune-mediated side effects."
+      },
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "Limitation on risk of bias, group a",
+      "id": "DE-GBA-2020-12-01-D-603-edit-2",
+      "status": "corrected",
+      "handling": "The record stated the high risk of bias in general. The G-BA limits it to side effects and rates the risk of bias of the trial as a whole as low.",
+      "field_paths": [
+        "/patient_groups/0/agency_critique/limitations/3"
+      ],
+      "before": {
+        "/patient_groups/0/agency_critique/limitations/3": "The open-label design contributes to a high risk of bias, especially for treatment discontinuation due to adverse events."
+      },
+      "after": {
+        "/patient_groups/0/agency_critique/limitations/3": "The open-label design contributes to a high risk of bias for side effects, especially for treatment discontinuation due to adverse events."
+      },
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ]
+    }
+  ],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2020-12-01-D-603-S01",
+      "DE-GBA-2020-12-01-D-603-S02",
+      "DE-GBA-2020-12-01-D-603-S03"
+    ],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/613/",
+      "sha256": "8879a4ea547966ec892c73d7f42429cc32d86e5c7ed3ba452435a6761c03b21b"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4840/2021-05-20_AM-RL-XII_Atezolizumab_D-603_BAnz.pdf",
+      "sha256": "7fc956e4422c0b9a409d10281670f8251d941966642c85f55056ea7255f94a29",
+      "pages": 14
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7546/2021-05-20_AM-RL-XII_Atezolizumab_D-603_TrG.pdf",
+      "sha256": "dbc5aa872699363cb287a00fa8d27c699d5ada8b6dae3c97c276c13ef8a15f05",
+      "pages": 20
+    }
+  }
+}

@@ -1,0 +1,1279 @@
+{
+  "record_id": "DE-GBA-2022-05-01-D-819",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Pifeltro",
+    "indication": "Adolescents aged 12 to under 18 years weighing at least 35 kg",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Pifeltro",
+    "active_substance": "Doravirine",
+    "active_substance_de": "Doravirin",
+    "company": "MSD Sharp & Dohme GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "HIV-1 infection",
+    "regimen": "Doravirine in combination with other antiretroviral medicinal products",
+    "population": "Adolescents aged 12 to under 18 years weighing at least 35 kg",
+    "biomarker": "No mutations known to be associated with resistance to the NNRTI (non-nucleoside reverse transcriptase inhibitor) class",
+    "stage": null,
+    "prior_therapy_condition": null,
+    "approved_wording_de": "Pifeltro ist in Kombination mit anderen antiretroviralen Arzneimitteln angezeigt für die Behandlung von Erwachsenen und Jugendlichen ab 12 Jahren mit einem Gewicht von mindestens 35 kg, die mit dem humanen Immundefizienzvirus (HIV-1) infiziert sind. Die HI Viren dürfen keine Mutationen aufweisen, die bekanntermaßen mit einer Resistenz gegen die Substanzklasse der NNRTI (nichtnukleosidische Reverse-Transkriptase-Inhibitoren) assoziiert sind.",
+    "decision_scope_de": "Pifeltro ist in Kombination mit anderen antiretroviralen Arzneimitteln angezeigt für die Behandlung von Jugendlichen im Alter von 12 bis < 18 Jahren mit einem Gewicht von mindestens 35 kg, die mit HIV-1 infiziert sind. Die HI-Viren dürfen keine Mutationen aufweisen, die bekanntermaßen mit einer Resistenz gegen die Substanzklasse der NNRTI assoziiert sind.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "authorisation_date": "2022-04-07",
+    "indication_extension_date": "2022-04-07"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-05-01-D-819",
+    "procedure_start": "2022-05-01",
+    "decision_date": "2022-10-20",
+    "decision_url": "https://www.g-ba.de/beschluesse/5665/",
+    "scope": "indication_extension",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adolescents aged 12 to under 18 years weighing at least 35 kg",
+    "split_by_agency": true,
+    "number_of_groups": 2,
+    "group_ids": [
+      "DE-GBA-2022-05-01-D-819-01",
+      "DE-GBA-2022-05-01-D-819-02"
+    ],
+    "segmentation_criteria": [
+      "Previous antiretroviral treatment (treatment-naive or treatment-experienced)"
+    ],
+    "segmentation_rationale": "The appropriate comparator differs. Treatment-naive adolescents receive a defined complete regimen, whereas treatment-experienced adolescents need individualised therapy that depends on previous drugs and the reason for switching.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2022-05-01-D-819-01",
+      "label": "a",
+      "short_label": "Treatment-naive adolescents",
+      "population": "Treatment-naive adolescents aged 12 to under 18 years with HIV-1 infection and no current or past evidence of resistance to the NNRTI (non-nucleoside reverse transcriptase inhibitor) class",
+      "population_de": "therapienaive Jugendliche mit HIV-1 Infektion im Alter von 12 bis < 18 Jahren, bei denen weder aktuell noch in der Vergangenheit Resistenzen gegen die Klasse der NNRTI nachgewiesen worden sind",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. The G-BA considers the company's figures uncertain because deaths were not taken into account, the share of pretreated patients was underestimated and the resistance rates were overestimated.",
+        "low": 10,
+        "high": 10,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Dolutegravir, combined with one of: tenofovir alafenamide plus emtricitabine, or abacavir plus lamivudine, or abacavir plus emtricitabine",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Atazanavir/ritonavir, combined with one of: tenofovir alafenamide plus emtricitabine, or abacavir plus lamivudine, or abacavir plus emtricitabine",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Darunavir/ritonavir, combined with one of: tenofovir alafenamide plus emtricitabine, or abacavir plus lamivudine, or abacavir plus emtricitabine",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Elvitegravir/cobicistat, combined with one of: tenofovir alafenamide plus emtricitabine, or abacavir plus lamivudine, or abacavir plus emtricitabine",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/3"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "IMPAACT-2014"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The company submitted this single-arm approval study as supplementary evidence. The G-BA did not consider it suitable for assessing added benefit because it has no comparison with the appropriate comparator therapy.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Tenofovir alafenamide plus emtricitabine, or abacavir plus lamivudine, or abacavir plus emtricitabine, each combined with dolutegravir, atazanavir/ritonavir, darunavir/ritonavir or elvitegravir/cobicistat",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of doravirine, combined with other antiretroviral drugs, is not proven for treatment-naive adolescents aged 12 to under 18 years with HIV-1 infection. The company submitted no data comparing doravirine directly with the appropriate comparator therapy. The only study submitted, IMPAACT 2014, has a single arm, so neither benefits nor harms could be assessed against that therapy.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "IMPAACT-2014",
+          "analysis_ids": [
+            "GBA_MORTALITY_a"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on mortality. The only study submitted has a single arm and no comparison with the appropriate comparator therapy.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "IMPAACT-2014",
+          "analysis_ids": [
+            "GBA_MORBIDITY_a"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on morbidity. The only study submitted has a single arm and no comparison with the appropriate comparator therapy.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "IMPAACT-2014",
+          "analysis_ids": [
+            "GBA_HRQOL_a"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The decision states that there are no data on health-related quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "IMPAACT-2014",
+          "analysis_ids": [
+            "GBA_SIDE_EFFECTS_a"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The single-arm study recorded adverse events at weeks 24, 48 and 96, but it has no comparison with the appropriate comparator therapy. The G-BA found no assessable data on side effects.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "No directly comparative data for doravirine against the appropriate comparator therapy were submitted."
+        ],
+        "limitations": [
+          "The approval study IMPAACT 2014 has a single arm and therefore no comparison with the appropriate comparator therapy."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence submitted",
+            "text": "The company submitted no direct comparison of doravirine with the appropriate comparator therapy in adolescents. As supplementary evidence it provided IMPAACT 2014, the ongoing single-arm study on which the approval was based. In cohort 1, 9 virologically suppressed adolescents received doravirine in addition to their antiretroviral therapy, and pharmacokinetics and safety were studied up to day 14. In cohort 2, 43 previously treated and 2 treatment-naive adolescents received a fixed-dose combination of doravirine, lamivudine and tenofovir disoproxil once daily over 96 weeks.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "What the G-BA made of it",
+            "text": "The G-BA found the study unsuitable for assessing added benefit because it lacks a comparison with the appropriate comparator therapy. There were no assessable data on mortality, morbidity or side effects, and no data at all on health-related quality of life. An added benefit is therefore not proven.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2022-05-01-D-819-02",
+      "label": "b",
+      "short_label": "Treatment-experienced adolescents",
+      "population": "Treatment-experienced adolescents aged 12 to under 18 years with HIV-1 infection and no current or past evidence of resistance to the NNRTI (non-nucleoside reverse transcriptase inhibitor) class",
+      "population_de": "therapieerfahrene Jugendliche mit HIV-1 Infektion im Alter von 12 bis < 18 Jahren, bei denen weder aktuell noch in der Vergangenheit Resistenzen gegen die Klasse der NNRTI nachgewiesen worden sind",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. The G-BA considers the company's figures uncertain because deaths were not taken into account, the share of pretreated patients was underestimated and the resistance rates were overestimated.",
+        "low": 120,
+        "high": 130,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Individualised antiretroviral therapy chosen from the approved drugs, taking into account previous therapy and the reason for switching, especially treatment failure due to virological failure with possible resistance, or side effects",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "IMPAACT-2014"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The company submitted this single-arm approval study as supplementary evidence. The G-BA did not consider it suitable for assessing added benefit because it has no comparison with the appropriate comparator therapy.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Individualised antiretroviral therapy chosen from the approved drugs, taking into account previous therapy and the reason for switching",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of doravirine, combined with other antiretroviral drugs, is not proven for treatment-experienced adolescents aged 12 to under 18 years with HIV-1 infection. The company submitted no data comparing doravirine directly with the appropriate comparator therapy. The only study submitted, IMPAACT 2014, has a single arm, so neither benefits nor harms could be assessed against that therapy.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "IMPAACT-2014",
+          "analysis_ids": [
+            "GBA_MORTALITY_b"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on mortality. The only study submitted has a single arm and no comparison with the appropriate comparator therapy.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "MORBIDITY",
+          "evidence_id": "IMPAACT-2014",
+          "analysis_ids": [
+            "GBA_MORBIDITY_b"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA found no assessable data on morbidity. The only study submitted has a single arm and no comparison with the appropriate comparator therapy.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "IMPAACT-2014",
+          "analysis_ids": [
+            "GBA_HRQOL_b"
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The decision states that there are no data on health-related quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SIDE_EFFECTS",
+          "evidence_id": "IMPAACT-2014",
+          "analysis_ids": [
+            "GBA_SIDE_EFFECTS_b"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The single-arm study recorded adverse events at weeks 24, 48 and 96, but it has no comparison with the appropriate comparator therapy. The G-BA found no assessable data on side effects.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "No directly comparative data for doravirine against the appropriate comparator therapy were submitted."
+        ],
+        "limitations": [
+          "The approval study IMPAACT 2014 has a single arm and therefore no comparison with the appropriate comparator therapy."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence submitted",
+            "text": "The company submitted no direct comparison of doravirine with the appropriate comparator therapy in adolescents. As supplementary evidence it provided IMPAACT 2014, the ongoing single-arm study on which the approval was based. In cohort 1, 9 virologically suppressed adolescents received doravirine in addition to their antiretroviral therapy, and pharmacokinetics and safety were studied up to day 14. In cohort 2, 43 previously treated and 2 treatment-naive adolescents received a fixed-dose combination of doravirine, lamivudine and tenofovir disoproxil once daily over 96 weeks.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "What the G-BA made of it",
+            "text": "The G-BA found the study unsuitable for assessing added benefit because it lacks a comparison with the appropriate comparator therapy. There were no assessable data on mortality, morbidity or side effects, and no data at all on health-related quality of life. An added benefit is therefore not proven.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "MORBIDITY",
+              "HRQOL",
+              "SIDE_EFFECTS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "IMPAACT-2014",
+      "registry_id": null,
+      "role": "Single-arm approval study submitted as supplementary evidence; not suitable for the assessment of added benefit",
+      "design": {
+        "phase": null,
+        "randomised": false,
+        "masking": null,
+        "population": "Adolescents aged 12 to under 18 years with HIV-1",
+        "eligibility": "Cohort 1: virologically suppressed adolescents weighing at least 35 kg. Cohort 2: antiretroviral-naive adolescents, or virologically suppressed adolescents switching from a previous regimen, weighing at least 45 kg.",
+        "interventions": [
+          "Cohort 1: doravirine 100 mg as a single dose, in addition to existing antiretroviral therapy",
+          "Cohort 2: doravirine/lamivudine/tenofovir disoproxil fumarate 100/300/300 mg fixed-dose combination once daily over 96 weeks"
+        ],
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "randomised_by_arm": [],
+        "treated_by_arm": [
+          {
+            "arm": "Cohort 1",
+            "n": 9
+          },
+          {
+            "arm": "Cohort 2",
+            "n": 45
+          }
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1097/qai.0000000000003116",
+        "publication_title": "Pharmacokinetics, Tolerability, and Safety of Doravirine and Doravirine/Lamivudine/Tenofovir Disoproxil Fumarate Fixed-Dose Combination Tablets in Adolescents Living With HIV: Week 24 Results From IMPAACT 2014.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "hierarchy_gap": "Only the abstract of the week 24 paper was available. It does not say which endpoints were primary. It describes pharmacokinetics and safety as the study objectives; pharmacokinetic results are not recorded here.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "HIV_RNA_BELOW_40",
+          "label": "Virological response (HIV-1 RNA below 40 copies/mL)",
+          "source_term": "HIV-1 RNA <40 copies/mL",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "P_HIV_RNA_40",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1097/qai.0000000000003116",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Cohort 2: adolescents who were antiretroviral-naive or virologically suppressed and switching",
+              "measurement": "Achieved or maintained HIV-1 RNA below 40 copies/mL at week 24",
+              "status": "reported",
+              "intervention": "Doravirine/lamivudine/tenofovir disoproxil fumarate fixed-dose combination",
+              "data": {
+                "intervention": {
+                  "text": "42/45 (93.3%)",
+                  "events": 42,
+                  "n": 45,
+                  "percent": 93.3,
+                  "percent_ci95": [
+                    81.7,
+                    98.6
+                  ]
+                },
+                "effect": null,
+                "effect_gap": "Single-arm study: no comparative estimate."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "P_SAE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1097/qai.0000000000003116",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Study participants (the abstract does not name the cohort)",
+              "measurement": "Drug-related serious adverse events; events of any cause are not given",
+              "status": "reported",
+              "intervention": "Doravirine, alone or in fixed-dose combination with lamivudine and tenofovir disoproxil",
+              "data": {
+                "intervention": {
+                  "text": "No drug-related serious adverse events occurred"
+                },
+                "effect": null,
+                "effect_gap": "Single-arm study: no comparative estimate."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "P_SEVERE_AE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1097/qai.0000000000003116",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Study participants (the abstract does not name the cohort)",
+              "measurement": "Drug-related grade 3 or 4 adverse events; events of any cause are not given",
+              "status": "reported",
+              "intervention": "Doravirine, alone or in fixed-dose combination with lamivudine and tenofovir disoproxil",
+              "data": {
+                "intervention": {
+                  "text": "No drug-related grade 3 or 4 adverse events occurred"
+                },
+                "effect": null,
+                "effect_gap": "Single-arm study: no comparative estimate."
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORTALITY",
+          "label": "Mortality",
+          "analyses": [
+            {
+              "id": "GBA_MORTALITY_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5665/2022-10-20_AM-RL-XII_Doravirin_D-819_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2022-05-01-D-819-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Treatment-naive adolescents",
+              "measurement": "Mortality (category as a whole)",
+              "status": "unusable",
+              "intervention": "Doravirine, alone or in fixed-dose combination with lamivudine and tenofovir disoproxil",
+              "data": null,
+              "gap_reason": "The G-BA found no assessable data on mortality. The only study submitted has a single arm and no comparison with the appropriate comparator therapy."
+            },
+            {
+              "id": "GBA_MORTALITY_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5665/2022-10-20_AM-RL-XII_Doravirin_D-819_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2022-05-01-D-819-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Treatment-experienced adolescents",
+              "measurement": "Mortality (category as a whole)",
+              "status": "unusable",
+              "intervention": "Doravirine, alone or in fixed-dose combination with lamivudine and tenofovir disoproxil",
+              "data": null,
+              "gap_reason": "The G-BA found no assessable data on mortality. The only study submitted has a single arm and no comparison with the appropriate comparator therapy."
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "MORBIDITY",
+          "label": "Morbidity",
+          "analyses": [
+            {
+              "id": "GBA_MORBIDITY_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5665/2022-10-20_AM-RL-XII_Doravirin_D-819_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2022-05-01-D-819-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Treatment-naive adolescents",
+              "measurement": "Morbidity (category as a whole)",
+              "status": "unusable",
+              "intervention": "Doravirine, alone or in fixed-dose combination with lamivudine and tenofovir disoproxil",
+              "data": null,
+              "gap_reason": "The G-BA found no assessable data on morbidity. The only study submitted has a single arm and no comparison with the appropriate comparator therapy."
+            },
+            {
+              "id": "GBA_MORBIDITY_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5665/2022-10-20_AM-RL-XII_Doravirin_D-819_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2022-05-01-D-819-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Treatment-experienced adolescents",
+              "measurement": "Morbidity (category as a whole)",
+              "status": "unusable",
+              "intervention": "Doravirine, alone or in fixed-dose combination with lamivudine and tenofovir disoproxil",
+              "data": null,
+              "gap_reason": "The G-BA found no assessable data on morbidity. The only study submitted has a single arm and no comparison with the appropriate comparator therapy."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "HRQOL",
+          "label": "Health-related quality of life (HRQoL)",
+          "analyses": [
+            {
+              "id": "GBA_HRQOL_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5665/2022-10-20_AM-RL-XII_Doravirin_D-819_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2022-05-01-D-819-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Treatment-naive adolescents",
+              "measurement": "Health-related quality of life (category as a whole)",
+              "status": "unavailable",
+              "intervention": "Doravirine, alone or in fixed-dose combination with lamivudine and tenofovir disoproxil",
+              "data": null,
+              "gap_reason": "The decision states that there are no data on health-related quality of life."
+            },
+            {
+              "id": "GBA_HRQOL_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5665/2022-10-20_AM-RL-XII_Doravirin_D-819_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2022-05-01-D-819-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Treatment-experienced adolescents",
+              "measurement": "Health-related quality of life (category as a whole)",
+              "status": "unavailable",
+              "intervention": "Doravirine, alone or in fixed-dose combination with lamivudine and tenofovir disoproxil",
+              "data": null,
+              "gap_reason": "The decision states that there are no data on health-related quality of life."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SIDE_EFFECTS",
+          "label": "Side effects",
+          "analyses": [
+            {
+              "id": "GBA_SIDE_EFFECTS_a",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5665/2022-10-20_AM-RL-XII_Doravirin_D-819_BAnz.pdf#page=3",
+              "locator": "Decision p. 3",
+              "group_ids": [
+                "DE-GBA-2022-05-01-D-819-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Treatment-naive adolescents",
+              "measurement": "Side effects (category as a whole)",
+              "status": "unusable",
+              "intervention": "Doravirine, alone or in fixed-dose combination with lamivudine and tenofovir disoproxil",
+              "data": null,
+              "gap_reason": "The single-arm study recorded adverse events at weeks 24, 48 and 96, but it has no comparison with the appropriate comparator therapy. The G-BA found no assessable data on side effects."
+            },
+            {
+              "id": "GBA_SIDE_EFFECTS_b",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5665/2022-10-20_AM-RL-XII_Doravirin_D-819_BAnz.pdf#page=4",
+              "locator": "Decision p. 4",
+              "group_ids": [
+                "DE-GBA-2022-05-01-D-819-02"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "single_arm",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Treatment-experienced adolescents",
+              "measurement": "Side effects (category as a whole)",
+              "status": "unusable",
+              "intervention": "Doravirine, alone or in fixed-dose combination with lamivudine and tenofovir disoproxil",
+              "data": null,
+              "gap_reason": "The single-arm study recorded adverse events at weeks 24, 48 and 96, but it has no comparison with the appropriate comparator therapy. The G-BA found no assessable data on side effects."
+            }
+          ]
+        }
+      ],
+      "exclusion_reason": "The study has a single arm and no comparison with the appropriate comparator therapy, so the G-BA considered it unsuitable for assessing added benefit."
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2022-05-01-D-819-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-10-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Doravirine",
+            "amount": 6488.93,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Dolutegravir",
+            "amount": 8652.16,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Atazanavir/ritonavir",
+            "amount": 5059.2,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Darunavir/ritonavir",
+            "amount": 4235.7,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Elvitegravir/cobicistat",
+            "note": "Cost cannot be quantified: only available in Germany as a fixed combination with emtricitabine and tenofovir alafenamide or tenofovir disoproxil",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "The figures cover only the drugs named, not the other antiretroviral drugs in each combination."
+    },
+    {
+      "group_id": "DE-GBA-2022-05-01-D-819-02",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2022-10-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Doravirine",
+            "amount": 6488.93,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Individualised antiretroviral therapy",
+            "low": 1537.32,
+            "high": 26892.23,
+            "note": "Example range from a low-cost therapy (nevirapine) to a high-cost therapy (enfuvirtide)",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "The background therapy is not included because it does not regularly differ from the one used with doravirine."
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2022-05-01-D-819-S01",
+      "level": 1,
+      "category": "administrative",
+      "action": "audit",
+      "issue": "In the section on quality-assured use, the decision says that treatment with dolutegravir should be started and monitored by doctors experienced in HIV-1. The reasons name doravirine in the same sentence.",
+      "note": "Apparently a drug name mix-up in the decision. It does not affect the ruling.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "field_paths": [],
+      "handling": "Recorded for information only."
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/829/",
+      "sha256": "5df7b9bb9b547c3ade7e1845e597a1917f4acc2e2a9a316b1d4dba8405fd0aef"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5665/2022-10-20_AM-RL-XII_Doravirin_D-819_BAnz.pdf",
+      "sha256": "473027e385b02cedeb352aeb10eb37d7aeb07446d219ac9dd83f3281f75eaa4b",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8902/2022-10-20_AM-RL-XII_Doravirin_D-819_TrG.pdf",
+      "sha256": "d726c7a4ed54b96a577df235c98b4b1afb030665288dc899d65b9557f0636d76",
+      "pages": 14
+    }
+  }
+}

@@ -1,0 +1,1848 @@
+{
+  "record_id": "DE-GBA-2021-02-01-D-640",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Leqvio",
+    "indication": "Adults with primary hypercholesterolaemia (heterozygous familial and non-familial) or mixed dyslipidaemia",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 3,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Leqvio",
+    "active_substance": "Inclisiran",
+    "active_substance_de": "Inclisiran",
+    "company": "Novartis Pharma GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Primary hypercholesterolaemia or mixed dyslipidaemia",
+    "regimen": "In addition to diet: with a statin, or with a statin and other lipid-lowering therapies; or, if statins are not tolerated or contraindicated, alone or with other lipid-lowering therapies",
+    "population": "Adults with primary hypercholesterolaemia (heterozygous familial and non-familial) or mixed dyslipidaemia",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": "Low-density lipoprotein cholesterol (LDL-C) goals not reached with the maximum tolerated statin dose, or statin intolerance or a contraindication to statins",
+    "approved_wording_de": "Leqvio wird bei Erwachsenen mit primärer Hypercholesterinämie (heterozygot familiär und nicht-familiär) oder gemischter Dyslipidämie zusätzlich zu diätetischer Therapie angewendet: − in Kombination mit einem Statin oder einem Statin mit anderen lipidsenkenden Therapien bei Patienten, die mit der maximal tolerierbaren Statin-Dosis die LDL-C-Ziele nicht erreichen, oder − allein oder in Kombination mit anderen lipidsenkenden Therapien bei Patienten mit Statin-Intoleranz oder für welche ein Statin kontraindiziert ist.",
+    "decision_scope_de": "siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "authorisation_date": "2020-12-09",
+    "indication_extension_date": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-02-01-D-640",
+    "procedure_start": "2021-02-01",
+    "decision_date": "2021-07-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/4922/",
+    "scope": "Initial assessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "Initial assessment",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults with primary hypercholesterolaemia (heterozygous familial and non-familial) or mixed dyslipidaemia",
+    "split_by_agency": true,
+    "number_of_groups": 2,
+    "group_ids": [
+      "DE-GBA-2021-02-01-D-640-01",
+      "DE-GBA-2021-02-01-D-640-02"
+    ],
+    "segmentation_criteria": [
+      "Whether dietary and drug options for lowering lipids have been exhausted"
+    ],
+    "segmentation_rationale": "The appropriate comparator therapy differs. While options remain, it is the maximum tolerated drug therapy. Once the other options are exhausted, it is evolocumab, alirocumab or low-density lipoprotein (LDL) apheresis.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3,
+          4,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2021-02-01-D-640-01",
+      "label": "a",
+      "short_label": "Lipid-lowering options not exhausted",
+      "population": "Adults with primary hypercholesterolaemia (heterozygous familial and non-familial) or mixed dyslipidaemia in whom dietary and drug options for lowering lipids have not been exhausted",
+      "population_de": "Erwachsene mit primärer Hypercholesterinämie (heterozygot familiär und nicht-familiär) oder gemischter Dyslipidämie, bei denen diätetische und medikamentöse Optionen zur Lipidsenkung nicht ausgeschöpft worden sind",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. The G-BA considers the company's figures uncertain overall. Not all marketed statins were included, target attainment was judged on a single low-density lipoprotein cholesterol (LDL-C) value, which may overestimate the target population, and almost half of the patients had no documented LDL-C value. The G-BA therefore gives a range that also reflects patient numbers published in earlier decisions.",
+        "low": 271750,
+        "high": 389900,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Maximum tolerated drug therapy as judged by the physician, taking into account statins, cholesterol absorption inhibitors and anion exchangers",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0",
+            "/economic_evidence/0/comparator_cost/options/1",
+            "/economic_evidence/0/comparator_cost/options/2",
+            "/economic_evidence/0/comparator_cost/options/3",
+            "/economic_evidence/0/comparator_cost/options/4",
+            "/economic_evidence/0/comparator_cost/options/5",
+            "/economic_evidence/0/comparator_cost/options/6",
+            "/economic_evidence/0/comparator_cost/options/7",
+            "/economic_evidence/0/comparator_cost/options/8",
+            "/economic_evidence/0/comparator_cost/options/9",
+            "/economic_evidence/0/comparator_cost/options/10"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No study was used for this group: the company submitted no data against the appropriate comparator therapy.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Maximum tolerated drug therapy as judged by the physician, taking into account statins, cholesterol absorption inhibitors and anion exchangers",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of inclisiran is not proven. The appropriate comparator was the maximum tolerated drug therapy chosen by the physician from statins, cholesterol absorption inhibitors and anion exchangers. The company submitted no data against this comparator, so neither benefits nor harms could be assessed.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No data against the appropriate comparator therapy were submitted."
+        ],
+        "limitations": [
+          "There were no usable data on mortality, morbidity, health-related quality of life or side effects."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "No comparative data",
+            "text": "For this group the company submitted no data comparing inclisiran with the appropriate comparator therapy. The G-BA therefore had no usable results on mortality, morbidity, health-related quality of life or side effects, and the added benefit is not proven.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Appropriate comparator therapy",
+            "text": "The comparator could combine several drug classes. The G-BA expects comparable lipid-lowering regimens in both study arms. Continuing an inadequate therapy during a study does not count as the appropriate comparator therapy if the patient's maximum tolerated drug therapy has not yet been reached. Fibrates were not included because evidence on their effect on patient-relevant endpoints is limited.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The company submitted no data comparing inclisiran with the appropriate comparator therapy for this group. The G-BA therefore had no usable data on mortality, morbidity, health-related quality of life or side effects.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-02-01-D-640-02",
+      "label": "b",
+      "short_label": "Lipid-lowering options exhausted",
+      "population": "Adults with primary hypercholesterolaemia (heterozygous familial and non-familial) or mixed dyslipidaemia in whom dietary and drug options for lowering lipids (except evolocumab or alirocumab) have been exhausted",
+      "population_de": "Erwachsene mit primärer Hypercholesterinämie (heterozygot familiär und nicht-familiär) oder gemischter Dyslipidämie, bei denen diätetische und medikamentöse Optionen zur Lipidsenkung (außer Evolocumab oder Alirocumab) ausgeschöpft worden sind",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. The G-BA considers the company's figures uncertain overall and therefore gives a range. The lower limit comes from previously published patient numbers. The upper limit comes from the company's figures for patients prescribed alirocumab or evolocumab, plus adults receiving apheresis for severe hypercholesterolaemia.",
+        "low": 13000,
+        "high": 21000,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Evolocumab, with concomitant lipid-lowering drug therapy if applicable (prescribing restrictions in Annex III of the Pharmaceuticals Directive apply)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/3",
+            "/economic_evidence/1/comparator_cost/options/4",
+            "/economic_evidence/1/comparator_cost/options/5",
+            "/economic_evidence/1/comparator_cost/options/6",
+            "/economic_evidence/1/comparator_cost/options/7",
+            "/economic_evidence/1/comparator_cost/options/8",
+            "/economic_evidence/1/comparator_cost/options/9",
+            "/economic_evidence/1/comparator_cost/options/10",
+            "/economic_evidence/1/comparator_cost/options/11",
+            "/economic_evidence/1/comparator_cost/options/12",
+            "/economic_evidence/1/comparator_cost/options/13"
+          ]
+        },
+        {
+          "name": "Alirocumab, with concomitant lipid-lowering drug therapy if applicable (prescribing restrictions in Annex III of the Pharmaceuticals Directive apply)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1",
+            "/economic_evidence/1/comparator_cost/options/14",
+            "/economic_evidence/1/comparator_cost/options/15",
+            "/economic_evidence/1/comparator_cost/options/16",
+            "/economic_evidence/1/comparator_cost/options/17",
+            "/economic_evidence/1/comparator_cost/options/18",
+            "/economic_evidence/1/comparator_cost/options/19",
+            "/economic_evidence/1/comparator_cost/options/20",
+            "/economic_evidence/1/comparator_cost/options/21",
+            "/economic_evidence/1/comparator_cost/options/22",
+            "/economic_evidence/1/comparator_cost/options/23",
+            "/economic_evidence/1/comparator_cost/options/24"
+          ]
+        },
+        {
+          "name": "LDL apheresis (as a last resort in treatment-refractory disease), with concomitant lipid-lowering drug therapy if applicable",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/2",
+            "/economic_evidence/1/comparator_cost/options/25",
+            "/economic_evidence/1/comparator_cost/options/26",
+            "/economic_evidence/1/comparator_cost/options/27",
+            "/economic_evidence/1/comparator_cost/options/28",
+            "/economic_evidence/1/comparator_cost/options/29",
+            "/economic_evidence/1/comparator_cost/options/30",
+            "/economic_evidence/1/comparator_cost/options/31",
+            "/economic_evidence/1/comparator_cost/options/32",
+            "/economic_evidence/1/comparator_cost/options/33",
+            "/economic_evidence/1/comparator_cost/options/34",
+            "/economic_evidence/1/comparator_cost/options/35"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No study was used for this group: the company submitted no data against the appropriate comparator therapy.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Evolocumab or alirocumab or LDL apheresis (as a last resort in treatment-refractory disease), with concomitant lipid-lowering drug therapy if applicable",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of inclisiran is not proven. The appropriate comparator was evolocumab, alirocumab or, as a last resort, low-density lipoprotein (LDL) apheresis, each with other lipid-lowering drugs if needed. The company submitted no data against this comparator, so neither benefits nor harms could be assessed.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No data against the appropriate comparator therapy were submitted."
+        ],
+        "limitations": [
+          "There were no usable data on mortality, morbidity, health-related quality of life or side effects."
+        ],
+        "decision_rationale": [
+          {
+            "topic": "No comparative data",
+            "text": "For this group the company submitted no data comparing inclisiran with the appropriate comparator therapy. The G-BA therefore had no usable results on mortality, morbidity, health-related quality of life or side effects, and the added benefit is not proven.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Appropriate comparator therapy",
+            "text": "The G-BA regards evolocumab, alirocumab and low-density lipoprotein (LDL) apheresis as equally appropriate options for this group. LDL apheresis is a non-drug treatment that is established in care, although the evidence for it is limited. The prescribing restrictions for evolocumab and alirocumab must be observed.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The company submitted no data comparing inclisiran with the appropriate comparator therapy for this group. The G-BA therefore had no usable data on mortality, morbidity, health-related quality of life or side effects.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-02-01-D-640-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2021-06-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Inclisiran alone",
+            "amount": 5464.42,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Simvastatin (combination partner of inclisiran, cost of this therapy only)",
+            "low": 68.77,
+            "high": 98.19,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Colesevelam (combination partner of inclisiran, cost of this therapy only)",
+            "amount": 2346.22,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Colestyramine (combination partner of inclisiran, cost of this therapy only)",
+            "amount": 1051.42,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ezetimibe (combination partner of inclisiran, cost of this therapy only)",
+            "amount": 149.43,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus simvastatin",
+            "low": 5533.19,
+            "high": 5562.61,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus simvastatin plus ezetimibe",
+            "low": 5682.62,
+            "high": 5712.04,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus simvastatin plus colesevelam",
+            "low": 7879.41,
+            "high": 7908.83,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus simvastatin plus colestyramine",
+            "low": 6584.61,
+            "high": 6614.02,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus simvastatin plus colesevelam plus ezetimibe",
+            "low": 8028.84,
+            "high": 8058.26,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus simvastatin plus colestyramine plus ezetimibe",
+            "low": 6734.04,
+            "high": 6763.46,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus ezetimibe",
+            "amount": 5613.85,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus colesevelam",
+            "amount": 7810.64,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus colestyramine",
+            "amount": 6515.84,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus colesevelam plus ezetimibe",
+            "amount": 7960.07,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus colestyramine plus ezetimibe",
+            "amount": 6665.27,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Simvastatin",
+            "low": 68.77,
+            "high": 98.19,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Colesevelam",
+            "amount": 2346.22,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Colestyramine",
+            "amount": 1051.42,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ezetimibe",
+            "amount": 149.43,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Simvastatin plus ezetimibe",
+            "low": 218.2,
+            "high": 247.62,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Simvastatin plus colesevelam",
+            "low": 2414.99,
+            "high": 2444.41,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Simvastatin plus colestyramine",
+            "low": 1120.19,
+            "high": 1149.6,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Simvastatin plus colesevelam plus ezetimibe",
+            "low": 2564.42,
+            "high": 2593.84,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Simvastatin plus colestyramine plus ezetimibe",
+            "low": 1269.62,
+            "high": 1299.04,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ezetimibe plus colesevelam",
+            "amount": 2495.65,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ezetimibe plus colestyramine",
+            "amount": 1200.85,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Simvastatin 40 mg to 80 mg a day is shown as the example for all statins."
+    },
+    {
+      "group_id": "DE-GBA-2021-02-01-D-640-02",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2021-06-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Inclisiran alone",
+            "amount": 5464.42,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Simvastatin (combination partner of inclisiran, cost of this therapy only)",
+            "low": 68.77,
+            "high": 98.19,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Colesevelam (combination partner of inclisiran, cost of this therapy only)",
+            "amount": 2346.22,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Colestyramine (combination partner of inclisiran, cost of this therapy only)",
+            "amount": 1051.42,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ezetimibe (combination partner of inclisiran, cost of this therapy only)",
+            "amount": 149.43,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LDL apheresis (combination partner of inclisiran, cost of this therapy only)",
+            "low": 23118.86,
+            "high": 67459.6,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus LDL apheresis",
+            "low": 28583.28,
+            "high": 72924.02,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus simvastatin plus LDL apheresis",
+            "low": 28652.05,
+            "high": 73022.21,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus simvastatin plus ezetimibe plus LDL apheresis",
+            "low": 28801.48,
+            "high": 73171.64,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus simvastatin plus colesevelam plus LDL apheresis",
+            "low": 30998.27,
+            "high": 75368.43,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus simvastatin plus colestyramine plus LDL apheresis",
+            "low": 29703.47,
+            "high": 74073.62,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus simvastatin plus ezetimibe plus colesevelam plus LDL apheresis",
+            "low": 31147.7,
+            "high": 75517.86,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus simvastatin plus ezetimibe plus colestyramine plus LDL apheresis",
+            "low": 29852.9,
+            "high": 74223.06,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus ezetimibe plus LDL apheresis",
+            "low": 28732.71,
+            "high": 73073.45,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus colesevelam plus LDL apheresis",
+            "low": 30929.5,
+            "high": 75270.24,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus colestyramine plus LDL apheresis",
+            "low": 29634.7,
+            "high": 73975.44,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus ezetimibe plus colesevelam plus LDL apheresis",
+            "low": 31078.93,
+            "high": 75419.67,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inclisiran plus ezetimibe plus colestyramine plus LDL apheresis",
+            "low": 29784.13,
+            "high": 74124.87,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Evolocumab alone",
+            "low": 5885.99,
+            "high": 6345.47,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Alirocumab alone",
+            "low": 6228.59,
+            "high": 6715.24,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LDL apheresis alone",
+            "low": 23118.86,
+            "high": 67459.6,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Evolocumab plus simvastatin",
+            "low": 5954.75,
+            "high": 6443.66,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Evolocumab plus simvastatin plus ezetimibe",
+            "low": 6104.18,
+            "high": 6593.09,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Evolocumab plus simvastatin plus colesevelam",
+            "low": 8300.97,
+            "high": 8789.88,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Evolocumab plus simvastatin plus colestyramine",
+            "low": 7006.17,
+            "high": 7495.08,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Evolocumab plus simvastatin plus ezetimibe plus colesevelam",
+            "low": 8450.4,
+            "high": 8939.31,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Evolocumab plus simvastatin plus ezetimibe plus colestyramine",
+            "low": 7155.6,
+            "high": 7644.51,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Evolocumab plus ezetimibe",
+            "low": 6035.42,
+            "high": 6494.9,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Evolocumab plus colesevelam",
+            "low": 8232.21,
+            "high": 8691.69,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Evolocumab plus colestyramine",
+            "low": 6937.4,
+            "high": 7396.89,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Evolocumab plus ezetimibe plus colesevelam",
+            "low": 8381.64,
+            "high": 8841.12,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Evolocumab plus ezetimibe plus colestyramine",
+            "low": 7086.84,
+            "high": 7546.32,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Alirocumab plus simvastatin",
+            "low": 6297.36,
+            "high": 6813.42,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Alirocumab plus simvastatin plus ezetimibe",
+            "low": 6446.79,
+            "high": 6962.85,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Alirocumab plus simvastatin plus colesevelam",
+            "low": 8643.58,
+            "high": 9159.64,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Alirocumab plus simvastatin plus colestyramine",
+            "low": 7348.78,
+            "high": 7864.84,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Alirocumab plus simvastatin plus ezetimibe plus colesevelam",
+            "low": 8793.01,
+            "high": 9309.07,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Alirocumab plus simvastatin plus ezetimibe plus colestyramine",
+            "low": 7498.21,
+            "high": 8014.27,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Alirocumab plus ezetimibe",
+            "note": "The upper amount printed in the decision does not fit the other rows of the table and is left out. See the source warning.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "low": 6378.02
+          },
+          {
+            "name": "Alirocumab plus colesevelam",
+            "low": 8574.81,
+            "high": 9061.46,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Alirocumab plus colestyramine",
+            "low": 7280.01,
+            "high": 7766.66,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Alirocumab plus ezetimibe plus colesevelam",
+            "low": 8724.24,
+            "high": 9210.89,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Alirocumab plus ezetimibe plus colestyramine",
+            "low": 7429.44,
+            "high": 7916.09,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LDL apheresis plus simvastatin",
+            "low": 23187.63,
+            "high": 67557.79,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LDL apheresis plus simvastatin plus ezetimibe",
+            "low": 23337.06,
+            "high": 67707.22,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LDL apheresis plus simvastatin plus colesevelam",
+            "high": 69904.01,
+            "note": "The lower amount printed in the decision does not fit the other rows of the table and is left out. See the source warning.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LDL apheresis plus simvastatin plus colestyramine",
+            "low": 24239.05,
+            "high": 68609.2,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LDL apheresis plus simvastatin plus ezetimibe plus colesevelam",
+            "low": 25683.28,
+            "high": 70053.44,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LDL apheresis plus simvastatin plus ezetimibe plus colestyramine",
+            "low": 24388.48,
+            "high": 68758.64,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LDL apheresis plus ezetimibe",
+            "low": 23268.29,
+            "high": 67609.03,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LDL apheresis plus colesevelam",
+            "low": 25465.08,
+            "high": 69805.82,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LDL apheresis plus colestyramine",
+            "low": 24170.28,
+            "high": 68511.02,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LDL apheresis plus ezetimibe plus colesevelam",
+            "low": 25614.51,
+            "high": 69955.25,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LDL apheresis plus ezetimibe plus colestyramine",
+            "low": 24319.71,
+            "high": 68660.45,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Simvastatin 40 mg to 80 mg a day is shown as the example for all statins. Low-density lipoprotein (LDL) apheresis is a non-drug lipid-lowering treatment. For alirocumab plus ezetimibe only the lower limit is given, and for LDL apheresis plus simvastatin plus colesevelam only the upper limit, because the other limit printed in the decision is probably a misprint."
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2021-02-01-D-640-S01",
+      "level": 3,
+      "category": "economic",
+      "action": "warning",
+      "issue": "Implausible upper cost for alirocumab plus ezetimibe",
+      "note": "The decision prints a range of EUR 6,378.02 to EUR 12,329.09. The upper amount does not fit the upper amounts printed for alirocumab alone (EUR 6,715.24) and ezetimibe (EUR 149.43) and is probably a misprint.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "field_paths": [
+        "/economic_evidence/1/comparator_cost/options/20"
+      ],
+      "handling": "The upper amount is left out and not corrected. The lower amount is kept in the cost row."
+    },
+    {
+      "id": "DE-GBA-2021-02-01-D-640-S02",
+      "level": 3,
+      "category": "economic",
+      "action": "warning",
+      "issue": "Implausible lower cost for LDL apheresis plus simvastatin plus colesevelam",
+      "note": "The decision prints a range of EUR 23,450.48 to EUR 69,904.01. The lower amount does not fit the lower amounts printed for LDL apheresis alone (EUR 23,118.86), simvastatin (EUR 68.77) and colesevelam (EUR 2,346.22) and is probably a misprint.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "field_paths": [
+        "/economic_evidence/1/comparator_cost/options/27"
+      ],
+      "handling": "The lower amount is left out and not corrected. The upper amount is kept in the cost row."
+    },
+    {
+      "id": "DE-GBA-2021-02-01-D-640-S03",
+      "level": 1,
+      "category": "economic",
+      "action": "audit",
+      "issue": "Alirocumab missing from a heading in the cost table",
+      "note": "The heading of the comparator costs for group b names only evolocumab and LDL apheresis. The ruling also names alirocumab, and the table lists its costs.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            7
+          ]
+        }
+      ],
+      "field_paths": [
+        "/patient_groups/1/agency_comparators"
+      ],
+      "handling": "All three comparators named in the ruling are recorded."
+    }
+  ],
+  "extraction_errors": [
+    {
+      "origin": "extraction_error",
+      "scope": "Cost of alirocumab plus ezetimibe (group b)",
+      "id": "DE-GBA-2021-02-01-D-640-edit-1",
+      "status": "corrected",
+      "handling": "The decision prints EUR 6,378.02 to EUR 12,329.09. Only the upper amount is implausible. The lower amount is the sum of alirocumab alone and ezetimibe, so it belongs in the cost row itself and not only in a note.",
+      "field_paths": [
+        "/economic_evidence/1/comparator_cost/options/20/note"
+      ],
+      "before": {
+        "/economic_evidence/1/comparator_cost/options/20/note": "From EUR 6,378.02. The upper amount printed in the decision does not fit the other rows of the table and is left out. See the source warning."
+      },
+      "after": {
+        "/economic_evidence/1/comparator_cost/options/20/note": "The upper amount printed in the decision does not fit the other rows of the table and is left out. See the source warning."
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "Cost of alirocumab plus ezetimibe (group b)",
+      "id": "DE-GBA-2021-02-01-D-640-edit-2",
+      "status": "corrected",
+      "handling": "The decision prints EUR 6,378.02 to EUR 12,329.09. Only the upper amount is implausible. The lower amount is the sum of alirocumab alone and ezetimibe, so it belongs in the cost row itself and not only in a note.",
+      "field_paths": [
+        "/source_inconsistencies/0/handling"
+      ],
+      "before": {
+        "/source_inconsistencies/0/handling": "The upper amount is left out and not corrected. The lower amount, EUR 6,378.02, is given in the note of the cost row."
+      },
+      "after": {
+        "/source_inconsistencies/0/handling": "The upper amount is left out and not corrected. The lower amount is kept in the cost row."
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "Cost of LDL apheresis plus simvastatin plus colesevelam (group b)",
+      "id": "DE-GBA-2021-02-01-D-640-edit-3",
+      "status": "corrected",
+      "handling": "The handling note did not say that the plausible upper amount, EUR 69,904.01, is kept in the cost row.",
+      "field_paths": [
+        "/source_inconsistencies/1/handling"
+      ],
+      "before": {
+        "/source_inconsistencies/1/handling": "The lower amount is left out and not corrected."
+      },
+      "after": {
+        "/source_inconsistencies/1/handling": "The lower amount is left out and not corrected. The upper amount is kept in the cost row."
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "LDL apheresis description (group b)",
+      "id": "DE-GBA-2021-02-01-D-640-edit-4",
+      "status": "corrected",
+      "handling": "The explanation that apheresis filters LDL cholesterol from the blood is not in the G-BA documents. The reasons describe LDL apheresis as a non-drug treatment that is established in care although the evidence is limited. The sentence on the two incomplete ranges was adapted to the corrected cost row.",
+      "field_paths": [
+        "/economic_evidence/1/note"
+      ],
+      "before": {
+        "/economic_evidence/1/note": "Simvastatin 40 mg to 80 mg a day is shown as the example for all statins. Low-density lipoprotein (LDL) apheresis is a procedure that filters LDL cholesterol from the blood. No complete range is given for alirocumab plus ezetimibe (from EUR 6,378.02) or for LDL apheresis plus simvastatin plus colesevelam (up to EUR 69,904.01), because the other limit printed in the decision is probably a misprint."
+      },
+      "after": {
+        "/economic_evidence/1/note": "Simvastatin 40 mg to 80 mg a day is shown as the example for all statins. Low-density lipoprotein (LDL) apheresis is a non-drug lipid-lowering treatment. For alirocumab plus ezetimibe only the lower limit is given, and for LDL apheresis plus simvastatin plus colesevelam only the upper limit, because the other limit printed in the decision is probably a misprint."
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "LDL apheresis description (group b)",
+      "id": "DE-GBA-2021-02-01-D-640-edit-5",
+      "status": "corrected",
+      "handling": "The explanation that apheresis filters LDL cholesterol from the blood is not in the G-BA documents. The reasons describe LDL apheresis as a non-drug treatment that is established in care although the evidence is limited.",
+      "field_paths": [
+        "/patient_groups/1/agency_critique/decision_rationale/1/text"
+      ],
+      "before": {
+        "/patient_groups/1/agency_critique/decision_rationale/1/text": "Low-density lipoprotein (LDL) apheresis filters LDL cholesterol from the blood. The G-BA regards evolocumab, alirocumab and LDL apheresis as equally appropriate options for this group. The prescribing restrictions for evolocumab and alirocumab must be observed."
+      },
+      "after": {
+        "/patient_groups/1/agency_critique/decision_rationale/1/text": "The G-BA regards evolocumab, alirocumab and low-density lipoprotein (LDL) apheresis as equally appropriate options for this group. LDL apheresis is a non-drug treatment that is established in care, although the evidence for it is limited. The prescribing restrictions for evolocumab and alirocumab must be observed."
+      },
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "origin": "extraction_error",
+      "scope": "Cost of alirocumab plus ezetimibe (group b)",
+      "id": "DE-GBA-2021-02-01-D-640-edit-6",
+      "status": "corrected",
+      "handling": "The decision prints EUR 6,378.02 to EUR 12,329.09. Only the upper amount is implausible. The lower amount is the sum of alirocumab alone and ezetimibe, so it belongs in the cost row itself and not only in a note.",
+      "field_paths": [
+        "/economic_evidence/1/comparator_cost/options/20/low"
+      ],
+      "before": {
+        "/economic_evidence/1/comparator_cost/options/20/low": null
+      },
+      "after": {
+        "/economic_evidence/1/comparator_cost/options/20/low": 6378.02
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ]
+    }
+  ],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2021-02-01-D-640-S01",
+      "DE-GBA-2021-02-01-D-640-S02"
+    ],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/650/",
+      "sha256": "ba0548f114ea82226162ae1e7f4428e70a5bdd9240be7ef9240461cd6cc570ba"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4922/2021-07-15_AM-RL-XII_Inclisiran_D-640_BAnz.pdf",
+      "sha256": "cd6c10d660829314ce35a840fc79523f95606fa9e4812082f8335394bf69da29",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7674/2021-07-15_AM-RL-XII_Inclisiran_D-640_TrG.pdf",
+      "sha256": "c41fc28d90f014046d50cce032ba245390629c0b46f4872a89cd8d56f6011a06",
+      "pages": 19
+    }
+  }
+}

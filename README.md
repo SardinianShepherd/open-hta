@@ -16,7 +16,7 @@ The repository’s aim is to cover all 27 EU countries and the UK from 2020 onwa
 
 | Country | Phase | Status | Published assessments | Years covered |
 | --- | --- | --- | ---: | --- |
-| Germany | Pilot | Published | [498](https://github.com/SardinianShepherd/open-hta-assessments/blob/main/docs/assessments.md) | 2023–2026 |
+| Germany | Pilot | Published | [518](https://github.com/SardinianShepherd/open-hta-assessments/blob/main/docs/assessments.md) | 2020–2026 |
 | France | I | Planned | 0 | |
 | UK, Spain, Italy | II | Planned | 0 | |
 | Remaining 23 EU countries | III | Planned | 0 | |

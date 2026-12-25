@@ -1,0 +1,3302 @@
+{
+  "record_id": "DE-GBA-2021-06-01-D-671",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Tecentriq",
+    "indication": "Adults with metastatic NSCLC, first-line treatment, with PD-L1 on at least 50% of tumour cells or at least 10% of tumour-infiltrating immune cells, without EGFR mutations or ALK-positive disease",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 2,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Tecentriq",
+    "active_substance": "Atezolizumab",
+    "active_substance_de": "Atezolizumab",
+    "company": "Roche Pharma AG",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Non-small-cell lung cancer (NSCLC)",
+    "regimen": "Atezolizumab monotherapy",
+    "population": "Adults with metastatic NSCLC, first-line treatment, with PD-L1 on at least 50% of tumour cells or at least 10% of tumour-infiltrating immune cells, without EGFR mutations or ALK-positive disease",
+    "biomarker": "PD-L1 on at least 50% of tumour cells or at least 10% of tumour-infiltrating immune cells; no EGFR mutation; not ALK-positive",
+    "stage": "Metastatic",
+    "prior_therapy_condition": "First-line treatment",
+    "approved_wording_de": "Tecentriq als Monotherapie wird angewendet bei erwachsenen Patienten zur Erstlinienbehandlung des metastasierten nicht-kleinzelligen Lungenkarzinoms (non-small cell lung cancer, NSCLC), deren Tumoren eine PD-L1-Expression ≥ 50 % der Tumorzellen (tumour cells, TC) oder ≥ 10 % bei tumorinfiltrierenden Immunzellen (immune cells, IC) aufweisen und die keine EGFR (epidermal growth factor receptor, epidermaler Wachstumsfaktorrezeptor)-Mutationen oder ein ALK (Anaplastische-Lymphomkinase)-positives NSCLC haben.",
+    "decision_scope_de": "siehe neues Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          3,
+          4
+        ]
+      }
+    ],
+    "authorisation_date": "2021-04-30",
+    "indication_extension_date": "2021-04-30"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-06-01-D-671",
+    "procedure_start": "2021-06-01",
+    "decision_date": "2021-11-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/5131/",
+    "scope": "indication_extension",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication",
+    "amendments": []
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": "2026-12-25"
+  },
+  "population_segmentation": {
+    "target_population": "Adults with metastatic NSCLC, first-line treatment, with PD-L1 on at least 50% of tumour cells or at least 10% of tumour-infiltrating immune cells, without EGFR mutations or ALK-positive disease",
+    "split_by_agency": true,
+    "number_of_groups": 2,
+    "group_ids": [
+      "DE-GBA-2021-06-01-D-671-01",
+      "DE-GBA-2021-06-01-D-671-02"
+    ],
+    "segmentation_criteria": [
+      "PD-L1 expression on tumour cells (at least 50% or below 50%)",
+      "PD-L1 expression on tumour-infiltrating immune cells (at least 10%) where tumour-cell expression is below 50%"
+    ],
+    "segmentation_rationale": "The evidence on first-line treatment options depends on PD-L1 expression, with a threshold of 50% on tumour cells.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          6
+        ]
+      }
+    ]
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2021-06-01-D-671-01",
+      "label": "a",
+      "short_label": "PD-L1 on at least 50% of tumour cells",
+      "population": "Adults with metastatic NSCLC whose tumours express PD-L1 on at least 50% of tumour cells and who have no EGFR mutations or ALK-positive NSCLC; first-line treatment",
+      "population_de": "Erwachsene mit metastasiertem, nicht-kleinzelligem Lungenkarzinom (NSCLC), deren Tumore eine PD-L1-Expression ≥ 50 % der Tumorzellen aufweisen und die keine EGFR-Mutationen oder ein ALK-positives NSCLC haben; Erstlinie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. The G-BA says the number may be too high or too low because data on the target population in Germany are uncertain.",
+        "low": 3940,
+        "high": 4430,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab monotherapy",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                6,
+                7
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "IMpower110",
+        "KEYNOTE-024",
+        "KEYNOTE-042"
+      ],
+      "additional_evidence_ids": [
+        "ITC-01",
+        "ITC-02"
+      ],
+      "lead_trial_basis": "No trial compared atezolizumab directly with pembrolizumab. The G-BA used an adjusted indirect comparison of IMpower110 with KEYNOTE-024 and KEYNOTE-042, linked by platinum-based chemotherapy.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Pembrolizumab monotherapy",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              17,
+              18
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of atezolizumab over pembrolizumab is not proven. An adjusted indirect comparison through platinum-based chemotherapy showed no statistically significant difference in overall survival, serious adverse events or severe adverse events. Treatment discontinuation due to adverse events favoured atezolizumab, but the G-BA found this effect too uncertain to derive an added benefit, and there were no usable data on symptoms, health status or quality of life.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_OS"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "The adjusted indirect comparison shows no statistically significant difference in overall survival between atezolizumab and pembrolizumab.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                17
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_VAS"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Health status was recorded in IMpower110, but the company submitted no data for the relevant subpopulation. The G-BA had no usable data for an indirect comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EORTC_SYMPTOMS",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_SYM"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Symptoms were recorded in IMpower110, but the company submitted no data for the relevant subpopulation. The G-BA had no usable data for an indirect comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_QOL"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Quality of life was recorded in IMpower110, but the company submitted no data for the relevant subpopulation. The G-BA had no usable data for an indirect comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "IMpower110",
+          "analysis_ids": [
+            "GBA_IM_AE",
+            "GBA_K24_AE"
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "Almost all participants in IMpower110 and KEYNOTE-024 had an adverse event. The G-BA shows these results only as additional information and draws no conclusion in favour of or against atezolizumab. No data were available from KEYNOTE-042.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_SAE"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "The adjusted indirect comparison shows no statistically significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16,
+                17
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_SEV"
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "not_stated",
+          "agency_reason": "The adjusted indirect comparison shows no statistically significant difference in severe adverse events (CTCAE grade 3 or higher).",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16,
+                17
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_STOP"
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "The result was favourable: a statistically significant difference in favour of atezolizumab. It did not count because the G-BA found it too uncertain to derive an added benefit: the trials were run at different times, the chemotherapies differed, few patients on atezolizumab or pembrolizumab stopped treatment because of adverse events, and the open-label design matters for a subjectively recorded endpoint.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16,
+                17
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "IMMUNE_AE",
+          "evidence_id": "ITC-01",
+          "analysis_ids": [
+            "ITC_IMMUNE"
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The trials of atezolizumab and pembrolizumab defined immune-mediated adverse events differently, so an indirect comparison was not feasible. The G-BA considers the data not usable.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                17
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "No statistically significant difference in overall survival in the adjusted indirect comparison with pembrolizumab",
+          "No statistically significant difference in serious or severe adverse events",
+          "The advantage in treatment discontinuation due to adverse events was too uncertain to derive an added benefit"
+        ],
+        "limitations": [
+          "No usable data on symptoms, health status, quality of life or immune-mediated adverse events for the indirect comparison",
+          "Only moderate agreement between the two PD-L1 tests; the IMpower110 subpopulation matches only 58% of the approved population",
+          "Differences in the platinum-based chemotherapy used as common comparator, which the G-BA considered when interpreting side effects",
+          "Missing data on treatment duration, observation time and subsequent therapies"
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence base",
+            "text": "No trial compared atezolizumab directly with pembrolizumab. The company submitted an adjusted indirect comparison by the Bucher method. It linked IMpower110 (atezolizumab) with KEYNOTE-024 and KEYNOTE-042 (pembrolizumab) through platinum-based chemotherapy. All three were randomised, open-label phase III trials. The G-BA found the patient populations sufficiently comparable and used the comparison.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall survival (OS)",
+            "text": "The indirect comparison showed no statistically significant difference in overall survival between atezolizumab and pembrolizumab (hazard ratio (HR) 0.85, 95% confidence interval (CI) 0.56 to 1.29). Each drug had a survival advantage over platinum-based chemotherapy: HR 0.57 for atezolizumab in the relevant part of IMpower110 and HR 0.67 for pembrolizumab in the two pooled trials.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Symptoms, health status and quality of life",
+            "text": "IMpower110 recorded these outcomes, but the company submitted no data for the subpopulation needed in the indirect comparison. The G-BA therefore had no usable data on morbidity or quality of life.",
+            "endpoint_codes": [
+              "EQ_5D_VAS",
+              "EORTC_SYMPTOMS",
+              "HRQOL"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Side effects",
+            "text": "There was no statistically significant difference in serious adverse events (HR 0.87, 95% CI 0.48 to 1.57) or severe adverse events (HR 0.76, 95% CI 0.46 to 1.25). Discontinuation due to adverse events favoured atezolizumab (HR 0.20, 95% CI 0.06 to 0.63). The G-BA found this effect too uncertain to derive an added benefit. The management of immune-mediated side effects had improved since KEYNOTE-024, the chemotherapies differed, few patients stopped atezolizumab or pembrolizumab because of adverse events, and the endpoint is subjective in an open-label design.",
+            "endpoint_codes": [
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16,
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Data the G-BA did not use",
+            "text": "Immune-mediated adverse events were defined differently in the trials and could not be compared. The company also submitted a second indirect comparison for discontinuation due to adverse events. The G-BA did not use it because its meta-analysis left out available data on patients with squamous NSCLC.",
+            "endpoint_codes": [
+              "IMMUNE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16,
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Uncertainty in the comparison",
+            "text": "IMpower110 selected patients with the SP142 test, while the pembrolizumab trials used the 22C3 test. Agreement between the tests was only moderate. The subpopulation used matches only 58% of the approved population, but survival effects in both populations were almost identical, so the G-BA accepted it. Missing data meant that treatment duration, observation time and subsequent therapies could not be compared.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  14,
+                  15
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          4
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-06-01-D-671-02",
+      "label": "b",
+      "short_label": "PD-L1 below 50% on tumour cells and at least 10% on immune cells",
+      "population": "Adults with metastatic NSCLC whose tumours express PD-L1 on less than 50% of tumour cells and on at least 10% of tumour-infiltrating immune cells, and who have no EGFR mutations or ALK-positive NSCLC; first-line treatment",
+      "population_de": "Erwachsene mit metastasiertem, nicht-kleinzelligem Lungenkarzinom (NSCLC), deren Tumore eine PD-L1-Expression < 50 % der Tumorzellen und eine PD-L1-Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen aufweisen und die keine EGFR-Mutationen oder ein ALK-positives NSCLC haben; Erstlinie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "note": "Approximate statutory health insurance population. The G-BA says the number may be too high or too low because data on the target population in Germany are uncertain.",
+        "low": 580,
+        "high": 650,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Cisplatin plus a third-generation cytotoxic drug: vinorelbine, gemcitabine, docetaxel, paclitaxel or pemetrexed (pemetrexed not for predominantly squamous histology)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/1",
+            "/economic_evidence/1/comparator_cost/options/2",
+            "/economic_evidence/1/comparator_cost/options/3",
+            "/economic_evidence/1/comparator_cost/options/4"
+          ]
+        },
+        {
+          "name": "Carboplatin plus a third-generation cytotoxic drug: vinorelbine, gemcitabine, docetaxel, paclitaxel or pemetrexed (pemetrexed not for predominantly squamous histology); see Annex VI to Section K of the Pharmaceuticals Directive (off-label use)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/5",
+            "/economic_evidence/1/comparator_cost/options/6",
+            "/economic_evidence/1/comparator_cost/options/7",
+            "/economic_evidence/1/comparator_cost/options/8",
+            "/economic_evidence/1/comparator_cost/options/9"
+          ]
+        },
+        {
+          "name": "Carboplatin plus nab-paclitaxel",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/10"
+          ]
+        },
+        {
+          "name": "Pembrolizumab plus pemetrexed and platinum-based chemotherapy (only for adults with non-squamous histology)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/11",
+            "/economic_evidence/1/comparator_cost/options/12"
+          ]
+        },
+        {
+          "name": "Pembrolizumab plus carboplatin and either paclitaxel or nab-paclitaxel (only for adults with squamous histology)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                9
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/13",
+            "/economic_evidence/1/comparator_cost/options/14"
+          ]
+        },
+        {
+          "name": "Gemcitabine or vinorelbine monotherapy (only for adults with ECOG performance status 2, as an alternative to platinum-based combination treatment)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                10
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/15",
+            "/economic_evidence/1/comparator_cost/options/16"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No evidence was available for this group. The company's dossier did not address it, and data sent later with the written comments were not used.",
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Appropriate comparator therapy: platinum-based chemotherapy, pembrolizumab combinations or, for ECOG performance status 2, single-agent chemotherapy",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      "decision_basis": "An added benefit of atezolizumab over the appropriate comparator therapy is not proven. The company's dossier did not address this group and contained no data for it. The G-BA did not use the data sent later with the written comments because they could already have been submitted in the dossier.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No data that would allow an assessment of the added benefit"
+        ],
+        "limitations": [
+          "The dossier did not address this group",
+          "Data sent with the written comments were not used because they could have been submitted in the dossier"
+        ],
+        "decision_rationale": [
+          {
+            "topic": "No usable evidence",
+            "text": "There are no data that allow the added benefit to be assessed in this group. The company did not consider the group in its dossier. It sent data later with its written comments, but the G-BA did not use them because they could already have been submitted in the dossier.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18,
+              19
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The dossier contained no data for this group. Data submitted later with the written comments were not used because they could have been part of the dossier.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "IMpower110",
+      "registry_id": "NCT02409342",
+      "role": "Trial of atezolizumab against the common comparator; intervention side of the indirect comparison for group a",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "open-label",
+        "population": "Adults with stage IV non-small-cell lung cancer (NSCLC) with PD-L1 expression and no earlier systemic therapy for metastatic disease",
+        "eligibility": "Histologically or cytologically confirmed stage IV NSCLC without EGFR mutations or ALK translocations; PD-L1 expression determined with the SP142 test",
+        "interventions": [
+          "Atezolizumab until progression, unacceptable toxicity or death"
+        ],
+        "trial_control_arms": [
+          "Non-squamous: pemetrexed plus cisplatin or carboplatin for four or six cycles, then pemetrexed maintenance",
+          "Squamous: gemcitabine plus cisplatin or carboplatin for four or six cycles, then best supportive care"
+        ],
+        "randomised_n": 572,
+        "randomised_by_arm": [
+          {
+            "arm": "Atezolizumab",
+            "n": 285
+          },
+          {
+            "arm": "Platinum-based chemotherapy",
+            "n": 287
+          }
+        ],
+        "treated_by_arm": [],
+        "stratification": [
+          "Sex",
+          "Histology",
+          "ECOG performance status",
+          "PD-L1 expression in tumour tissue"
+        ],
+        "crossover": "Not allowed",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1056/nejmoa1917346",
+        "publication_title": "Atezolizumab for First-Line Treatment of PD-L1-Selected Patients with NSCLC.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "OS"
+      ],
+      "secondary_endpoints": [],
+      "hierarchy_gap": "Only the abstract was available. It names overall survival as the primary endpoint, tested in order of PD-L1 expression, but does not label the secondary endpoints.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "analyses": [
+            {
+              "id": "P_IM_OS_HIGH",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1917346",
+              "locator": "Abstract, Results",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no cutoff date.",
+              "population": "Patients with EGFR and ALK wild-type tumours and the highest PD-L1 expression by the SP142 test (205 patients)",
+              "measurement": "Median overall survival",
+              "status": "reported",
+              "intervention": "Atezolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "median 20.2 months",
+                  "median": 20.2,
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "median 13.1 months",
+                  "median": 13.1,
+                  "unit": "months"
+                },
+                "effect": {
+                  "text": "HR 0.59, p = 0.01",
+                  "measure": "HR",
+                  "estimate": 0.59,
+                  "p_operator": "=",
+                  "p_value": 0.01
+                }
+              }
+            },
+            {
+              "id": "GBA_IM_OS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 5",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-09-10",
+              "population": "Relevant subpopulation of IMpower110: PD-L1 on at least 50% of tumour cells by the 22C3 test, no EGFR or ALK alterations",
+              "measurement": "Time from randomisation to death from any cause",
+              "status": "reported",
+              "intervention": "Atezolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "53/134 (39.6%) · median 20.2 months",
+                  "events": 53,
+                  "n": 134,
+                  "percent": 39.6,
+                  "median": 20.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    13.3,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "67/126 (53.2%) · median 11 months",
+                  "events": 67,
+                  "n": 126,
+                  "percent": 53.2,
+                  "median": 11.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.8,
+                    16.5
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.57 (95% CI 0.39 to 0.82), p = 0.002",
+                  "measure": "HR",
+                  "estimate": 0.57,
+                  "ci95": [
+                    0.39,
+                    0.82
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.002
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "P_IM_AE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1917346",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no cutoff date.",
+              "population": "All patients who could be evaluated for safety",
+              "measurement": "Adverse events",
+              "status": "reported",
+              "intervention": "Atezolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "90.2%",
+                  "percent": 90.2
+                },
+                "comparator": {
+                  "text": "94.7%",
+                  "percent": 94.7
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_IM_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 6",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-09-10",
+              "population": "Relevant subpopulation of IMpower110: PD-L1 on at least 50% of tumour cells by the 22C3 test, no EGFR or ALK alterations",
+              "measurement": "Patients with at least one adverse event",
+              "status": "reported",
+              "intervention": "Atezolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "118/134 (88.1%)",
+                  "events": 118,
+                  "n": 134,
+                  "percent": 88.1
+                },
+                "comparator": {
+                  "text": "104/114 (91.2%)",
+                  "events": 104,
+                  "n": 114,
+                  "percent": 91.2
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "GBA_IM_SAE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 7",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-09-10",
+              "population": "Relevant subpopulation of IMpower110: PD-L1 on at least 50% of tumour cells by the 22C3 test, no EGFR or ALK alterations",
+              "measurement": "Patients with at least one event and time to first event",
+              "status": "reported",
+              "intervention": "Atezolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "39/134 (29.1%)",
+                  "events": 39,
+                  "n": 134,
+                  "percent": 29.1
+                },
+                "comparator": {
+                  "text": "31/114 (27.2%)",
+                  "events": 31,
+                  "n": 114,
+                  "percent": 27.2
+                },
+                "effect": {
+                  "text": "HR 0.87 (95% CI 0.54 to 1.41), p = 0.579",
+                  "measure": "HR",
+                  "estimate": 0.87,
+                  "ci95": [
+                    0.54,
+                    1.41
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.579
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "P_IM_SEV",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1917346",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no cutoff date.",
+              "population": "All patients who could be evaluated for safety",
+              "measurement": "Grade 3 or 4 adverse events",
+              "status": "reported",
+              "intervention": "Atezolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "30.1%",
+                  "percent": 30.1
+                },
+                "comparator": {
+                  "text": "52.5%",
+                  "percent": 52.5
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_IM_SEV",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 7",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-09-10",
+              "population": "Relevant subpopulation of IMpower110: PD-L1 on at least 50% of tumour cells by the 22C3 test, no EGFR or ALK alterations",
+              "measurement": "Patients with at least one event and time to first event (CTCAE grade 3 or higher)",
+              "status": "reported",
+              "intervention": "Atezolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "43/134 (32.1%)",
+                  "events": 43,
+                  "n": 134,
+                  "percent": 32.1
+                },
+                "comparator": {
+                  "text": "62/114 (54.4%)",
+                  "events": 62,
+                  "n": 114,
+                  "percent": 54.4
+                },
+                "effect": {
+                  "text": "HR 0.37 (95% CI 0.25 to 0.56), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.37,
+                  "ci95": [
+                    0.25,
+                    0.56
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "GBA_IM_STOP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 8",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-09-10",
+              "population": "Relevant subpopulation of IMpower110: PD-L1 on at least 50% of tumour cells by the 22C3 test, no EGFR or ALK alterations",
+              "measurement": "Patients with at least one event and time to first event",
+              "status": "reported",
+              "intervention": "Atezolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "5/134 (3.7%)",
+                  "events": 5,
+                  "n": 134,
+                  "percent": 3.7
+                },
+                "comparator": {
+                  "text": "25/114 (21.9%)",
+                  "events": 25,
+                  "n": 114,
+                  "percent": 21.9
+                },
+                "effect": {
+                  "text": "HR 0.12 (95% CI 0.05 to 0.32), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.12,
+                  "ci95": [
+                    0.05,
+                    0.32
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "trial_id": "KEYNOTE-024",
+      "registry_id": "NCT02142738",
+      "role": "Trial of pembrolizumab against the common comparator; comparator side of the indirect comparison for group a",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "open-label",
+        "population": "Adults with stage IV NSCLC with PD-L1 on at least 50% of tumour cells and no earlier systemic therapy for metastatic disease",
+        "eligibility": "Histologically or cytologically confirmed stage IV NSCLC without EGFR mutations or ALK translocations; PD-L1 determined with the 22C3 test",
+        "interventions": [
+          "Pembrolizumab 200 mg every 3 weeks for up to 35 cycles"
+        ],
+        "trial_control_arms": [
+          "Investigator's choice before randomisation: pemetrexed, gemcitabine or paclitaxel with a platinum drug for four to six cycles; pemetrexed only for non-squamous histology, with optional maintenance"
+        ],
+        "randomised_n": 305,
+        "randomised_by_arm": [
+          {
+            "arm": "Pembrolizumab",
+            "n": 154
+          },
+          {
+            "arm": "Platinum-based chemotherapy",
+            "n": 151
+          }
+        ],
+        "treated_by_arm": [],
+        "stratification": [
+          "Histology",
+          "Geographical region",
+          "ECOG performance status"
+        ],
+        "crossover": "Switch to pembrolizumab allowed after progression",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              13
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1056/nejmoa1606774",
+        "publication_title": "Pembrolizumab versus Chemotherapy for PD-L1-Positive Non-Small-Cell Lung Cancer.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "OS",
+        "ORR"
+      ],
+      "hierarchy_gap": "Only the abstract was available. It names overall survival, objective response rate and safety as secondary endpoints without a testing order.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "PFS",
+          "label": "Progression-free survival (PFS)",
+          "analyses": [
+            {
+              "id": "P_K24_PFS",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1606774",
+              "locator": "Abstract, Results",
+              "role": "primary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no cutoff date.",
+              "population": "All randomised patients",
+              "measurement": "Median progression-free survival by blinded, independent, central radiological review",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "median 10.3 months",
+                  "median": 10.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.7,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "median 6 months",
+                  "median": 6.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.2,
+                    6.2
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.5 (95% CI 0.37 to 0.68), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.37,
+                    0.68
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "analyses": [
+            {
+              "id": "P_K24_OS",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1606774",
+              "locator": "Abstract, Results",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no cutoff date.",
+              "population": "All randomised patients",
+              "measurement": "Estimated overall survival rate at 6 months, and hazard ratio for death",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "rate 80.2 %",
+                  "rate": 80.2,
+                  "unit": "%"
+                },
+                "comparator": {
+                  "text": "rate 72.4 %",
+                  "rate": 72.4,
+                  "unit": "%"
+                },
+                "effect": {
+                  "text": "HR 0.6 (95% CI 0.41 to 0.89), p = 0.005",
+                  "measure": "HR",
+                  "estimate": 0.6,
+                  "ci95": [
+                    0.41,
+                    0.89
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.005
+                }
+              }
+            },
+            {
+              "id": "GBA_K24_OS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 5",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-09",
+              "population": "Whole trial population of KEYNOTE-024 (PD-L1 on at least 50% of tumour cells by the 22C3 test)",
+              "measurement": "Time from randomisation to death from any cause",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "44/154 (28.6%) · median not reached",
+                  "events": 44,
+                  "n": 154,
+                  "percent": 28.6,
+                  "median": null,
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "64/151 (42.4%) · median not reached",
+                  "events": 64,
+                  "n": 151,
+                  "percent": 42.4,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    9.4,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "HR 0.6 (95% CI 0.41 to 0.89), p = 0.01",
+                  "measure": "HR",
+                  "estimate": 0.6,
+                  "ci95": [
+                    0.41,
+                    0.89
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.01
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "ORR",
+          "label": "Objective response rate (ORR)",
+          "analyses": [
+            {
+              "id": "P_K24_ORR",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1606774",
+              "locator": "Abstract, Results",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no cutoff date.",
+              "population": "All randomised patients",
+              "measurement": "Response rate",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "44.8%",
+                  "percent": 44.8
+                },
+                "comparator": {
+                  "text": "27.8%",
+                  "percent": 27.8
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "clinical",
+          "code": "DOR",
+          "label": "Duration of response (DOR)",
+          "analyses": [
+            {
+              "id": "P_K24_DOR",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1606774",
+              "locator": "Abstract, Results",
+              "role": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no cutoff date.",
+              "population": "Patients with a response",
+              "measurement": "Median duration of response",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "median not reached",
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "median 6.3 months",
+                  "median": 6.3,
+                  "unit": "months"
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE",
+          "label": "Adverse events",
+          "analyses": [
+            {
+              "id": "P_K24_TRAE",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1606774",
+              "locator": "Abstract, Results",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no cutoff date.",
+              "population": "Patients assessed for safety",
+              "measurement": "Treatment-related adverse events of any grade",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "73.4%",
+                  "percent": 73.4
+                },
+                "comparator": {
+                  "text": "90%",
+                  "percent": 90.0
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_K24_AE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 6",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-09",
+              "population": "Whole trial population of KEYNOTE-024 (PD-L1 on at least 50% of tumour cells by the 22C3 test)",
+              "measurement": "Patients with at least one adverse event",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "148/154 (96.1%)",
+                  "events": 148,
+                  "n": 154,
+                  "percent": 96.1
+                },
+                "comparator": {
+                  "text": "145/150 (96.7%)",
+                  "events": 145,
+                  "n": 150,
+                  "percent": 96.7
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "GBA_K24_SAE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 7",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-09",
+              "population": "Whole trial population of KEYNOTE-024 (PD-L1 on at least 50% of tumour cells by the 22C3 test)",
+              "measurement": "Patients with at least one event and time to first event",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "68/154 (44.2%)",
+                  "events": 68,
+                  "n": 154,
+                  "percent": 44.2
+                },
+                "comparator": {
+                  "text": "66/150 (44%)",
+                  "events": 66,
+                  "n": 150,
+                  "percent": 44.0
+                },
+                "effect": {
+                  "text": "HR 1 (95% CI 0.71 to 1.41), p = 0.994",
+                  "measure": "HR",
+                  "estimate": 1.0,
+                  "ci95": [
+                    0.71,
+                    1.41
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.994
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "P_K24_TRSEV",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1056/nejmoa1606774",
+              "locator": "Abstract, Results",
+              "role": "secondary",
+              "data_cutoff": null,
+              "cutoff_note": "The abstract gives no cutoff date.",
+              "population": "Patients assessed for safety",
+              "measurement": "Treatment-related adverse events of grade 3, 4 or 5",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "26.6%",
+                  "percent": 26.6
+                },
+                "comparator": {
+                  "text": "53.3%",
+                  "percent": 53.3
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_K24_SEV",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 7",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-09",
+              "population": "Whole trial population of KEYNOTE-024 (PD-L1 on at least 50% of tumour cells by the 22C3 test)",
+              "measurement": "Patients with at least one event and time to first event (CTCAE grade 3 or higher)",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "82/154 (53.2%)",
+                  "events": 82,
+                  "n": 154,
+                  "percent": 53.2
+                },
+                "comparator": {
+                  "text": "109/150 (72.7%)",
+                  "events": 109,
+                  "n": 150,
+                  "percent": 72.7
+                },
+                "effect": {
+                  "text": "HR 0.49 (95% CI 0.36 to 0.66), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.49,
+                  "ci95": [
+                    0.36,
+                    0.66
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "GBA_K24_STOP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 8",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2016-05-09",
+              "population": "Whole trial population of KEYNOTE-024 (PD-L1 on at least 50% of tumour cells by the 22C3 test)",
+              "measurement": "Patients with at least one event and time to first event",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "14/154 (9.1%)",
+                  "events": 14,
+                  "n": 154,
+                  "percent": 9.1
+                },
+                "comparator": {
+                  "text": "21/150 (14%)",
+                  "events": 21,
+                  "n": 150,
+                  "percent": 14
+                },
+                "effect": {
+                  "text": "HR 0.6 (95% CI 0.31 to 1.19), p = 0.144",
+                  "measure": "HR",
+                  "estimate": 0.6,
+                  "ci95": [
+                    0.31,
+                    1.19
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.144
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "trial_id": "KEYNOTE-042",
+      "registry_id": "NCT02220894",
+      "role": "Second trial of pembrolizumab against the common comparator; used in the indirect comparison for overall survival in group a",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "open-label",
+        "population": "Patients with locally advanced or metastatic NSCLC with PD-L1 on at least 1% of tumour cells and no earlier systemic therapy for metastatic disease",
+        "eligibility": "Histologically or cytologically confirmed NSCLC without a sensitising EGFR mutation or ALK translocation; ECOG performance status 0 or 1; PD-L1 determined with the 22C3 test",
+        "interventions": [
+          "Pembrolizumab 200 mg every 3 weeks for up to 35 cycles"
+        ],
+        "trial_control_arms": [
+          "Investigator's choice before randomisation: carboplatin plus pemetrexed (non-squamous only) or paclitaxel for four to six cycles; pemetrexed maintenance recommended for non-squamous histology"
+        ],
+        "randomised_n": 1274,
+        "randomised_by_arm": [
+          {
+            "arm": "Pembrolizumab",
+            "n": 637
+          },
+          {
+            "arm": "Platinum-based chemotherapy",
+            "n": 637
+          }
+        ],
+        "treated_by_arm": [
+          {
+            "arm": "Pembrolizumab",
+            "n": 636
+          },
+          {
+            "arm": "Platinum-based chemotherapy",
+            "n": 615
+          }
+        ],
+        "stratification": [
+          "ECOG performance status",
+          "Histology",
+          "PD-L1 expression",
+          "Geographical region"
+        ],
+        "crossover": "Not planned",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13,
+              14
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods and Findings"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://doi.org/10.1016/s0140-6736(18)32409-7",
+        "publication_title": "Pembrolizumab versus chemotherapy for previously untreated, PD-L1-expressing, locally advanced or metastatic non-small-cell lung cancer (KEYNOTE-042): a randomised, open-label, controlled, phase 3 trial.",
+        "verification_access": "abstract"
+      },
+      "primary_endpoints": [
+        "OS"
+      ],
+      "secondary_endpoints": [],
+      "hierarchy_gap": "Only the abstract was available. Overall survival was tested in sequence at PD-L1 thresholds of 50%, 20% and 1%; the abstract does not label secondary endpoints.",
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "analyses": [
+            {
+              "id": "P_K42_OS_50",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s0140-6736(18)32409-7",
+              "locator": "Abstract, Findings",
+              "role": "primary",
+              "data_cutoff": "2018-02-26",
+              "population": "Patients with a PD-L1 tumour proportion score of 50% or greater (599 patients)",
+              "measurement": "Median overall survival",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "median 20 months",
+                  "median": 20.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    15.4,
+                    24.9
+                  ]
+                },
+                "comparator": {
+                  "text": "median 12.2 months",
+                  "median": 12.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    10.4,
+                    14.2
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.69 (95% CI 0.56 to 0.85), p = 0.0003",
+                  "measure": "HR",
+                  "estimate": 0.69,
+                  "ci95": [
+                    0.56,
+                    0.85
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0003
+                }
+              },
+              "follow_up": "Median 12.8 months"
+            },
+            {
+              "id": "P_K42_OS_20",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s0140-6736(18)32409-7",
+              "locator": "Abstract, Findings",
+              "role": "primary",
+              "data_cutoff": "2018-02-26",
+              "population": "Patients with a PD-L1 tumour proportion score of 20% or greater (818 patients)",
+              "measurement": "Median overall survival",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "median 17.7 months",
+                  "median": 17.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    15.3,
+                    22.1
+                  ]
+                },
+                "comparator": {
+                  "text": "median 13 months",
+                  "median": 13.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.6,
+                    15.3
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.77 (95% CI 0.64 to 0.92), p = 0.002",
+                  "measure": "HR",
+                  "estimate": 0.77,
+                  "ci95": [
+                    0.64,
+                    0.92
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.002
+                }
+              },
+              "follow_up": "Median 12.8 months"
+            },
+            {
+              "id": "P_K42_OS_1",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s0140-6736(18)32409-7",
+              "locator": "Abstract, Findings",
+              "role": "primary",
+              "data_cutoff": "2018-02-26",
+              "population": "Patients with a PD-L1 tumour proportion score of 1% or greater (1274 patients)",
+              "measurement": "Median overall survival",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "median 16.7 months",
+                  "median": 16.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    13.9,
+                    19.7
+                  ]
+                },
+                "comparator": {
+                  "text": "median 12.1 months",
+                  "median": 12.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.3,
+                    13.3
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.81 (95% CI 0.71 to 0.93), p = 0.0018",
+                  "measure": "HR",
+                  "estimate": 0.81,
+                  "ci95": [
+                    0.71,
+                    0.93
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0018
+                }
+              },
+              "follow_up": "Median 12.8 months"
+            },
+            {
+              "id": "GBA_K42_OS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 5",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-02-26",
+              "population": "Relevant subpopulation of KEYNOTE-042: PD-L1 on at least 50% of tumour cells by the 22C3 test",
+              "measurement": "Time from randomisation to death from any cause; number of deaths not stated",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "median 20 months",
+                  "n": 299,
+                  "median": 20.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    15.4,
+                    24.9
+                  ]
+                },
+                "comparator": {
+                  "text": "median 12.2 months",
+                  "n": 300,
+                  "median": 12.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    10.4,
+                    14.2
+                  ]
+                },
+                "effect": {
+                  "text": "HR 0.69 (95% CI 0.56 to 0.85), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.69,
+                  "ci95": [
+                    0.56,
+                    0.85
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "P_K42_TRSEV",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s0140-6736(18)32409-7",
+              "locator": "Abstract, Findings",
+              "role": "reported",
+              "data_cutoff": "2018-02-26",
+              "population": "All treated patients (PD-L1 tumour proportion score of 1% or greater)",
+              "measurement": "Treatment-related adverse events of grade 3 or worse",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "113/636 (18%)",
+                  "events": 113,
+                  "n": 636,
+                  "percent": 18
+                },
+                "comparator": {
+                  "text": "252/615 (41%)",
+                  "events": 252,
+                  "n": 615,
+                  "percent": 41
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            },
+            {
+              "id": "GBA_K42_SEV",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=4",
+              "locator": "Decision p. 4, 7",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "direct",
+              "data_cutoff": "2018-02-26",
+              "population": "Relevant subpopulation of KEYNOTE-042: PD-L1 on at least 50% of tumour cells by the 22C3 test",
+              "measurement": "Severe adverse events (CTCAE grade 3 or higher)",
+              "status": "unavailable",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": null,
+              "gap_reason": "The decision lists the trial but gives no figures for the relevant subpopulation (keine Angabe)."
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "analyses": [
+            {
+              "id": "P_K42_FATAL",
+              "source": "publication",
+              "source_url": "https://doi.org/10.1016/s0140-6736(18)32409-7",
+              "locator": "Abstract, Findings",
+              "role": "reported",
+              "data_cutoff": "2018-02-26",
+              "population": "All treated patients (PD-L1 tumour proportion score of 1% or greater)",
+              "measurement": "Treatment-related adverse events that led to death",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "intervention": {
+                  "text": "13/636 (2%)",
+                  "events": 13,
+                  "n": 636,
+                  "percent": 2
+                },
+                "comparator": {
+                  "text": "14/615 (2%)",
+                  "events": 14,
+                  "n": 615,
+                  "percent": 2
+                },
+                "effect": null,
+                "effect_gap": "No comparative estimate reported in the cited source."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_evidence": [
+    {
+      "evidence_id": "ITC-01",
+      "type": "indirect_comparison",
+      "question": "Atezolizumab compared with pembrolizumab as first-line monotherapy",
+      "population": "Patients with PD-L1 expression on at least 50% of tumour cells (22C3 test), without EGFR or ALK alterations",
+      "period": null,
+      "intervention": "Atezolizumab",
+      "comparator": "Pembrolizumab",
+      "methodology": {
+        "method": "Adjusted indirect comparison by the Bucher method; the two pembrolizumab trials were pooled for overall survival in a fixed-effect meta-analysis (inverse variance) calculated by IQWiG",
+        "common_comparator": "Platinum-based chemotherapy",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              17
+            ]
+          }
+        ]
+      },
+      "contributing_studies": [
+        {
+          "trial_id": "IMpower110",
+          "role": "Atezolizumab against platinum-based chemotherapy (relevant subpopulation)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "KEYNOTE-024",
+          "role": "Pembrolizumab against platinum-based chemotherapy (whole trial)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "KEYNOTE-042",
+          "role": "Pembrolizumab against platinum-based chemotherapy (relevant subpopulation; overall survival only)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "gba_acceptance": {
+        "status": "accepted_with_limitations",
+        "reason": "The G-BA found the patient populations sufficiently comparable, did not reject the assumption of similarity, saw no important heterogeneity between the pembrolizumab trials for overall survival, and used the comparison.",
+        "limitations": [
+          "Only moderate agreement between the SP142 and 22C3 tests for PD-L1; the IMpower110 subpopulation matches only 58% of the approved population",
+          "The platinum-based chemotherapies used as common comparator differed between the trials",
+          "Similarity of treatment duration, observation time and subsequent therapies could not be judged because data were missing"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "group_ids": [
+        "DE-GBA-2021-06-01-D-671-01"
+      ],
+      "endpoints": [
+        {
+          "section": "clinical",
+          "code": "OS",
+          "label": "Overall survival (OS)",
+          "analyses": [
+            {
+              "id": "ITC_OS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=5",
+              "locator": "Decision p. 5",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "IMpower110: 10 September 2018; KEYNOTE-024: 9 May 2016; KEYNOTE-042: 26 February 2018.",
+              "population": "Patients with PD-L1 expression on at least 50% of tumour cells (22C3 test), without EGFR or ALK alterations",
+              "measurement": "Time to death from any cause; indirect comparison",
+              "status": "reported",
+              "intervention": "Atezolizumab",
+              "comparator": "Pembrolizumab",
+              "data": {
+                "effect": {
+                  "text": "HR 0.85 (95% CI 0.56 to 1.29), p = 0.449",
+                  "measure": "HR",
+                  "estimate": 0.85,
+                  "ci95": [
+                    0.56,
+                    1.29
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.449
+                }
+              }
+            },
+            {
+              "id": "ITC_OS_POOL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=5",
+              "locator": "Decision p. 5, 8",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "KEYNOTE-024: 9 May 2016; KEYNOTE-042: 26 February 2018.",
+              "population": "Patients with PD-L1 expression on at least 50% of tumour cells (22C3 test), without EGFR or ALK alterations",
+              "measurement": "Time to death from any cause; pooled KEYNOTE-024 and KEYNOTE-042",
+              "status": "reported",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "data": {
+                "effect": {
+                  "text": "HR 0.67 (95% CI 0.56 to 0.8), p < 0.001",
+                  "measure": "HR",
+                  "estimate": 0.67,
+                  "ci95": [
+                    0.56,
+                    0.8
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "analyses": [
+            {
+              "id": "ITC_SAE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "IMpower110: 10 September 2018; KEYNOTE-024: 9 May 2016.",
+              "population": "Patients with PD-L1 expression on at least 50% of tumour cells (22C3 test), without EGFR or ALK alterations",
+              "measurement": "Time to first serious adverse event; indirect comparison based on IMpower110 and KEYNOTE-024",
+              "status": "reported",
+              "intervention": "Atezolizumab",
+              "comparator": "Pembrolizumab",
+              "data": {
+                "effect": {
+                  "text": "HR 0.87 (95% CI 0.48 to 1.57), p = 0.645",
+                  "measure": "HR",
+                  "estimate": 0.87,
+                  "ci95": [
+                    0.48,
+                    1.57
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.645
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "analyses": [
+            {
+              "id": "ITC_SEV",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=7",
+              "locator": "Decision p. 7",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "IMpower110: 10 September 2018; KEYNOTE-024: 9 May 2016.",
+              "population": "Patients with PD-L1 expression on at least 50% of tumour cells (22C3 test), without EGFR or ALK alterations",
+              "measurement": "Time to first severe adverse event (CTCAE grade 3 or higher); indirect comparison based on IMpower110 and KEYNOTE-024",
+              "status": "reported",
+              "intervention": "Atezolizumab",
+              "comparator": "Pembrolizumab",
+              "data": {
+                "effect": {
+                  "text": "HR 0.76 (95% CI 0.46 to 1.25), p = 0.282",
+                  "measure": "HR",
+                  "estimate": 0.76,
+                  "ci95": [
+                    0.46,
+                    1.25
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.282
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "analyses": [
+            {
+              "id": "ITC_STOP",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    16
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "IMpower110: 10 September 2018; KEYNOTE-024: 9 May 2016.",
+              "population": "Patients with PD-L1 expression on at least 50% of tumour cells (22C3 test), without EGFR or ALK alterations",
+              "measurement": "Time to treatment discontinuation due to adverse events; indirect comparison based on IMpower110 and KEYNOTE-024",
+              "status": "reported",
+              "intervention": "Atezolizumab",
+              "comparator": "Pembrolizumab",
+              "data": {
+                "effect": {
+                  "text": "HR 0.2 (95% CI 0.06 to 0.63)",
+                  "measure": "HR",
+                  "estimate": 0.2,
+                  "ci95": [
+                    0.06,
+                    0.63
+                  ],
+                  "p_note": "The p value printed in the decision does not fit the interval and is not shown."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "section": "safety",
+          "code": "IMMUNE_AE",
+          "label": "Immune-mediated adverse events",
+          "source_term": "Immunvermittelte UE",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "ITC_IMMUNE",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=8",
+              "locator": "Decision p. 8",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    17
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Patients with PD-L1 expression on at least 50% of tumour cells (22C3 test), without EGFR or ALK alterations",
+              "measurement": "Immune-mediated adverse events",
+              "status": "unusable",
+              "intervention": "Atezolizumab",
+              "comparator": "Pembrolizumab",
+              "data": null,
+              "gap_reason": "Defined differently in the atezolizumab and pembrolizumab trials, so an indirect comparison was not feasible. The G-BA considers the data not usable."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "analyses": [
+            {
+              "id": "ITC_VAS",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 8",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Patients with PD-L1 expression on at least 50% of tumour cells (22C3 test), without EGFR or ALK alterations",
+              "measurement": "Health status on the EQ-5D visual analogue scale",
+              "status": "unusable",
+              "intervention": "Atezolizumab",
+              "comparator": "Pembrolizumab",
+              "data": null,
+              "gap_reason": "The company submitted no data for the relevant subpopulation of IMpower110, so no adjusted indirect comparison was possible."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "EORTC_SYMPTOMS",
+          "label": "Symptoms (EORTC QLQ-C30 and QLQ-LC13)",
+          "source_term": "Symptomatik (EORTC QLQ-C30, EORTC QLQ-LC13)",
+          "code_status": "provisional",
+          "analyses": [
+            {
+              "id": "ITC_SYM",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 8",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Patients with PD-L1 expression on at least 50% of tumour cells (22C3 test), without EGFR or ALK alterations",
+              "measurement": "Symptoms on the EORTC QLQ-C30 and QLQ-LC13",
+              "status": "unusable",
+              "intervention": "Atezolizumab",
+              "comparator": "Pembrolizumab",
+              "data": null,
+              "gap_reason": "The company submitted no data for the relevant subpopulation of IMpower110, so no adjusted indirect comparison was possible."
+            }
+          ]
+        },
+        {
+          "section": "pro",
+          "code": "HRQOL",
+          "label": "Health-related quality of life (HRQoL)",
+          "analyses": [
+            {
+              "id": "ITC_QOL",
+              "source": "decision",
+              "source_url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf#page=6",
+              "locator": "Decision p. 6, 8",
+              "group_ids": [
+                "DE-GBA-2021-06-01-D-671-01"
+              ],
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    15
+                  ]
+                }
+              ],
+              "analysis_type": "indirect_comparison",
+              "data_cutoff": null,
+              "cutoff_note": "No calendar cutoff recorded for this result.",
+              "population": "Patients with PD-L1 expression on at least 50% of tumour cells (22C3 test), without EGFR or ALK alterations",
+              "measurement": "Health-related quality of life on the EORTC questionnaires",
+              "status": "unusable",
+              "intervention": "Atezolizumab",
+              "comparator": "Pembrolizumab",
+              "data": null,
+              "gap_reason": "The company submitted no data for the relevant subpopulation of IMpower110, so no adjusted indirect comparison was possible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "evidence_id": "ITC-02",
+      "type": "indirect_comparison",
+      "question": "Additional comparison of atezolizumab with pembrolizumab for treatment discontinuation due to adverse events",
+      "population": "Pembrolizumab side limited to patients with non-squamous NSCLC",
+      "period": null,
+      "intervention": "Atezolizumab",
+      "comparator": "Pembrolizumab",
+      "methodology": {
+        "method": "Adjusted indirect comparison including a meta-analysis of KEYNOTE-024 and KEYNOTE-042, submitted with the company's written comments",
+        "common_comparator": "Platinum-based chemotherapy",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16,
+              17
+            ]
+          }
+        ]
+      },
+      "contributing_studies": [
+        {
+          "trial_id": "KEYNOTE-024",
+          "role": "Part of the meta-analysis",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "trial_id": "KEYNOTE-042",
+          "role": "Part of the meta-analysis",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16,
+                17
+              ]
+            }
+          ]
+        }
+      ],
+      "gba_acceptance": {
+        "status": "rejected",
+        "reason": "The meta-analysis covered only patients with non-squamous NSCLC, although data from KEYNOTE-042 on squamous NSCLC were available from earlier assessments. Not all relevant data were considered.",
+        "limitations": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16,
+              17
+            ]
+          }
+        ]
+      },
+      "group_ids": [
+        "DE-GBA-2021-06-01-D-671-01"
+      ],
+      "endpoints": []
+    }
+  ],
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-06-01-D-671-01",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2021-11-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Atezolizumab",
+            "low": 67766.91,
+            "high": 71590.73,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Pembrolizumab",
+            "amount": 99706.18,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-06-01-D-671-02",
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2021-11-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Atezolizumab",
+            "low": 67766.91,
+            "high": 71590.73,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Cisplatin plus docetaxel",
+            "amount": 23238.05,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin plus gemcitabine",
+            "low": 10201.1,
+            "high": 10679.77,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin plus paclitaxel",
+            "amount": 19745.52,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin plus pemetrexed",
+            "amount": 11220.74,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin plus vinorelbine",
+            "low": 6724.4,
+            "high": 8172.43,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus docetaxel",
+            "amount": 29439.93,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus gemcitabine",
+            "amount": 16402.98,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus paclitaxel",
+            "amount": 25683.1,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus pemetrexed",
+            "amount": 17422.62,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus vinorelbine",
+            "low": 12926.29,
+            "high": 13895.64,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin plus nab-paclitaxel",
+            "amount": 47297.72,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab plus pemetrexed plus cisplatin",
+            "amount": 110926.91,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab plus pemetrexed plus carboplatin",
+            "amount": 117128.8,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab plus carboplatin plus paclitaxel",
+            "amount": 125389.28,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab plus carboplatin plus nab-paclitaxel",
+            "amount": 147003.9,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Vinorelbine monotherapy",
+            "low": 7061.89,
+            "high": 8513.14,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Gemcitabine monotherapy",
+            "amount": 7156.89,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13,
+                  14
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "note": "Totals for the medicines. Additional statutory health insurance services listed separately in the decision are not included."
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2021-06-01-D-671-S01",
+      "level": 3,
+      "category": "clinical",
+      "action": "warning",
+      "issue": "The p value printed for treatment discontinuation due to adverse events (0.0007) does not fit the printed hazard ratio and confidence interval (0.20, 0.06 to 0.63).",
+      "note": "The interval points to a p value about ten times larger, so a misprint is likely. Statistical significance is not affected.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "field_paths": [
+        "/additional_evidence/0/endpoints/3/analyses/0/data/effect"
+      ],
+      "handling": "The p value is left out. The hazard ratio and interval are kept as printed."
+    },
+    {
+      "id": "DE-GBA-2021-06-01-D-671-S02",
+      "level": 1,
+      "category": "clinical",
+      "action": "audit",
+      "issue": "The decision lists the EORTC QLQ-C30 and QLQ-LC13 for quality of life; the reasons name only the QLQ-C30.",
+      "note": "No effect on the result, because no usable data were available from either questionnaire.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15
+          ]
+        }
+      ],
+      "field_paths": [
+        "/additional_evidence/0/endpoints/7"
+      ],
+      "handling": "Recorded as printed; no data are shown."
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2021-06-01-D-671-S01"
+    ],
+    "review_flags": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/694/",
+      "sha256": "acc3ec54355b9c1d18bccb53414ea6a58f7db4d6382d3493805685e88f6a83db"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5131/2021-11-19_AM-RL-XII_Atezolizumab_D-671_BAnz.pdf",
+      "sha256": "c52de14e66bc6bfee5a5fc729625b7e789d36078a4fc98e0d6b7865f279eaced",
+      "pages": 15
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8040/2021-11-19_AM-RL-XII_Atezolizumab_D-671_TrG.pdf",
+      "sha256": "346678baa037fdb0cb5bf5adba036c129c0508e6e0cc72fd2f6fb7e3eebde4d8",
+      "pages": 32
+    }
+  }
+}
