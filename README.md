@@ -1,24 +1,14 @@
-# Open HTA Germany
+# Open HTA Assessments
 
-**498 G-BA assessments · 718 formally assessed patient groups · 8,778 endpoint findings**
+A free, open-source repository of health technology assessments (HTAs) and reimbursement decisions across Europe for every Tx area and country. Biosimilars and generics are not included.
 
-Open HTA is a research dataset of German early benefit assessments under §35a SGB V. Use it to compare the evidence companies submitted, the results the Federal Joint Committee (G-BA) used, the reasons for each ruling and the treatment costs the committee reported.
+[**Browse assessments**](https://github.com/SardinianShepherd/open-hta-assessments/blob/main/docs/assessments.md) · [Read an example](https://github.com/SardinianShepherd/open-hta-assessments/blob/main/docs/zynyz-example.md) · [Download the dataset](https://github.com/SardinianShepherd/open-hta-assessments/archive/refs/heads/main.zip) · [JSON index](https://raw.githubusercontent.com/SardinianShepherd/open-hta-assessments/main/data/index.json)
 
-**Review status** — Each record passed automated checks and an independent AI review. Human source verification is pending. Check the linked decisions before relying on a finding. The 24 repealed decisions are included for historical analysis and marked with `assessment.historical_only`.
+## About
 
-[Browse 2026](data/DE/2026/) · [2025](data/DE/2025/) · [2024](data/DE/2024/) · [2023](data/DE/2023/) · [JSON index](data/index.json) · [Replicate the workflow](docs/replication.md)
-
-## Read an assessment
-
-Each file represents a procedure and its indication. Begin with `patient_groups`. Each group has its own population, comparator, benefit extent, certainty, findings and rationale. Use `group_id` to find its cost options. A trial can inform several decisions, and the same medicine can appear in several procedures.
-
-| Question | Example | What to inspect |
-|---|---|---|
-| Why did longer progression-free survival have no rating impact? | [Zynyz · D-1287](data/DE/2026/DE-GBA-2026-04-01-D-1287.json) | Follow the PFS finding to the agency analysis and its explanation of scan-based progression. |
-| Can specific harms increase when overall safety shows no difference? | [Opdualag · D-1347](data/DE/2026/DE-GBA-2026-06-01-D-1347.json) | Compare aggregate serious adverse events with serious immune-mediated events. |
-| How does one procedure produce different conclusions? | [Alyftrek · D-1352](data/DE/2026/DE-GBA-2026-07-01-D-1352.json) | Read the four formal rulings separately. Two share an extent but have different certainty grades. |
-
-See the [field guide](docs/fields.md) for the relationships between results, findings, citations and costs. The [JSON Schema](workflow/schema.json) defines the project’s 3.4 draft format.
+- **Goal** — Build an open-source alternative to tools such as IQVIA HTA Accelerator, covering HTA and reimbursement decisions in all 27 EU countries and the UK. Optimize it for LLMs to allow teams to quickly gather information from previous HTA decisions.
+- **Audience** — HTA professionals, researchers and students. Not built for patients.
+- **Sources** — Official agency decisions and trial result publications.
 
 ## Coverage and roadmap
 
@@ -37,6 +27,38 @@ The [scope file](data/scope.csv) lists 861 procedures by **decision year**. This
 
 The next extraction starts with `2022-B01`. Priorities for verification include source discrepancies, later amendments and studies for which only an abstract was available. Generic and biosimilar eligibility remains unknown when a dated administrative source was unavailable.
 
+## Format
+
+Each HTA is summarized in a JSON file with the sections below.
+
+| Section | What you can check |
+| --- | --- |
+| Medicine and indication | Active substance, authorised use, treatment setting and population assessed |
+| Assessment | Agency, decision date, comparator, rating and strength of evidence |
+| Clinical evidence | Trials, control arms, endpoints, results, safety and patient-reported outcomes |
+| Decision rationale | Which findings influenced the committee, which evidence it excluded and why |
+| Economics | Treatment costs, currency, price date, time period and assumptions |
+| Sources and review | Official documents, PDF pages, amendments and discrepancies |
+
+You can review an example of a G-BA assessment below to have a better idea of the fields and data included.
+
+**Zynyz (retifanlimab)** in advanced anal cancer
+
+[Read the assessment as a table](https://github.com/SardinianShepherd/open-hta-assessments/blob/main/docs/zynyz-example.md), [inspect the JSON](https://github.com/SardinianShepherd/open-hta-assessments/blob/main/data/DE/assessments/DE-GBA-2026-04-01-D-1287-zynyz.json) or [check the G-BA’s reasoning on page 7](https://www.g-ba.de/downloads/40-268-12999/2026-10-01_AM-RL-XII_Retifanlimab_D-1287_TrG.pdf#page=7).
+
+## How to use it
+
+**Open HTA Assessments is thought to be used primarily through LLM, and should be work at best with desktop app**
+
+- **Get the data:** Download the Zip file or ask you LLM to connect the github repository
+- **Start query:** Open HTA Assessments should be useble from the momont, once obtianited data you can start to query, and desing for flexiblity as ask any question, try the following:
+
+  > Which product were consider the relevant comparator in the last 3 assessment in [indication]
+
+  > **In the last 5 assessment [indication] endpoint [X] was consider patient releant**
+
+  > In what assessment the G-BA accepted an ITC, why it was accespted?
+
 ## How it was built
 
 1. **Freeze the sources.** For each procedure, collect the German decision, written reasons and relevant amendments. Preserve PDF page numbers, document URLs and hashes. Match main trial reports separately.
@@ -46,31 +68,3 @@ The next extraction starts with `2022-B01`. Priorities for verification include 
 5. **Compile and challenge the draft.** Python checks structure, citations, numerical consistency and relationships. A different reviewer works from the source documents, checks the merged draft and records its SHA-256. A correction requires a fresh review of the changed draft.
 
 The [methodology](docs/methodology.md) explains the evidence choices. [Agent instructions](AGENTS.md) define the handoffs. The [replication guide](docs/replication.md) gives commands for a single case or a batch of ten.
-
-## Use the data locally
-
-From the repository root with Python 3.10 or newer, these commands use only the standard library.
-
-```sh
-python workflow/dataset.py verify
-python workflow/dataset.py export --year 2023
-```
-
-The export writes one annual JSON array and its batch arrays to `exports/`. Omit `--year 2023` to export all available years. Choose one representation when importing to avoid counting procedures twice.
-
-To rebuild the [worked example](examples/1334/) from saved inputs, install the workflow dependencies in a virtual environment and run the offline replay.
-
-```sh
-python -m venv .venv
-. .venv/bin/activate
-python -m pip install -r workflow/requirements.txt
-python workflow/dataset.py replay
-python workflow/dataset.py verify --schema
-python -m unittest discover -s workflow -v
-```
-
-## Sources and reuse
-
-The [G-BA directory](https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/) and the primary studies linked in each record are the evidence sources. The project is independent of the G-BA. Cite the procedure, source pages and repository revision when using a record. The [MIT license](LICENSE) covers the project software. Original publications and agency materials retain their respective terms. Source PDFs and article transcripts are kept outside this repository.
-
-[Contribute a correction or new assessment](CONTRIBUTING.md)
