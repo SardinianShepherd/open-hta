@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Search German G-BA assessments by indication, medicine, active substance and decision year. Explore the evidence, rationale and treatment costs for each patient group.">
+<title>Assessment library · Open HTA</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Cpath d='m2 23 15 8 15-8-15-8Z' fill='%2390baff'/%3E%3Cpath d='m2 17 15 8 15-8-15-8Z' fill='%23568cff'/%3E%3Cpath d='m2 11 15 8 15-8-15-8Z' fill='%23205de7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="visualizer/style.css">
+<script src="visualizer/ui.js" defer></script>
+<script src="visualizer/assessment.js" defer></script>
+<script src="visualizer/library.js" defer></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="#" aria-label="Open HTA home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="m2 23 15 8 15-8-15-8Z" fill="#90baff"/><path d="m2 17 15 8 15-8-15-8Z" fill="#568cff"/><path d="m2 11 15 8 15-8-15-8Z" fill="#205de7"/></svg>Open HTA</a>
+  <span class="subtitle">Assessment explorer</span>
+  <div class="actions" id="libraryActions">
+    <button class="quiet" id="help"><i data-icon="info"></i>About</button>
+    <a class="btn" href="https://github.com/SardinianShepherd/open-hta" target="_blank" rel="noopener"><i data-icon="github"></i>GitHub</a>
+  </div>
+  <div class="actions" id="reviewActions" hidden>
+    <button id="inspect"><i data-icon="code"></i><span>View </span>JSON</button>
+    <a class="btn primary" id="download" download aria-label="Download JSON"><i data-icon="download"></i>Download<span> JSON</span></a>
+  </div>
+</div></header>
+<main class="wrap">
+  <div id="library">
+    <section class="hero">
+      <div class="meta"><span><b class="flag"></b>Germany</span><span>G-BA</span><span id="years"></span></div>
+      <h1>Assessment library</h1>
+      <form id="search" role="search">
+        <div class="searchField">
+          <label class="select"><select aria-label="Search in" id="field">
+            <option value="">All fields</option><option value="indication">Indication</option><option value="brand">Brand name</option><option value="molecule">Molecule</option>
+          </select><i data-icon="chevron"></i></label>
+          <input autocomplete="off" id="term" aria-label="Search assessments" placeholder="Search by indication, brand name, molecule or ID" type="search">
+        </div>
+        <label class="select year"><i data-icon="calendar"></i><select id="year" aria-label="Decision year"><option value="">All years</option></select><i data-icon="chevron"></i></label>
+        <button class="primary" type="submit"><i data-icon="search"></i>Search</button>
+      </form>
+    </section>
+    <div class="toolbar">
+      <h2 id="total" role="status" aria-live="polite">Loading assessments…</h2>
+      <button id="reset" class="quiet" hidden>Clear filters</button>
+      <label class="select sort"><i data-icon="sort"></i><select id="sort" aria-label="Sort results">
+        <option value="">Newest first</option><option value="old">Oldest first</option><option value="brand">Brand A–Z</option><option value="disease">Indication A–Z</option>
+      </select><i data-icon="chevron"></i></label>
+    </div>
+    <div id="results" tabindex="-1"></div>
+    <div id="pagination"></div>
+  </div>
+  <div id="assessment" hidden>
+    <div class="backbar"><a id="back" href="#"><i data-icon="left"></i>Back to results</a>
+      <div class="actions"><button id="previous" aria-label="Previous assessment" title="Previous assessment"><i data-icon="left"></i></button>
+      <span id="ordinal"></span><button id="next" aria-label="Next assessment" title="Next assessment"><i data-icon="right"></i></button></div>
+    </div>
+    <div id="detail"></div>
+  </div>
+  <noscript>Enable JavaScript to search and read the assessments.</noscript>
+  <footer><span>Open HTA · German benefit assessments</span><span>Research drafts · Check the original G-BA documents before use.</span></footer>
+</main>
+<dialog id="about" aria-labelledby="aboutTitle">
+  <div class="dialogtop"><h2 id="aboutTitle">About Open HTA</h2><button aria-label="Close" data-close><i data-icon="x"></i></button></div>
+  <div class="aboutBody"><p>Open HTA brings together English summaries of German G-BA decisions, the evidence behind them and treatment costs. These AI-assisted research drafts may contain errors. Check the official decision and written reasons in each assessment.</p>
+  <p>Search by brand, active substance, indication or procedure ID. Combine words in All fields to narrow the results. The year refers to the G-BA decision date. A single procedure can include several patient groups with different conclusions.</p>
+  <p><a href="https://github.com/SardinianShepherd/open-hta/blob/main/docs/methodology.md" target="_blank" rel="noopener">Read the methodology ↗</a></p></div>
+</dialog>
+<dialog id="fields" aria-labelledby="title">
+  <div class="dialogtop"><h2 id="title">JSON record</h2><button aria-label="Close" data-close><i data-icon="x"></i></button></div>
+  <div class="tools"><div class="switch"><button id="tableMode">Fields</button><button id="rawMode">Raw JSON</button></div><span id="count" aria-live="polite"></span>
+  <a class="quiet" id="downloadFields" download><i data-icon="download"></i>Download</a></div>
+  <div id="filter"><label><i data-icon="search"></i><input id="query" type="search" aria-label="Search fields and values" placeholder="Search fields and values"></label><select id="group" aria-label="Filter by JSON section"></select></div>
+  <div id="records" tabindex="0"></div>
+</dialog>
+</body>
+</html>
