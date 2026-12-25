@@ -1,0 +1,4818 @@
+{
+  "record_id": "DE-GBA-2023-04-01-D-915",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Dupixent",
+    "indication": "Adults with moderate to severe prurigo nodularis eligible for systemic treatment.",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 3,
+    "review_flags": 1
+  },
+  "product": {
+    "active_substance": "Dupilumab",
+    "metadata_source": "procedure",
+    "brand": "Dupixent",
+    "active_substance_de": "Dupilumab",
+    "company": "Sanofi-Aventis Deutschland GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Dupixent ist angezeigt zur Behandlung von mittelschwerer bis schwerer Prurigo nodularis (PN) bei Erwachsenen, die für eine systemische Therapie in Betracht kommen.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2022-12-12",
+    "indication_extension_date": "2022-12-12",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Prurigo nodularis",
+    "regimen": "Dupilumab",
+    "biomarker": null,
+    "stage": "Moderate to severe, eligible for systemic therapy",
+    "prior_therapy_condition": null,
+    "population": "Adults with moderate to severe prurigo nodularis eligible for systemic treatment."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-04-01-D-915",
+    "procedure_start": "2023-04-01",
+    "decision_date": "2023-10-05",
+    "decision_url": "https://www.g-ba.de/beschluesse/6205/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit conclusion for this population.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults with moderate to severe prurigo nodularis eligible for systemic treatment.",
+    "group_ids": [
+      "DE-GBA-2023-04-01-D-915-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2023-04-01-D-915-01",
+      "label": "a",
+      "population": "Adults with moderate to severe prurigo nodularis eligible for systemic treatment.",
+      "population_de": "Erwachsene mit mittelschwerer bis schwerer Prurigo nodularis, die für eine systemische Therapie in Betracht kommen",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 3500,
+        "high": 4800,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Best Supportive Care",
+          "name_de": "Best Supportive Care",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "PRIME",
+        "PRIME2"
+      ],
+      "additional_evidence_ids": [
+        "PRIME-IPD"
+      ],
+      "lead_trial_basis": "The G-BA accepted PRIME and PRIME2 as approximations to individualised supportive care. It used individual participant data meta-analysis where feasible and PRIME alone for itch, skin pain and sleep.",
+      "hta_conclusion": {
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Best supportive care"
+      },
+      "decision_basis": "The G-BA found a hint of non-quantifiable added benefit of dupilumab over best supportive care. Symptoms, visible lesions, general health and quality of life improved, with fewer discontinuations. Restrictions on background therapy prevented quantification. Extensive and unevenly distributed imputation limited certainty.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "PRIME",
+          "analysis_ids": [
+            "GBA_PRIME_OS_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "Neither arm recorded a death.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "PRIME2",
+          "analysis_ids": [
+            "GBA_PRIME2_OS_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "Neither arm recorded a death.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "WI_NRS",
+          "evidence_id": "PRIME",
+          "analysis_ids": [
+            "GBA_PRIME_WI_NRS_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited improvement in worst itch in PRIME.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "WI_NRS",
+          "evidence_id": "PRIME2",
+          "analysis_ids": [
+            "GBA_PRIME2_WI_NRS_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The G-BA reported no usable PRIME2 or pooled analysis for this measure and used PRIME alone.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "WI_NRS",
+          "evidence_id": "PRIME-IPD",
+          "analysis_ids": [
+            "GBA_PRIME_IPD_WI_NRS_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The G-BA reported no usable PRIME2 or pooled analysis for this measure and used PRIME alone.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SKIN_PAIN",
+          "evidence_id": "PRIME",
+          "analysis_ids": [
+            "GBA_PRIME_SKIN_PAIN_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited improvement in skin pain in PRIME.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SKIN_PAIN",
+          "evidence_id": "PRIME2",
+          "analysis_ids": [
+            "GBA_PRIME2_SKIN_PAIN_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The G-BA reported no usable PRIME2 or pooled analysis for this measure and used PRIME alone.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SKIN_PAIN",
+          "evidence_id": "PRIME-IPD",
+          "analysis_ids": [
+            "GBA_PRIME_IPD_SKIN_PAIN_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The G-BA reported no usable PRIME2 or pooled analysis for this measure and used PRIME alone.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SLEEP",
+          "evidence_id": "PRIME",
+          "analysis_ids": [
+            "GBA_PRIME_SLEEP_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited improvement in sleep quality in PRIME.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SLEEP",
+          "evidence_id": "PRIME2",
+          "analysis_ids": [
+            "GBA_PRIME2_SLEEP_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The G-BA reported no usable PRIME2 or pooled analysis for this measure and used PRIME alone.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SLEEP",
+          "evidence_id": "PRIME-IPD",
+          "analysis_ids": [
+            "GBA_PRIME_IPD_SLEEP_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The G-BA reported no usable PRIME2 or pooled analysis for this measure and used PRIME alone.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "LESIONS",
+          "evidence_id": "PRIME-IPD",
+          "analysis_ids": [
+            "GBA_PRIME_IPD_LESIONS_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The pooled analysis favoured dupilumab for complete lesion healing.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "HADS_A",
+          "evidence_id": "PRIME-IPD",
+          "analysis_ids": [
+            "GBA_PRIME_IPD_HADS_A_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The pooled analysis favoured dupilumab for anxiety symptoms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "HADS_D",
+          "evidence_id": "PRIME-IPD",
+          "analysis_ids": [
+            "GBA_PRIME_IPD_HADS_D_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The pooled analysis favoured dupilumab for depressive symptoms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "PGIC",
+          "evidence_id": "PRIME-IPD",
+          "analysis_ids": [
+            "GBA_PRIME_IPD_PGIC_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The pooled analysis favoured dupilumab for patient global impression of change.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "PRIME-IPD",
+          "analysis_ids": [
+            "GBA_PRIME_IPD_EQ_5D_VAS_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The pooled analysis favoured dupilumab for general health.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "DLQI",
+          "evidence_id": "PRIME-IPD",
+          "analysis_ids": [
+            "GBA_PRIME_IPD_DLQI_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The pooled analysis favoured dupilumab for dermatology life quality index.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "PRIME-IPD",
+          "analysis_ids": [
+            "GBA_PRIME_IPD_SAE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in serious events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "PRIME-IPD",
+          "analysis_ids": [
+            "GBA_PRIME_IPD_AE_STOP_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The pooled analysis favoured dupilumab for discontinuation due to adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "PGIS",
+          "evidence_id": "PRIME-IPD",
+          "analysis_ids": [
+            "GBA_PRIME_IPD_PGIS_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The pooled result favoured dupilumab.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "PRIME",
+          "analysis_ids": [
+            "GBA_PRIME_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA presented total adverse events for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "PRIME2",
+          "analysis_ids": [
+            "GBA_PRIME2_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA presented total adverse events for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EYE_AE",
+          "evidence_id": "PRIME-IPD",
+          "analysis_ids": [
+            "GBA_PRIME_IPD_EYE_AE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in eye disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "The positive findings were consistent, but background care might have fallen short of the standard."
+        ],
+        "limitations": [
+          "Options to adjust topical therapy were limited and UV-B phototherapy was prohibited.",
+          "High and unequal proportions of imputed values increased bias."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Restrictions on background therapy",
+            "text": "Mandatory emollients and optional topical treatments approximated supportive care. Limited steroid adjustment, restrictions on changing emollients and a ban on UV-B phototherapy could have left symptoms undertreated. The G-BA could not quantify the advantage over optimised care.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Itch, skin pain and sleep",
+            "text": "In PRIME more patients had meaningful improvement at week 24 on each of the three symptom scales. The G-BA lacked usable PRIME2 and pooled results for these outcomes.",
+            "endpoint_codes": [
+              "WI_NRS",
+              "SKIN_PAIN",
+              "SLEEP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Complete lesion healing",
+            "text": "Complete disappearance of visible lesions was directly relevant to patients. At week 24 the pooled proportions with complete healing were 18.3% with dupilumab and 3.2% with placebo.",
+            "endpoint_codes": [
+              "LESIONS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Emotional symptoms and health status",
+            "text": "The pooled analysis favoured dupilumab for anxiety and depressive symptoms on the Hospital Anxiety and Depression Scale. Patients also reported better global health and less severe disease on the PGIC, PGIS and EQ-5D visual analogue scale.",
+            "endpoint_codes": [
+              "HADS_A",
+              "HADS_D",
+              "PGIC",
+              "PGIS",
+              "EQ_5D_VAS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  8,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Skin-related quality of life",
+            "text": "More participants reached a Dermatology Life Quality Index of 0 or 1 at week 24 (24.2% versus 10.8%). This meant their skin disease no longer materially affected daily life.",
+            "endpoint_codes": [
+              "DLQI"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  6,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Mortality and overall safety",
+            "text": "There were no deaths. Serious events and eye disorders showed no significant difference. No dupilumab recipient stopped for an adverse event versus four placebo recipients, a pooled advantage.",
+            "endpoint_codes": [
+              "OS",
+              "AE",
+              "SAE",
+              "EYE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  8,
+                  7,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Missing outcome data",
+            "text": "Many response values were imputed and the proportions differed by treatment arm. This raised concerns about both individual trial results and pooled estimates.",
+            "endpoint_codes": [
+              "WI_NRS",
+              "SKIN_PAIN",
+              "SLEEP",
+              "LESIONS",
+              "HADS_A",
+              "HADS_D",
+              "EQ_5D_VAS",
+              "PGIS",
+              "DLQI"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  8,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          5
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "- Best Supportive Care Als BSC wird diejenige Therapie verstanden, die eine bestmögliche, patientenindividuell optimierte, unterstützende Behandlung zur Linderung von Symptomen und Verbesserung der Lebensqualität gewährleistet.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "PRIME",
+      "role": "Pivotal study",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "151 adults aged 18–80 years with prurigo nodularis diagnosed ≥3 months earlier.",
+        "eligibility": "At least 20 lesions, mean worst itch ≥7/10 in the prior week, and failure of ≥2 weeks of moderate to very potent topical steroids or contraindication.",
+        "interventions": [
+          "Dupilumab plus background care"
+        ],
+        "trial_control_arms": [
+          "Placebo plus background care"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              12
+            ]
+          },
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Title and Methods"
+          }
+        ],
+        "allocation": "1:1 for 24 weeks, followed for another 12 weeks.",
+        "primary_measure": "Worst itch score reduction ≥4 at week 24.",
+        "background": "Emollients required, optional topical corticosteroids or calcineurin inhibitors, short-term rescue therapy permitted.",
+        "methods": "Cochran–Mantel–Haenszel ratios stratified by atopy, topical steroid or calcineurin inhibitor, region and baseline antidepressants. Missing week 24 observations counted as nonresponse where footnote e applies."
+      },
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+        "doi": "10.1038/s41591-023-02320-9",
+        "extraction_basis": "Primary paper, full text and abstract",
+        "pmid": "37142763"
+      },
+      "primary_endpoints": [
+        "WI_NRS"
+      ],
+      "secondary_endpoints": [
+        "SKIN_PAIN",
+        "DLQI",
+        "AE"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "All-cause mortality",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB33_OS_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Results, treatment-emergent adverse events table",
+              "population": "Safety population",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Reported deaths",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "events": 0
+                },
+                "comparator": {
+                  "events": 0
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, treatment-emergent adverse events table"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "population": "PRIME, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_OS_1",
+              "source": "decision",
+              "source_endpoint": "Gesamtmortalität",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 3, Gesamtmortalität",
+              "measurement": "Deaths captured as adverse events.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 0,
+                  "percent": 0
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 0,
+                  "percent": 0
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "WI_NRS",
+          "label": "Worst itch",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "PUB33_WI_NRS_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "PRIME, randomised adults with prurigo nodularis",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "≥4-point reduction at week 24",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 45,
+                  "percent": 60
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 14,
+                  "percent": 18.4
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    27.8,
+                    57.7
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 42.7
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "id": "PUB33_WI_NRS_2",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "PRIME, randomised adults with prurigo nodularis",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "≥4-point reduction at week 12, nominal p value",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 33,
+                  "percent": 44
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 12,
+                  "percent": 15.8
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    14.5,
+                    43.8
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 29.2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "id": "PUB33_WI_NRS_3",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "PRIME, randomised adults with prurigo nodularis",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Week 24 LS mean percentage change",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "mean": -48.9
+                },
+                "comparator": {
+                  "mean": -22.2
+                },
+                "effect": {
+                  "measure": "Mean difference",
+                  "ci95": [
+                    -38.4,
+                    -14.9
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": -26.7
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "population": "PRIME, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_WI_NRS_1",
+              "source": "decision",
+              "source_endpoint": "WI-NRS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, WI-NRS",
+              "measurement": "Worst itch reduction ≥4 points by week 24, missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 48,
+                  "percent": 64
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 19,
+                  "percent": 25
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.77,
+                  "ci95": [
+                    1.71,
+                    4.48
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "WI-NRS",
+          "definition": "Worst itch reduction ≥4 points by week 24, missing observations counted as nonresponse."
+        },
+        {
+          "code": "SKIN_PAIN",
+          "label": "Skin pain",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "PUB33_SKIN_PAIN_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "PRIME, randomised adults with prurigo nodularis",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Week 24 LS mean change",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "mean": -4.3
+                },
+                "comparator": {
+                  "mean": -2.2
+                },
+                "effect": {
+                  "measure": "Mean difference",
+                  "ci95": [
+                    -3.1,
+                    -1.3
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": -2.2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "population": "PRIME, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_SKIN_PAIN_1",
+              "source": "decision",
+              "source_endpoint": "Skin Pain NRS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Skin Pain NRS",
+              "measurement": "Skin pain reduction ≥1.5 points by week 24, missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 63,
+                  "percent": 84
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 39,
+                  "percent": 51.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.62,
+                  "ci95": [
+                    1.25,
+                    2.09
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Skin Pain NRS",
+          "definition": "Skin pain reduction ≥1.5 points by week 24, missing observations counted as nonresponse."
+        },
+        {
+          "code": "SLEEP",
+          "label": "Sleep quality",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_SLEEP_1",
+              "source": "decision",
+              "source_endpoint": "Sleep Quality NRS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Sleep Quality NRS",
+              "measurement": "Sleep quality improvement ≥1.5 points by week 24, missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 45,
+                  "percent": 60
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 24,
+                  "percent": 31.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.12,
+                  "ci95": [
+                    1.41,
+                    3.19
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Sleep Quality NRS",
+          "definition": "Sleep quality improvement ≥1.5 points by week 24, missing observations counted as nonresponse."
+        },
+        {
+          "code": "LESIONS",
+          "label": "Complete lesion healing",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "PRIME, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_LESIONS_1",
+              "source": "decision",
+              "source_endpoint": "Läsionen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Läsionen",
+              "measurement": "100% healing on Prurigo Activity Score at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 11,
+                  "percent": 14.7
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 2,
+                  "percent": 2.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 6.03,
+                  "ci95": [
+                    1.24,
+                    29.34
+                  ],
+                  "p_value": 0.026,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Läsionen",
+          "definition": "100% healing on Prurigo Activity Score at week 24. Missing observations counted as nonresponse."
+        },
+        {
+          "code": "HADS_A",
+          "label": "Anxiety symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_HADS_A_1",
+              "source": "decision",
+              "source_endpoint": "HADS-A",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, HADS-A",
+              "measurement": "HADS-A decrease ≥3.15 points at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 29,
+                  "percent": 38.7
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 16,
+                  "percent": 21.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.02,
+                  "ci95": [
+                    1.17,
+                    3.5
+                  ],
+                  "p_value": 0.0121,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "HADS-A",
+          "definition": "HADS-A decrease ≥3.15 points at week 24. Missing observations counted as nonresponse."
+        },
+        {
+          "code": "HADS_D",
+          "label": "Depressive symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_HADS_D_1",
+              "source": "decision",
+              "source_endpoint": "HADS-D",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, HADS-D",
+              "measurement": "HADS-D decrease ≥3.15 points at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 21,
+                  "percent": 28
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 12,
+                  "percent": 15.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.86,
+                  "ci95": [
+                    0.93,
+                    3.74
+                  ],
+                  "p_value": 0.081,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "HADS-D",
+          "definition": "HADS-D decrease ≥3.15 points at week 24. Missing observations counted as nonresponse."
+        },
+        {
+          "code": "PGIC",
+          "label": "Patient global impression of change",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_PGIC_1",
+              "source": "decision",
+              "source_endpoint": "PGIC",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, PGIC",
+              "measurement": "Self-rated health better or very much better at week 24.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 64,
+                  "percent": 85.3
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 28,
+                  "percent": 36.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.25,
+                  "ci95": [
+                    1.66,
+                    3.04
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "PGIC",
+          "definition": "Self-rated health better or very much better at week 24."
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "General health",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_EQ_5D_VAS_1",
+              "source": "decision",
+              "source_endpoint": "EQ-5D-VAS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EQ-5D-VAS",
+              "measurement": "EQ-5D VAS increase ≥15 points at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 31,
+                  "percent": 41.3
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 13,
+                  "percent": 17.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.5,
+                  "ci95": [
+                    1.3,
+                    4.82
+                  ],
+                  "p_value": 0.006,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "DLQI",
+          "label": "Dermatology Life Quality Index",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "PUB33_DLQI_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "PRIME, randomised adults with prurigo nodularis",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Week 24 LS mean change",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "mean": -12
+                },
+                "comparator": {
+                  "mean": -5.8
+                },
+                "effect": {
+                  "measure": "Mean difference",
+                  "ci95": [
+                    -8.3,
+                    -4
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": -6.1
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "population": "PRIME, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_DLQI_1",
+              "source": "decision",
+              "source_endpoint": "DLQI",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, DLQI",
+              "measurement": "DLQI score 0 or 1 at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 20,
+                  "percent": 26.7
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 13,
+                  "percent": 17.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.52,
+                  "ci95": [
+                    0.78,
+                    2.96
+                  ],
+                  "p_value": 0.219,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "DLQI",
+          "definition": "DLQI score 0 or 1 at week 24. Missing observations counted as nonresponse."
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB33_SAE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, treatment-emergent adverse events table",
+              "population": "Safety population",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Serious adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 5,
+                  "percent": 6.7
+                },
+                "comparator": {
+                  "n": 75,
+                  "events": 6,
+                  "percent": 8
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, treatment-emergent adverse events table"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "population": "PRIME, safety population",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_SAE_1",
+              "source": "decision",
+              "source_endpoint": "SUEs",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, SUEs",
+              "measurement": "Serious events excluding prurigo nodularis and flares at week 24.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 5,
+                  "percent": 6.7
+                },
+                "comparator": {
+                  "n": 75,
+                  "events": 7,
+                  "percent": 9.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.71,
+                  "ci95": [
+                    0.24,
+                    2.17
+                  ],
+                  "p_value": 0.551,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB33_AE_STOP_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, treatment-emergent adverse events table",
+              "population": "Safety population",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Discontinuation due to adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 0
+                },
+                "comparator": {
+                  "n": 75,
+                  "events": 2,
+                  "percent": 2.7
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, treatment-emergent adverse events table"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "population": "PRIME, safety population",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_AE_STOP_1",
+              "source": "decision",
+              "source_endpoint": "Abbruch wegen UEs",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, Abbruch wegen UEs",
+              "measurement": "Treatment stopped due to adverse events, Peto odds ratio as risk estimator at week 24.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 0,
+                  "percent": 0
+                },
+                "comparator": {
+                  "n": 75,
+                  "events": 3,
+                  "percent": 4
+                },
+                "effect": {
+                  "measure": "Peto OR",
+                  "estimate": 0.13,
+                  "ci95": [
+                    0.01,
+                    1.29
+                  ],
+                  "p_value": 0.081,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "PGIS",
+          "label": "Patient global impression of severity",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_PGIS_1",
+              "source": "decision",
+              "source_endpoint": "PGIS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, PGIS",
+              "measurement": "Adjusted change on a 1–4 scale to week 24. Lower scores indicate better health. ANCOVA used multiple imputation.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "baseline_mean": 3.28,
+                  "baseline_sd": 0.45,
+                  "week_24_n": 74,
+                  "adjusted_mean_change": -1.64,
+                  "change_se": 0.17
+                },
+                "comparator": {
+                  "n": 76,
+                  "baseline_mean": 3.29,
+                  "baseline_sd": 0.46,
+                  "week_24_n": 65,
+                  "adjusted_mean_change": -0.78,
+                  "change_se": 0.18
+                },
+                "effect": {
+                  "measure": "MD",
+                  "estimate": -0.75,
+                  "ci95": [
+                    -0.99,
+                    -0.5
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "PGIS",
+          "definition": "Adjusted change on a 1–4 scale to week 24. Lower scores indicate better health. ANCOVA used multiple imputation."
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB33_AE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, treatment-emergent adverse events table",
+              "population": "Safety population",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 49,
+                  "percent": 65.3
+                },
+                "comparator": {
+                  "n": 75,
+                  "events": 42,
+                  "percent": 56
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, treatment-emergent adverse events table"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "population": "PRIME, safety population",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_AE_1",
+              "source": "decision",
+              "source_endpoint": "Unerwünschte Ereignisse gesamt",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Unerwünschte Ereignisse gesamt",
+              "measurement": "Adverse events excluding prurigo nodularis and flares.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 52,
+                  "percent": 69.3
+                },
+                "comparator": {
+                  "n": 75,
+                  "events": 44,
+                  "percent": 58.7
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "IGA_PN",
+          "label": "Investigator global assessment of prurigo nodularis",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB33_IGA_PN_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "key_secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "PRIME, randomised adults with prurigo nodularis",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "IGA PN-S of 0 or 1 at week 24",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 36,
+                  "percent": 48
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 14,
+                  "percent": 18.4
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    13.4,
+                    43.2
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 28.3
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Investigator global assessment of prurigo nodularis",
+          "definition": "IGA PN-S of 0 or 1 at week 24"
+        },
+        {
+          "code": "ITCH_SKIN",
+          "label": "Combined itch and skin response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB33_ITCH_SKIN_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "key_secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "PRIME, randomised adults with prurigo nodularis",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "WI-NRS improvement ≥4 and IGA PN-S 0 or 1 at week 24",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 29,
+                  "percent": 38.7
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 7,
+                  "percent": 9.2
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    16.4,
+                    42.8
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 29.6
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Combined itch and skin response",
+          "definition": "WI-NRS improvement ≥4 and IGA PN-S 0 or 1 at week 24"
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB33_SEVERE_AE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, treatment-emergent adverse events table",
+              "population": "Safety population",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Severe adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 3,
+                  "percent": 4
+                },
+                "comparator": {
+                  "n": 75,
+                  "events": 5,
+                  "percent": 6.7
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, treatment-emergent adverse events table"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ]
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2023-04-01-D-915-01"
+      ],
+      "registry_id": "NCT04183335"
+    },
+    {
+      "trial_id": "PRIME2",
+      "role": "Pivotal study",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "160 adults aged 18–80 years with prurigo nodularis diagnosed ≥3 months earlier.",
+        "eligibility": "At least 20 lesions, mean worst itch ≥7/10 in the prior week, and failure of ≥2 weeks of moderate to very potent topical steroids or contraindication.",
+        "interventions": [
+          "Dupilumab plus background care"
+        ],
+        "trial_control_arms": [
+          "Placebo plus background care"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              12
+            ]
+          },
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Title and Methods"
+          }
+        ],
+        "allocation": "1:1 for 24 weeks, followed for another 12 weeks.",
+        "primary_measure": "Worst itch score reduction ≥4 at week 12.",
+        "background": "Emollients required, optional topical corticosteroids or calcineurin inhibitors, short-term rescue therapy permitted.",
+        "methods": "Cochran–Mantel–Haenszel ratios stratified by atopy, topical steroid or calcineurin inhibitor, region and baseline antidepressants. Missing week 24 observations counted as nonresponse where footnote e applies."
+      },
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+        "doi": "10.1038/s41591-023-02320-9",
+        "extraction_basis": "Primary paper, full text and abstract",
+        "pmid": "37142763"
+      },
+      "primary_endpoints": [
+        "WI_NRS"
+      ],
+      "secondary_endpoints": [
+        "SKIN_PAIN",
+        "DLQI",
+        "AE"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "All-cause mortality",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB33B_OS_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Results, treatment-emergent adverse events table",
+              "population": "Safety population",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Reported deaths",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "events": 0
+                },
+                "comparator": {
+                  "events": 0
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, treatment-emergent adverse events table"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "population": "PRIME2, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME2_OS_1",
+              "source": "decision",
+              "source_endpoint": "Gesamtmortalität",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 3, Gesamtmortalität",
+              "measurement": "Deaths captured as adverse events.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 78,
+                  "events": 0,
+                  "percent": 0
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 0,
+                  "percent": 0
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "WI_NRS",
+          "label": "Worst itch",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "PUB33B_WI_NRS_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "key_secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "PRIME2, randomised adults with prurigo nodularis",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "≥4-point reduction at week 24",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 78,
+                  "events": 45,
+                  "percent": 57.7
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 16,
+                  "percent": 19.5
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    29.1,
+                    56.1
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 42.6
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "id": "PUB33B_WI_NRS_2",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "PRIME2, randomised adults with prurigo nodularis",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "≥4-point reduction at week 12",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 78,
+                  "events": 29,
+                  "percent": 37.2
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 18,
+                  "percent": 22
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    2.3,
+                    31.2
+                  ],
+                  "p_value": 0.022,
+                  "p_operator": "=",
+                  "estimate": 16.8
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "id": "PUB33B_WI_NRS_3",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "PRIME2, randomised adults with prurigo nodularis",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Week 24 LS mean percentage change",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "mean": -59.3
+                },
+                "comparator": {
+                  "mean": -36.2
+                },
+                "effect": {
+                  "measure": "Mean difference",
+                  "ci95": [
+                    -33.8,
+                    -12.5
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": -23.2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "population": "PRIME2, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME2_WI_NRS_1",
+              "source": "decision",
+              "source_endpoint": "WI-NRS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, WI-NRS",
+              "measurement": "Worst itch reduction ≥4 points by week 24.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": null,
+              "gap_reason": "The G-BA reported no usable PRIME2 or pooled analysis for this measure and used PRIME alone.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "WI-NRS",
+          "definition": "Worst itch reduction ≥4 points by week 24."
+        },
+        {
+          "code": "SKIN_PAIN",
+          "label": "Skin pain",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "PUB33B_SKIN_PAIN_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "PRIME2, randomised adults with prurigo nodularis",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Week 24 LS mean change",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "mean": -4.4
+                },
+                "comparator": {
+                  "mean": -2.7
+                },
+                "effect": {
+                  "measure": "Mean difference",
+                  "ci95": [
+                    -2.5,
+                    -0.7
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": -1.6
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "population": "PRIME2, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME2_SKIN_PAIN_1",
+              "source": "decision",
+              "source_endpoint": "Skin Pain NRS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Skin Pain NRS",
+              "measurement": "Skin pain reduction ≥1.5 points by week 24.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": null,
+              "gap_reason": "The G-BA reported no usable PRIME2 or pooled analysis for this measure and used PRIME alone.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Skin Pain NRS",
+          "definition": "Skin pain reduction ≥1.5 points by week 24."
+        },
+        {
+          "code": "SLEEP",
+          "label": "Sleep quality",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME2, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME2_SLEEP_1",
+              "source": "decision",
+              "source_endpoint": "Sleep Quality NRS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Sleep Quality NRS",
+              "measurement": "Sleep quality improvement ≥1.5 points by week 24.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": null,
+              "gap_reason": "The G-BA reported no usable PRIME2 or pooled analysis for this measure and used PRIME alone.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Sleep Quality NRS",
+          "definition": "Sleep quality improvement ≥1.5 points by week 24."
+        },
+        {
+          "code": "LESIONS",
+          "label": "Complete lesion healing",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "PRIME2, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME2_LESIONS_1",
+              "source": "decision",
+              "source_endpoint": "Läsionen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Läsionen",
+              "measurement": "100% healing on Prurigo Activity Score at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 78,
+                  "events": 17,
+                  "percent": 21.8
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 3,
+                  "percent": 3.7
+                },
+                "note": "Counts reported without a usable separate relative effect."
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Läsionen",
+          "definition": "100% healing on Prurigo Activity Score at week 24. Missing observations counted as nonresponse."
+        },
+        {
+          "code": "HADS_A",
+          "label": "Anxiety symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME2, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME2_HADS_A_1",
+              "source": "decision",
+              "source_endpoint": "HADS-A",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, HADS-A",
+              "measurement": "HADS-A decrease ≥3.15 points at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 78,
+                  "events": 36,
+                  "percent": 46.2
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 17,
+                  "percent": 20.7
+                },
+                "note": "Counts reported without a usable separate relative effect."
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "HADS-A",
+          "definition": "HADS-A decrease ≥3.15 points at week 24. Missing observations counted as nonresponse."
+        },
+        {
+          "code": "HADS_D",
+          "label": "Depressive symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME2, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME2_HADS_D_1",
+              "source": "decision",
+              "source_endpoint": "HADS-D",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, HADS-D",
+              "measurement": "HADS-D decrease ≥3.15 points at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 78,
+                  "events": 24,
+                  "percent": 30.8
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 12,
+                  "percent": 14.6
+                },
+                "note": "Counts reported without a usable separate relative effect."
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "HADS-D",
+          "definition": "HADS-D decrease ≥3.15 points at week 24. Missing observations counted as nonresponse."
+        },
+        {
+          "code": "PGIC",
+          "label": "Patient global impression of change",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME2, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME2_PGIC_1",
+              "source": "decision",
+              "source_endpoint": "PGIC",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, PGIC",
+              "measurement": "Self-rated health better or very much better at week 24.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 78,
+                  "events": 61,
+                  "percent": 78.2
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 31,
+                  "percent": 37.8
+                },
+                "note": "Counts reported without a usable separate relative effect."
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "PGIC",
+          "definition": "Self-rated health better or very much better at week 24."
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "General health",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME2, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME2_EQ_5D_VAS_1",
+              "source": "decision",
+              "source_endpoint": "EQ-5D-VAS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EQ-5D-VAS",
+              "measurement": "EQ-5D VAS increase ≥15 points at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 78,
+                  "events": 35,
+                  "percent": 44.9
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 23,
+                  "percent": 28
+                },
+                "note": "Counts reported without a usable separate relative effect."
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "DLQI",
+          "label": "Dermatology Life Quality Index",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "PUB33B_DLQI_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "PRIME2, randomised adults with prurigo nodularis",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Week 24 LS mean change",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "mean": -13.2
+                },
+                "comparator": {
+                  "mean": -6.8
+                },
+                "effect": {
+                  "measure": "Mean difference",
+                  "ci95": [
+                    -8.4,
+                    -4.4
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": -6.4
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "population": "PRIME2, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME2_DLQI_1",
+              "source": "decision",
+              "source_endpoint": "DLQI",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, DLQI",
+              "measurement": "DLQI score 0 or 1 at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 78,
+                  "events": 17,
+                  "percent": 21.8
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 4,
+                  "percent": 4.9
+                },
+                "note": "Counts reported without a usable separate relative effect."
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "DLQI",
+          "definition": "DLQI score 0 or 1 at week 24. Missing observations counted as nonresponse."
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB33B_SAE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, treatment-emergent adverse events table",
+              "population": "Safety population",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Serious adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 77,
+                  "events": 2,
+                  "percent": 2.6
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 2,
+                  "percent": 2.4
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, treatment-emergent adverse events table"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "population": "PRIME2, safety population",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME2_SAE_1",
+              "source": "decision",
+              "source_endpoint": "SUEs",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, SUEs",
+              "measurement": "Serious events excluding prurigo nodularis and flares at week 24.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 77,
+                  "events": 2,
+                  "percent": 2.6
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 4,
+                  "percent": 4.9
+                },
+                "note": "Counts reported without a usable separate relative effect."
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB33B_AE_STOP_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, treatment-emergent adverse events table",
+              "population": "Safety population",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Discontinuation due to adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 77,
+                  "events": 0
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 1,
+                  "percent": 1.2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, treatment-emergent adverse events table"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "population": "PRIME2, safety population",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME2_AE_STOP_1",
+              "source": "decision",
+              "source_endpoint": "Abbruch wegen UEs",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, Abbruch wegen UEs",
+              "measurement": "Treatment stopped due to adverse events, Peto odds ratio as risk estimator at week 24.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 77,
+                  "events": 0,
+                  "percent": 0
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 1,
+                  "percent": 1.2
+                },
+                "note": "Counts reported without a usable separate relative effect."
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "PGIS",
+          "label": "Patient global impression of severity",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME2, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME2_PGIS_1",
+              "source": "decision",
+              "source_endpoint": "PGIS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, PGIS",
+              "measurement": "Adjusted change on a 1–4 scale to week 24. Lower scores indicate better health. ANCOVA used multiple imputation.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 78,
+                  "baseline_mean": 3.74,
+                  "baseline_sd": 0.55,
+                  "week_24_n": 75,
+                  "adjusted_mean_change": -1.63,
+                  "change_se": 0.18
+                },
+                "comparator": {
+                  "n": 82,
+                  "baseline_mean": 3.72,
+                  "baseline_sd": 0.48,
+                  "week_24_n": 62,
+                  "adjusted_mean_change": -0.89,
+                  "change_se": 0.17
+                },
+                "effect": {
+                  "measure": "MD",
+                  "estimate": -0.74,
+                  "ci95": [
+                    -1.03,
+                    -0.44
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "PGIS",
+          "definition": "Adjusted change on a 1–4 scale to week 24. Lower scores indicate better health. ANCOVA used multiple imputation."
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB33B_AE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, treatment-emergent adverse events table",
+              "population": "Safety population",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 77,
+                  "events": 42,
+                  "percent": 54.5
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 38,
+                  "percent": 46.3
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, treatment-emergent adverse events table"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "population": "PRIME2, safety population",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME2_AE_1",
+              "source": "decision",
+              "source_endpoint": "Unerwünschte Ereignisse gesamt",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Unerwünschte Ereignisse gesamt",
+              "measurement": "Adverse events excluding prurigo nodularis and flares.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 77,
+                  "events": 47,
+                  "percent": 61
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 44,
+                  "percent": 53.7
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "IGA_PN",
+          "label": "Investigator global assessment of prurigo nodularis",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB33B_IGA_PN_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "key_secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "PRIME2, randomised adults with prurigo nodularis",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "IGA PN-S of 0 or 1 at week 24",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 78,
+                  "events": 35,
+                  "percent": 44.9
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 13,
+                  "percent": 15.9
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    16.4,
+                    45.2
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 30.8
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Investigator global assessment of prurigo nodularis",
+          "definition": "IGA PN-S of 0 or 1 at week 24"
+        },
+        {
+          "code": "ITCH_SKIN",
+          "label": "Combined itch and skin response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB33B_ITCH_SKIN_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "key_secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "PRIME2, randomised adults with prurigo nodularis",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "WI-NRS improvement ≥4 and IGA PN-S 0 or 1 at week 24",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 78,
+                  "events": 25,
+                  "percent": 32.1
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 7,
+                  "percent": 8.5
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    13.1,
+                    37.9
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 25.5
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Combined itch and skin response",
+          "definition": "WI-NRS improvement ≥4 and IGA PN-S 0 or 1 at week 24"
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB33B_SEVERE_AE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, treatment-emergent adverse events table",
+              "population": "Safety population",
+              "intervention": "Dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Severe adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 77,
+                  "events": 2,
+                  "percent": 2.6
+                },
+                "comparator": {
+                  "n": 82,
+                  "events": 1,
+                  "percent": 1.2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, treatment-emergent adverse events table"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ]
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2023-04-01-D-915-01"
+      ],
+      "registry_id": "NCT04202679"
+    }
+  ],
+  "additional_evidence": [
+    {
+      "evidence_id": "PRIME-IPD",
+      "group_ids": [
+        "DE-GBA-2023-04-01-D-915-01"
+      ],
+      "type": "Individual participant data meta-analysis",
+      "question": "What is the effect of dupilumab added to background care?",
+      "population": "Adults with moderate to severe prurigo nodularis eligible for systemic treatment.",
+      "intervention": "Dupilumab plus background care",
+      "comparator": "Placebo plus background care",
+      "methodology": "Stratified by study and trial covariates. PGIS used ANCOVA with multiple imputation. Peto odds ratios estimated relative risk for discontinuations.",
+      "contributing_studies": [
+        "PRIME",
+        "PRIME2"
+      ],
+      "gba_acceptance": "Accepted as an approximation of best supportive care. Some symptom outcomes were available for PRIME alone.",
+      "endpoints": [
+        {
+          "code": "WI_NRS",
+          "label": "Worst itch",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME and PRIME2 pooled, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "meta_analysis",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_IPD_WI_NRS_1",
+              "source": "decision",
+              "source_endpoint": "WI-NRS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, WI-NRS",
+              "measurement": "Worst itch reduction ≥4 points by week 24.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": null,
+              "gap_reason": "The G-BA reported no usable PRIME2 or pooled analysis for this measure and used PRIME alone.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "WI-NRS",
+          "definition": "Worst itch reduction ≥4 points by week 24."
+        },
+        {
+          "code": "SKIN_PAIN",
+          "label": "Skin pain",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME and PRIME2 pooled, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "meta_analysis",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_IPD_SKIN_PAIN_1",
+              "source": "decision",
+              "source_endpoint": "Skin Pain NRS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Skin Pain NRS",
+              "measurement": "Skin pain reduction ≥1.5 points by week 24.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": null,
+              "gap_reason": "The G-BA reported no usable PRIME2 or pooled analysis for this measure and used PRIME alone.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Skin Pain NRS",
+          "definition": "Skin pain reduction ≥1.5 points by week 24."
+        },
+        {
+          "code": "SLEEP",
+          "label": "Sleep quality",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME and PRIME2 pooled, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "meta_analysis",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_IPD_SLEEP_1",
+              "source": "decision",
+              "source_endpoint": "Sleep Quality NRS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Sleep Quality NRS",
+              "measurement": "Sleep quality improvement ≥1.5 points by week 24.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": null,
+              "gap_reason": "The G-BA reported no usable PRIME2 or pooled analysis for this measure and used PRIME alone.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Sleep Quality NRS",
+          "definition": "Sleep quality improvement ≥1.5 points by week 24."
+        },
+        {
+          "code": "LESIONS",
+          "label": "Complete lesion healing",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "PRIME and PRIME2 pooled, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "meta_analysis",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "input_analysis_ids": [
+                "GBA_PRIME_LESIONS_1",
+                "GBA_PRIME2_LESIONS_1"
+              ],
+              "id": "GBA_PRIME_IPD_LESIONS_1",
+              "source": "decision",
+              "source_endpoint": "Läsionen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Läsionen",
+              "measurement": "100% healing on Prurigo Activity Score at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 153,
+                  "events": 28,
+                  "percent": 18.3
+                },
+                "comparator": {
+                  "n": 158,
+                  "events": 5,
+                  "percent": 3.2
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 6.69,
+                  "ci95": [
+                    2.22,
+                    20.17
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Läsionen",
+          "definition": "100% healing on Prurigo Activity Score at week 24. Missing observations counted as nonresponse."
+        },
+        {
+          "code": "HADS_A",
+          "label": "Anxiety symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME and PRIME2 pooled, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "meta_analysis",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "input_analysis_ids": [
+                "GBA_PRIME_HADS_A_1",
+                "GBA_PRIME2_HADS_A_1"
+              ],
+              "id": "GBA_PRIME_IPD_HADS_A_1",
+              "source": "decision",
+              "source_endpoint": "HADS-A",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, HADS-A",
+              "measurement": "HADS-A decrease ≥3.15 points at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 153,
+                  "events": 65,
+                  "percent": 42.5
+                },
+                "comparator": {
+                  "n": 158,
+                  "events": 33,
+                  "percent": 20.9
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.08,
+                  "ci95": [
+                    1.44,
+                    3
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "HADS-A",
+          "definition": "HADS-A decrease ≥3.15 points at week 24. Missing observations counted as nonresponse."
+        },
+        {
+          "code": "HADS_D",
+          "label": "Depressive symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME and PRIME2 pooled, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "meta_analysis",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "input_analysis_ids": [
+                "GBA_PRIME_HADS_D_1",
+                "GBA_PRIME2_HADS_D_1"
+              ],
+              "id": "GBA_PRIME_IPD_HADS_D_1",
+              "source": "decision",
+              "source_endpoint": "HADS-D",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, HADS-D",
+              "measurement": "HADS-D decrease ≥3.15 points at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 153,
+                  "events": 45,
+                  "percent": 29.4
+                },
+                "comparator": {
+                  "n": 158,
+                  "events": 24,
+                  "percent": 15.2
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.12,
+                  "ci95": [
+                    1.32,
+                    3.4
+                  ],
+                  "p_value": 0.002,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "HADS-D",
+          "definition": "HADS-D decrease ≥3.15 points at week 24. Missing observations counted as nonresponse."
+        },
+        {
+          "code": "PGIC",
+          "label": "Patient global impression of change",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME and PRIME2 pooled, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "meta_analysis",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "input_analysis_ids": [
+                "GBA_PRIME_PGIC_1",
+                "GBA_PRIME2_PGIC_1"
+              ],
+              "id": "GBA_PRIME_IPD_PGIC_1",
+              "source": "decision",
+              "source_endpoint": "PGIC",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, PGIC",
+              "measurement": "Self-rated health better or very much better at week 24.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 153,
+                  "events": 125,
+                  "percent": 81.7
+                },
+                "comparator": {
+                  "n": 158,
+                  "events": 59,
+                  "percent": 37.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.28,
+                  "ci95": [
+                    1.82,
+                    2.86
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "PGIC",
+          "definition": "Self-rated health better or very much better at week 24."
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "General health",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME and PRIME2 pooled, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "meta_analysis",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "input_analysis_ids": [
+                "GBA_PRIME_EQ_5D_VAS_1",
+                "GBA_PRIME2_EQ_5D_VAS_1"
+              ],
+              "id": "GBA_PRIME_IPD_EQ_5D_VAS_1",
+              "source": "decision",
+              "source_endpoint": "EQ-5D-VAS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EQ-5D-VAS",
+              "measurement": "EQ-5D VAS increase ≥15 points at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 153,
+                  "events": 66,
+                  "percent": 43.1
+                },
+                "comparator": {
+                  "n": 158,
+                  "events": 36,
+                  "percent": 22.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.01,
+                  "ci95": [
+                    1.39,
+                    2.92
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "DLQI",
+          "label": "Dermatology Life Quality Index",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME and PRIME2 pooled, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "meta_analysis",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "input_analysis_ids": [
+                "GBA_PRIME_DLQI_1",
+                "GBA_PRIME2_DLQI_1"
+              ],
+              "id": "GBA_PRIME_IPD_DLQI_1",
+              "source": "decision",
+              "source_endpoint": "DLQI",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, DLQI",
+              "measurement": "DLQI score 0 or 1 at week 24. Missing observations counted as nonresponse.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 153,
+                  "events": 37,
+                  "percent": 24.2
+                },
+                "comparator": {
+                  "n": 158,
+                  "events": 17,
+                  "percent": 10.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.39,
+                  "ci95": [
+                    1.31,
+                    4.34
+                  ],
+                  "p_value": 0.004,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "DLQI",
+          "definition": "DLQI score 0 or 1 at week 24. Missing observations counted as nonresponse."
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "PRIME and PRIME2 pooled, safety population",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "meta_analysis",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "input_analysis_ids": [
+                "GBA_PRIME_SAE_1",
+                "GBA_PRIME2_SAE_1"
+              ],
+              "id": "GBA_PRIME_IPD_SAE_1",
+              "source": "decision",
+              "source_endpoint": "SUEs",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, SUEs",
+              "measurement": "Serious events excluding prurigo nodularis and flares at week 24.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 152,
+                  "events": 7,
+                  "percent": 4.6
+                },
+                "comparator": {
+                  "n": 157,
+                  "events": 11,
+                  "percent": 7
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.65,
+                  "ci95": [
+                    0.26,
+                    1.64
+                  ],
+                  "p_value": 0.361,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "PRIME and PRIME2 pooled, safety population",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "meta_analysis",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "input_analysis_ids": [
+                "GBA_PRIME_AE_STOP_1",
+                "GBA_PRIME2_AE_STOP_1"
+              ],
+              "id": "GBA_PRIME_IPD_AE_STOP_1",
+              "source": "decision",
+              "source_endpoint": "Abbruch wegen UEs",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, Abbruch wegen UEs",
+              "measurement": "Treatment stopped due to adverse events, Peto odds ratio as risk estimator at week 24.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 152,
+                  "events": 0,
+                  "percent": 0
+                },
+                "comparator": {
+                  "n": 157,
+                  "events": 4,
+                  "percent": 2.5
+                },
+                "effect": {
+                  "measure": "Peto OR",
+                  "estimate": 0.14,
+                  "ci95": [
+                    0.02,
+                    0.98
+                  ],
+                  "p_value": 0.048,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "PGIS",
+          "label": "Patient global impression of severity",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "PRIME and PRIME2 pooled, randomised participants",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "meta_analysis",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "input_analysis_ids": [
+                "GBA_PRIME_PGIS_1",
+                "GBA_PRIME2_PGIS_1"
+              ],
+              "id": "GBA_PRIME_IPD_PGIS_1",
+              "source": "decision",
+              "source_endpoint": "PGIS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, PGIS",
+              "measurement": "Adjusted change on a 1–4 scale to week 24. Lower scores indicate better health. ANCOVA used multiple imputation.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 153,
+                  "baseline_mean": 3.71,
+                  "baseline_sd": 0.52,
+                  "week_24_n": 149,
+                  "adjusted_mean_change": -1.64,
+                  "change_se": 0.1
+                },
+                "comparator": {
+                  "n": 158,
+                  "baseline_mean": 3.65,
+                  "baseline_sd": 0.49,
+                  "week_24_n": 127,
+                  "adjusted_mean_change": -0.93,
+                  "change_se": 0.1
+                },
+                "effect": {
+                  "measure": "MD",
+                  "estimate": -0.71,
+                  "ci95": [
+                    -0.9,
+                    -0.52
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                },
+                "standardised_effect": {
+                  "measure": "SMD",
+                  "estimate": -0.88,
+                  "ci95": [
+                    -1.12,
+                    -0.65
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "PGIS",
+          "definition": "Adjusted change on a 1–4 scale to week 24. Lower scores indicate better health. ANCOVA used multiple imputation."
+        },
+        {
+          "code": "EYE_AE",
+          "label": "Eye disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "PRIME and PRIME2 pooled, safety population",
+              "data_cutoff": null,
+              "intervention": "Dupilumab plus background care",
+              "comparator": "Placebo plus background care",
+              "analysis_type": "meta_analysis",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_PRIME_IPD_EYE_AE_1",
+              "source": "reasons",
+              "source_endpoint": "Augenerkrankungen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Written reasons p. 12, eye disorders",
+              "measurement": "Pooled eye disorders by system organ class. The reasons give a qualitative finding only.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-915-01"
+              ],
+              "data": {
+                "result": "No statistically significant difference. Numerical effect not reported."
+              },
+              "source_url": "https://www.g-ba.de/downloads/40-268-9828/2023-10-05_AM-RL-XII_Dupilumab_D-915_TrG.pdf#page=12"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Augenerkrankungen",
+          "definition": "Pooled eye disorders by system organ class. The reasons give a qualitative finding only."
+        }
+      ],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            8
+          ]
+        }
+      ]
+    }
+  ],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-09-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Dupilumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "amount": 15675.66
+          },
+          {
+            "name": "Best-Supportive-Care",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "note": "Costs vary by patient."
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Best-Supportive-Care",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "note": "Costs vary by patient."
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2023-04-01-D-915-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2023-04-01-D-915-CL01",
+      "level": 2,
+      "category": "source_discrepancy",
+      "action": "warning",
+      "issue": "Sleep scale and PGIC footnotes",
+      "note": "The sleep footnote describes a 1–4 scale with lower values better, whereas the reasons specify 0–10 with higher values better. PGIC carries a second footnote about a four-point reduction.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials",
+        "/additional_evidence"
+      ],
+      "handling": "Used the endpoint-specific descriptions in the reasons and the PGIC response definition in footnote j."
+    },
+    {
+      "id": "DE-GBA-2023-04-01-D-915-CL02",
+      "level": 2,
+      "category": "source_discrepancy",
+      "action": "warning",
+      "issue": "Pooled baseline PGIS values",
+      "note": "The printed pooled baseline means appear inconsistent with the trial baseline means and sample sizes.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "field_paths": [
+        "/additional_evidence/0/endpoints"
+      ],
+      "handling": "Kept all printed means without recalculation."
+    },
+    {
+      "id": "DE-GBA-2023-04-01-D-915-CL03",
+      "level": 2,
+      "category": "source_discrepancy",
+      "action": "warning",
+      "issue": "PRIME responder counts",
+      "note": "PRIME week 24 worst itch responses differ between the decision (48 versus 19) and publication (45 versus 14). The article also counted certain rescue or prohibited treatments as failures.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "source": "publication",
+          "locator": "Table 2 and statistical analysis"
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/endpoints"
+      ],
+      "handling": "Retained each analysis separately without assuming the precise cause of the difference."
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2023-04-01-D-915-CL01",
+      "DE-GBA-2023-04-01-D-915-CL02",
+      "DE-GBA-2023-04-01-D-915-CL03"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2023-04-01-D-915-R01"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/944/",
+      "sha256": "8dae3320ea21f17638d5a245477797b2510a6b5dc8550ed93064344b705305fe"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6205/2023-10-05_AM-RL-XII_Dupilumab_D-915_BAnz.pdf",
+      "sha256": "858180933e4e78b0552fed59ba9c993ff8c698901004408cdd3a32a557111dea",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9828/2023-10-05_AM-RL-XII_Dupilumab_D-915_TrG.pdf",
+      "sha256": "3db6b61f38b9cbe936403fadccb3518a44105cc12ff7499bbf80ea13154a145b",
+      "pages": 23
+    },
+    "publication": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10202800/",
+      "sha256": "faa0d7d38f9fb32548a4a19b928f4541dff7efc3f1501cb124e750e022eb0fe2",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

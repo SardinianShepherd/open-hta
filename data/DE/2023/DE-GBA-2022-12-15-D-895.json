@@ -1,0 +1,4906 @@
+{
+  "record_id": "DE-GBA-2022-12-15-D-895",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Brukinsa",
+    "indication": "Adults with previously untreated chronic lymphocytic leukaemia.",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 2,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Zanubrutinib",
+    "metadata_source": "procedure",
+    "brand": "Brukinsa",
+    "active_substance_de": "Zanubrutinib",
+    "company": "BeiGene Germany GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Eine Brukinsa-Monotherapie wird angewendet zur Behandlung erwachsener Patienten mit chronischer lymphatischer Leukämie (CLL).",
+    "decision_scope_de": "Eine Brukinsa-Monotherapie wird angewendet zur Behandlung erwachsener Patienten mit nicht vorbehandelter chronischer lymphatischer Leukämie (CLL).",
+    "authorisation_date": "2022-11-15",
+    "indication_extension_date": "2022-11-15",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Chronic lymphocytic leukaemia",
+    "regimen": "Zanubrutinib as monotherapy",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": "Previously untreated",
+    "population": "Adults with previously untreated chronic lymphocytic leukaemia."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-12-15-D-895",
+    "procedure_start": "2022-12-15",
+    "decision_date": "2023-06-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/6046/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Genetic risk factors and suitability for fludarabine, cyclophosphamide and rituximab"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to genetic risk factors and suitability for fludarabine, cyclophosphamide and rituximab.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          3
+        ]
+      }
+    ],
+    "target_population": "Adults with previously untreated chronic lymphocytic leukaemia.",
+    "group_ids": [
+      "DE-GBA-2022-12-15-D-895-01",
+      "DE-GBA-2022-12-15-D-895-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2022-12-15-D-895-01",
+      "label": "a",
+      "population": "Adults with previously untreated chronic lymphocytic leukaemia without genetic risk factors who are unsuitable for fludarabine, cyclophosphamide and rituximab (FCR) based on health status and comorbidities.",
+      "population_de": "Erwachsene mit nicht vorbehandelter chronischer lymphatischer Leukämie (CLL) ohne Vorliegen genetischer Risikofaktoren, die anhand ihres Allgemeinzustandes und ihrer Komorbiditäten nicht für eine Therapie mit FCR geeignet sind",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "amount": null,
+        "approximate": true,
+        "shared_estimate": {
+          "low": 3190,
+          "high": 3200,
+          "group_ids": [
+            "DE-GBA-2022-12-15-D-895-01",
+            "DE-GBA-2022-12-15-D-895-02"
+          ]
+        },
+        "note": "The G-BA reports a combined statutory health insurance (GKV) estimate for these groups. Count the total once.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Ibrutinib",
+          "name_de": "Ibrutinib",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Ibrutinib in Kombination mit Rituximab oder Obinutuzumab",
+          "name_de": "Ibrutinib in Kombination mit Rituximab oder Obinutuzumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1",
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Fludarabin in Kombination mit Cyclophosphamid und Rituximab [FCR] (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und < 65 Jahren, die anhand ihres Allgemeinzustandes und ihrer Komorbiditäten für eine Therapie mit FCR geeignet sind)",
+          "name_de": "Fludarabin in Kombination mit Cyclophosphamid und Rituximab [FCR] (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und < 65 Jahren, die anhand ihres Allgemeinzustandes und ihrer Komorbiditäten für eine Therapie mit FCR geeignet sind)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Bendamustin in Kombination mit Rituximab (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und die entsprechend der obigen Kriterien nicht für eine Therapie mit FCR geeignet sind)",
+          "name_de": "Bendamustin in Kombination mit Rituximab (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und die entsprechend der obigen Kriterien nicht für eine Therapie mit FCR geeignet sind)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/4"
+          ]
+        },
+        {
+          "name": "Chlorambucil in Kombination mit Rituximab oder Obinutuzumab (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und die entsprechend der obigen Kriterien nicht für eine Therapie mit FCR geeignet sind)",
+          "name_de": "Chlorambucil in Kombination mit Rituximab oder Obinutuzumab (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und die entsprechend der obigen Kriterien nicht für eine Therapie mit FCR geeignet sind)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/5",
+            "/economic_evidence/0/comparator_cost/options/6"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "SEQUOIA"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA accepted the selected cohort 1 population from SEQUOIA as representative of patients eligible for bendamustine plus rituximab.",
+      "hta_conclusion": {
+        "extent": "minor",
+        "certainty_grade": "hint",
+        "rating_de": "Anhaltspunkt für einen geringen Zusatznutzen",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "comparator": "bendamustine plus rituximab"
+      },
+      "decision_basis": "The G-BA found a hint of minor added benefit over bendamustine plus rituximab. Fewer severe events and fewer discontinuations due to adverse events outweighed more bleeding and contusions. Open treatment increased bias for patient-reported outcomes and adverse-event discontinuations. Updated safety analyses improved comparability of observation times, but missing subgroup analyses prevented a full assessment of harms.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_OS"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in overall survival.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "PFS",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_PFS"
+          ],
+          "tag": "No rating impact",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA disagreed internally about the relevance of progression determined mainly from scans and laboratory tests. The result did not change the rating.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_FATIGUE",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_C30_FATIGUE"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in fatigue.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_NAUSEA_VOMITING",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_C30_NAUSEA_VOMITING"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in nausea and vomiting.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_PAIN",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_C30_PAIN"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in pain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_APPETITE",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_C30_APPETITE"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in appetite loss.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_DIARRHOEA",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_C30_DIARRHOEA"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in diarrhoea.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_DYSPNOEA",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_C30_DYSPNOEA"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in dyspnoea.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_INSOMNIA",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_C30_INSOMNIA"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in insomnia.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_CONSTIPATION",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_C30_CONSTIPATION"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in constipation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_GLOBAL",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_C30_GLOBAL"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in global health status.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_PHYSICAL",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_C30_PHYSICAL"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in physical functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_ROLE",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_C30_ROLE"
+          ],
+          "tag": "No rating impact",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "The isolated role-functioning benefit did not change the overall assessment of quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_COGNITIVE",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_C30_COGNITIVE"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in cognitive functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_EMOTIONAL",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_C30_EMOTIONAL"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in emotional functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_SOCIAL",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_C30_SOCIAL"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in social functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_EQ_5D_VAS"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in health status.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_AE"
+          ],
+          "tag": "No rating impact",
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA reported overall adverse events for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_SAE"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_SEVERE_AE"
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Fewer severe adverse events favoured zanubrutinib.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_AE_STOP"
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "The time to treatment discontinuation due to adverse events favoured zanubrutinib over approximately eight months.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "BLEEDING",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_BLEEDING"
+          ],
+          "tag": "Negative",
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated",
+          "agency_reason": "More bleeding events excluding laboratory findings occurred with zanubrutinib.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_BLEEDING",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_SEVERE_BLEEDING"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in severe bleeding events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_CARDIAC",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_SEVERE_CARDIAC"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in severe cardiac disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_INFECTIONS",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_SEVERE_INFECTIONS"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in severe infections and infestations.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "NAUSEA",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_NAUSEA"
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Fewer nausea events favoured zanubrutinib.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "CONTUSION",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_CONTUSION"
+          ],
+          "tag": "Negative",
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated",
+          "agency_reason": "More contusions occurred with zanubrutinib.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "HYPOTENSION",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_HYPOTENSION"
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Fewer hypotension events favoured zanubrutinib.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "FEVER",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_FEVER"
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Fewer fever events favoured zanubrutinib.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_BLOOD",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_SEVERE_BLOOD"
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Fewer severe blood and lymphatic disorders favoured zanubrutinib.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_INVESTIGATIONS",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_SEVERE_INVESTIGATIONS"
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Fewer severe investigation abnormalities favoured zanubrutinib.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "INFUSION_REACTION",
+          "evidence_id": "SEQUOIA",
+          "analysis_ids": [
+            "GBA_INFUSION_REACTION"
+          ],
+          "tag": "Not usable",
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated",
+          "agency_reason": "The G-BA considered the submitted infusion reaction analyses unsuitable.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "Severe events, discontinuations and the balance of specific adverse events favoured zanubrutinib."
+        ],
+        "limitations": [
+          "Open treatment increased bias for patient-reported outcomes and adverse-event discontinuations. Updated safety analyses improved comparability of observation times, but missing subgroup analyses prevented a full assessment of harms."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall survival (OS)",
+            "text": "Overall survival did not differ significantly.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Progression-free survival (PFS)",
+            "text": "Zanubrutinib prolonged progression-free survival. The G-BA considered deaths separately. Progression was assessed mainly through scans and blood tests, which may detect changes before patients notice symptoms. Members differed on how much this mattered to patients. The finding did not change the rating.",
+            "endpoint_codes": [
+              "PFS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Symptoms and health status",
+            "text": "None of the eight QLQ-C30 symptoms or the EQ-5D health status score showed a significant difference in time to deterioration.",
+            "endpoint_codes": [
+              "C30_FATIGUE",
+              "C30_NAUSEA_VOMITING",
+              "C30_PAIN",
+              "C30_APPETITE",
+              "C30_DIARRHOEA",
+              "C30_DYSPNOEA",
+              "C30_INSOMNIA",
+              "C30_CONSTIPATION",
+              "EQ_5D_VAS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Health-related quality of life",
+            "text": "Role functioning deteriorated later with zanubrutinib. This was the only significant result across the six QLQ-C30 quality-of-life measures. The G-BA found no overall advantage.",
+            "endpoint_codes": [
+              "C30_GLOBAL",
+              "C30_PHYSICAL",
+              "C30_ROLE",
+              "C30_COGNITIVE",
+              "C30_EMOTIONAL",
+              "C30_SOCIAL"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall safety and treatment discontinuation",
+            "text": "Severe events occurred in 56.7% versus 81.2%. Time to discontinuation because of adverse events also favoured zanubrutinib, although fixed-duration control therapy limited interpretation to about eight months. Serious events showed no significant difference.",
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Bleeding and other specific adverse events",
+            "text": "Bleeding and contusions were more frequent on zanubrutinib. Severe bleeding showed no significant difference. Nausea, low blood pressure, fever, severe blood disorders and severe investigation abnormalities were less frequent. Infusion reaction analyses were unsuitable.",
+            "endpoint_codes": [
+              "BLEEDING",
+              "SEVERE_BLEEDING",
+              "SEVERE_CARDIAC",
+              "SEVERE_INFECTIONS",
+              "NAUSEA",
+              "CONTUSION",
+              "HYPOTENSION",
+              "FEVER",
+              "SEVERE_BLOOD",
+              "SEVERE_INVESTIGATIONS",
+              "INFUSION_REACTION"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Observation time and missing subgroup analyses",
+            "text": "Open treatment increased bias for patient-reported outcomes and adverse-event discontinuations. Updated safety analyses improved comparability of observation times, but missing subgroup analyses prevented a full assessment of harms.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "- Ibrutinib oder - Ibrutinib in Kombination mit Rituximab oder Obinutuzumab oder - Fludarabin in Kombination mit Cyclophosphamid und Rituximab [FCR] (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und < 65 Jahren, die anhand ihres Allgemeinzustandes und ihrer Komorbiditäten für eine Therapie mit FCR geeignet sind) oder - Bendamustin in Kombination mit Rituximab (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und die entsprechend der obigen Kriterien nicht für eine Therapie mit FCR geeignet sind) oder - Chlorambucil in Kombination mit Rituximab oder Obinutuzumab (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und die entsprechend der obigen Kriterien nicht für eine Therapie mit FCR geeignet sind)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2022-12-15-D-895-02",
+      "label": "b",
+      "population": "Adults with previously untreated chronic lymphocytic leukaemia who are suitable for FCR without genetic risk factors, or who have genetic risk factors.",
+      "population_de": "Erwachsene mit nicht vorbehandelter chronischer lymphatischer Leukämie (CLL) ohne Vorliegen genetischer Risikofaktoren, die anhand ihres Allgemeinzustandes und ihrer Komorbiditäten für eine Therapie mit FCR geeignet sind und Erwachsene mit nicht vorbehandelter chronischer lymphatischer Leukämie (CLL) mit genetischen Risikofaktoren",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "amount": null,
+        "approximate": true,
+        "shared_estimate": {
+          "low": 3190,
+          "high": 3200,
+          "group_ids": [
+            "DE-GBA-2022-12-15-D-895-01",
+            "DE-GBA-2022-12-15-D-895-02"
+          ]
+        },
+        "note": "The G-BA reports a combined statutory health insurance (GKV) estimate for these groups. Count the total once.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Ibrutinib",
+          "name_de": "Ibrutinib",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Ibrutinib in Kombination mit Rituximab oder Obinutuzumab",
+          "name_de": "Ibrutinib in Kombination mit Rituximab oder Obinutuzumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1",
+            "/economic_evidence/1/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Fludarabin in Kombination mit Cyclophosphamid und Rituximab [FCR] (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und < 65 Jahren, die anhand ihres Allgemeinzustandes und ihrer Komorbiditäten für eine Therapie mit FCR geeignet sind)",
+          "name_de": "Fludarabin in Kombination mit Cyclophosphamid und Rituximab [FCR] (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und < 65 Jahren, die anhand ihres Allgemeinzustandes und ihrer Komorbiditäten für eine Therapie mit FCR geeignet sind)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Bendamustin in Kombination mit Rituximab (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und die entsprechend der obigen Kriterien nicht für eine Therapie mit FCR geeignet sind)",
+          "name_de": "Bendamustin in Kombination mit Rituximab (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und die entsprechend der obigen Kriterien nicht für eine Therapie mit FCR geeignet sind)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/4"
+          ]
+        },
+        {
+          "name": "Chlorambucil in Kombination mit Rituximab oder Obinutuzumab (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und die entsprechend der obigen Kriterien nicht für eine Therapie mit FCR geeignet sind)",
+          "name_de": "Chlorambucil in Kombination mit Rituximab oder Obinutuzumab (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und die entsprechend der obigen Kriterien nicht für eine Therapie mit FCR geeignet sind)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/5",
+            "/economic_evidence/1/comparator_cost/options/6"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The sponsor submitted no data for people eligible for FCR without genetic risk factors or those with genetic risk factors.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "comparator": "ibrutinib alone or with rituximab or obinutuzumab, or FCR when eligible (under 65 years and without genetic risk factors)"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of zanubrutinib compared with ibrutinib alone or with rituximab or obinutuzumab, or FCR when eligible (under 65 years and without genetic risk factors). The sponsor submitted no data for people eligible for FCR without genetic risk factors or those with genetic risk factors.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "The sponsor submitted no data for people eligible for FCR without genetic risk factors or those with genetic risk factors."
+        ],
+        "limitations": [
+          "The sponsor submitted no data for people eligible for FCR without genetic risk factors or those with genetic risk factors."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence in the remaining first-line population",
+            "text": "The sponsor submitted no data for people eligible for FCR without genetic risk factors or those with genetic risk factors.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "- Ibrutinib oder - Ibrutinib in Kombination mit Rituximab oder Obinutuzumab oder - Fludarabin in Kombination mit Cyclophosphamid und Rituximab [FCR] (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und < 65 Jahren, die anhand ihres Allgemeinzustandes und ihrer Komorbiditäten für eine Therapie mit FCR geeignet sind) oder - Bendamustin in Kombination mit Rituximab (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und die entsprechend der obigen Kriterien nicht für eine Therapie mit FCR geeignet sind) oder - Chlorambucil in Kombination mit Rituximab oder Obinutuzumab (nur für Patientinnen und Patienten ohne Vorliegen genetischer Risikofaktoren und die entsprechend der obigen Kriterien nicht für eine Therapie mit FCR geeignet sind)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The sponsor submitted no data for people eligible for FCR without genetic risk factors or those with genetic risk factors.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "SEQUOIA",
+      "group_ids": [
+        "DE-GBA-2022-12-15-D-895-01"
+      ],
+      "role": "Group a only. Direct randomised comparison in a subset of cohort 1.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "open-label",
+        "population": "Previously untreated patients in cohort 1 without del(17p).",
+        "eligibility": "Age ≥65 or younger with CIRS >6, creatinine clearance <70 mL/min or serious or recurrent infections in the prior two years.",
+        "interventions": [
+          "Zanubrutinib"
+        ],
+        "trial_control_arms": [
+          "Bendamustine plus rituximab"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "analysis_sets": "The relevant subset excluded TP53 mutations and required mutated IGHV. It comprised 104 versus 106 patients. The safety analysis included 104 versus 101.",
+        "timing": "Continuous zanubrutinib until progression, toxicity, withdrawal or trial end versus at most six 28-day cycles of bendamustine plus rituximab. Ongoing at assessment. Data cuts on 7 May and 7 September 2021 and 7 March 2022. The G-BA used the last.",
+        "data_cutoff": "2022-03-07",
+        "safety_follow_up": "Supplementary analyses through 30 days after the last zanubrutinib dose or 90 days after the last control dose, or until progression if later. Discontinuations interpretable for about eight months only.",
+        "randomised_n": 479,
+        "randomised_by_arm": [
+          {
+            "arm": "Zanubrutinib",
+            "n": 241
+          },
+          {
+            "arm": "Bendamustine plus rituximab",
+            "n": 238
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/35810754/",
+        "doi": "10.1016/s1470-2045(22)00293-5",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "35810754",
+        "registry": "https://clinicaltrials.gov/study/NCT03336333"
+      },
+      "primary_endpoints": [
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "OS",
+        "Symptoms",
+        "HRQOL",
+        "Safety"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_OS",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 4, Gesamtüberleben (row 4.1.6)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to death from any cause.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. 6 (5,8)",
+                  "n": 104,
+                  "events": 6,
+                  "percent": 5.8,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "n. e. 10 (9,4)",
+                  "n": 106,
+                  "events": 10,
+                  "percent": 9.4,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,54 [0,20; 1,49] 0,113",
+                  "measure": "HR",
+                  "estimate": 0.54,
+                  "ci95": [
+                    0.2,
+                    1.49
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.113
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "source_endpoint": "Gesamtüberleben",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Independent review, median not reached in either group",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine and rituximab",
+              "population": "Randomized groups A and B without del(17p)",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 241,
+                  "median": "not reached"
+                },
+                "comparator": {
+                  "n": 238,
+                  "median": "not reached",
+                  "median_ci95_note": "Unreported bound was not estimable or not reached.",
+                  "median_ci95": [
+                    28.1,
+                    null
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.42,
+                  "ci95": [
+                    0.28,
+                    0.63
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.0001
+                }
+              },
+              "id": "PUB-63-63-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35810754/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Median follow-up 26.2 months. No calendar cutoff in abstract."
+            },
+            {
+              "id": "GBA_PFS",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 4, Progressionsfreies Überleben (row 4.2.14)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time from randomisation to progression or death, whichever came first.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [n. e.; n. e.] 13 (12,5)",
+                  "n": 104,
+                  "events": 13,
+                  "percent": 12.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    null,
+                    null
+                  ],
+                  "median_ci95_lower_status": "not_reached",
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "44,0 [39,2; n. e.] 29 (27,4)",
+                  "n": 106,
+                  "events": 29,
+                  "percent": 27.4,
+                  "median": 44.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    39.2,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,37 [0,19; 0,70] 0,0009",
+                  "measure": "HR",
+                  "estimate": 0.37,
+                  "ci95": [
+                    0.19,
+                    0.7
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0009
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "source_endpoint": "Progressionsfreies Überleben",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "C30_FATIGUE",
+          "label": "Fatigue",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_FATIGUE",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 4, Fatigue (row 4.2.16)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first deterioration in fatigue, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "19,4 [11,2; 30,8] 58 (55,8)",
+                  "n": 104,
+                  "events": 58,
+                  "percent": 55.8,
+                  "median": 19.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.2,
+                    30.8
+                  ]
+                },
+                "comparator": {
+                  "text": "11,1 [5,9; 33,2] 48 (45,3)",
+                  "n": 106,
+                  "events": 48,
+                  "percent": 45.3,
+                  "median": 11.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.9,
+                    33.2
+                  ]
+                },
+                "effect": {
+                  "text": "0,85 [0,58; 1,25] 0,415",
+                  "measure": "HR",
+                  "estimate": 0.85,
+                  "ci95": [
+                    0.58,
+                    1.25
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.415
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "source_endpoint": "Fatigue",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Fatigue",
+          "definition": "Time to first deterioration in fatigue, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_NAUSEA_VOMITING",
+          "label": "Nausea and vomiting",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_NAUSEA_VOMITING",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 4, Übelkeit und Erbrechen (row 4.2.17)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first deterioration in nausea and vomiting, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. 30 (28,8)",
+                  "n": 104,
+                  "events": 30,
+                  "percent": 28.8,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "n. e. [38,9; n. b.] 27 (25,5)",
+                  "n": 106,
+                  "events": 27,
+                  "percent": 25.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    38.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,83 [0,49; 1,40] 0,491",
+                  "measure": "HR",
+                  "estimate": 0.83,
+                  "ci95": [
+                    0.49,
+                    1.4
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.491
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "source_endpoint": "Übelkeit und Erbrechen",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Übelkeit und Erbrechen",
+          "definition": "Time to first deterioration in nausea and vomiting, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_PAIN",
+          "label": "Pain",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_PAIN",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 5, Schmerzen (row 5.1.13)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first deterioration in pain, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "11,6 [5,9; 19,7] 64 (61,5)",
+                  "n": 104,
+                  "events": 64,
+                  "percent": 61.5,
+                  "median": 11.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.9,
+                    19.7
+                  ]
+                },
+                "comparator": {
+                  "text": "12,2 [8,4; 22,2] 49 (46,2)",
+                  "n": 106,
+                  "events": 49,
+                  "percent": 46.2,
+                  "median": 12.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.4,
+                    22.2
+                  ]
+                },
+                "effect": {
+                  "text": "1,12 [0,77; 1,63] 0,541",
+                  "measure": "HR",
+                  "estimate": 1.12,
+                  "ci95": [
+                    0.77,
+                    1.63
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.541
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "source_endpoint": "Schmerzen",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Schmerzen",
+          "definition": "Time to first deterioration in pain, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_APPETITE",
+          "label": "Appetite loss",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_APPETITE",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 5, Appetitverlust (row 5.1.14)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first deterioration in appetite loss, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [36,3; n. b.] 33 (31,7)",
+                  "n": 104,
+                  "events": 33,
+                  "percent": 31.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    36.3,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. [30,7; n. b.] 31 (29,2)",
+                  "n": 106,
+                  "events": 31,
+                  "percent": 29.2,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    30.7,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,75 [0,46; 1,23] 0,253",
+                  "measure": "HR",
+                  "estimate": 0.75,
+                  "ci95": [
+                    0.46,
+                    1.23
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.253
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "source_endpoint": "Appetitverlust",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Appetitverlust",
+          "definition": "Time to first deterioration in appetite loss, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_DIARRHOEA",
+          "label": "Diarrhoea",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_DIARRHOEA",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 5, Diarrhö (row 5.1.15)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first deterioration in diarrhoea, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "39,3 [33,4; n. b.] 37 (35,6)",
+                  "n": 104,
+                  "events": 37,
+                  "percent": 35.6,
+                  "median": 39.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    33.4,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. [21,7; n. b.] 32 (30,2)",
+                  "n": 106,
+                  "events": 32,
+                  "percent": 30.2,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    21.7,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,90 [0,56; 1,44] 0,655",
+                  "measure": "HR",
+                  "estimate": 0.9,
+                  "ci95": [
+                    0.56,
+                    1.44
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.655
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "source_endpoint": "Diarrhö",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Diarrhö",
+          "definition": "Time to first deterioration in diarrhoea, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_DYSPNOEA",
+          "label": "Dyspnoea",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_DYSPNOEA",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 5, Dyspnoe (row 5.1.16)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first deterioration in dyspnoea, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [25,1; n. b.] 42 (40,4)",
+                  "n": 104,
+                  "events": 42,
+                  "percent": 40.4,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    25.1,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. [33,3; n. b.] 30 (28,3)",
+                  "n": 106,
+                  "events": 30,
+                  "percent": 28.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    33.3,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "1,13 [0,71; 1,80] 0,617",
+                  "measure": "HR",
+                  "estimate": 1.13,
+                  "ci95": [
+                    0.71,
+                    1.8
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.617
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "source_endpoint": "Dyspnoe",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Dyspnoe",
+          "definition": "Time to first deterioration in dyspnoea, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_INSOMNIA",
+          "label": "Insomnia",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_INSOMNIA",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 5, Schlaflosigkeit (row 5.1.17)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first deterioration in insomnia, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "30,5 [16,9; n. b.] 49 (47,1)",
+                  "n": 104,
+                  "events": 49,
+                  "percent": 47.1,
+                  "median": 30.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    16.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "39,3 [21,8; n. b.] 35 (33,0)",
+                  "n": 106,
+                  "events": 35,
+                  "percent": 33.0,
+                  "median": 39.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    21.8,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "1,06 [0,69; 1,64] 0,790",
+                  "measure": "HR",
+                  "estimate": 1.06,
+                  "ci95": [
+                    0.69,
+                    1.64
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.79
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "source_endpoint": "Schlaflosigkeit",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Schlaflosigkeit",
+          "definition": "Time to first deterioration in insomnia, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_CONSTIPATION",
+          "label": "Constipation",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_CONSTIPATION",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 5, Obstipation (row 5.1.18)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first deterioration in constipation, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [36,0; n. b.] 35 (33,7)",
+                  "n": 104,
+                  "events": 35,
+                  "percent": 33.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    36.0,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. [27,7; n. b.] 29 (27,4)",
+                  "n": 106,
+                  "events": 29,
+                  "percent": 27.4,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    27.7,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,95 [0,58; 1,55] 0,827",
+                  "measure": "HR",
+                  "estimate": 0.95,
+                  "ci95": [
+                    0.58,
+                    1.55
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.827
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "source_endpoint": "Obstipation",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Obstipation",
+          "definition": "Time to first deterioration in constipation, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_GLOBAL",
+          "label": "Global health status",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_GLOBAL",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 6, allgemeiner Gesundheits- zustand (row 6.1.14)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first deterioration in global health status, decrease ≥10 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "30,8 [14,1; n. b.] 50 (48,1)",
+                  "n": 104,
+                  "events": 50,
+                  "percent": 48.1,
+                  "median": 30.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    14.1,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "33,1 [8,4; n. b.] 42 (39,6)",
+                  "n": 106,
+                  "events": 42,
+                  "percent": 39.6,
+                  "median": 33.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.4,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,91 [0,60; 1,37] 0,640",
+                  "measure": "HR",
+                  "estimate": 0.91,
+                  "ci95": [
+                    0.6,
+                    1.37
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.64
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "source_endpoint": "allgemeiner Gesundheits- zustand",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "allgemeiner Gesundheits- zustand",
+          "definition": "Time to first deterioration in global health status, decrease ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_PHYSICAL",
+          "label": "Physical functioning",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_PHYSICAL",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 6, physische Funktion (row 6.1.15)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first deterioration in physical functioning, decrease ≥10 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "38,9 [33,3; n. b.] 38 (36,5)",
+                  "n": 104,
+                  "events": 38,
+                  "percent": 36.5,
+                  "median": 38.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    33.3,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. [19,6; n. b.] 32 (30,2)",
+                  "n": 106,
+                  "events": 32,
+                  "percent": 30.2,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    19.6,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,84 [0,52; 1,34] 0,461",
+                  "measure": "HR",
+                  "estimate": 0.84,
+                  "ci95": [
+                    0.52,
+                    1.34
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.461
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "source_endpoint": "physische Funktion",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "physische Funktion",
+          "definition": "Time to first deterioration in physical functioning, decrease ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_ROLE",
+          "label": "Role functioning",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_ROLE",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 6, Rollenfunktion (row 6.1.16)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first deterioration in role functioning, decrease ≥10 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "33,7 [22,2; n. b.] 46 (44,2)",
+                  "n": 104,
+                  "events": 46,
+                  "percent": 44.2,
+                  "median": 33.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    22.2,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "16,4 [8,3; 28,3] 48 (45,3)",
+                  "n": 106,
+                  "events": 48,
+                  "percent": 45.3,
+                  "median": 16.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.3,
+                    28.3
+                  ]
+                },
+                "effect": {
+                  "text": "0,61 [0,41; 0,92] 0,016 AD: + 17,3 Monate",
+                  "measure": "HR",
+                  "estimate": 0.61,
+                  "ci95": [
+                    0.41,
+                    0.92
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.016,
+                  "absolute_difference": 17.3,
+                  "absolute_difference_unit": "months"
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "source_endpoint": "Rollenfunktion",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Rollenfunktion",
+          "definition": "Time to first deterioration in role functioning, decrease ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_COGNITIVE",
+          "label": "Cognitive functioning",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_COGNITIVE",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 6, kognitive Funktion (row 6.1.17)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first deterioration in cognitive functioning, decrease ≥10 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "16,6 [10,3; 20,1] 63 (60,6)",
+                  "n": 104,
+                  "events": 63,
+                  "percent": 60.6,
+                  "median": 16.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    10.3,
+                    20.1
+                  ]
+                },
+                "comparator": {
+                  "text": "14,2 [11,6; 24,9] 46 (43,4)",
+                  "n": 106,
+                  "events": 46,
+                  "percent": 43.4,
+                  "median": 14.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.6,
+                    24.9
+                  ]
+                },
+                "effect": {
+                  "text": "1,15 [0,79; 1,68] 0,478",
+                  "measure": "HR",
+                  "estimate": 1.15,
+                  "ci95": [
+                    0.79,
+                    1.68
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.478
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "source_endpoint": "kognitive Funktion",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "kognitive Funktion",
+          "definition": "Time to first deterioration in cognitive functioning, decrease ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_EMOTIONAL",
+          "label": "Emotional functioning",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_EMOTIONAL",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 6, emotionale Funktion (row 6.1.18)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first deterioration in emotional functioning, decrease ≥10 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [33,2; n. b.] 38 (36,5)",
+                  "n": 104,
+                  "events": 38,
+                  "percent": 36.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    33.2,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. [22,2; n. b.] 33 (31,1)",
+                  "n": 106,
+                  "events": 33,
+                  "percent": 31.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    22.2,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,91 [0,57; 1,45] 0,693",
+                  "measure": "HR",
+                  "estimate": 0.91,
+                  "ci95": [
+                    0.57,
+                    1.45
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.693
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "source_endpoint": "emotionale Funktion",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "emotionale Funktion",
+          "definition": "Time to first deterioration in emotional functioning, decrease ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_SOCIAL",
+          "label": "Social functioning",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_SOCIAL",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 6, soziale Funktion (row 6.1.19)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first deterioration in social functioning, decrease ≥10 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "30,8 [17,3; n. b.] 49 (47,1)",
+                  "n": 104,
+                  "events": 49,
+                  "percent": 47.1,
+                  "median": 30.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    17.3,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "14,2 [6,6; 30,6] 48 (45,3)",
+                  "n": 106,
+                  "events": 48,
+                  "percent": 45.3,
+                  "median": 14.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.6,
+                    30.6
+                  ]
+                },
+                "effect": {
+                  "text": "0,69 [0,46; 1,03] 0,070",
+                  "measure": "HR",
+                  "estimate": 0.69,
+                  "ci95": [
+                    0.46,
+                    1.03
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.07
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "source_endpoint": "soziale Funktion",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "soziale Funktion",
+          "definition": "Time to first deterioration in social functioning, decrease ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_EQ_5D_VAS",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 5, EQ-5D VASd (row 5.1.20)",
+              "population": "SEQUOIA cohort 1 subset with mutated IGHV and no TP53 mutation.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to first decrease of ≥15 points from baseline.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [38,9; n. b.] 34 (32,7)",
+                  "n": 104,
+                  "events": 34,
+                  "percent": 32.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    38.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. 22 (20,8)",
+                  "n": 106,
+                  "events": 22,
+                  "percent": 20.8,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "1,24 [0,72; 2,12] 0,431",
+                  "measure": "HR",
+                  "estimate": 1.24,
+                  "ci95": [
+                    0.72,
+                    2.12
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.431
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "source_endpoint": "EQ-5D VASd",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=5"
+            }
+          ],
+          "instrument": "EQ-5D VAS"
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_AE",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 7, Unerwünschte Ereignisse gesamt (row 7.1.14)",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Any adverse event",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "101 (97,1)",
+                  "n": 104,
+                  "events": 101,
+                  "percent": 97.1
+                },
+                "comparator": {
+                  "text": "98 (97,0)",
+                  "n": 101,
+                  "events": 98,
+                  "percent": 97.0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Unerwünschte Ereignisse gesamt",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Serious adverse event",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine and rituximab",
+              "population": "Treated patients in randomized groups",
+              "locator": "Abstract",
+              "data": {
+                "intervention": {
+                  "n": 240,
+                  "events": 88,
+                  "percent": 37
+                },
+                "comparator": {
+                  "n": 227,
+                  "events": 113,
+                  "percent": 50
+                }
+              },
+              "id": "PUB-63-63-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35810754/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Median follow-up 26.2 months. No calendar cutoff in abstract."
+            },
+            {
+              "id": "GBA_SAE",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 7, Schwerwiegende unerwünschte Ereignisse (row 7.1.16)",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Serious adverse events",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "50 (48,1)",
+                  "n": 104,
+                  "events": 50,
+                  "percent": 48.1
+                },
+                "comparator": {
+                  "text": "49 (48,5)",
+                  "n": 101,
+                  "events": 49,
+                  "percent": 48.5
+                },
+                "effect": {
+                  "text": "0,99 [0,75; 1,32] > 0,999",
+                  "measure": "RR",
+                  "estimate": 0.99,
+                  "ci95": [
+                    0.75,
+                    1.32
+                  ],
+                  "p_operator": ">",
+                  "p_value": 0.999
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Schwerwiegende unerwünschte Ereignisse",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_SEVERE_AE",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 7, Schwere unerwünschte Ereignisse (row 7.1.18)",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "CTCAE grade ≥3",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "59 (56,7)",
+                  "n": 104,
+                  "events": 59,
+                  "percent": 56.7
+                },
+                "comparator": {
+                  "text": "82 (81,2)",
+                  "n": 101,
+                  "events": 82,
+                  "percent": 81.2
+                },
+                "effect": {
+                  "text": "0,70 [0,58; 0,85] < 0,001 AD: 15,6 %",
+                  "measure": "RR",
+                  "estimate": 0.7,
+                  "ci95": [
+                    0.58,
+                    0.85
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "absolute_difference": 15.6,
+                  "absolute_difference_unit": "percentage_points"
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Schwere unerwünschte Ereignisse",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_AE_STOP",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 7, Therapieabbrüche aufgrund von unerwünschten Ereignissen (row 7.1.20)",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Time to discontinuation due to adverse events. The fixed control duration limits interpretation to the first eight months.",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [44,1; n. b.] 10 (9,6)",
+                  "n": 104,
+                  "events": 10,
+                  "percent": 9.6,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    44.1,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. 14 (13,9)",
+                  "n": 101,
+                  "events": 14,
+                  "percent": 13.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "HR: 0,06 [0,01; 0,48] < 0,001 AD: 4,3 %",
+                  "measure": "HR",
+                  "estimate": 0.06,
+                  "ci95": [
+                    0.01,
+                    0.48
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "absolute_difference": 4.3,
+                  "absolute_difference_unit": "percentage_points"
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "BLEEDING",
+          "label": "Bleeding events excluding laboratory findings",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_BLEEDING",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 7, Blutungen (SMQf, UEs) (row 7.1.22)",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Bleeding events excluding laboratory findings",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "53 (51,0)",
+                  "n": 104,
+                  "events": 53,
+                  "percent": 51.0
+                },
+                "comparator": {
+                  "text": "12 (11,9)",
+                  "n": 101,
+                  "events": 12,
+                  "percent": 11.9
+                },
+                "effect": {
+                  "text": "4,29 [2,44; 7,54] < 0,001 AD: 39,1 %",
+                  "measure": "RR",
+                  "estimate": 4.29,
+                  "ci95": [
+                    2.44,
+                    7.54
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "absolute_difference": 39.1,
+                  "absolute_difference_unit": "percentage_points"
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Blutungen (SMQf, UEs)",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Blutungen (SMQf, UEs)",
+          "definition": "Bleeding events excluding laboratory findings"
+        },
+        {
+          "code": "SEVERE_BLEEDING",
+          "label": "Severe bleeding events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_SEVERE_BLEEDING",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 7, Blutungen (SMQf, schwere UEs (CTCAE-Grad ≥ 3)) (row 7.1.23)",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Severe bleeding events",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "4 (3,8)",
+                  "n": 104,
+                  "events": 4,
+                  "percent": 3.8
+                },
+                "comparator": {
+                  "text": "1 (1,0)",
+                  "n": 101,
+                  "events": 1,
+                  "percent": 1.0
+                },
+                "effect": {
+                  "text": "3,88 [0,44; 34,16] 0,245",
+                  "measure": "RR",
+                  "estimate": 3.88,
+                  "ci95": [
+                    0.44,
+                    34.16
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.245
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Blutungen (SMQf, schwere UEs (CTCAE-Grad ≥ 3))",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Blutungen (SMQf, schwere UEs (CTCAE-Grad ≥ 3))",
+          "definition": "Severe bleeding events"
+        },
+        {
+          "code": "SEVERE_CARDIAC",
+          "label": "Severe cardiac disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_SEVERE_CARDIAC",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 7, Herzerkrankungen (SOC, schwere UEs (CTCAE-Grad ≥ 3)) (row 7.1.24)",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Severe cardiac disorders",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "8 (7,7)",
+                  "n": 104,
+                  "events": 8,
+                  "percent": 7.7
+                },
+                "comparator": {
+                  "text": "4 (4,0)",
+                  "n": 101,
+                  "events": 4,
+                  "percent": 4.0
+                },
+                "effect": {
+                  "text": "1,94 [0,60; 6,25] 0,269",
+                  "measure": "RR",
+                  "estimate": 1.94,
+                  "ci95": [
+                    0.6,
+                    6.25
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.269
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Herzerkrankungen (SOC, schwere UEs (CTCAE-Grad ≥ 3))",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Herzerkrankungen (SOC, schwere UEs (CTCAE-Grad ≥ 3))",
+          "definition": "Severe cardiac disorders"
+        },
+        {
+          "code": "SEVERE_INFECTIONS",
+          "label": "Severe infections and infestations",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_SEVERE_INFECTIONS",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 7, Infektionen und parasitäre Erkrankungen (SOC, schwere UEs (CTCAE-Grad ≥ 3)) (row 7.1.25)",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Severe infections and infestations",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "22 (21,2)",
+                  "n": 104,
+                  "events": 22,
+                  "percent": 21.2
+                },
+                "comparator": {
+                  "text": "20 (19,8)",
+                  "n": 101,
+                  "events": 20,
+                  "percent": 19.8
+                },
+                "effect": {
+                  "text": "1,07 [0,62; 1,83] 0,848",
+                  "measure": "RR",
+                  "estimate": 1.07,
+                  "ci95": [
+                    0.62,
+                    1.83
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.848
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Infektionen und parasitäre Erkrankungen (SOC, schwere UEs (CTCAE-Grad ≥ 3))",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Infektionen und parasitäre Erkrankungen (SOC, schwere UEs (CTCAE-Grad ≥ 3))",
+          "definition": "Severe infections and infestations"
+        },
+        {
+          "code": "NAUSEA",
+          "label": "Nausea events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_NAUSEA",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 8, Übelkeit (PT, UEs) (row 8.1.13)",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Nausea events",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "13 (12,5)",
+                  "n": 104,
+                  "events": 13,
+                  "percent": 12.5
+                },
+                "comparator": {
+                  "text": "34 (33,7)",
+                  "n": 101,
+                  "events": 34,
+                  "percent": 33.7
+                },
+                "effect": {
+                  "text": "0,37 [0,21; 0,66] < 0,001",
+                  "measure": "RR",
+                  "estimate": 0.37,
+                  "ci95": [
+                    0.21,
+                    0.66
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Übelkeit (PT, UEs)",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Übelkeit (PT, UEs)",
+          "definition": "Nausea events"
+        },
+        {
+          "code": "CONTUSION",
+          "label": "Contusions",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_CONTUSION",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 8, Kontusion (PT, UEs) (row 8.1.14)",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Contusions",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "27 (26,0)",
+                  "n": 104,
+                  "events": 27,
+                  "percent": 26.0
+                },
+                "comparator": {
+                  "text": "4 (4,0)",
+                  "n": 101,
+                  "events": 4,
+                  "percent": 4.0
+                },
+                "effect": {
+                  "text": "6,56 [2,38; 18,07] < 0,001",
+                  "measure": "RR",
+                  "estimate": 6.56,
+                  "ci95": [
+                    2.38,
+                    18.07
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Kontusion (PT, UEs)",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Kontusion (PT, UEs)",
+          "definition": "Contusions"
+        },
+        {
+          "code": "HYPOTENSION",
+          "label": "Hypotension events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_HYPOTENSION",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 8, Hypotonie (PT, UEs) (row 8.1.15)",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Hypotension events",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "3 (2,9)",
+                  "n": 104,
+                  "events": 3,
+                  "percent": 2.9
+                },
+                "comparator": {
+                  "text": "14 (13,9)",
+                  "n": 101,
+                  "events": 14,
+                  "percent": 13.9
+                },
+                "effect": {
+                  "text": "0,21 [0,06; 0,70] 0,005",
+                  "measure": "RR",
+                  "estimate": 0.21,
+                  "ci95": [
+                    0.06,
+                    0.7
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.005
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Hypotonie (PT, UEs)",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Hypotonie (PT, UEs)",
+          "definition": "Hypotension events"
+        },
+        {
+          "code": "FEVER",
+          "label": "Fever events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_FEVER",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 8, Fieber (PT, UEs) (row 8.1.16)",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Fever events",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "1 (1,0)",
+                  "n": 104,
+                  "events": 1,
+                  "percent": 1.0
+                },
+                "comparator": {
+                  "text": "9 (8,9)",
+                  "n": 101,
+                  "events": 9,
+                  "percent": 8.9
+                },
+                "effect": {
+                  "text": "0,11 [0,01; 0,84] 0,008",
+                  "measure": "RR",
+                  "estimate": 0.11,
+                  "ci95": [
+                    0.01,
+                    0.84
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.008
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Fieber (PT, UEs)",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Fieber (PT, UEs)",
+          "definition": "Fever events"
+        },
+        {
+          "code": "SEVERE_BLOOD",
+          "label": "Severe blood and lymphatic disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_SEVERE_BLOOD",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 8, Erkrankungen des Blutes und des Lymphsystems (SOC, schwere UEs (CTCAE- Grad ≥ 3)) (row 8.1.17)",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Severe blood and lymphatic disorders",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "17 (16,3)",
+                  "n": 104,
+                  "events": 17,
+                  "percent": 16.3
+                },
+                "comparator": {
+                  "text": "42 (41,6)",
+                  "n": 101,
+                  "events": 42,
+                  "percent": 41.6
+                },
+                "effect": {
+                  "text": "0,39 [0,24; 0,64] < 0,001",
+                  "measure": "RR",
+                  "estimate": 0.39,
+                  "ci95": [
+                    0.24,
+                    0.64
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Erkrankungen des Blutes und des Lymphsystems (SOC, schwere UEs (CTCAE- Grad ≥ 3))",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Erkrankungen des Blutes und des Lymphsystems (SOC, schwere UEs (CTCAE- Grad ≥ 3))",
+          "definition": "Severe blood and lymphatic disorders"
+        },
+        {
+          "code": "SEVERE_INVESTIGATIONS",
+          "label": "Severe investigation abnormalities",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_SEVERE_INVESTIGATIONS",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 8, Untersuchungen (SOC, schwere UEs (CTCAE- Grad ≥ 3)) (row 8.1.18)",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Severe investigation abnormalities",
+              "data_cutoff": "2022-03-07",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "6 (5,8)",
+                  "n": 104,
+                  "events": 6,
+                  "percent": 5.8
+                },
+                "comparator": {
+                  "text": "17 (16,8)",
+                  "n": 101,
+                  "events": 17,
+                  "percent": 16.8
+                },
+                "effect": {
+                  "text": "0,34 [0,14; 0,83] 0,012",
+                  "measure": "RR",
+                  "estimate": 0.34,
+                  "ci95": [
+                    0.14,
+                    0.83
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.012
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Untersuchungen (SOC, schwere UEs (CTCAE- Grad ≥ 3))",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Untersuchungen (SOC, schwere UEs (CTCAE- Grad ≥ 3))",
+          "definition": "Severe investigation abnormalities"
+        },
+        {
+          "code": "INFUSION_REACTION",
+          "label": "Infusion-related reactions",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_INFUSION_REACTION",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-895-01"
+              ],
+              "locator": "Decision p. 7, Reaktion im Zusammen- hang mit einer Infusion",
+              "population": "Treated patients in the relevant SEQUOIA subset.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine plus rituximab",
+              "measurement": "Infusion-related reactions",
+              "data_cutoff": "2022-03-07",
+              "status": "unusable",
+              "data": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Reaktion im Zusammen- hang mit einer Infusion",
+              "gap_reason": "The G-BA considered the submitted infusion reaction analyses unsuitable.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Reaktion im Zusammen- hang mit einer Infusion",
+          "definition": "Infusion-related reactions"
+        },
+        {
+          "code": "NEUT",
+          "label": "Neutropenia",
+          "section": "safety",
+          "code_status": "provisional",
+          "source_term": "Neutropenia",
+          "definition": "Grade ≥3 neutropenia",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade ≥3 neutropenia",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine and rituximab",
+              "population": "Treated patients in randomized groups",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 240,
+                  "events": 27,
+                  "percent": 11
+                },
+                "comparator": {
+                  "n": 227,
+                  "events": 116,
+                  "percent": 51
+                }
+              },
+              "id": "PUB-63-63-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35810754/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Median follow-up 26.2 months. No calendar cutoff in abstract."
+            }
+          ]
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Fatal adverse event",
+              "intervention": "Zanubrutinib",
+              "comparator": "Bendamustine and rituximab",
+              "population": "Treated patients in randomized groups",
+              "locator": "Abstract",
+              "data": {
+                "intervention": {
+                  "n": 240,
+                  "events": 11,
+                  "percent": 5
+                },
+                "comparator": {
+                  "n": 227,
+                  "events": 12,
+                  "percent": 5
+                }
+              },
+              "id": "PUB-63-63-04",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35810754/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Median follow-up 26.2 months. No calendar cutoff in abstract."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03336333",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review."
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-05-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Zanubrutinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "amount": 65843.2
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Ibrutinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Ibrutinib Monotherapie",
+            "amount": 73188.5
+          },
+          {
+            "name": "Ibrutinib + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Ibrutinib in Kombination mit Rituximab",
+            "components": [
+              {
+                "name": "Ibrutinib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 73188.5,
+                "context_de": "Ibrutinib in Kombination mit Rituximab"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Ibrutinib in Kombination mit Rituximab"
+              }
+            ],
+            "amount": 92620.14
+          },
+          {
+            "name": "Ibrutinib + Obinutuzumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Ibrutinib in Kombination mit Obinutuzumab",
+            "components": [
+              {
+                "name": "Ibrutinib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 73188.5,
+                "context_de": "Ibrutinib in Kombination mit Obinutuzumab"
+              },
+              {
+                "name": "Obinutuzumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 19147.84,
+                "context_de": "Ibrutinib in Kombination mit Obinutuzumab"
+              }
+            ],
+            "amount": 92336.34
+          },
+          {
+            "name": "Fludarabin + Cyclophosphamid + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Fludarabin in Kombination mit Cyclophosphamid und Rituximab [FCR]",
+            "components": [
+              {
+                "name": "Fludarabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 1892.46,
+                "context_de": "Fludarabin in Kombination mit Cyclophosphamid und Rituximab [FCR]"
+              },
+              {
+                "name": "Cyclophosphamid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 219.48,
+                "context_de": "Fludarabin in Kombination mit Cyclophosphamid und Rituximab [FCR]"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Fludarabin in Kombination mit Cyclophosphamid und Rituximab [FCR]"
+              }
+            ],
+            "amount": 21543.58
+          },
+          {
+            "name": "Bendamustin + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Bendamustin in Kombination mit Rituximab",
+            "components": [
+              {
+                "name": "Bendamustin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 6022.64,
+                "context_de": "Bendamustin in Kombination mit Rituximab"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Bendamustin in Kombination mit Rituximab"
+              }
+            ],
+            "amount": 25454.28
+          },
+          {
+            "name": "Chlorambucil + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Chlorambucil in Kombination mit Rituximab",
+            "components": [
+              {
+                "name": "Chlorambucil",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 166.1,
+                "context_de": "Chlorambucil in Kombination mit Rituximab"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Chlorambucil in Kombination mit Rituximab"
+              }
+            ],
+            "amount": 19597.74
+          },
+          {
+            "name": "Chlorambucil + Obinutuzumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "context_de": "Chlorambucil in Kombination mit Obinutuzumab",
+            "components": [
+              {
+                "name": "Chlorambucil",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 166.1,
+                "context_de": "Chlorambucil in Kombination mit Obinutuzumab"
+              },
+              {
+                "name": "Obinutuzumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 19147.84,
+                "context_de": "Chlorambucil in Kombination mit Obinutuzumab"
+              }
+            ],
+            "amount": 19313.94
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2022-12-15-D-895-01"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-05-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Zanubrutinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "amount": 65843.2
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Ibrutinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Ibrutinib Monotherapie",
+            "amount": 73188.5
+          },
+          {
+            "name": "Ibrutinib + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Ibrutinib in Kombination mit Rituximab",
+            "components": [
+              {
+                "name": "Ibrutinib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 73188.5,
+                "context_de": "Ibrutinib in Kombination mit Rituximab"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Ibrutinib in Kombination mit Rituximab"
+              }
+            ],
+            "amount": 92620.14
+          },
+          {
+            "name": "Ibrutinib + Obinutuzumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Ibrutinib in Kombination mit Obinutuzumab",
+            "components": [
+              {
+                "name": "Ibrutinib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 73188.5,
+                "context_de": "Ibrutinib in Kombination mit Obinutuzumab"
+              },
+              {
+                "name": "Obinutuzumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 19147.84,
+                "context_de": "Ibrutinib in Kombination mit Obinutuzumab"
+              }
+            ],
+            "amount": 92336.34
+          },
+          {
+            "name": "Fludarabin + Cyclophosphamid + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Fludarabin in Kombination mit Cyclophosphamid und Rituximab [FCR]",
+            "components": [
+              {
+                "name": "Fludarabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 1892.46,
+                "context_de": "Fludarabin in Kombination mit Cyclophosphamid und Rituximab [FCR]"
+              },
+              {
+                "name": "Cyclophosphamid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 219.48,
+                "context_de": "Fludarabin in Kombination mit Cyclophosphamid und Rituximab [FCR]"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Fludarabin in Kombination mit Cyclophosphamid und Rituximab [FCR]"
+              }
+            ],
+            "amount": 21543.58
+          },
+          {
+            "name": "Bendamustin + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Bendamustin in Kombination mit Rituximab",
+            "components": [
+              {
+                "name": "Bendamustin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 6022.64,
+                "context_de": "Bendamustin in Kombination mit Rituximab"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Bendamustin in Kombination mit Rituximab"
+              }
+            ],
+            "amount": 25454.28
+          },
+          {
+            "name": "Chlorambucil + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Chlorambucil in Kombination mit Rituximab",
+            "components": [
+              {
+                "name": "Chlorambucil",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 166.1,
+                "context_de": "Chlorambucil in Kombination mit Rituximab"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Chlorambucil in Kombination mit Rituximab"
+              }
+            ],
+            "amount": 19597.74
+          },
+          {
+            "name": "Chlorambucil + Obinutuzumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "context_de": "Chlorambucil in Kombination mit Obinutuzumab",
+            "components": [
+              {
+                "name": "Chlorambucil",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 166.1,
+                "context_de": "Chlorambucil in Kombination mit Obinutuzumab"
+              },
+              {
+                "name": "Obinutuzumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 19147.84,
+                "context_de": "Chlorambucil in Kombination mit Obinutuzumab"
+              }
+            ],
+            "amount": 19313.94
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2022-12-15-D-895-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "issue": "Severe adverse events",
+      "note": "The decision reports an absolute difference of 15.6 percentage points alongside 56.7% versus 81.2%.",
+      "handling": "Retained the reported difference despite the arithmetic inconsistency.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "id": "DE-GBA-2022-12-15-D-895-CL01",
+      "action": "warning",
+      "category": "source_discrepancy",
+      "field_paths": [
+        "/pivotal_trials",
+        "/patient_groups"
+      ]
+    },
+    {
+      "issue": "Fever classification",
+      "note": "The decision labels fever as a preferred term among adverse events, while the reasons describe serious fever events.",
+      "handling": "Retained the decision classification without inferring a separate serious-event result.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ],
+      "id": "DE-GBA-2022-12-15-D-895-CL02",
+      "action": "warning",
+      "category": "source_discrepancy",
+      "field_paths": [
+        "/pivotal_trials",
+        "/patient_groups"
+      ]
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2022-12-15-D-895-CL01",
+      "DE-GBA-2022-12-15-D-895-CL02"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2022-12-15-D-895-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2022-12-15-D-895-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/908/",
+      "sha256": "8d4a6d2bafa87e624b54918ee0891aa3a7e197fb72879fe9a044c004d31ac619"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6046/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_BAnz.pdf",
+      "sha256": "622178b9f6a6dc967aa45bd4781f81b98f862731b00b01ce85f9eef98170fa85",
+      "pages": 13
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9565/2023-06-15_AM-RL-XII_Zanubrutinib_D-895_TrG.pdf",
+      "sha256": "e80da54a559254ec073b610bceca893fb3e3d22e37e0da48e9f4046c033b1617",
+      "pages": 25
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35810754/",
+      "sha256": "0ae06a6e0882f62203522bbb0204d0dfa4b28451eb69e2e8aebf862c915cf43e",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

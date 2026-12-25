@@ -1,0 +1,3026 @@
+{
+  "record_id": "DE-GBA-2025-01-01-D-1127",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Tevimbra",
+    "indication": "Adults starting first-line treatment for metastatic squamous non-small-cell lung cancer (NSCLC) or locally advanced squamous NSCLC unsuitable for surgery or platinum-based chemoradiotherapy.",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 1
+  },
+  "product": {
+    "active_substance": "Tislelizumab",
+    "metadata_source": "procedure",
+    "brand": "Tevimbra",
+    "active_substance_de": "Tislelizumab",
+    "company": "BeiGene Germany GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Tevimbra in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel wird angewendet zur Erstlinienbehandlung des plattenepithelialen NSCLC bei erwachsenen Patienten, die: • ein lokal fortgeschrittenes NSCLC haben und nicht für eine chirurgische Resektion oder eine platinbasierte Radiochemotherapie in Frage kommen oder • ein metastasiertes NSCLC haben.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2024-07-08",
+    "indication_extension_date": "2024-07-08",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Squamous non-small cell lung cancer",
+    "regimen": "Tislelizumab with carboplatin and paclitaxel or nab-paclitaxel",
+    "biomarker": null,
+    "stage": "Locally advanced or metastatic",
+    "prior_therapy_condition": "First line",
+    "population": "Adults starting first-line treatment for metastatic squamous non-small-cell lung cancer (NSCLC) or locally advanced squamous NSCLC unsuitable for surgery or platinum-based chemoradiotherapy."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-01-01-D-1127",
+    "procedure_start": "2025-01-01",
+    "decision_date": "2025-06-18",
+    "decision_url": "https://www.g-ba.de/beschluesse/7261/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "PD-L1 expression"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to pD-L1 expression.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "target_population": "Adults starting first-line treatment for metastatic squamous non-small-cell lung cancer (NSCLC) or locally advanced squamous NSCLC unsuitable for surgery or platinum-based chemoradiotherapy.",
+    "group_ids": [
+      "DE-GBA-2025-01-01-D-1127-01",
+      "DE-GBA-2025-01-01-D-1127-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2025-01-01-D-1127-01",
+      "label": "a",
+      "population": "Adults starting first-line treatment for metastatic squamous non-small-cell lung cancer (NSCLC) or locally advanced squamous NSCLC unsuitable for surgery or platinum-based chemoradiotherapy, with PD-L1 expression ≥50%.",
+      "population_de": "Erwachsene mit lokal fortgeschrittenem plattenepithelialem nicht-kleinzelligem Lungenkarzinom (non-small cell lung cancer, NSCLC), die nicht für eine chirurgische Resektion oder platinbasierte Radiochemotherapie infrage kommen, oder mit metastasiertem plattenepithelialem NSCLC, mit einer PD-L1-Expression ≥ 50%; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 2250,
+        "high": 3190,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab als Monotherapie",
+          "name_de": "Pembrolizumab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Atezolizumab als Monotherapie",
+          "name_de": "Atezolizumab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Cemiplimab als Monotherapie",
+          "name_de": "Cemiplimab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/4",
+            "/economic_evidence/0/comparator_cost/options/5"
+          ]
+        },
+        {
+          "name": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/6",
+            "/economic_evidence/0/comparator_cost/options/7"
+          ]
+        },
+        {
+          "name": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/8",
+            "/economic_evidence/0/comparator_cost/options/9",
+            "/economic_evidence/0/comparator_cost/options/10",
+            "/economic_evidence/0/comparator_cost/options/11",
+            "/economic_evidence/0/comparator_cost/options/12"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "RATIONALE-307"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA excluded RATIONALE 307 because its chemotherapy control did not represent an appropriate comparator for the patients enrolled.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "comparator": null
+      },
+      "decision_basis": "The G-BA found no proven added benefit of tislelizumab with carboplatin and paclitaxel or nab-paclitaxel. For PD-L1 ≥50%, all appropriate comparators included a checkpoint inhibitor. RATIONALE 307 used chemotherapy alone.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The only trial control was carboplatin plus paclitaxel in patients with ECOG performance status 0–1."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "First-line treatment options",
+            "text": "For high PD-L1 expression, pembrolizumab, atezolizumab or cemiplimab alone were options. For people in good general health, the G-BA also accepted combinations with chemotherapy, including the newly added cemiplimab and durvalumab plus tremelimumab regimens.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Trial control",
+            "text": "All three RATIONALE 307 arms used carboplatin and a taxane. The control lacked immunotherapy, so the trial could not inform the comparison for mortality, morbidity, quality of life or harms.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Pembrolizumab als Monotherapie oder − Atezolizumab als Monotherapie oder − Cemiplimab als Monotherapie oder − Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The G-BA excluded RATIONALE 307 because its chemotherapy control did not represent an appropriate comparator for the patients enrolled.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2025-01-01-D-1127-02",
+      "label": "b",
+      "population": "Adults starting first-line treatment for metastatic squamous non-small-cell lung cancer (NSCLC) or locally advanced squamous NSCLC unsuitable for surgery or platinum-based chemoradiotherapy, with PD-L1 expression <50%.",
+      "population_de": "Erwachsene mit lokal fortgeschrittenem plattenepithelialem nicht-kleinzelligem Lungenkarzinom (non-small cell lung cancer, NSCLC), die nicht für eine chirurgische Resektion oder platinbasierte Radiochemotherapie infrage kommen, oder mit metastasiertem plattenepithelialem NSCLC, mit einer PD-L1-Expression < 50%; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 5530,
+        "high": 7850,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Atezolizumab als Monotherapie (nur für Patientinnen und Patienten mit einer PD-L1- Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen)",
+          "name_de": "Atezolizumab als Monotherapie (nur für Patientinnen und Patienten mit einer PD-L1- Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/4",
+            "/economic_evidence/1/comparator_cost/options/5"
+          ]
+        },
+        {
+          "name": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/6",
+            "/economic_evidence/1/comparator_cost/options/7",
+            "/economic_evidence/1/comparator_cost/options/8",
+            "/economic_evidence/1/comparator_cost/options/9",
+            "/economic_evidence/1/comparator_cost/options/10"
+          ]
+        },
+        {
+          "name": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel) vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie (nur für Patientinnen und Patienten mit ECOG PS 2)",
+          "name_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel) vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie (nur für Patientinnen und Patienten mit ECOG PS 2)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/11",
+            "/economic_evidence/1/comparator_cost/options/12",
+            "/economic_evidence/1/comparator_cost/options/13",
+            "/economic_evidence/1/comparator_cost/options/14"
+          ]
+        },
+        {
+          "name": "Carboplatin in Kombination mit nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 2)",
+          "name_de": "Carboplatin in Kombination mit nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 2)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/15"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "RATIONALE-307"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA excluded RATIONALE 307 because its chemotherapy control did not represent an appropriate comparator for the patients enrolled.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 4,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "comparator": null
+      },
+      "decision_basis": "Added benefit of tislelizumab with carboplatin and paclitaxel or nab-paclitaxel was unproven. Carboplatin plus paclitaxel alone qualified as a comparator only for ECOG performance status 2. RATIONALE 307 excluded these patients.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The only trial control was carboplatin plus paclitaxel in patients with ECOG performance status 0–1."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Performance status and comparator choice",
+            "text": "At ECOG performance status 0–1 the G-BA specified chemoimmunotherapy options. Atezolizumab alone was an option if PD-L1 expression on tumour-infiltrating immune cells reached 10%. The chemotherapy-only options applied to ECOG performance status 2.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Trial eligibility",
+            "text": "RATIONALE 307 restricted enrolment to ECOG performance status 0–1. The comparison with carboplatin and paclitaxel was therefore unsuitable across all four outcome categories.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Atezolizumab als Monotherapie (nur für Patientinnen und Patienten mit einer PD-L1- Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen) oder − Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel) vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie (nur für Patientinnen und Patienten mit ECOG PS 2) oder − Carboplatin in Kombination mit nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 2)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The G-BA excluded RATIONALE 307 because its chemotherapy control did not represent an appropriate comparator for the patients enrolled.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "RATIONALE-307",
+      "role": "The G-BA excluded RATIONALE 307 because its chemotherapy control did not represent an appropriate comparator for the patients enrolled.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "Previously untreated stage IIIB or IV squamous NSCLC without EGFR or ALK aberrations, ECOG performance status 0–1.",
+        "eligibility": "Previously untreated stage IIIB or IV squamous NSCLC without EGFR or ALK aberrations, ECOG performance status 0–1.",
+        "interventions": [
+          "Tislelizumab, carboplatin and paclitaxel",
+          "Tislelizumab, carboplatin and nab-paclitaxel"
+        ],
+        "trial_control_arms": [
+          "Carboplatin and paclitaxel"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ],
+        "allocation": "1:1:1",
+        "stratification": [
+          "Disease stage IIIB versus IV",
+          "Tumour-cell PD-L1 <1%, 1%–49% or ≥50%"
+        ],
+        "timing": "43 Chinese centres, July 2018 to April 2023. Third data cutoff 28 April 2023.",
+        "randomised_n": 360
+      },
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+        "doi": "10.1001/jamaoncol.2021.0366",
+        "extraction_basis": "Main article and abstract",
+        "pmid": "33792623",
+        "registry": "https://clinicaltrials.gov/study/NCT03594747"
+      },
+      "primary_endpoints": [
+        "PFS"
+      ],
+      "secondary_endpoints": [],
+      "endpoints": [
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Independent review committee assessment, median and nine-month survival without progression",
+              "intervention": "Tislelizumab plus paclitaxel and carboplatin",
+              "comparator": "Paclitaxel and carboplatin",
+              "population": "Randomized patients with advanced squamous NSCLC, arms A and C",
+              "locator": "Results, Figure 2",
+              "data": {
+                "intervention": {
+                  "n": 120,
+                  "unit": "months",
+                  "median": 7.6,
+                  "median_ci95": [
+                    6,
+                    9.8
+                  ],
+                  "percent": 41.7,
+                  "ci95": [
+                    30.9,
+                    52.1
+                  ]
+                },
+                "comparator": {
+                  "n": 121,
+                  "unit": "months",
+                  "median": 5.5,
+                  "median_ci95": [
+                    4.2,
+                    5.7
+                  ],
+                  "percent": 17.5,
+                  "ci95": [
+                    9.8,
+                    26.9
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.524,
+                  "ci95": [
+                    0.37,
+                    0.742
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "p_sidedness": "one-sided"
+                }
+              },
+              "id": "PUB-80-80-01",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+              "status": "reported",
+              "data_cutoff": "2019-12-06",
+              "cutoff_note": null
+            },
+            {
+              "role": "primary",
+              "measurement": "Independent review committee assessment, median and nine-month survival without progression",
+              "intervention": "Tislelizumab plus nab-paclitaxel and carboplatin",
+              "comparator": "Paclitaxel and carboplatin",
+              "population": "Randomized patients with advanced squamous NSCLC, arms B and C",
+              "locator": "Results, Figure 2",
+              "data": {
+                "intervention": {
+                  "n": 119,
+                  "unit": "months",
+                  "median": 7.6,
+                  "median_ci95": [
+                    5.8,
+                    11
+                  ],
+                  "percent": 47.2,
+                  "ci95": [
+                    36.5,
+                    57.2
+                  ]
+                },
+                "comparator": {
+                  "n": 121,
+                  "unit": "months",
+                  "median": 5.5,
+                  "median_ci95": [
+                    4.2,
+                    5.7
+                  ],
+                  "percent": 17.5,
+                  "ci95": [
+                    9.8,
+                    26.9
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.478,
+                  "ci95": [
+                    0.336,
+                    0.679
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "p_sidedness": "one-sided"
+                }
+              },
+              "id": "PUB-80-80-08",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+              "status": "reported",
+              "data_cutoff": "2019-12-06",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Objective response by independent review committee",
+              "intervention": "Tislelizumab plus paclitaxel and carboplatin",
+              "comparator": "Paclitaxel and carboplatin",
+              "population": "Randomized patients with advanced squamous NSCLC, arms A and C",
+              "locator": "Abstract and Table 2",
+              "data": {
+                "intervention": {
+                  "n": 120,
+                  "percent": 72.5,
+                  "ci95": [
+                    63.6,
+                    80.3
+                  ]
+                },
+                "comparator": {
+                  "n": 121,
+                  "percent": 49.6,
+                  "ci95": [
+                    40.4,
+                    58.8
+                  ]
+                },
+                "effect": {
+                  "measure": "OR",
+                  "estimate": 2.9,
+                  "ci95": [
+                    1.65,
+                    4.95
+                  ]
+                }
+              },
+              "id": "PUB-80-80-02",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+              "status": "reported",
+              "data_cutoff": "2019-12-06",
+              "cutoff_note": null
+            },
+            {
+              "role": "secondary",
+              "measurement": "Objective response by independent review committee",
+              "intervention": "Tislelizumab plus nab-paclitaxel and carboplatin",
+              "comparator": "Paclitaxel and carboplatin",
+              "population": "Randomized patients with advanced squamous NSCLC, arms B and C",
+              "locator": "Abstract and Table 2",
+              "data": {
+                "intervention": {
+                  "n": 119,
+                  "percent": 74.8,
+                  "ci95": [
+                    66,
+                    82.3
+                  ]
+                },
+                "comparator": {
+                  "n": 121,
+                  "percent": 49.6,
+                  "ci95": [
+                    40.4,
+                    58.8
+                  ]
+                },
+                "effect": {
+                  "measure": "OR",
+                  "estimate": 3.1,
+                  "ci95": [
+                    1.78,
+                    5.41
+                  ]
+                }
+              },
+              "id": "PUB-80-80-09",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+              "status": "reported",
+              "data_cutoff": "2019-12-06",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "DOR",
+          "label": "Duration of response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Independent review committee assessment of response duration",
+              "intervention": "Tislelizumab plus paclitaxel and carboplatin",
+              "comparator": "Paclitaxel and carboplatin",
+              "population": "Responders in arms A and C",
+              "locator": "Table 2",
+              "data": {
+                "intervention": {
+                  "unit": "months",
+                  "median": 8.2,
+                  "median_ci95_note": "Unreported bound was not estimable or not reached.",
+                  "median_ci95": [
+                    5,
+                    null
+                  ]
+                },
+                "comparator": {
+                  "unit": "months",
+                  "median": 4.2,
+                  "median_ci95": [
+                    2.8,
+                    4.9
+                  ]
+                }
+              },
+              "id": "PUB-80-80-03",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+              "status": "reported",
+              "data_cutoff": "2019-12-06",
+              "cutoff_note": null
+            },
+            {
+              "role": "secondary",
+              "measurement": "Independent review committee assessment of response duration",
+              "intervention": "Tislelizumab plus nab-paclitaxel and carboplatin",
+              "comparator": "Paclitaxel and carboplatin",
+              "population": "Responders in arms B and C",
+              "locator": "Table 2",
+              "data": {
+                "intervention": {
+                  "unit": "months",
+                  "median": 8.6,
+                  "median_ci95_note": "Unreported bound was not estimable or not reached.",
+                  "median_ci95": [
+                    6.3,
+                    null
+                  ]
+                },
+                "comparator": {
+                  "unit": "months",
+                  "median": 4.2,
+                  "median_ci95": [
+                    2.8,
+                    4.9
+                  ]
+                }
+              },
+              "id": "PUB-80-80-10",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+              "status": "reported",
+              "data_cutoff": "2019-12-06",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Serious treatment-emergent adverse events",
+              "intervention": "Tislelizumab plus paclitaxel and carboplatin",
+              "comparator": "Paclitaxel and carboplatin",
+              "population": "Treated patients in arms A and C",
+              "locator": "Results, safety",
+              "data": {
+                "intervention": {
+                  "n": 120,
+                  "events": 44,
+                  "percent": 36.7
+                },
+                "comparator": {
+                  "n": 117,
+                  "events": 29,
+                  "percent": 24.8
+                }
+              },
+              "id": "PUB-80-80-04",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+              "status": "reported",
+              "data_cutoff": "2019-12-06",
+              "cutoff_note": null
+            },
+            {
+              "role": "safety",
+              "measurement": "Serious treatment-emergent adverse events",
+              "intervention": "Tislelizumab plus nab-paclitaxel and carboplatin",
+              "comparator": "Paclitaxel and carboplatin",
+              "population": "Treated patients in arms B and C",
+              "locator": "Results, safety",
+              "data": {
+                "intervention": {
+                  "n": 118,
+                  "events": 45,
+                  "percent": 38.1
+                },
+                "comparator": {
+                  "n": 117,
+                  "events": 29,
+                  "percent": 24.8
+                }
+              },
+              "id": "PUB-80-80-11",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+              "status": "reported",
+              "data_cutoff": "2019-12-06",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade ≥3 treatment-related adverse events",
+              "intervention": "Tislelizumab plus paclitaxel and carboplatin",
+              "comparator": "Paclitaxel and carboplatin",
+              "population": "Treated patients in arms A and C",
+              "locator": "Results, safety",
+              "data": {
+                "intervention": {
+                  "n": 120,
+                  "events": 103,
+                  "percent": 85.8
+                },
+                "comparator": {
+                  "n": 117,
+                  "events": 94,
+                  "percent": 80.3
+                }
+              },
+              "id": "PUB-80-80-05",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+              "status": "reported",
+              "data_cutoff": "2019-12-06",
+              "cutoff_note": null
+            },
+            {
+              "role": "safety",
+              "measurement": "Grade ≥3 treatment-related adverse events",
+              "intervention": "Tislelizumab plus nab-paclitaxel and carboplatin",
+              "comparator": "Paclitaxel and carboplatin",
+              "population": "Treated patients in arms B and C",
+              "locator": "Results, safety",
+              "data": {
+                "intervention": {
+                  "n": 118,
+                  "events": 99,
+                  "percent": 83.9
+                },
+                "comparator": {
+                  "n": 117,
+                  "events": 94,
+                  "percent": 80.3
+                }
+              },
+              "id": "PUB-80-80-12",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+              "status": "reported",
+              "data_cutoff": "2019-12-06",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Any treatment component stopped because of treatment-emergent adverse events",
+              "intervention": "Tislelizumab plus paclitaxel and carboplatin",
+              "comparator": "Paclitaxel and carboplatin",
+              "population": "Treated patients in arms A and C",
+              "locator": "Results, safety",
+              "data": {
+                "intervention": {
+                  "n": 120,
+                  "events": 15,
+                  "percent": 12.5
+                },
+                "comparator": {
+                  "n": 117,
+                  "events": 18,
+                  "percent": 15.4
+                }
+              },
+              "id": "PUB-80-80-06",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+              "status": "reported",
+              "data_cutoff": "2019-12-06",
+              "cutoff_note": null
+            },
+            {
+              "role": "safety",
+              "measurement": "Any treatment component stopped because of treatment-emergent adverse events",
+              "intervention": "Tislelizumab plus nab-paclitaxel and carboplatin",
+              "comparator": "Paclitaxel and carboplatin",
+              "population": "Treated patients in arms B and C",
+              "locator": "Results, safety",
+              "data": {
+                "intervention": {
+                  "n": 118,
+                  "events": 35,
+                  "percent": 29.7
+                },
+                "comparator": {
+                  "n": 117,
+                  "events": 18,
+                  "percent": 15.4
+                }
+              },
+              "id": "PUB-80-80-13",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+              "status": "reported",
+              "data_cutoff": "2019-12-06",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Treatment-emergent adverse events leading to death",
+              "intervention": "Tislelizumab plus paclitaxel and carboplatin",
+              "comparator": "Paclitaxel and carboplatin",
+              "population": "Treated patients in arms A and C",
+              "locator": "Results, safety",
+              "data": {
+                "intervention": {
+                  "n": 120,
+                  "events": 4,
+                  "percent": 3.3
+                },
+                "comparator": {
+                  "n": 117,
+                  "events": 5,
+                  "percent": 4.3
+                }
+              },
+              "id": "PUB-80-80-07",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+              "status": "reported",
+              "data_cutoff": "2019-12-06",
+              "cutoff_note": null
+            },
+            {
+              "role": "safety",
+              "measurement": "Treatment-emergent adverse events leading to death",
+              "intervention": "Tislelizumab plus nab-paclitaxel and carboplatin",
+              "comparator": "Paclitaxel and carboplatin",
+              "population": "Treated patients in arms B and C",
+              "locator": "Results, safety",
+              "data": {
+                "intervention": {
+                  "n": 118,
+                  "events": 5,
+                  "percent": 4.2
+                },
+                "comparator": {
+                  "n": 117,
+                  "events": 5,
+                  "percent": 4.3
+                }
+              },
+              "id": "PUB-80-80-14",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+              "status": "reported",
+              "data_cutoff": "2019-12-06",
+              "cutoff_note": null
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03594747",
+      "primary_endpoint_source": "publication",
+      "group_ids": [
+        "DE-GBA-2025-01-01-D-1127-01",
+        "DE-GBA-2025-01-01-D-1127-02"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2025-06-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Tislelizumab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "context_de": "Tislelizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel Tislelizumab + Carboplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Tislelizumab",
+                "amount": 75142.25,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 6319.68,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 16633.88,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel"
+              }
+            ],
+            "amount": 98095.81
+          },
+          {
+            "name": "Tislelizumab + Carboplatin + nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Tislelizumab",
+                "amount": 75142.25,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 6319.68,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "amount": 42569.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel"
+              }
+            ],
+            "amount": 124031.03
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "context_de": "Monotherapien mit Immuncheckpoint-Inhibitoren",
+            "amount": 67771.78
+          },
+          {
+            "name": "Cemiplimab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "amount": 70925.18
+          },
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "amount": 81438.79
+          },
+          {
+            "name": "Nivolumab + Ipilimumab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Nivolumab + Ipilimumab + 2 Zyklen platinbasierte Chemotherapie (nur für Patientinnen und Patienten mit ECOG-PS 0-1) Nivolumab + Ipilimumab + Carboplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Nivolumab",
+                "amount": 76219.31,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG-PS 0-1)"
+              },
+              {
+                "name": "Ipilimumab",
+                "amount": 57271.75,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG-PS 0-1)"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 992.08,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG-PS 0-1)"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 1911.94,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG-PS 0-1)"
+              }
+            ],
+            "eligibility_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 136038.03
+          },
+          {
+            "name": "Pembrolizumab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1) Pembrolizumab + Carboplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "amount": 81438.79,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 8631.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 16633.88,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "für Patientinnen und Patienten mit ECOG PS 0-1)"
+              }
+            ],
+            "eligibility_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 106703.77
+          },
+          {
+            "name": "Pembrolizumab + Carboplatin + nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "amount": 81438.79,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 8631.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "amount": 42569.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "für Patientinnen und Patienten mit ECOG PS 0-1)"
+              }
+            ],
+            "eligibility_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 132638.99
+          },
+          {
+            "name": "Cemiplimab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) Cemiplimab + Carboplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "amount": 70925.18,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "Cemiplimab + Carboplatin + Paclitaxel"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 8631.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "Cemiplimab + Carboplatin + Paclitaxel"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 16633.88,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "Cemiplimab + Carboplatin + Paclitaxel"
+              }
+            ],
+            "eligibility_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 96190.16
+          },
+          {
+            "name": "Cemiplimab + Cisplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "amount": 70925.18,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "Cemiplimab + Cisplatin + Paclitaxel"
+              },
+              {
+                "name": "Cisplatin",
+                "amount": 2286.18,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "Cemiplimab + Cisplatin + Paclitaxel"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 16633.88,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "Cemiplimab + Cisplatin + Paclitaxel"
+              }
+            ],
+            "eligibility_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 89845.24
+          },
+          {
+            "name": "Durvalumab + Tremelimumab, Induktionsphase",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "amount": 23837.76,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Tremelimumab",
+                "amount": 20157.84,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              }
+            ],
+            "phase": "Antibody induction",
+            "eligibility_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 43995.6
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + Carboplatin + Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "+ 4 Zyklen platinbasierte Chemotherapie (Carboplatin oder Cisplatin + Gemcitabin, nab-Paclitaxel + Carboplatin; Induktionsphase) + Carboplatin + Gemcitabin (Induktionsphase)",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 1984.16,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Gemcitabin (Induktionsphase)"
+              },
+              {
+                "name": "Gemcitabin",
+                "amount": 1859.36,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Gemcitabin (Induktionsphase)"
+              }
+            ],
+            "phase": "Combination induction",
+            "eligibility_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 47839.12
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + Cisplatin + Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "+ Cisplatin + Gemcitabin (Induktionsphase)",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "amount": 463.72,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Gemcitabin (Induktionsphase)"
+              },
+              {
+                "name": "Gemcitabin",
+                "amount": 1859.36,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Gemcitabin (Induktionsphase)"
+              }
+            ],
+            "phase": "Combination induction",
+            "eligibility_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 46318.68
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + Carboplatin + nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "+ Carboplatin + nab-Paclitaxel (Induktionsphase)",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 1984.16,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + nab-Paclitaxel (Induktionsphase)"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "amount": 9786.0,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + nab-Paclitaxel (Induktionsphase)"
+              }
+            ],
+            "phase": "Combination induction",
+            "eligibility_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 55765.76
+          },
+          {
+            "name": "Durvalumab + Tremelimumab; Erhaltungsphase",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Antikörper-Erhaltungstherapie",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "amount": 59594.4,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Antikörper-Erhaltungstherapie"
+              },
+              {
+                "name": "Einmalgabe Tremelimumab",
+                "amount": 5039.46,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Antikörper-Erhaltungstherapie"
+              }
+            ],
+            "phase": "Maintenance",
+            "eligibility_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 64633.86
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2025-01-01-D-1127-01"
+    },
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2025-06-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Tislelizumab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "context_de": "Tislelizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel Tislelizumab + Carboplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Tislelizumab",
+                "amount": 75142.25,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 6319.68,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 16633.88,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel"
+              }
+            ],
+            "amount": 98095.81
+          },
+          {
+            "name": "Tislelizumab + Carboplatin + nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Tislelizumab",
+                "amount": 75142.25,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 6319.68,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "amount": 42569.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel"
+              }
+            ],
+            "amount": 124031.03
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Pembrolizumab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1) Pembrolizumab + Carboplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "amount": 81438.79,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 8631.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 16633.88,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              }
+            ],
+            "eligibility_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 106703.77
+          },
+          {
+            "name": "Pembrolizumab + Carboplatin + nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "amount": 81438.79,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 8631.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "amount": 42569.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              }
+            ],
+            "eligibility_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 132638.99
+          },
+          {
+            "name": "Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "context_de": "Atezolizumab als Monotherapie (nur für Patientinnen und Patienten mit einer PD-L1-Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen)",
+            "eligibility_de": "Atezolizumab als Monotherapie (nur für Patientinnen und Patienten mit einer PD-L1- Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 67771.78
+          },
+          {
+            "name": "Nivolumab + Ipilimumab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "context_de": "Nivolumab + Ipilimumab + 2 Zyklen platinbasierte Chemotherapie (nur für Patientinnen und Patienten mit ECOG-PS 0-1) Nivolumab + Ipilimumab + Carboplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Nivolumab",
+                "amount": 75862.26,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG-PS 0-1)"
+              },
+              {
+                "name": "Ipilimumab",
+                "amount": 57271.75,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG-PS 0-1)"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 992.08,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG-PS 0-1)"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 1911.94,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG-PS 0-1)"
+              }
+            ],
+            "eligibility_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 136038.03
+          },
+          {
+            "name": "Cemiplimab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) Cemiplimab + Carboplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "amount": 70925.18,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "context_de": "Cemiplimab + Carboplatin + Paclitaxel"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 8631.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "context_de": "Cemiplimab + Carboplatin + Paclitaxel"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 16633.88,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "context_de": "Cemiplimab + Carboplatin + Paclitaxel"
+              }
+            ],
+            "eligibility_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 96190.16
+          },
+          {
+            "name": "Cemiplimab + Cisplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "amount": 70925.18,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "context_de": "Cemiplimab + Cisplatin + Paclitaxel"
+              },
+              {
+                "name": "Cisplatin",
+                "amount": 2286.18,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "context_de": "Cemiplimab + Cisplatin + Paclitaxel"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 16633.88,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "context_de": "Cemiplimab + Cisplatin + Paclitaxel"
+              }
+            ],
+            "eligibility_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 89845.24
+          },
+          {
+            "name": "Durvalumab + Tremelimumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "amount": 23837.76,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "context_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Tremelimumab",
+                "amount": 20157.84,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "context_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              }
+            ],
+            "phase": "Antibody induction",
+            "eligibility_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 43995.6
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + Carboplatin + Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "+ 4 Zyklen platinbasierte Chemotherapie (Carboplatin oder Cisplatin + Gemcitabin, nab-Paclitaxel + Carboplatin; Induktionsphase) + Carboplatin + Gemcitabin (Induktionsphase)",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 1984.16,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Gemcitabin (Induktionsphase)"
+              },
+              {
+                "name": "Gemcitabin",
+                "amount": 1859.36,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Gemcitabin (Induktionsphase)"
+              }
+            ],
+            "phase": "Combination induction",
+            "eligibility_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 47839.12
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + Cisplatin + Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "+ Cisplatin + Gemcitabin (Induktionsphase)",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "amount": 463.72,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Gemcitabin (Induktionsphase)"
+              },
+              {
+                "name": "Gemcitabin",
+                "amount": 1859.36,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Gemcitabin (Induktionsphase)"
+              }
+            ],
+            "phase": "Combination induction",
+            "eligibility_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 46318.68
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + Carboplatin + nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "+ Carboplatin + nab-Paclitaxel (Induktionsphase)",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 1984.16,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + nab-Paclitaxel (Induktionsphase)"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "amount": 9786.0,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + nab-Paclitaxel (Induktionsphase)"
+              }
+            ],
+            "phase": "Combination induction",
+            "eligibility_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 55765.76
+          },
+          {
+            "name": "Durvalumab + Tremelimumab; Erhaltungsphase",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "Antikörper-Erhaltungstherapie",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "amount": 59594.4,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "context_de": "Antikörper-Erhaltungstherapie"
+              },
+              {
+                "name": "Einmalgabe Tremelimumab",
+                "amount": 5039.46,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "context_de": "Antikörper-Erhaltungstherapie"
+              }
+            ],
+            "phase": "Maintenance",
+            "eligibility_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 64633.86
+          },
+          {
+            "name": "Carboplatin + Docetaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ],
+            "context_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel) vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie (nur für Patientinnen und Patienten mit ECOG PS 2) Carboplatin + Docetaxel",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 8631.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "Carboplatin + Docetaxel"
+              },
+              {
+                "name": "Docetaxel",
+                "amount": 8527.22,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "Carboplatin + Docetaxel"
+              }
+            ],
+            "eligibility_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel) vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie (nur für Patientinnen und Patienten mit ECOG PS 2)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 17158.32
+          },
+          {
+            "name": "Carboplatin + Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 8631.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "Carboplatin + Gemcitabin"
+              },
+              {
+                "name": "Gemcitabin",
+                "amount": 8088.22,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "Carboplatin + Gemcitabin"
+              }
+            ],
+            "eligibility_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel) vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie (nur für Patientinnen und Patienten mit ECOG PS 2)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 16719.32
+          },
+          {
+            "name": "Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 8631.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "Carboplatin + Paclitaxel"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 16633.88,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "Carboplatin + Paclitaxel"
+              }
+            ],
+            "eligibility_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel) vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie (nur für Patientinnen und Patienten mit ECOG PS 2)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 25264.98
+          },
+          {
+            "name": "Carboplatin + Vinorelbin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 8631.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "Carboplatin + Vinorelbin"
+              },
+              {
+                "name": "Vinorelbin",
+                "low": 5016.77,
+                "high": 6263.31,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "Carboplatin + Vinorelbin"
+              }
+            ],
+            "eligibility_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel) vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie (nur für Patientinnen und Patienten mit ECOG PS 2)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 14894.41
+          },
+          {
+            "name": "Carboplatin + nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "context_de": "Carboplatin in Kombination mit nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 2)",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 8631.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 2)"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "amount": 42569.1,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 2)"
+              }
+            ],
+            "eligibility_de": "Carboplatin in Kombination mit nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 2)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 51200.2
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2025-01-01-D-1127-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2025-01-01-D-1127-R01"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1116/",
+      "sha256": "d6329144619ca0110bcb6aff5f585d73ed8ce8368e06b6582521f2ac3c5495ef"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7261/2025-06-18_AM-RL-XII_Tislelizumab_D-1127_BAnz.pdf",
+      "sha256": "bd46c1e1f2e1c2d74335909abae01c24f52ac03c854c14895b60fd94912289af",
+      "pages": 20
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11576/2025-06-18_AM-RL-XII_Tislelizumab_D-1127_TrG.pdf",
+      "sha256": "87582397b0a8097f67c69ea93eac2b04e77ad0f005cdef6992b79b684916c2d2",
+      "pages": 32
+    },
+    "publication": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8017481/",
+      "sha256": "31c351de6b40cafedc73e741178a1c6efa3a4eef36a23608895bbf4a4590e8cc",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

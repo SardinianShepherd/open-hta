@@ -1,0 +1,3697 @@
+{
+  "record_id": "DE-GBA-2026-01-01-D-1277",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Retsevmo",
+    "indication": "Adults receiving first-line treatment for advanced RET fusion-positive non-small-cell lung cancer.",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 1
+  },
+  "product": {
+    "active_substance": "Selpercatinib",
+    "metadata_source": "procedure",
+    "brand": "Retsevmo",
+    "active_substance_de": "Selpercatinib",
+    "company": "Lilly Deutschland GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Retsevmo als Monotherapie wird angewendet zur Behandlung von Erwachsenen mit fortgeschrittenem RET-Fusions-positiven nicht-kleinzelligen Lungenkarzinom (NSCLC), die zuvor nicht mit einem RET-Inhibitor behandelt wurden.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2022-06-21",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Non-small cell lung cancer",
+    "regimen": "Selpercatinib as monotherapy",
+    "biomarker": "RET fusion positive",
+    "stage": "Advanced, first line",
+    "prior_therapy_condition": null,
+    "population": "Adults receiving first-line treatment for advanced RET fusion-positive non-small-cell lung cancer."
+  },
+  "assessment": {
+    "scope": "reassessment",
+    "scope_label": "Reassessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-01-01-D-1277",
+    "procedure_start": "2026-01-01",
+    "decision_date": "2026-06-18",
+    "decision_url": "https://www.g-ba.de/beschluesse/7867/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Tumour cell PD-L1 expression at the 50% threshold"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to tumour cell PD-L1 expression at the 50% threshold.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      }
+    ],
+    "target_population": "Adults receiving first-line treatment for advanced RET fusion-positive non-small-cell lung cancer.",
+    "group_ids": [
+      "DE-GBA-2026-01-01-D-1277-01",
+      "DE-GBA-2026-01-01-D-1277-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2026-01-01-D-1277-01",
+      "label": "a",
+      "population": "Adults receiving first-line treatment for advanced RET fusion-positive non-small-cell lung cancer with PD-L1 expression on at least 50% of tumour cells.",
+      "population_de": "Erwachsene mit einem fortgeschrittenen RET-Fusions-positiven NSCLC mit einer PD-L1- Expression ≥ 50 % der Tumorzellen; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 45,
+        "high": 80,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab als Monotherapie",
+          "name_de": "Pembrolizumab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Atezolizumab als Monotherapie",
+          "name_de": "Atezolizumab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Cemiplimab als Monotherapie",
+          "name_de": "Cemiplimab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+          "name_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+          "name_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/4",
+            "/economic_evidence/0/comparator_cost/options/5"
+          ]
+        },
+        {
+          "name": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+          "name_de": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/6",
+            "/economic_evidence/0/comparator_cost/options/7"
+          ]
+        },
+        {
+          "name": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+          "name_de": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/8"
+          ]
+        },
+        {
+          "name": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+          "name_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/9"
+          ]
+        },
+        {
+          "name": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+          "name_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/10"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "LIBRETTO-431"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA rejected the incomplete submission for LIBRETTO-431 after the previous decision expired.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "comparator": "the designated checkpoint inhibitor regimens"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of selpercatinib compared with the designated checkpoint inhibitor regimens. The missing morbidity and quality-of-life analyses at the more informative cutoff prevented a proper assessment across outcomes.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "The missing morbidity and quality-of-life analyses at the more informative cutoff prevented a proper assessment across outcomes."
+        ],
+        "limitations": [
+          "The missing morbidity and quality-of-life analyses at the more informative cutoff prevented a proper assessment across outcomes."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Treatment options and PD-L1 testing",
+            "text": "The G-BA allowed single-agent pembrolizumab, atezolizumab or cemiplimab and, for ECOG 0–1, specified checkpoint inhibitor combinations with chemotherapy. LIBRETTO-431 lacked tumour PD-L1 data in 34.5% of participants and recorded expression without a precise level in another 6.5%.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Choice of analysis date",
+            "text": "The time-limited 2022 decision called for final clinical results. With final survival results pending, the company preferred the complete planned interim analysis of 1 May 2023 because few patients had switched treatment by then. The G-BA chose the FDA-requested update of 1 May 2024. Survival follow-up in the submitted subset had increased by 50.8% and 55.0% in the respective arms.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Completeness of the updated results",
+            "text": "The dossier updated survival and safety, including the 8 May 2024 safety review. It omitted current morbidity and quality-of-life analyses despite continued collection for 67 patients on selpercatinib (58.3%) and 27 controls (37.0%). Additional survival curves and subgroup information submitted during consultation did not supply these missing outcomes.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Pembrolizumab als Monotherapie oder − Atezolizumab als Monotherapie oder − Cemiplimab als Monotherapie oder − Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage) oder − Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage) oder − Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage) oder − Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage) oder − Cemiplimab in Kombination mit platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage) oder − Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The G-BA rejected the incomplete submission for LIBRETTO-431 after the previous decision expired.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2026-01-01-D-1277-02",
+      "label": "b",
+      "population": "Adults receiving first-line treatment for advanced RET fusion-positive non-small-cell lung cancer with PD-L1 expression on less than 50% of tumour cells.",
+      "population_de": "Erwachsene mit einem fortgeschrittenen RET-Fusions-positiven NSCLC mit einer PD-L1- Expression < 50 % der Tumorzellen; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 110,
+        "high": 190,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie",
+          "name_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Atezolizumab als Monotherapie (kommt nur für Patientinnen und Patienten mit einer PD-L1-Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen infrage)",
+          "name_de": "Atezolizumab als Monotherapie (kommt nur für Patientinnen und Patienten mit einer PD-L1-Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin",
+          "name_de": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/3",
+            "/economic_evidence/1/comparator_cost/options/4"
+          ]
+        },
+        {
+          "name": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin",
+          "name_de": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/5"
+          ]
+        },
+        {
+          "name": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie",
+          "name_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/6"
+          ]
+        },
+        {
+          "name": "Cemiplimab in Kombination mit platinbasierter Chemotherapie",
+          "name_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/7"
+          ]
+        },
+        {
+          "name": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie",
+          "name_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/8"
+          ]
+        },
+        {
+          "name": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie",
+          "name_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/9",
+            "/economic_evidence/1/comparator_cost/options/10",
+            "/economic_evidence/1/comparator_cost/options/11",
+            "/economic_evidence/1/comparator_cost/options/12",
+            "/economic_evidence/1/comparator_cost/options/13"
+          ]
+        },
+        {
+          "name": "Carboplatin in Kombination mit nab-Paclitaxel",
+          "name_de": "Carboplatin in Kombination mit nab-Paclitaxel",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/14"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "LIBRETTO-431"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA rejected the incomplete submission for LIBRETTO-431 after the previous decision expired.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "comparator": "individualised treatment selected from the specified regimens"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of selpercatinib compared with individualised treatment selected from the specified regimens. The missing morbidity and quality-of-life analyses at the more informative cutoff prevented a proper assessment across outcomes.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "The missing morbidity and quality-of-life analyses at the more informative cutoff prevented a proper assessment across outcomes."
+        ],
+        "limitations": [
+          "The missing morbidity and quality-of-life analyses at the more informative cutoff prevented a proper assessment across outcomes."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Treatment options and PD-L1 testing",
+            "text": "The G-BA required individual selection among checkpoint inhibitor regimens and carboplatin combinations. Single-agent atezolizumab required PD-L1 expression on at least 10% of tumour-infiltrating immune cells. LIBRETTO-431 lacked tumour PD-L1 data in 34.5% of participants and recorded expression without a precise level in another 6.5%.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Choice of analysis date",
+            "text": "The time-limited 2022 decision called for final clinical results. With final survival results pending, the company preferred the complete planned interim analysis of 1 May 2023 because few patients had switched treatment by then. The G-BA chose the FDA-requested update of 1 May 2024. Survival follow-up in the submitted subset had increased by 50.8% and 55.0% in the respective arms.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Completeness of the updated results",
+            "text": "The dossier updated survival and safety, including the 8 May 2024 safety review. It omitted current morbidity and quality-of-life analyses despite continued collection for 67 patients on selpercatinib (58.3%) and 27 controls (37.0%). Additional survival curves and subgroup information submitted during consultation did not supply these missing outcomes.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Individualisierte Therapie unter Auswahl von − Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie, − Atezolizumab als Monotherapie (kommt nur für Patientinnen und Patienten mit einer PD-L1-Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen infrage), − Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin, − Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin, − Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie, − Cemiplimab in Kombination mit platinbasierter Chemotherapie, − Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie, − Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie und − Carboplatin in Kombination mit nab-Paclitaxel",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The G-BA rejected the incomplete submission for LIBRETTO-431 after the previous decision expired.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "LIBRETTO-431",
+      "group_ids": [
+        "DE-GBA-2026-01-01-D-1277-01",
+        "DE-GBA-2026-01-01-D-1277-02"
+      ],
+      "role": "Randomised evidence excluded from this reassessment because current analyses were incomplete.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "open-label",
+        "population": "Previously untreated advanced RET fusion-positive non-small-cell lung cancer.",
+        "eligibility": "Adults with stage IIIB, IIIC or IV predominantly non-squamous disease ineligible for radical surgery or radiotherapy. ECOG 0–2 with no prior systemic treatment for metastatic disease.",
+        "interventions": [
+          "Selpercatinib"
+        ],
+        "trial_control_arms": [
+          "Pemetrexed with cisplatin or carboplatin, with or without pembrolizumab"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        ],
+        "allocation": "2:1",
+        "setting": "Ongoing since February 2020 in 103 centres across the Americas, Europe, Asia and Australia.",
+        "analysis_sets": "In the control group 83 were assigned chemotherapy plus pembrolizumab and 19 chemotherapy alone. The prespecified interim analysis followed 98 PFS events in the pembrolizumab-eligible population, with 93 planned. Final PFS analysis requires at least 140 such events. Final overall survival analysis after approximately 175 deaths in the entire trial was pending.",
+        "cutoffs": [
+          {
+            "date": "2023-05-01",
+            "scope": "Prespecified interim analysis, fully submitted"
+          },
+          {
+            "date": "2024-05-01",
+            "scope": "FDA-requested update, only overall survival submitted"
+          },
+          {
+            "date": "2024-05-08",
+            "scope": "Annual safety update"
+          }
+        ],
+        "randomised_n": 261,
+        "randomised_by_arm": [
+          {
+            "arm": "Selpercatinib",
+            "n": 159
+          },
+          {
+            "arm": "Pemetrexed with cisplatin or carboplatin, with or without pembrolizumab",
+            "n": 102
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+        "doi": "10.1056/nejmoa2309457",
+        "extraction_basis": "Main article and abstract",
+        "pmid": "37870973",
+        "registry": "https://clinicaltrials.gov/study/NCT04194944"
+      },
+      "primary_endpoints": [
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "OS",
+        "Morbidity",
+        "Quality of life",
+        "Safety"
+      ],
+      "endpoints": [
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Independent review of progression or death",
+              "intervention": "Selpercatinib",
+              "comparator": "Platinum, pemetrexed and pembrolizumab",
+              "population": "ITT with planned pembrolizumab",
+              "locator": "Figure 1",
+              "data": {
+                "intervention": {
+                  "n": 129,
+                  "unit": "months",
+                  "median": 24.8,
+                  "median_ci95_note": "Unreported bound was not estimable or not reached.",
+                  "median_ci95": [
+                    16.9,
+                    null
+                  ]
+                },
+                "comparator": {
+                  "n": 83,
+                  "unit": "months",
+                  "median": 11.2,
+                  "median_ci95": [
+                    8.8,
+                    16.8
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.46,
+                  "ci95": [
+                    0.31,
+                    0.7
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "id": "PUB-76-76-01",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+              "status": "reported",
+              "data_cutoff": "2023-05-01",
+              "cutoff_note": "Interim analysis"
+            },
+            {
+              "role": "primary",
+              "measurement": "Independent review of progression or death",
+              "intervention": "Selpercatinib",
+              "comparator": "Platinum and pemetrexed with or without pembrolizumab",
+              "population": "Overall ITT",
+              "locator": "Figure 1",
+              "data": {
+                "intervention": {
+                  "n": 159,
+                  "unit": "months",
+                  "median": 24.8,
+                  "median_ci95_note": "Unreported bound was not estimable or not reached.",
+                  "median_ci95": [
+                    17.3,
+                    null
+                  ]
+                },
+                "comparator": {
+                  "n": 102,
+                  "unit": "months",
+                  "median": 11.2,
+                  "median_ci95": [
+                    8.8,
+                    16.8
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.48,
+                  "ci95": [
+                    0.33,
+                    0.7
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "id": "PUB-76-76-05",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+              "status": "reported",
+              "data_cutoff": "2023-05-01",
+              "cutoff_note": "Interim analysis"
+            }
+          ]
+        },
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Confirmed objective response",
+              "intervention": "Selpercatinib",
+              "comparator": "Platinum, pemetrexed and pembrolizumab",
+              "population": "ITT with planned pembrolizumab",
+              "locator": "Table 2",
+              "data": {
+                "intervention": {
+                  "n": 129,
+                  "events": 108,
+                  "percent": 84,
+                  "ci95": [
+                    76,
+                    90
+                  ]
+                },
+                "comparator": {
+                  "n": 83,
+                  "events": 54,
+                  "percent": 65,
+                  "ci95": [
+                    54,
+                    75
+                  ]
+                }
+              },
+              "id": "PUB-76-76-02",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+              "status": "reported",
+              "data_cutoff": "2023-05-01",
+              "cutoff_note": "Interim analysis"
+            },
+            {
+              "role": "secondary",
+              "measurement": "Confirmed objective response",
+              "intervention": "Selpercatinib",
+              "comparator": "Platinum and pemetrexed with or without pembrolizumab",
+              "population": "Overall ITT",
+              "locator": "Table 2",
+              "data": {
+                "intervention": {
+                  "n": 159,
+                  "events": 133,
+                  "percent": 84,
+                  "ci95": [
+                    77,
+                    89
+                  ]
+                },
+                "comparator": {
+                  "n": 102,
+                  "events": 64,
+                  "percent": 63,
+                  "ci95": [
+                    53,
+                    72
+                  ]
+                }
+              },
+              "id": "PUB-76-76-06",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+              "status": "reported",
+              "data_cutoff": "2023-05-01",
+              "cutoff_note": "Interim analysis"
+            }
+          ]
+        },
+        {
+          "code": "CNS_PROG",
+          "label": "Central nervous system progression",
+          "section": "clinical",
+          "code_status": "provisional",
+          "source_term": "Central nervous system progression",
+          "definition": "Cause-specific hazard of CNS progression",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Cause-specific hazard of CNS progression",
+              "intervention": "Selpercatinib",
+              "comparator": "Platinum, pemetrexed and pembrolizumab",
+              "population": "CNS evaluable, planned pembrolizumab",
+              "locator": "Results, CNS progression",
+              "data": {
+                "intervention": {
+                  "n": 120,
+                  "events": 8,
+                  "percent": 7
+                },
+                "comparator": {
+                  "n": 72,
+                  "events": 13,
+                  "percent": 18
+                },
+                "effect": {
+                  "measure": "Cause-specific HR",
+                  "estimate": 0.28,
+                  "ci95": [
+                    0.12,
+                    0.68
+                  ]
+                }
+              },
+              "id": "PUB-76-76-03",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+              "status": "reported",
+              "data_cutoff": "2023-05-01",
+              "cutoff_note": "Interim analysis"
+            }
+          ]
+        },
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Immature overall survival",
+              "intervention": "Selpercatinib",
+              "comparator": "Platinum, pemetrexed and pembrolizumab",
+              "population": "ITT with planned pembrolizumab",
+              "locator": "Results, overall survival",
+              "data": {
+                "intervention": {
+                  "n": 129
+                },
+                "comparator": {
+                  "n": 83
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.96,
+                  "ci95": [
+                    0.5,
+                    1.83
+                  ]
+                }
+              },
+              "id": "PUB-76-76-04",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+              "status": "reported",
+              "data_cutoff": "2023-05-01",
+              "cutoff_note": "Interim analysis"
+            },
+            {
+              "role": "secondary",
+              "measurement": "Immature overall survival",
+              "intervention": "Selpercatinib",
+              "comparator": "Platinum and pemetrexed with or without pembrolizumab",
+              "population": "Overall ITT",
+              "locator": "Results, overall survival",
+              "data": {
+                "intervention": {
+                  "n": 159
+                },
+                "comparator": {
+                  "n": 102
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.04,
+                  "ci95": [
+                    0.58,
+                    1.87
+                  ]
+                }
+              },
+              "id": "PUB-76-76-07",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+              "status": "reported",
+              "data_cutoff": "2023-05-01",
+              "cutoff_note": "Interim analysis"
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Any adverse event",
+              "intervention": "Selpercatinib",
+              "comparator": "Platinum and pemetrexed with or without pembrolizumab",
+              "population": "All treated",
+              "locator": "Table 3",
+              "data": {
+                "intervention": {
+                  "n": 158,
+                  "events": 158,
+                  "percent": 100
+                },
+                "comparator": {
+                  "n": 98,
+                  "events": 97,
+                  "percent": 99
+                }
+              },
+              "id": "PUB-76-76-08",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+              "status": "reported",
+              "data_cutoff": "2023-05-01",
+              "cutoff_note": "Interim analysis"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade ≥3 adverse event",
+              "intervention": "Selpercatinib",
+              "comparator": "Platinum and pemetrexed with or without pembrolizumab",
+              "population": "All treated",
+              "locator": "Table 3",
+              "data": {
+                "intervention": {
+                  "n": 158,
+                  "events": 111,
+                  "percent": 70
+                },
+                "comparator": {
+                  "n": 98,
+                  "events": 56,
+                  "percent": 57
+                }
+              },
+              "id": "PUB-76-76-09",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+              "status": "reported",
+              "data_cutoff": "2023-05-01",
+              "cutoff_note": "Interim analysis"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Discontinuation due to adverse events",
+              "intervention": "Selpercatinib",
+              "comparator": "Platinum and pemetrexed with or without pembrolizumab",
+              "population": "All treated",
+              "locator": "Results",
+              "data": {
+                "intervention": {
+                  "n": 158,
+                  "percent": 10
+                },
+                "comparator": {
+                  "n": 98,
+                  "percent": 2
+                }
+              },
+              "id": "PUB-76-76-10",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+              "status": "reported",
+              "data_cutoff": "2023-05-01",
+              "cutoff_note": "Interim analysis"
+            }
+          ]
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Fatal adverse event",
+              "intervention": "Selpercatinib",
+              "comparator": "Platinum and pemetrexed with or without pembrolizumab",
+              "population": "All treated",
+              "locator": "Results",
+              "data": {
+                "intervention": {
+                  "n": 158,
+                  "events": 7,
+                  "percent": 4.4
+                },
+                "comparator": {
+                  "n": 98,
+                  "events": 0
+                }
+              },
+              "id": "PUB-76-76-11",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+              "status": "reported",
+              "data_cutoff": "2023-05-01",
+              "cutoff_note": "Interim analysis"
+            }
+          ]
+        },
+        {
+          "code": "DOR",
+          "label": "Duration of response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Median duration of response in months",
+              "intervention": "Selpercatinib",
+              "comparator": "Platinum, pemetrexed and pembrolizumab",
+              "population": "Responders in the ITT with planned pembrolizumab population",
+              "locator": "Table 2",
+              "data": {
+                "intervention": {
+                  "n": 108,
+                  "median": 24.2,
+                  "median_ci95": [
+                    17.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "n": 54,
+                  "median": 11.5,
+                  "median_ci95": [
+                    9.7,
+                    23.3
+                  ],
+                  "unit": "months"
+                }
+              },
+              "id": "PUB-76-DOR-1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+              "status": "reported",
+              "data_cutoff": "2023-05-01",
+              "cutoff_note": "Interim analysis"
+            },
+            {
+              "role": "secondary",
+              "measurement": "Median duration of response in months",
+              "intervention": "Selpercatinib",
+              "comparator": "Platinum and pemetrexed with or without pembrolizumab",
+              "population": "Responders in the Overall ITT population",
+              "locator": "Table 2",
+              "data": {
+                "intervention": {
+                  "n": 133,
+                  "median": 24.2,
+                  "median_ci95": [
+                    17.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "n": 64,
+                  "median": 12.0,
+                  "median_ci95": [
+                    9.7,
+                    23.3
+                  ],
+                  "unit": "months"
+                }
+              },
+              "id": "PUB-76-DOR-2",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+              "status": "reported",
+              "data_cutoff": "2023-05-01",
+              "cutoff_note": "Interim analysis"
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT04194944"
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2026-04-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Selpercatinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "amount": 46718.7
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab als Monotherapie",
+            "amount": 80030.78
+          },
+          {
+            "name": "Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "context_de": "Atezolizumab als Monotherapie",
+            "amount": 68352.94
+          },
+          {
+            "name": "Cemiplimab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "context_de": "Cemiplimab als Monotherapie",
+            "amount": 70925.18
+          },
+          {
+            "name": "Nivolumab + Ipilimumab + platinbasierte Chemotherapie",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+            "components": [
+              {
+                "name": "Nivolumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 75862.26,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 57271.75,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 939.54,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 231.86,
+                "high": 286.88,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Docetaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 980.14,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 929.68,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 4893.0,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 1911.94,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 2140.4,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Vinorelbin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 576.64,
+                "high": 719.92,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              }
+            ],
+            "condition": "The lower bound uses cisplatin and vinorelbine. The upper bound uses carboplatin and nab-paclitaxel.",
+            "low": 133976.19,
+            "high": 138966.55
+          },
+          {
+            "name": "Pembrolizumab + Pemetrexed + Carboplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage) Pembrolizumab + Pemetrexed + Carboplatin",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 80030.78,
+                "context_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 18621.48,
+                "context_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 8174.0,
+                "context_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              }
+            ],
+            "amount": 106826.26
+          },
+          {
+            "name": "Pembrolizumab + Pemetrexed + Cisplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab + Pemetrexed + Cisplatin",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 80030.78,
+                "context_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 18621.48,
+                "context_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 2017.18,
+                "context_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              }
+            ],
+            "amount": 100669.44
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ],
+            "low": 90838.2,
+            "high": 93689.68,
+            "condition": "7.5 mg/kg bevacizumab after four to six induction cycles",
+            "context_de": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage) Induktionstherapie (4 – 6 Zyklen) Erhaltungstherapie",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 15713.32,
+                "high": 23569.98,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 3858.0,
+                "high": 5787.0,
+                "condition": "7.5 mg/kg bevacizumab",
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 3823.88,
+                "high": 5735.82,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 1879.08,
+                "high": 2818.62,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 44782.96,
+                "high": 52639.62,
+                "value_de": "44 782,96 € (nach 6 Zyklen Induktionstherapie) – 52 639,62 € (nach 4 Zyklen Induktionstherapie)",
+                "context_de": "Erhaltungstherapie",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 10995.3,
+                "high": 12924.3,
+                "condition": "7.5 mg/kg bevacizumab after four to six induction cycles",
+                "context_de": "Erhaltungstherapie",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ],
+            "low": 107122.51,
+            "high": 109973.99,
+            "condition": "15 mg/kg bevacizumab after four to six induction cycles",
+            "context_de": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage) Induktionstherapie (4 – 6 Zyklen) Erhaltungstherapie",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 15713.32,
+                "high": 23569.98,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 7601.52,
+                "high": 11402.28,
+                "condition": "15 mg/kg bevacizumab",
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 3823.88,
+                "high": 5735.82,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 1879.08,
+                "high": 2818.62,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 44782.96,
+                "high": 52639.62,
+                "value_de": "44 782,96 € (nach 6 Zyklen Induktionstherapie) – 52 639,62 € (nach 4 Zyklen Induktionstherapie)",
+                "context_de": "Erhaltungstherapie",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 21664.33,
+                "high": 25465.09,
+                "condition": "15 mg/kg bevacizumab after four to six induction cycles",
+                "context_de": "Erhaltungstherapie",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Carboplatin + nab-Paclitaxel → Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage) Induktionstherapie Erhaltungstherapie",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "low": 15713.32,
+                "high": 23569.98,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "low": 1879.08,
+                "high": 2818.62,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "low": 9786.0,
+                "high": 14679.0,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Gesamt Atezolizumab + Carboplatin + nab-Paclitaxel (Induktionstherapie)",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "low": 27378.4,
+                "high": 41067.6,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "low": 44782.96,
+                "high": 52639.62,
+                "value_de": "44 782,96 € (nach 6 Zyklen Induktionstherapie) – 52 639,62 € (nach 4 Zyklen Induktionstherapie)",
+                "context_de": "Erhaltungstherapie",
+                "period": "Maintenance"
+              }
+            ],
+            "low": 80018.02,
+            "high": 85850.56
+          },
+          {
+            "name": "Cemiplimab + platinbasierte Chemotherapie",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 70925.18,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 8174.0,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "low": 2017.18,
+                "high": 2495.86,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Docetaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 8527.22,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 8088.22,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 42569.1,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 16633.88,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 18621.48,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              },
+              {
+                "name": "Vinorelbin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "low": 5016.77,
+                "high": 6263.31,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)"
+              }
+            ],
+            "condition": "The lower bound uses cisplatin and vinorelbine. The upper bound uses carboplatin and nab-paclitaxel.",
+            "low": 78252.15,
+            "high": 121668.28
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + platinbasierte Chemotherapie (4 Zyklen) → Antikörper-Erhaltungstherapie (± Pemetrexed)",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "low": 109467.94,
+            "high": 124645.46,
+            "context_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (kommt nur für Patientinnen und Patienten mit ECOG PS 0-1 infrage)",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 23596.08,
+                "context_de": "Durvalumab + Tremelimumab (4 Zyklen)"
+              },
+              {
+                "name": "Tremelimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 20157.84,
+                "context_de": "Durvalumab + Tremelimumab (4 Zyklen)"
+              },
+              {
+                "name": "Gesamt (Durvalumab + Tremelimumab, 4 Zyklen)",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 43753.92,
+                "context_de": "Durvalumab + Tremelimumab (4 Zyklen)"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 1879.08,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 463.72,
+                "high": 573.76,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "Docetaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 1960.28,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 1859.36,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 9786.0,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 3823.88,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 4280.8,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "Vinorelbin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 1153.28,
+                "high": 1439.84,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "Durvalumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 58990.2,
+                "context_de": "Antikörper-Erhaltungstherapie ohne Pemetrexed"
+              },
+              {
+                "name": "Einmalgabe Tremelimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 5039.46,
+                "context_de": "Antikörper-Erhaltungstherapie ohne Pemetrexed"
+              },
+              {
+                "name": "Gesamt Antikörper-Erhaltungstherapie ohne Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 64029.66,
+                "context_de": "Antikörper-Erhaltungstherapie ohne Pemetrexed"
+              },
+              {
+                "name": "Durvalumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 58990.2,
+                "context_de": "Antikörper-Erhaltungstherapie mit Pemetrexed"
+              },
+              {
+                "name": "Einmalgabe Tremelimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 5039.46,
+                "context_de": "Antikörper-Erhaltungstherapie mit Pemetrexed"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 10702.0,
+                "context_de": "Antikörper-Erhaltungstherapie mit Pemetrexed"
+              },
+              {
+                "name": "Gesamt Antikörper-Erhaltungstherapie mit Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 74731.66,
+                "context_de": "Antikörper-Erhaltungstherapie mit Pemetrexed"
+              }
+            ],
+            "condition": "The lower bound uses cisplatin and vinorelbine without pemetrexed maintenance. The upper bound uses carboplatin and pemetrexed with pemetrexed maintenance."
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts. Platinum-based regimens list alternative components. The printed ranges reflect the selected combinations and treatment phases. Combination treatments are restricted to ECOG performance status 0–1.",
+      "group_id": "DE-GBA-2026-01-01-D-1277-01"
+    },
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2026-04-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Selpercatinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "amount": 46718.7
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Pembrolizumab + Pemetrexed + Carboplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "context_de": "Individualisierte Therapie unter Auswahl von Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie Pembrolizumab + Pemetrexed + Carboplatin",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 80030.78,
+                "context_de": "Individualisierte Therapie unter Auswahl von Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 18621.48,
+                "context_de": "Individualisierte Therapie unter Auswahl von Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 8174.0,
+                "context_de": "Individualisierte Therapie unter Auswahl von Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie"
+              }
+            ],
+            "amount": 106826.26
+          },
+          {
+            "name": "Pembrolizumab + Pemetrexed + Cisplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab + Pemetrexed + Cisplatin",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 80030.78,
+                "context_de": "Individualisierte Therapie unter Auswahl von Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 18621.48,
+                "context_de": "Individualisierte Therapie unter Auswahl von Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 2017.18,
+                "context_de": "Individualisierte Therapie unter Auswahl von Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie"
+              }
+            ],
+            "amount": 100669.44
+          },
+          {
+            "name": "Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "context_de": "Atezolizumab als Monotherapie (kommt nur für Patientinnen und Patienten mit einer PD-L1- Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen infrage)",
+            "amount": 68352.94
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "low": 90838.2,
+            "high": 93689.68,
+            "condition": "7.5 mg/kg bevacizumab after four to six induction cycles",
+            "context_de": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin Induktionstherapie (4 – 6 Zyklen) Erhaltungstherapie",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 15713.32,
+                "high": 23569.98,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 3858.0,
+                "high": 5787.0,
+                "condition": "7.5 mg/kg bevacizumab",
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 3823.88,
+                "high": 5735.82,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 1879.08,
+                "high": 2818.62,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 44782.96,
+                "high": 52639.62,
+                "value_de": "44 782,96 € (nach 6 Zyklen Induktionstherapie) – 52 639,62 € (nach 4 Zyklen Induktionstherapie)",
+                "context_de": "Erhaltungstherapie",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 10995.3,
+                "high": 12924.3,
+                "condition": "7.5 mg/kg bevacizumab after four to six induction cycles",
+                "context_de": "Erhaltungstherapie",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "low": 107122.51,
+            "high": 109973.99,
+            "condition": "15 mg/kg bevacizumab after four to six induction cycles",
+            "context_de": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin Induktionstherapie (4 – 6 Zyklen) Erhaltungstherapie",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 15713.32,
+                "high": 23569.98,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 7601.52,
+                "high": 11402.28,
+                "condition": "15 mg/kg bevacizumab",
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 3823.88,
+                "high": 5735.82,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 1879.08,
+                "high": 2818.62,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 44782.96,
+                "high": 52639.62,
+                "value_de": "44 782,96 € (nach 6 Zyklen Induktionstherapie) – 52 639,62 € (nach 4 Zyklen Induktionstherapie)",
+                "context_de": "Erhaltungstherapie",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 21664.33,
+                "high": 25465.09,
+                "condition": "15 mg/kg bevacizumab after four to six induction cycles",
+                "context_de": "Erhaltungstherapie",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Carboplatin + nab-Paclitaxel → Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16,
+                  17
+                ]
+              }
+            ],
+            "context_de": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin Induktionstherapie Erhaltungstherapie",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 15713.32,
+                "high": 23569.98,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 1879.08,
+                "high": 2818.62,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 9786.0,
+                "high": 14679.0,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Gesamt Atezolizumab + Carboplatin + nab-Paclitaxel (Induktionstherapie)",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 27378.4,
+                "high": 41067.6,
+                "context_de": "Induktionstherapie",
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "low": 44782.96,
+                "high": 52639.62,
+                "value_de": "44 782,96 € (nach 6 Zyklen Induktionstherapie) – 52 639,62 € (nach 4 Zyklen Induktionstherapie)",
+                "context_de": "Erhaltungstherapie",
+                "period": "Maintenance"
+              }
+            ],
+            "low": 80018.02,
+            "high": 85850.56
+          },
+          {
+            "name": "Nivolumab + Ipilimumab + platinbasierte Chemotherapie",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  17
+                ]
+              }
+            ],
+            "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie",
+            "components": [
+              {
+                "name": "Nivolumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 75862.26,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 57271.75,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 939.54,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "low": 231.86,
+                "high": 286.88,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Docetaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 980.14,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 929.68,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 4893.0,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 1911.94,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 2140.4,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Vinorelbin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "low": 576.64,
+                "high": 719.92,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie"
+              }
+            ],
+            "condition": "The lower bound uses cisplatin and vinorelbine. The upper bound uses carboplatin and nab-paclitaxel.",
+            "low": 133976.19,
+            "high": 138966.55
+          },
+          {
+            "name": "Cemiplimab + platinbasierte Chemotherapie",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  17
+                ]
+              }
+            ],
+            "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie",
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 70925.18,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 8174.0,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "low": 2017.18,
+                "high": 2495.86,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Docetaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 8527.22,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 8088.22,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 42569.1,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 16633.88,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 18621.48,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie"
+              },
+              {
+                "name": "Vinorelbin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "low": 5016.77,
+                "high": 6263.31,
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie"
+              }
+            ],
+            "condition": "The lower bound uses cisplatin and vinorelbine. The upper bound uses carboplatin and nab-paclitaxel.",
+            "low": 78252.15,
+            "high": 121668.28
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + platinbasierte Chemotherapie (4 Zyklen) → Antikörper-Erhaltungstherapie (± Pemetrexed)",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "context_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 23596.08,
+                "context_de": "Durvalumab + Tremelimumab (4 Zyklen)"
+              },
+              {
+                "name": "Tremelimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 20157.84,
+                "context_de": "Durvalumab + Tremelimumab (4 Zyklen)"
+              },
+              {
+                "name": "Gesamt (Durvalumab + Tremelimumab, 4 Zyklen)",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 43753.92,
+                "context_de": "Durvalumab + Tremelimumab (4 Zyklen)"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 1879.08,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 463.72,
+                "high": 573.76,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "Docetaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 1960.28,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 1859.36,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 9786.0,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 3823.88,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 4280.8,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "Vinorelbin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 1153.28,
+                "high": 1439.84,
+                "context_de": "4 Zyklen platinbasierte Chemotherapie"
+              },
+              {
+                "name": "Durvalumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 58990.2,
+                "context_de": "Antikörper-Erhaltungstherapie ohne Pemetrexed"
+              },
+              {
+                "name": "Einmalgabe Tremelimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 5039.46,
+                "context_de": "Antikörper-Erhaltungstherapie ohne Pemetrexed"
+              },
+              {
+                "name": "Gesamt Antikörper-Erhaltungstherapie ohne Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 64029.66,
+                "context_de": "Antikörper-Erhaltungstherapie ohne Pemetrexed"
+              },
+              {
+                "name": "Durvalumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 58990.2,
+                "context_de": "Antikörper-Erhaltungstherapie mit Pemetrexed"
+              },
+              {
+                "name": "Einmalgabe Tremelimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 5039.46,
+                "context_de": "Antikörper-Erhaltungstherapie mit Pemetrexed"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 10702.0,
+                "context_de": "Antikörper-Erhaltungstherapie mit Pemetrexed"
+              },
+              {
+                "name": "Gesamt Antikörper-Erhaltungstherapie mit Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 74731.66,
+                "context_de": "Antikörper-Erhaltungstherapie mit Pemetrexed"
+              }
+            ],
+            "condition": "The lower bound uses cisplatin and vinorelbine without pemetrexed maintenance. The upper bound uses carboplatin and pemetrexed with pemetrexed maintenance.",
+            "low": 109467.94,
+            "high": 124645.46
+          },
+          {
+            "name": "Carboplatin + Docetaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ],
+            "context_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel- Richtlinie Carboplatin + Docetaxel",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 8631.1,
+                "context_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel- Richtlinie"
+              },
+              {
+                "name": "Docetaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 8527.22,
+                "context_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel- Richtlinie"
+              }
+            ],
+            "amount": 17158.32
+          },
+          {
+            "name": "Carboplatin + Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ],
+            "context_de": "Carboplatin + Gemcitabin",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 8631.1,
+                "context_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel- Richtlinie"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 8088.22,
+                "context_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel- Richtlinie"
+              }
+            ],
+            "amount": 16719.32
+          },
+          {
+            "name": "Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ],
+            "context_de": "Carboplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 8631.1,
+                "context_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel- Richtlinie"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 16633.88,
+                "context_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel- Richtlinie"
+              }
+            ],
+            "amount": 25264.98
+          },
+          {
+            "name": "Carboplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ],
+            "context_de": "Carboplatin + Pemetrexed",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 8631.1,
+                "context_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel- Richtlinie"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 18621.48,
+                "context_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel- Richtlinie"
+              }
+            ],
+            "amount": 27252.58
+          },
+          {
+            "name": "Carboplatin + Vinorelbin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ],
+            "context_de": "Carboplatin + Vinorelbin",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "amount": 8631.1,
+                "context_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel- Richtlinie"
+              },
+              {
+                "name": "Vinorelbin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 5016.77,
+                "high": 6263.31,
+                "context_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel- Richtlinie"
+              }
+            ],
+            "low": 13647.87,
+            "high": 14894.41
+          },
+          {
+            "name": "Carboplatin + nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  19
+                ]
+              }
+            ],
+            "context_de": "Carboplatin in Kombination mit nab-Paclitaxel",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "amount": 8174.0,
+                "context_de": "Carboplatin in Kombination mit nab-Paclitaxel"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "amount": 42569.1,
+                "context_de": "Carboplatin in Kombination mit nab-Paclitaxel"
+              }
+            ],
+            "amount": 50743.1
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts. Platinum-based regimens list alternative components. The printed ranges reflect the selected combinations and treatment phases.",
+      "group_id": "DE-GBA-2026-01-01-D-1277-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2026-01-01-D-1277-R01"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1301/",
+      "sha256": "99443781c3848ebdac4a11986490734947441c83c1a2319391b307222a3fae0d"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7867/2026-06-18_AM-RL-XII_Selpercatinib_D-1277_BAnz.pdf",
+      "sha256": "f53374b838b1219df129d5e4d8eb005fe0d87354f7586e4aa194445029e3cbaa",
+      "pages": 26
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12714/2026-06-18_AM-RL-XII_Selpercatinib_D-1277_TrG.pdf",
+      "sha256": "e7cc68cf422705de1962da6b187048f49bda88bf17d3be6e8edf0106887e22cd",
+      "pages": 46
+    },
+    "publication": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10698285/",
+      "sha256": "ba3d5da849a67746dcb55284b009cc82919e5a5b7b5d8bee4460baa904978f8f",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

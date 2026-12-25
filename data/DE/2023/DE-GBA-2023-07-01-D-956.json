@@ -1,0 +1,896 @@
+{
+  "record_id": "DE-GBA-2023-07-01-D-956",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Opdivo",
+    "indication": "Adolescents aged 12–17 years with advanced unresectable or metastatic melanoma.",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 1
+  },
+  "product": {
+    "active_substance": "Nivolumab",
+    "metadata_source": "procedure",
+    "brand": "Opdivo",
+    "active_substance_de": "Nivolumab",
+    "company": "Bristol-Myers Squibb GmbH & Co. KGaA"
+  },
+  "indication": {
+    "approved_wording_de": "Opdivo ist als Monotherapie oder in Kombination mit Ipilimumab bei Erwachsenen und Jugendlichen ab 12 Jahren für die Behandlung des fortgeschrittenen (nicht resezierbaren oder metastasierten) Melanoms indiziert. Im Vergleich zur Nivolumab Monotherapie wurde in der Kombination Nivolumab mit Ipilimumab nur bei Patienten mit niedriger Tumor-PD-L1-Expression ein Anstieg des progressionsfreien Überlebens (PFS) und des Gesamtüberlebens (OS) gezeigt.",
+    "decision_scope_de": "a) Nivolumab ist als Monotherapie bei Jugendlichen ab 12 Jahren für die Behandlung des fortgeschrittenen (nicht resezierbaren oder metastasierten) Melanoms indiziert. b) Nivolumab ist in Kombination mit Ipilimumab bei Jugendlichen ab 12 Jahren für die Behandlung des fortgeschrittenen (nicht resezierbaren oder metastasierten) Melanoms indiziert.",
+    "authorisation_date": "2023-05-31",
+    "indication_extension_date": "2023-05-31",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Melanoma",
+    "regimen": "Nivolumab alone or with ipilimumab",
+    "biomarker": null,
+    "stage": "Unresectable or metastatic disease in adolescents",
+    "prior_therapy_condition": null,
+    "population": "Adolescents aged 12–17 years with advanced unresectable or metastatic melanoma."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-07-01-D-956",
+    "procedure_start": "2023-07-01",
+    "decision_date": "2023-12-21",
+    "decision_url": "https://www.g-ba.de/beschluesse/6342/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Nivolumab alone or with ipilimumab"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to nivolumab alone or with ipilimumab.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      }
+    ],
+    "target_population": "Adolescents aged 12–17 years with advanced unresectable or metastatic melanoma.",
+    "group_ids": [
+      "DE-GBA-2023-07-01-D-956-01",
+      "DE-GBA-2023-07-01-D-956-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2023-07-01-D-956-01",
+      "label": "a",
+      "population": "Adolescents aged 12–17 years with advanced unresectable or metastatic melanoma receiving nivolumab monotherapy.",
+      "population_de": "Jugendliche ab 12 Jahren mit fortgeschrittenem (nicht resezierbarem oder metastasierendem) Melanom",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "amount": null,
+        "approximate": true,
+        "shared_estimate": {
+          "low": 1,
+          "high": 4,
+          "group_ids": [
+            "DE-GBA-2023-07-01-D-956-01",
+            "DE-GBA-2023-07-01-D-956-02"
+          ]
+        },
+        "note": "The G-BA reports a combined statutory health insurance (GKV) estimate for these groups. Count the total once.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab (Monotherapie)",
+          "name_de": "Pembrolizumab (Monotherapie)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "CA209-070"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The manufacturer cited one individual case report but did not submit the underlying information for privacy reasons.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Pembrolizumab monotherapy"
+      },
+      "decision_basis": "The G-BA found no proven added benefit for nivolumab monotherapy versus pembrolizumab monotherapy. Neither a direct trial nor a suitable indirect comparison was available for adolescents.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The manufacturer cited one individual case report but did not submit the underlying information for privacy reasons."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence in adolescents",
+            "text": "The dossier referred to one individual case report from CA209-070. The manufacturer withheld the case information for privacy reasons. There were no usable adolescent outcomes to compare the treatments.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Applicability of adult evidence",
+            "text": "The G-BA considered whether adult results could inform treatment decisions in adolescents. The manufacturer found no adolescent studies with patient-relevant outcomes that would support transferring treatment effects across ages.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Pembrolizumab (Monotherapie)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The manufacturer cited one individual case report but did not submit the underlying information for privacy reasons.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2023-07-01-D-956-02",
+      "label": "b",
+      "population": "Adolescents aged 12–17 years with advanced unresectable or metastatic melanoma receiving nivolumab with ipilimumab.",
+      "population_de": "Jugendliche ab 12 Jahren mit fortgeschrittenem (nicht resezierbarem oder metastasierendem) Melanom",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "amount": null,
+        "approximate": true,
+        "shared_estimate": {
+          "low": 1,
+          "high": 4,
+          "group_ids": [
+            "DE-GBA-2023-07-01-D-956-01",
+            "DE-GBA-2023-07-01-D-956-02"
+          ]
+        },
+        "note": "The G-BA reports a combined statutory health insurance (GKV) estimate for these groups. Count the total once.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab (Monotherapie)",
+          "name_de": "Pembrolizumab (Monotherapie)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Nivolumab (Monotherapie)",
+          "name_de": "Nivolumab (Monotherapie)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "CA209-070"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The manufacturer cited one individual case report but did not submit the underlying information for privacy reasons.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "comparator": "Pembrolizumab or nivolumab, each as monotherapy"
+      },
+      "decision_basis": "The G-BA found no proven added benefit for nivolumab plus ipilimumab versus pembrolizumab or nivolumab, each as monotherapy. Neither a direct trial nor a suitable indirect comparison was available for adolescents.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The manufacturer cited one individual case report but did not submit the underlying information for privacy reasons."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence in adolescents",
+            "text": "The dossier referred to one individual case report from CA209-070. The manufacturer withheld the case information for privacy reasons. There were no usable adolescent outcomes to compare the treatments.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Applicability of adult evidence",
+            "text": "The G-BA considered whether adult results could inform treatment decisions in adolescents. The manufacturer found no adolescent studies with patient-relevant outcomes that would support transferring treatment effects across ages.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Pembrolizumab (Monotherapie) oder − Nivolumab (Monotherapie)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The manufacturer cited one individual case report but did not submit the underlying information for privacy reasons.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "CA209-070",
+      "role": "Submitted but excluded",
+      "design": {
+        "phase": "I/II",
+        "randomised": false,
+        "masking": "Open-label",
+        "population": "Children and young adults with relapsed or refractory non-CNS solid tumours or lymphoma. The adolescent dossier cited one individual case.",
+        "eligibility": "Dose confirmation in patients aged 1–18 years with measurable or evaluable solid tumours. Dose expansion in patients aged 1–30 years with measurable disease in selected cohorts, including melanoma.",
+        "interventions": [
+          "Nivolumab 3 mg/kg intravenously on days 1 and 15 of each 28-day cycle"
+        ],
+        "trial_control_arms": [],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods and Findings"
+          }
+        ],
+        "timing": "Enrolment from February 2015 to December 2018. The G-BA gave no cutoff for the cited case.",
+        "study_type": "Single-arm multicohort registration study.",
+        "analysis_set": "The published study enrolled 85 patients, 13 in part A and 72 in part B."
+      },
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7255545/",
+        "doi": "10.1016/s1470-2045(20)30023-1",
+        "extraction_basis": "Primary paper, full text and abstract",
+        "pmid": "32192573"
+      },
+      "primary_endpoints": [
+        "DLT",
+        "ORR"
+      ],
+      "secondary_endpoints": [],
+      "endpoints": [
+        {
+          "code": "DLT",
+          "label": "Dose-limiting toxicity",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB4_DLT_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7255545/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "12 part A participants evaluable for toxicity",
+              "intervention": "Nivolumab 3 mg/kg intravenously every two weeks",
+              "comparator": null,
+              "measurement": "Part A cycle 1 dose-limiting toxicity, paediatric phase II dose confirmed at 3 mg/kg",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 12,
+                  "events": 0
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            },
+            {
+              "id": "PUB4_DLT_2",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7255545/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Part B enrollees",
+              "intervention": "Nivolumab 3 mg/kg intravenously every two weeks",
+              "comparator": null,
+              "measurement": "Part B dose-limiting toxicity, percentage as reported for 72 enrolled, 63 evaluable for toxicity",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 72,
+                  "events": 5,
+                  "percent": 7
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Dose-limiting toxicity",
+          "definition": "Part A cycle 1 dose-limiting toxicity, paediatric phase II dose confirmed at 3 mg/kg"
+        },
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB4_ORR_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7255545/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Patients with solid tumours",
+              "intervention": "Nivolumab 3 mg/kg intravenously every two weeks",
+              "comparator": null,
+              "measurement": "Objective response across non-lymphoma solid tumours",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "events": 0
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ]
+        },
+        {
+          "code": "ANAEMIA",
+          "label": "Anaemia",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB4_ANAEMIA_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7255545/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Both parts, toxicity evaluable",
+              "intervention": "Nivolumab 3 mg/kg intravenously every two weeks",
+              "comparator": null,
+              "measurement": "Any-grade anaemia",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 35,
+                  "percent": 47
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Anaemia",
+          "definition": "Any-grade anaemia"
+        },
+        {
+          "code": "FATIGUE",
+          "label": "Fatigue",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB4_FATIGUE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7255545/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Both parts, toxicity evaluable",
+              "intervention": "Nivolumab 3 mg/kg intravenously every two weeks",
+              "comparator": null,
+              "measurement": "Any-grade fatigue",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 75,
+                  "events": 28,
+                  "percent": 37
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Fatigue",
+          "definition": "Any-grade fatigue"
+        }
+      ],
+      "exclusion_reason": "The manufacturer cited one individual case report but did not submit the underlying information for privacy reasons.",
+      "registry_id": "NCT02304458",
+      "primary_endpoint_source": "publication",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-956-01",
+        "DE-GBA-2023-07-01-D-956-02"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2023-12-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Nivolumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ],
+            "context_de": "Nivolumab Monotherapie",
+            "low": 45552.39,
+            "high": 73035.63
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ],
+            "low": 46757.63,
+            "high": 93515.26
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2023-07-01-D-956-01"
+    },
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2023-12-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Nivolumab + Ipilimumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "context_de": "Nivolumab in Kombination mit Ipilimumab",
+            "components": [
+              {
+                "name": "Nivolumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 36369.88,
+                "high": 60028.23,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab",
+                "note": "Includes initial and subsequent treatment."
+              },
+              {
+                "name": "Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 37815.24,
+                "high": 62357.56,
+                "context_de": "Nivolumab in Kombination mit Ipilimumab"
+              }
+            ],
+            "low": 74185.12,
+            "high": 122385.79
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "low": 46757.63,
+            "high": 93515.26
+          },
+          {
+            "name": "Nivolumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "low": 45552.39,
+            "high": 73035.63
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2023-07-01-D-956-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2023-07-01-D-956-R01"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/967/",
+      "sha256": "0dc6e03b835e482e0ee613611e5313d05fdc0353440978dfa32faf8a9e5e01e7"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6342/2023-12-21_AM-RL-XII_Nivolumab_D-956_BAnz.pdf",
+      "sha256": "55bcec1f066c6a4a44e095cecc80bbbe5cba14bcc6f0b937ea37bdb95e82fc60",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10058/2023-12-21_AM-RL-XII_Nivolumab_D-956_TrG.pdf",
+      "sha256": "facb2426552d2af82dbe0eddb32bc2e012d944e48a0524b577ec086e185e54d2",
+      "pages": 22
+    },
+    "publication": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7255545/",
+      "sha256": "4cc5682c590a4011323079d7ff3db2d1189dcb5bde7fb77d2c6a1fa10f12e3b5",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

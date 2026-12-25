@@ -1,0 +1,909 @@
+{
+  "record_id": "DE-GBA-2023-12-01-D-997",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Ryeqo",
+    "indication": "Women of reproductive age receiving symptomatic treatment for endometriosis after previous medical or surgical treatment.",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 3
+  },
+  "product": {
+    "active_substance": "Relugolix/estradiol/norethisterone acetate",
+    "metadata_source": "procedure",
+    "brand": "Ryeqo",
+    "active_substance_de": "Relugolix/Estradiol/Norethisteronacetat",
+    "company": "Gedeon Richter Pharma GmbH Allgemeine"
+  },
+  "indication": {
+    "approved_wording_de": "Ryeqo wird angewendet bei erwachsenen Frauen im gebärfähigen Alter zur symptomatischen Behandlung der Endometriose bei Frauen mit vorausgegangener medikamentöser oder chirurgischer Behandlung ihrer Endometriose",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2023-10-30",
+    "indication_extension_date": "2023-10-30",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Endometriosis",
+    "regimen": "Relugolix/estradiol/norethisterone acetate for symptomatic treatment",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": "Previous medical or surgical treatment",
+    "population": "Women of reproductive age receiving symptomatic treatment for endometriosis after previous medical or surgical treatment."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-12-01-D-997",
+    "procedure_start": "2023-12-01",
+    "decision_date": "2024-05-16",
+    "decision_url": "https://www.g-ba.de/beschluesse/6612/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit ruling for the population in scope.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Women of reproductive age receiving symptomatic treatment for endometriosis after previous medical or surgical treatment.",
+    "group_ids": [
+      "DE-GBA-2023-12-01-D-997-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2023-12-01-D-997-01",
+      "label": "a",
+      "population": "Women of reproductive age receiving symptomatic treatment for endometriosis after previous medical or surgical treatment.",
+      "population_de": "Patientinnen im gebärfähigen Alter mit Endometriose, die bereits medikamentös oder chirurgisch behandelt wurden; zur symptomatischen Behandlung",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 8200,
+        "high": 13900,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Dienogest",
+          "name_de": "Dienogest",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "GnRH-Analoga (Goserelin oder Buserelin oder Leuprorelin oder Triptorelin oder Nafarelin)",
+          "name_de": "GnRH-Analoga (Goserelin oder Buserelin oder Leuprorelin oder Triptorelin oder Nafarelin)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1",
+            "/economic_evidence/0/comparator_cost/options/2",
+            "/economic_evidence/0/comparator_cost/options/3",
+            "/economic_evidence/0/comparator_cost/options/4",
+            "/economic_evidence/0/comparator_cost/options/5"
+          ]
+        },
+        {
+          "name": "Operativen Maßnahmen",
+          "name_de": "Operativen Maßnahmen",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/6"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "SPIRIT-1",
+        "SPIRIT-2"
+      ],
+      "additional_evidence_ids": [
+        "SPIRIT_META"
+      ],
+      "lead_trial_basis": "The G-BA excluded the submitted meta-analysis of SPIRIT 1 and 2 because study protocols ruled out all designated treatments.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Individualised treatment with dienogest, a GnRH analogue or surgery"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of relugolix, estradiol and norethisterone acetate. Neither SPIRIT study allowed controls to receive the hormonal or surgical treatment appropriate to their disease and treatment history.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The comparator arm received placebo with access to rescue analgesia.",
+          "Previous treatment was not required for trial entry."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Formulation and timing of treatment",
+            "text": "Bioequivalence supported using the separately administered components to assess the fixed combination when taken together throughout treatment. The arms that delayed estradiol and norethisterone acetate by twelve weeks did not follow the licensed regimen.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Access to treatment in the control arms",
+            "text": "Both studies allowed specified rescue analgesics but prohibited dienogest, GnRH analogues and surgery. The G-BA required selection among these options based on previous treatment, organ damage and the location and extent of lesions. Without that choice, the studies could not establish relative benefits or harms.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "- patientenindividuelle Therapie unter Berücksichtigung der Vortherapie, möglicher Organdestruktionen sowie Lokalisation und Ausdehnung der Endometrioseherde unter Auswahl von o Dienogest o GnRH-Analoga (Goserelin oder Buserelin oder Leuprorelin oder Triptorelin oder Nafarelin), o Operativen Maßnahmen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The G-BA excluded the submitted meta-analysis of SPIRIT 1 and 2 because study protocols ruled out all designated treatments.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "SPIRIT-1",
+      "role": "The G-BA excluded the submitted meta-analysis of SPIRIT 1 and 2 because study protocols ruled out all designated treatments.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "Premenopausal women aged 18–50 years with moderate to severe endometriosis pain. Previous treatment was not required.",
+        "eligibility": "Premenopausal women aged 18–50 years with moderate to severe endometriosis pain. Previous treatment was not required.",
+        "interventions": [
+          "Relugolix with estradiol and norethisterone acetate throughout",
+          "Relugolix with estradiol and norethisterone acetate added after 12 weeks"
+        ],
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Title or abstract, trial design"
+          }
+        ],
+        "assessments": [
+          "Reduced dysmenorrhoea or non-menstrual pelvic pain without increased analgesic use",
+          "Health-related quality of life",
+          "Safety"
+        ],
+        "timing": "24 weeks with specified step 1 or 2 rescue analgesics permitted.",
+        "randomised_n": 638
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/35717987/",
+        "doi": "10.1016/s0140-6736(22)00622-5",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "35717987",
+        "registry": "https://clinicaltrials.gov/study/NCT03204318"
+      },
+      "primary_endpoints": [
+        "DYS",
+        "NMPP"
+      ],
+      "secondary_endpoints": [],
+      "endpoints": [
+        {
+          "code": "DYS",
+          "label": "Dysmenorrhea response",
+          "section": "pro",
+          "code_status": "provisional",
+          "source_term": "Dysmenorrhea response",
+          "definition": "Week 24 responder",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Week 24 responder",
+              "intervention": "Relugolix combination therapy",
+              "comparator": "Placebo",
+              "population": "Endometriosis, efficacy population",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 212,
+                  "events": 158,
+                  "percent": 75
+                },
+                "comparator": {
+                  "n": 212,
+                  "events": 57,
+                  "percent": 27
+                },
+                "effect": {
+                  "measure": "Difference pp",
+                  "estimate": 47.6,
+                  "ci95": [
+                    39.3,
+                    56
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.0001
+                }
+              },
+              "id": "PUB-72-72-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35717987/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "NMPP",
+          "label": "Non-menstrual pelvic pain response",
+          "section": "pro",
+          "code_status": "provisional",
+          "source_term": "Non-menstrual pelvic pain response",
+          "definition": "Week 24 responder",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Week 24 responder",
+              "intervention": "Relugolix combination therapy",
+              "comparator": "Placebo",
+              "population": "Endometriosis, efficacy population",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 212,
+                  "events": 124,
+                  "percent": 58
+                },
+                "comparator": {
+                  "n": 212,
+                  "events": 84,
+                  "percent": 40
+                },
+                "effect": {
+                  "measure": "Difference pp",
+                  "estimate": 18.9,
+                  "ci95": [
+                    9.5,
+                    28.2
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.0001
+                }
+              },
+              "id": "PUB-72-72-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35717987/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "BMD",
+          "label": "Lumbar spine bone mineral density",
+          "section": "safety",
+          "code_status": "provisional",
+          "source_term": "Lumbar spine bone mineral density",
+          "definition": "Least squares percentage change",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Least squares percentage change",
+              "intervention": "Relugolix combination therapy",
+              "comparator": "Placebo",
+              "population": "Bone density assessment",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "change": -0.7,
+                  "unit": "%"
+                },
+                "comparator": {
+                  "change": 0.21,
+                  "unit": "%"
+                }
+              },
+              "id": "PUB-72-72-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35717987/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03204318",
+      "primary_endpoint_source": "publication",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2023-12-01-D-997-01"
+      ]
+    },
+    {
+      "trial_id": "SPIRIT-2",
+      "role": "The G-BA excluded the submitted meta-analysis of SPIRIT 1 and 2 because study protocols ruled out all designated treatments.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "Premenopausal women aged 18–50 years with moderate to severe endometriosis pain. Previous treatment was not required.",
+        "eligibility": "Premenopausal women aged 18–50 years with moderate to severe endometriosis pain. Previous treatment was not required.",
+        "interventions": [
+          "Relugolix with estradiol and norethisterone acetate throughout",
+          "Relugolix with estradiol and norethisterone acetate added after 12 weeks"
+        ],
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          },
+          {
+            "source": "publication2",
+            "locator": "Title or abstract, trial design"
+          }
+        ],
+        "assessments": [
+          "Reduced dysmenorrhoea or non-menstrual pelvic pain without increased analgesic use",
+          "Health-related quality of life",
+          "Safety"
+        ],
+        "timing": "24 weeks with specified step 1 or 2 rescue analgesics permitted.",
+        "randomised_n": 623
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/35717987/",
+        "doi": "10.1016/s0140-6736(22)00622-5",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "35717987",
+        "registry": "https://clinicaltrials.gov/study/NCT03204331"
+      },
+      "primary_endpoints": [
+        "DYS",
+        "NMPP"
+      ],
+      "secondary_endpoints": [],
+      "endpoints": [
+        {
+          "code": "DYS",
+          "label": "Dysmenorrhea response",
+          "section": "pro",
+          "code_status": "provisional",
+          "source_term": "Dysmenorrhea response",
+          "definition": "Week 24 responder",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Week 24 responder",
+              "intervention": "Relugolix combination therapy",
+              "comparator": "Placebo",
+              "population": "Endometriosis, efficacy population",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 206,
+                  "events": 155,
+                  "percent": 75
+                },
+                "comparator": {
+                  "n": 204,
+                  "events": 62,
+                  "percent": 30
+                },
+                "effect": {
+                  "measure": "Difference pp",
+                  "estimate": 44.9,
+                  "ci95": [
+                    36.2,
+                    53.5
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.0001
+                }
+              },
+              "id": "PUB-72-72b-01",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35717987/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "NMPP",
+          "label": "Non-menstrual pelvic pain response",
+          "section": "pro",
+          "code_status": "provisional",
+          "source_term": "Non-menstrual pelvic pain response",
+          "definition": "Week 24 responder",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Week 24 responder",
+              "intervention": "Relugolix combination therapy",
+              "comparator": "Placebo",
+              "population": "Endometriosis, efficacy population",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 206,
+                  "events": 136,
+                  "percent": 66
+                },
+                "comparator": {
+                  "n": 204,
+                  "events": 87,
+                  "percent": 43
+                },
+                "effect": {
+                  "measure": "Difference pp",
+                  "estimate": 23.4,
+                  "ci95": [
+                    13.9,
+                    32.8
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.0001
+                }
+              },
+              "id": "PUB-72-72b-02",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35717987/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "BMD",
+          "label": "Lumbar spine bone mineral density",
+          "section": "safety",
+          "code_status": "provisional",
+          "source_term": "Lumbar spine bone mineral density",
+          "definition": "Least squares percentage change",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Least squares percentage change",
+              "intervention": "Relugolix combination therapy",
+              "comparator": "Placebo",
+              "population": "Bone density assessment",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "change": -0.78,
+                  "unit": "%"
+                },
+                "comparator": {
+                  "change": 0.02,
+                  "unit": "%"
+                }
+              },
+              "id": "PUB-72-72b-03",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35717987/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03204331",
+      "primary_endpoint_source": "publication2",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2023-12-01-D-997-01"
+      ]
+    }
+  ],
+  "additional_evidence": [
+    {
+      "evidence_id": "SPIRIT_META",
+      "type": "Meta-analysis",
+      "question": "Comparative benefit of Relugolix with estradiol and norethisterone acetate versus Placebo",
+      "population": "Women of reproductive age receiving symptomatic treatment for endometriosis after previous medical or surgical treatment.",
+      "intervention": "Relugolix with estradiol and norethisterone acetate",
+      "comparator": "Placebo",
+      "methodology": "Meta-analysis of two similarly designed double-blind trials with 24 weeks of treatment.",
+      "contributing_studies": [
+        "SPIRIT-1",
+        "SPIRIT-2"
+      ],
+      "gba_acceptance": "Rejected. Neither trial allowed the designated treatment options.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "endpoints": [],
+      "group_ids": [
+        "DE-GBA-2023-12-01-D-997-01"
+      ]
+    }
+  ],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2024-04-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Relugolix/Estradiol/Norethisteronacetat",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "amount": 1156.01
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Dienogest",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "context_de": "Dienogest",
+            "amount": 173.11
+          },
+          {
+            "name": "Buserelin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "context_de": "GnRH-Analoga",
+            "low": 1229.55,
+            "high": 1756.5
+          },
+          {
+            "name": "Goserelin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "amount": 1191.58
+          },
+          {
+            "name": "Leuprorelin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "low": 641.85,
+            "high": 945.42
+          },
+          {
+            "name": "Nafarelin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "amount": 1304.1
+          },
+          {
+            "name": "Triptorelin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "amount": 1174.2
+          },
+          {
+            "name": "Operative Maßnahmen",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "context_de": "Operative Maßnahmen"
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2023-12-01-D-997-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2023-12-01-D-997-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2023-12-01-D-997-R02"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/1/paper_gap"
+        ],
+        "id": "DE-GBA-2023-12-01-D-997-R03"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1019/",
+      "sha256": "4cfb2dcb9df930f39237d76da1e11d01a72f7417fe22e603b8279cb3f25c0c4d"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6612/2024-05-16_AM-RL-XII_Relugolix_Estradiol_Norethisteronacetat_D-997_BAnz.pdf",
+      "sha256": "c46e89c49949a199c554c6d71b0d8b46ae3035a6b309e48502d6c77497d2db19",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10499/2024-05-16_AM-RL-XII_Relugolix_Estradiol_Norethisteronacetat_D-997_TrG.pdf",
+      "sha256": "0dcd3d8b3b5abc5d59a65530c9bbc7553e49fee2e649cacb7d8292a7e23057ff",
+      "pages": 17
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35717987/",
+      "sha256": "2dbdccc8fda05a29ad5945e0794d7094c27893e6083e694c8bcf1c1b25d0b321",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    },
+    "publication2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35717987/",
+      "sha256": "2dbdccc8fda05a29ad5945e0794d7094c27893e6083e694c8bcf1c1b25d0b321",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

@@ -1,0 +1,3162 @@
+{
+  "record_id": "DE-GBA-2026-04-01-D-1244",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Blenrep",
+    "indication": "Adults with relapsed or refractory multiple myeloma after at least one prior treatment including lenalidomide.",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Belantamab mafodotin",
+    "metadata_source": "procedure",
+    "brand": "Blenrep",
+    "active_substance_de": "Belantamab-Mafodotin",
+    "company": "GlaxoSmithKline GmbH & Co. KG"
+  },
+  "indication": {
+    "approved_wording_de": "Blenrep ist bei Erwachsenen zur Behandlung von rezidiviertem oder refraktärem Multiplen Myelom indiziert in Kombination mit Pomalidomid und Dexamethason bei Patienten, die bereits mindestens eine Therapie, darunter Lenalidomid, erhalten haben.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2026-07-23",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Multiple myeloma",
+    "regimen": "Belantamab mafodotin with pomalidomide and dexamethasone",
+    "biomarker": null,
+    "stage": "Relapsed or refractory",
+    "prior_therapy_condition": "One or more prior therapies including lenalidomide",
+    "population": "Adults with relapsed or refractory multiple myeloma after at least one prior treatment including lenalidomide."
+  },
+  "assessment": {
+    "scope": "initial_assessment",
+    "scope_label": "Initial assessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-04-01-D-1244",
+    "procedure_start": "2026-04-01",
+    "decision_date": "2026-10-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/8042/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Number of previous treatment lines"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to number of previous treatment lines.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "target_population": "Adults with relapsed or refractory multiple myeloma after at least one prior treatment including lenalidomide.",
+    "group_ids": [
+      "DE-GBA-2026-04-01-D-1244-01",
+      "DE-GBA-2026-04-01-D-1244-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2026-04-01-D-1244-01",
+      "label": "a",
+      "population": "Adults with relapsed or refractory multiple myeloma after one to three prior treatments, including lenalidomide.",
+      "population_de": "Erwachsene mit rezidiviertem oder refraktärem Multiplen Myelom, die ein bis drei vorhergehende Therapien erhalten haben; Vorbehandlung umfasst Lenalidomid",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1880,
+        "high": 2350,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Carfilzomib in Kombination mit Lenalidomid und Dexamethason",
+          "name_de": "Carfilzomib in Kombination mit Lenalidomid und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason",
+          "name_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Elotuzumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen mit mindestens zwei Vortherapien, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+          "name_de": "Elotuzumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen mit mindestens zwei Vortherapien, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Daratumumab in Kombination mit Bortezomib und Dexamethason",
+          "name_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Daratumumab in Kombination mit Lenalidomid und Dexamethason",
+          "name_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/4"
+          ]
+        },
+        {
+          "name": "Daratumumab in Kombination mit Carfilzomib und Dexamethason",
+          "name_de": "Daratumumab in Kombination mit Carfilzomib und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/5"
+          ]
+        },
+        {
+          "name": "Daratumumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die gegenüber Lenalidomid refraktär sind oder für Personen mit mindestens zwei Vortherapien infrage)",
+          "name_de": "Daratumumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die gegenüber Lenalidomid refraktär sind oder für Personen mit mindestens zwei Vortherapien infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/6"
+          ]
+        },
+        {
+          "name": "Isatuximab in Kombination mit Carfilzomib und Dexamethason",
+          "name_de": "Isatuximab in Kombination mit Carfilzomib und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/7"
+          ]
+        },
+        {
+          "name": "Isatuximab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen mit mindestens zwei Vortherapien, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+          "name_de": "Isatuximab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen mit mindestens zwei Vortherapien, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/8"
+          ]
+        },
+        {
+          "name": "Pomalidomid in Kombination mit Bortezomib und Dexamethason (kommt nur für Personen, die auf einen Anti-CD38-Antikörper und Lenalidomid refraktär sind, infrage)",
+          "name_de": "Pomalidomid in Kombination mit Bortezomib und Dexamethason (kommt nur für Personen, die auf einen Anti-CD38-Antikörper und Lenalidomid refraktär sind, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/9"
+          ]
+        },
+        {
+          "name": "Ixazomib in Kombination mit Lenalidomid und Dexamethason (kommt nur für Personen, die auf Bortezomib, Carfilzomib und einen Anti-CD38-Antikörper refraktär sind, infrage)",
+          "name_de": "Ixazomib in Kombination mit Lenalidomid und Dexamethason (kommt nur für Personen, die auf Bortezomib, Carfilzomib und einen Anti-CD38-Antikörper refraktär sind, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/10"
+          ]
+        },
+        {
+          "name": "Carfilzomib in Kombination mit Dexamethason",
+          "name_de": "Carfilzomib in Kombination mit Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/11"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "DREAMM-8"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The manufacturer submitted DREAMM-8 for context and did not use it to claim added benefit.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "comparator": "Individualised treatment based on previous agents, disease refractoriness and the nature and duration of prior response after one to three prior treatments"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of belantamab mafodotin with pomalidomide and dexamethasone over individualised therapy. The single control regimen was unsuitable for most participants.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "The submission did not establish whether the control regimen was appropriate for the relevant patients."
+        ],
+        "limitations": [
+          "The submission did not establish whether the control regimen was appropriate for the relevant patients."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12,
+              13
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Selection of control treatment",
+            "text": "Every control received pomalidomide, bortezomib and dexamethasone. This option was restricted to patients refractory to both anti-CD38 therapy and lenalidomide. Only 21% of participants met that condition.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Previous treatment and response",
+            "text": "The manufacturer presented the refractory subset of 30 versus 33 participants without fully evaluating the formal groups separately. Subgroup results by number of previous treatments lacked patient characteristics and details of prior agents, duration and response. Small numbers did not resolve the question of whether an individual patient would have received the trial control.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Eine individualisierte Therapie unter Auswahl von - Carfilzomib in Kombination mit Lenalidomid und Dexamethason, - Elotuzumab in Kombination mit Lenalidomid und Dexamethason, - Elotuzumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen mit mindestens zwei Vortherapien, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage), - Daratumumab in Kombination mit Bortezomib und Dexamethason, - Daratumumab in Kombination mit Lenalidomid und Dexamethason, - Daratumumab in Kombination mit Carfilzomib und Dexamethason, - Daratumumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die gegenüber Lenalidomid refraktär sind oder für Personen mit mindestens zwei Vortherapien infrage), - Isatuximab in Kombination mit Carfilzomib und Dexamethason, - Isatuximab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen mit mindestens zwei Vortherapien, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage), - Pomalidomid in Kombination mit Bortezomib und Dexamethason (kommt nur für Personen, die auf einen Anti-CD38-Antikörper und Lenalidomid refraktär sind, infrage), - Ixazomib in Kombination mit Lenalidomid und Dexamethason (kommt nur für Personen, die auf Bortezomib, Carfilzomib und einen Anti-CD38-Antikörper refraktär sind, infrage) und - Carfilzomib in Kombination mit Dexamethason",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The manufacturer submitted DREAMM-8 for context and did not use it to claim added benefit.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12,
+              13
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2026-04-01-D-1244-02",
+      "label": "b",
+      "population": "Adults with relapsed or refractory multiple myeloma after at least four prior treatments, including lenalidomide.",
+      "population_de": "Erwachsene mit rezidiviertem oder refraktärem Multiplen Myelom, die mindestens vier vorhergehende Therapien erhalten haben; Vorbehandlung umfasst Lenalidomid",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1100,
+        "high": 1180,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Carfilzomib in Kombination mit Lenalidomid und Dexamethason",
+          "name_de": "Carfilzomib in Kombination mit Lenalidomid und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason",
+          "name_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Elotuzumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+          "name_de": "Elotuzumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Daratumumab in Kombination mit Bortezomib und Dexamethason",
+          "name_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Daratumumab in Kombination mit Lenalidomid und Dexamethason",
+          "name_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/4"
+          ]
+        },
+        {
+          "name": "Daratumumab in Kombination mit Carfilzomib und Dexamethason",
+          "name_de": "Daratumumab in Kombination mit Carfilzomib und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/5"
+          ]
+        },
+        {
+          "name": "Daratumumab in Kombination mit Pomalidomid und Dexamethason",
+          "name_de": "Daratumumab in Kombination mit Pomalidomid und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/6"
+          ]
+        },
+        {
+          "name": "Isatuximab in Kombination mit Carfilzomib und Dexamethason",
+          "name_de": "Isatuximab in Kombination mit Carfilzomib und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/7"
+          ]
+        },
+        {
+          "name": "Isatuximab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+          "name_de": "Isatuximab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/8"
+          ]
+        },
+        {
+          "name": "Pomalidomid in Kombination mit Bortezomib und Dexamethason (kommt nur für Personen, die auf einen Anti-CD38-Antikörper und Lenalidomid refraktär sind, infrage)",
+          "name_de": "Pomalidomid in Kombination mit Bortezomib und Dexamethason (kommt nur für Personen, die auf einen Anti-CD38-Antikörper und Lenalidomid refraktär sind, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/9"
+          ]
+        },
+        {
+          "name": "Ixazomib in Kombination mit Lenalidomid und Dexamethason (kommt nur für Personen, die auf Bortezomib, Carfilzomib und einen Anti-CD38-Antikörper refraktär sind, infrage)",
+          "name_de": "Ixazomib in Kombination mit Lenalidomid und Dexamethason (kommt nur für Personen, die auf Bortezomib, Carfilzomib und einen Anti-CD38-Antikörper refraktär sind, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/10"
+          ]
+        },
+        {
+          "name": "Carfilzomib in Kombination mit Dexamethason",
+          "name_de": "Carfilzomib in Kombination mit Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/11"
+          ]
+        },
+        {
+          "name": "Panobinostat in Kombination mit Bortezomib und Dexamethason",
+          "name_de": "Panobinostat in Kombination mit Bortezomib und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/12"
+          ]
+        },
+        {
+          "name": "Pomalidomid in Kombination mit Dexamethason (kommt nur für mindestens doppelt- refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind und unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+          "name_de": "Pomalidomid in Kombination mit Dexamethason (kommt nur für mindestens doppelt- refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind und unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/13"
+          ]
+        },
+        {
+          "name": "Lenalidomid in Kombination mit Dexamethason (kommt nur für mindestens doppelt- refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)",
+          "name_de": "Lenalidomid in Kombination mit Dexamethason (kommt nur für mindestens doppelt- refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/14"
+          ]
+        },
+        {
+          "name": "Bortezomib in Kombination mit pegyliertem liposomalen Doxorubicin (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)",
+          "name_de": "Bortezomib in Kombination mit pegyliertem liposomalen Doxorubicin (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/15"
+          ]
+        },
+        {
+          "name": "Bortezomib in Kombination mit Dexamethason (kommt nur für mindestens doppelt- refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)",
+          "name_de": "Bortezomib in Kombination mit Dexamethason (kommt nur für mindestens doppelt- refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/16"
+          ]
+        },
+        {
+          "name": "Daratumumab Monotherapie (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Dublett-Therapie nicht geeignet sind, infrage)",
+          "name_de": "Daratumumab Monotherapie (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Dublett-Therapie nicht geeignet sind, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/17"
+          ]
+        },
+        {
+          "name": "Cyclophosphamid als Monotherapie oder in Kombination mit Dexamethason (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Dublett- Therapie nicht geeignet sind, infrage)",
+          "name_de": "Cyclophosphamid als Monotherapie oder in Kombination mit Dexamethason (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Dublett- Therapie nicht geeignet sind, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/18",
+            "/economic_evidence/1/comparator_cost/options/19"
+          ]
+        },
+        {
+          "name": "Melphalan als Monotherapie oder in Kombination mit Prednisolon oder Prednison (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Dublett-Therapie nicht geeignet sind, infrage)",
+          "name_de": "Melphalan als Monotherapie oder in Kombination mit Prednisolon oder Prednison (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Dublett-Therapie nicht geeignet sind, infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/20",
+            "/economic_evidence/1/comparator_cost/options/21",
+            "/economic_evidence/1/comparator_cost/options/22"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "DREAMM-8"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The manufacturer submitted DREAMM-8 for context and did not use it to claim added benefit.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 4,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "comparator": "Individualised treatment based on previous agents, disease refractoriness and the nature and duration of prior response after at least four prior treatments"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of belantamab mafodotin with pomalidomide and dexamethasone over individualised therapy. The single control regimen was unsuitable for most participants.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "The submission did not establish whether the control regimen was appropriate for the relevant patients."
+        ],
+        "limitations": [
+          "The submission did not establish whether the control regimen was appropriate for the relevant patients."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12,
+              13
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Selection of control treatment",
+            "text": "Every control received pomalidomide, bortezomib and dexamethasone. This option was restricted to patients refractory to both anti-CD38 therapy and lenalidomide. Only 21% of participants met that condition.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Previous treatment and response",
+            "text": "The manufacturer presented the refractory subset of 30 versus 33 participants without fully evaluating the formal groups separately. Subgroup results by number of previous treatments lacked patient characteristics and details of prior agents, duration and response. Small numbers did not resolve the question of whether an individual patient would have received the trial control.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Eine individualisierte Therapie unter Auswahl von - Carfilzomib in Kombination mit Lenalidomid und Dexamethason, - Elotuzumab in Kombination mit Lenalidomid und Dexamethason, - Elotuzumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage), - Daratumumab in Kombination mit Bortezomib und Dexamethason, - Daratumumab in Kombination mit Lenalidomid und Dexamethason, - Daratumumab in Kombination mit Carfilzomib und Dexamethason, - Daratumumab in Kombination mit Pomalidomid und Dexamethason, - Isatuximab in Kombination mit Carfilzomib und Dexamethason, - Isatuximab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage), - Pomalidomid in Kombination mit Bortezomib und Dexamethason (kommt nur für Personen, die auf einen Anti-CD38-Antikörper und Lenalidomid refraktär sind, infrage), - Ixazomib in Kombination mit Lenalidomid und Dexamethason (kommt nur für Personen, die auf Bortezomib, Carfilzomib und einen Anti-CD38-Antikörper refraktär sind, infrage), - Carfilzomib in Kombination mit Dexamethason, - Panobinostat in Kombination mit Bortezomib und Dexamethason, - Pomalidomid in Kombination mit Dexamethason (kommt nur für mindestens doppelt- refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind und unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage), - Lenalidomid in Kombination mit Dexamethason (kommt nur für mindestens doppelt- refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage), - Bortezomib in Kombination mit pegyliertem liposomalen Doxorubicin (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage), - Bortezomib in Kombination mit Dexamethason (kommt nur für mindestens doppelt- refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage), - Daratumumab Monotherapie (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Dublett-Therapie nicht geeignet sind, infrage), - Cyclophosphamid als Monotherapie oder in Kombination mit Dexamethason (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Dublett- Therapie nicht geeignet sind, infrage) und - Melphalan als Monotherapie oder in Kombination mit Prednisolon oder Prednison (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Dublett-Therapie nicht geeignet sind, infrage)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The manufacturer submitted DREAMM-8 for context and did not use it to claim added benefit.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12,
+              13
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "DREAMM-8",
+      "role": "Supplementary results excluded from the comparison",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "302 adults with relapsed or refractory multiple myeloma",
+        "eligibility": "At least one previous treatment, including lenalidomide.",
+        "interventions": [
+          "Belantamab mafodotin with pomalidomide and dexamethasone (155)"
+        ],
+        "trial_control_arms": [
+          "Pomalidomide with bortezomib and dexamethasone (147)"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12,
+              13
+            ]
+          }
+        ],
+        "allocation": "1:1",
+        "timing": "Ongoing multicentre study started October 2020.",
+        "data_cutoff": "2025-07-07",
+        "analysis_set": "Full trial and participants refractory to both anti-CD38 treatment and lenalidomide (30 versus 33). The separate Japanese cohort followed the global protocol but the manufacturer did not prepare its results.",
+        "hierarchy_note": "The G-BA does not specify the primary endpoint in its description of the study."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38828951/",
+        "doi": "10.1056/nejmoa2403407",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "38828951"
+      },
+      "primary_endpoints": [
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "ORR",
+        "CR"
+      ],
+      "endpoints": [
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB45_PFS_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38828951/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "DREAMM-8 randomised patients with relapsed or refractory multiple myeloma",
+              "intervention": "Belantamab mafodotin, pomalidomide and dexamethasone",
+              "comparator": "Pomalidomide, bortezomib and dexamethasone",
+              "measurement": "12-month progression-free survival",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 155,
+                  "percent": 71,
+                  "ci95": [
+                    63,
+                    78
+                  ]
+                },
+                "comparator": {
+                  "n": 147,
+                  "percent": 51,
+                  "ci95": [
+                    42,
+                    60
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.37,
+                    0.73
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.52
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB45_ORR_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38828951/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "DREAMM-8 randomised patients with relapsed or refractory multiple myeloma",
+              "intervention": "Belantamab mafodotin, pomalidomide and dexamethasone",
+              "comparator": "Pomalidomide, bortezomib and dexamethasone",
+              "measurement": "Partial response or better",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 155,
+                  "percent": 77,
+                  "ci95": [
+                    70,
+                    84
+                  ]
+                },
+                "comparator": {
+                  "n": 147,
+                  "percent": 72,
+                  "ci95": [
+                    64,
+                    79
+                  ]
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "CR",
+          "label": "Complete response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB45_CR_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38828951/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "DREAMM-8 randomised patients with relapsed or refractory multiple myeloma",
+              "intervention": "Belantamab mafodotin, pomalidomide and dexamethasone",
+              "comparator": "Pomalidomide, bortezomib and dexamethasone",
+              "measurement": "Complete response or better",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 155,
+                  "percent": 40,
+                  "ci95": [
+                    32,
+                    48
+                  ]
+                },
+                "comparator": {
+                  "n": 147,
+                  "percent": 16,
+                  "ci95": [
+                    11,
+                    23
+                  ]
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB45_SEVERE_AE_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38828951/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Treated population",
+              "intervention": "Belantamab mafodotin, pomalidomide and dexamethasone",
+              "comparator": "Pomalidomide, bortezomib and dexamethasone",
+              "measurement": "Grade ≥3 adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 94
+                },
+                "comparator": {
+                  "percent": 76
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "OCULAR_AE",
+          "label": "Ocular events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB45_OCULAR_AE_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38828951/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Treated population",
+              "intervention": "Belantamab mafodotin, pomalidomide and dexamethasone",
+              "comparator": "Pomalidomide, bortezomib and dexamethasone",
+              "measurement": "Ocular adverse events of any grade",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 89
+                },
+                "comparator": {
+                  "percent": 30
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB45_OCULAR_AE_2",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38828951/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Treated population",
+              "intervention": "Belantamab mafodotin, pomalidomide and dexamethasone",
+              "comparator": "Pomalidomide, bortezomib and dexamethasone",
+              "measurement": "Grade 3–4 ocular events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 43
+                },
+                "comparator": {
+                  "percent": 2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB45_OCULAR_AE_3",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38828951/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Treated population",
+              "intervention": "Belantamab mafodotin, pomalidomide and dexamethasone",
+              "comparator": "Pomalidomide, bortezomib and dexamethasone",
+              "measurement": "Ocular events leading to discontinuation",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 9
+                },
+                "comparator": {
+                  "percent": 0
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Ocular events",
+          "definition": "Ocular adverse events of any grade"
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2026-04-01-D-1244-01",
+        "DE-GBA-2026-04-01-D-1244-02"
+      ],
+      "registry_id": "NCT04484623",
+      "primary_endpoint_source": "publication",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2026-07-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Belantamab-Mafodotin + Pomalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "context_de": "Belantamab-Mafodotin in Kombination mit Pomalidomid und Dexamethason",
+            "components": [
+              {
+                "name": "Belantamab-Mafodotin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 70793.44,
+                "high": 152242.96,
+                "context_de": "Belantamab-Mafodotin in Kombination mit Pomalidomid und Dexamethason"
+              },
+              {
+                "name": "Pomalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 24755.77,
+                "context_de": "Belantamab-Mafodotin in Kombination mit Pomalidomid und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 194.52,
+                "context_de": "Belantamab-Mafodotin in Kombination mit Pomalidomid und Dexamethason"
+              }
+            ],
+            "low": 95743.73,
+            "high": 177193.25
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Carfilzomib + Lenalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "context_de": "Eine individualisierte Therapie unter Auswahl von Carfilzomib in Kombination mit Lenalidomid und Dexamethason",
+            "components": [
+              {
+                "name": "Carfilzomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 80095.58,
+                "context_de": "Eine individualisierte Therapie unter Auswahl von Carfilzomib in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Lenalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 467.78,
+                "context_de": "Eine individualisierte Therapie unter Auswahl von Carfilzomib in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 194.52,
+                "context_de": "Eine individualisierte Therapie unter Auswahl von Carfilzomib in Kombination mit Lenalidomid und Dexamethason"
+              }
+            ],
+            "amount": 80757.88
+          },
+          {
+            "name": "Elotuzumab + Lenalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "context_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason",
+            "components": [
+              {
+                "name": "Elotuzumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 88274.4,
+                "context_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Lenalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 467.78,
+                "context_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 187.08,
+                "context_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason"
+              }
+            ],
+            "amount": 88929.28
+          },
+          {
+            "name": "Elotuzumab + Pomalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Elotuzumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen mit mindestens zwei Vortherapien, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+            "components": [
+              {
+                "name": "Elotuzumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 88274.4,
+                "context_de": "Elotuzumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen mit mindestens zwei Vortherapien, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)"
+              },
+              {
+                "name": "Pomalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 24755.77,
+                "context_de": "Elotuzumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen mit mindestens zwei Vortherapien, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 189.81,
+                "context_de": "Elotuzumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen mit mindestens zwei Vortherapien, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)"
+              }
+            ],
+            "amount": 113219.98
+          },
+          {
+            "name": "Daratumumab + Bortezomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason",
+            "components": [
+              {
+                "name": "Daratumumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 116967.06,
+                "context_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason"
+              },
+              {
+                "name": "Bortezomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 5635.52,
+                "context_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 149.3,
+                "context_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason"
+              }
+            ],
+            "amount": 122751.88
+          },
+          {
+            "name": "Daratumumab + Lenalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason",
+            "components": [
+              {
+                "name": "Daratumumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 128106.78,
+                "context_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Lenalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 467.78,
+                "context_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 108.48,
+                "context_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason"
+              }
+            ],
+            "amount": 128683.04
+          },
+          {
+            "name": "Daratumumab + Carfilzomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Daratumumab in Kombination mit Carfilzomib und Dexamethason",
+            "components": [
+              {
+                "name": "Daratumumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 128106.78,
+                "context_de": "Daratumumab in Kombination mit Carfilzomib und Dexamethason"
+              },
+              {
+                "name": "Carfilzomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 151236.12,
+                "context_de": "Daratumumab in Kombination mit Carfilzomib und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 175.53,
+                "context_de": "Daratumumab in Kombination mit Carfilzomib und Dexamethason"
+              }
+            ],
+            "amount": 279518.43
+          },
+          {
+            "name": "Daratumumab + Pomalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Daratumumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die gegenüber Lenalidomid refraktär sind, oder für Personen mit mindestens zwei Vortherapien infrage)",
+            "components": [
+              {
+                "name": "Daratumumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 128106.78,
+                "context_de": "Daratumumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die gegenüber Lenalidomid refraktär sind, oder für Personen mit mindestens zwei Vortherapien infrage)"
+              },
+              {
+                "name": "Pomalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 24755.77,
+                "context_de": "Daratumumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die gegenüber Lenalidomid refraktär sind, oder für Personen mit mindestens zwei Vortherapien infrage)"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 108.48,
+                "context_de": "Daratumumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die gegenüber Lenalidomid refraktär sind, oder für Personen mit mindestens zwei Vortherapien infrage)"
+              }
+            ],
+            "amount": 152971.03
+          },
+          {
+            "name": "Isatuximab + Carfilzomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ],
+            "context_de": "Isatuximab in Kombination mit Carfilzomib und Dexamethason",
+            "components": [
+              {
+                "name": "Isatuximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 67648.84,
+                "context_de": "Isatuximab in Kombination mit Carfilzomib und Dexamethason"
+              },
+              {
+                "name": "Carfilzomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 151236.12,
+                "context_de": "Isatuximab in Kombination mit Carfilzomib und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 245.19,
+                "context_de": "Isatuximab in Kombination mit Carfilzomib und Dexamethason"
+              }
+            ],
+            "amount": 219130.15
+          },
+          {
+            "name": "Isatuximab + Pomalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Isatuximab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen mit mindestens zwei Vortherapien, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+            "components": [
+              {
+                "name": "Isatuximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 67648.84,
+                "context_de": "Isatuximab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen mit mindestens zwei Vortherapien, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)"
+              },
+              {
+                "name": "Pomalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 24755.77,
+                "context_de": "Isatuximab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen mit mindestens zwei Vortherapien, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 194.52,
+                "context_de": "Isatuximab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen mit mindestens zwei Vortherapien, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)"
+              }
+            ],
+            "amount": 92599.13
+          },
+          {
+            "name": "Pomalidomid + Bortezomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Pomalidomid in Kombination mit Bortezomib und Dexamethason (kommt nur für Personen, die auf einen Anti-CD38-Antikörper und Lenalidomid refraktär sind, infrage)",
+            "components": [
+              {
+                "name": "Pomalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 22089.76,
+                "context_de": "Pomalidomid in Kombination mit Bortezomib und Dexamethason (kommt nur für Personen, die auf einen Anti-CD38-Antikörper und Lenalidomid refraktär sind, infrage)"
+              },
+              {
+                "name": "Bortezomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 8946.39,
+                "context_de": "Pomalidomid in Kombination mit Bortezomib und Dexamethason (kommt nur für Personen, die auf einen Anti-CD38-Antikörper und Lenalidomid refraktär sind, infrage)"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 239.53,
+                "context_de": "Pomalidomid in Kombination mit Bortezomib und Dexamethason (kommt nur für Personen, die auf einen Anti-CD38-Antikörper und Lenalidomid refraktär sind, infrage)"
+              }
+            ],
+            "amount": 31275.68
+          },
+          {
+            "name": "Ixazomib + Lenalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Ixazomib in Kombination mit Lenalidomid und Dexamethason (kommt nur für Personen, die auf Bortezomib, Carfilzomib und einen Anti-CD38-Antikörper refraktär sind, infrage)",
+            "components": [
+              {
+                "name": "Ixazomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 78861.9,
+                "context_de": "Ixazomib in Kombination mit Lenalidomid und Dexamethason (kommt nur für Personen, die auf Bortezomib, Carfilzomib und einen Anti-CD38-Antikörper refraktär sind, infrage)"
+              },
+              {
+                "name": "Lenalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 467.78,
+                "context_de": "Ixazomib in Kombination mit Lenalidomid und Dexamethason (kommt nur für Personen, die auf Bortezomib, Carfilzomib und einen Anti-CD38-Antikörper refraktär sind, infrage)"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 194.52,
+                "context_de": "Ixazomib in Kombination mit Lenalidomid und Dexamethason (kommt nur für Personen, die auf Bortezomib, Carfilzomib und einen Anti-CD38-Antikörper refraktär sind, infrage)"
+              }
+            ],
+            "amount": 79524.2
+          },
+          {
+            "name": "Carfilzomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Carfilzomib in Kombination mit Dexamethason",
+            "components": [
+              {
+                "name": "Carfilzomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 151236.12,
+                "context_de": "Carfilzomib in Kombination mit Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 245.19,
+                "context_de": "Carfilzomib in Kombination mit Dexamethason"
+              }
+            ],
+            "amount": 151481.31
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2026-04-01-D-1244-01"
+    },
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2026-07-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Belantamab-Mafodotin + Pomalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ],
+            "context_de": "Belantamab-Mafodotin in Kombination mit Pomalidomid und Dexamethason",
+            "components": [
+              {
+                "name": "Belantamab-Mafodotin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 70793.44,
+                "high": 152242.96,
+                "context_de": "Belantamab-Mafodotin in Kombination mit Pomalidomid und Dexamethason"
+              },
+              {
+                "name": "Pomalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 24755.77,
+                "context_de": "Belantamab-Mafodotin in Kombination mit Pomalidomid und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 194.52,
+                "context_de": "Belantamab-Mafodotin in Kombination mit Pomalidomid und Dexamethason"
+              }
+            ],
+            "low": 95743.73,
+            "high": 177193.25
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Carfilzomib + Lenalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "context_de": "Eine individualisierte Therapie unter Auswahl von Carfilzomib in Kombination mit Lenalidomid und Dexamethason",
+            "components": [
+              {
+                "name": "Carfilzomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 80095.58,
+                "context_de": "Eine individualisierte Therapie unter Auswahl von Carfilzomib in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Lenalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 467.78,
+                "context_de": "Eine individualisierte Therapie unter Auswahl von Carfilzomib in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 194.52,
+                "context_de": "Eine individualisierte Therapie unter Auswahl von Carfilzomib in Kombination mit Lenalidomid und Dexamethason"
+              }
+            ],
+            "amount": 80757.88
+          },
+          {
+            "name": "Elotuzumab + Lenalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "context_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason",
+            "components": [
+              {
+                "name": "Elotuzumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 88274.4,
+                "context_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Lenalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 467.78,
+                "context_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 187.08,
+                "context_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason"
+              }
+            ],
+            "amount": 88929.28
+          },
+          {
+            "name": "Elotuzumab + Pomalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "context_de": "Elotuzumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+            "components": [
+              {
+                "name": "Elotuzumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 88274.4,
+                "context_de": "Elotuzumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)"
+              },
+              {
+                "name": "Pomalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 24755.77,
+                "context_de": "Elotuzumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 189.81,
+                "context_de": "Elotuzumab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)"
+              }
+            ],
+            "amount": 113219.98
+          },
+          {
+            "name": "Daratumumab + Bortezomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "context_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason",
+            "components": [
+              {
+                "name": "Daratumumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 116967.06,
+                "context_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason"
+              },
+              {
+                "name": "Bortezomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 5635.52,
+                "context_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 149.3,
+                "context_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason"
+              }
+            ],
+            "amount": 122751.88
+          },
+          {
+            "name": "Daratumumab + Lenalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "context_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason",
+            "components": [
+              {
+                "name": "Daratumumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 128106.78,
+                "context_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Lenalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 467.78,
+                "context_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 108.48,
+                "context_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason"
+              }
+            ],
+            "amount": 128683.04
+          },
+          {
+            "name": "Daratumumab + Carfilzomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "context_de": "Daratumumab in Kombination mit Carfilzomib und Dexamethason",
+            "components": [
+              {
+                "name": "Daratumumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 128106.78,
+                "context_de": "Daratumumab in Kombination mit Carfilzomib und Dexamethason"
+              },
+              {
+                "name": "Carfilzomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 151236.12,
+                "context_de": "Daratumumab in Kombination mit Carfilzomib und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 175.53,
+                "context_de": "Daratumumab in Kombination mit Carfilzomib und Dexamethason"
+              }
+            ],
+            "amount": 279518.43
+          },
+          {
+            "name": "Daratumumab + Pomalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "context_de": "Daratumumab in Kombination mit Pomalidomid und Dexamethason",
+            "components": [
+              {
+                "name": "Daratumumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 128106.78,
+                "context_de": "Daratumumab in Kombination mit Pomalidomid und Dexamethason"
+              },
+              {
+                "name": "Pomalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 24755.77,
+                "context_de": "Daratumumab in Kombination mit Pomalidomid und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 108.48,
+                "context_de": "Daratumumab in Kombination mit Pomalidomid und Dexamethason"
+              }
+            ],
+            "amount": 152971.03
+          },
+          {
+            "name": "Isatuximab + Carfilzomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "context_de": "Isatuximab in Kombination mit Carfilzomib und Dexamethason",
+            "components": [
+              {
+                "name": "Isatuximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 67648.84,
+                "context_de": "Isatuximab in Kombination mit Carfilzomib und Dexamethason"
+              },
+              {
+                "name": "Carfilzomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 151236.12,
+                "context_de": "Isatuximab in Kombination mit Carfilzomib und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 245.19,
+                "context_de": "Isatuximab in Kombination mit Carfilzomib und Dexamethason"
+              }
+            ],
+            "amount": 219130.15
+          },
+          {
+            "name": "Isatuximab + Pomalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "context_de": "Isatuximab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+            "components": [
+              {
+                "name": "Isatuximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 67648.84,
+                "context_de": "Isatuximab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)"
+              },
+              {
+                "name": "Pomalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 24755.77,
+                "context_de": "Isatuximab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 194.52,
+                "context_de": "Isatuximab in Kombination mit Pomalidomid und Dexamethason (kommt nur für Personen, die unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)"
+              }
+            ],
+            "amount": 92599.13
+          },
+          {
+            "name": "Pomalidomid + Bortezomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "context_de": "Pomalidomid in Kombination mit Bortezomib und Dexamethason (kommt nur für Personen, die auf einen Anti-CD38-Antikörper und Lenalidomid refraktär sind, infrage)",
+            "components": [
+              {
+                "name": "Pomalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 22089.76,
+                "context_de": "Pomalidomid in Kombination mit Bortezomib und Dexamethason (kommt nur für Personen, die auf einen Anti-CD38-Antikörper und Lenalidomid refraktär sind, infrage)"
+              },
+              {
+                "name": "Bortezomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 8946.39,
+                "context_de": "Pomalidomid in Kombination mit Bortezomib und Dexamethason (kommt nur für Personen, die auf einen Anti-CD38-Antikörper und Lenalidomid refraktär sind, infrage)"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 239.53,
+                "context_de": "Pomalidomid in Kombination mit Bortezomib und Dexamethason (kommt nur für Personen, die auf einen Anti-CD38-Antikörper und Lenalidomid refraktär sind, infrage)"
+              }
+            ],
+            "amount": 31275.68
+          },
+          {
+            "name": "Ixazomib + Lenalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "context_de": "Ixazomib in Kombination mit Lenalidomid und Dexamethason (kommt nur für Personen, die auf Bortezomib, Carfilzomib und einen Anti-CD38-Antikörper refraktär sind, infrage)",
+            "components": [
+              {
+                "name": "Ixazomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 78861.9,
+                "context_de": "Ixazomib in Kombination mit Lenalidomid und Dexamethason (kommt nur für Personen, die auf Bortezomib, Carfilzomib und einen Anti-CD38-Antikörper refraktär sind, infrage)"
+              },
+              {
+                "name": "Lenalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 467.78,
+                "context_de": "Ixazomib in Kombination mit Lenalidomid und Dexamethason (kommt nur für Personen, die auf Bortezomib, Carfilzomib und einen Anti-CD38-Antikörper refraktär sind, infrage)"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 194.52,
+                "context_de": "Ixazomib in Kombination mit Lenalidomid und Dexamethason (kommt nur für Personen, die auf Bortezomib, Carfilzomib und einen Anti-CD38-Antikörper refraktär sind, infrage)"
+              }
+            ],
+            "amount": 79524.2
+          },
+          {
+            "name": "Carfilzomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "context_de": "Carfilzomib in Kombination mit Dexamethason",
+            "components": [
+              {
+                "name": "Carfilzomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "amount": 151236.12,
+                "context_de": "Carfilzomib in Kombination mit Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "amount": 245.19,
+                "context_de": "Carfilzomib in Kombination mit Dexamethason"
+              }
+            ],
+            "amount": 151481.31
+          },
+          {
+            "name": "Panobinostat + Bortezomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "context_de": "Panobinostat in Kombination mit Bortezomib und Dexamethason",
+            "components": [
+              {
+                "name": "Panobinostat",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "low": 37243.28,
+                "high": 74486.56,
+                "context_de": "Panobinostat in Kombination mit Bortezomib und Dexamethason"
+              },
+              {
+                "name": "Bortezomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "low": 5635.52,
+                "high": 8453.28,
+                "context_de": "Panobinostat in Kombination mit Bortezomib und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "low": 170.97,
+                "high": 235.76,
+                "context_de": "Panobinostat in Kombination mit Bortezomib und Dexamethason"
+              }
+            ],
+            "low": 43049.77,
+            "high": 83175.6
+          },
+          {
+            "name": "Pomalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "context_de": "Pomalidomid in Kombination mit Dexamethason (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind und unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)",
+            "components": [
+              {
+                "name": "Pomalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "amount": 24755.77,
+                "context_de": "Pomalidomid in Kombination mit Dexamethason (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind und unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "amount": 194.52,
+                "context_de": "Pomalidomid in Kombination mit Dexamethason (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind und unter der letzten Therapie eine Krankheitsprogression gezeigt haben, infrage)"
+              }
+            ],
+            "amount": 24950.29
+          },
+          {
+            "name": "Lenalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "context_de": "Lenalidomid in Kombination mit Dexamethason (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)",
+            "components": [
+              {
+                "name": "Lenalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "amount": 467.78,
+                "context_de": "Lenalidomid in Kombination mit Dexamethason (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "amount": 314.23,
+                "context_de": "Lenalidomid in Kombination mit Dexamethason (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)"
+              }
+            ],
+            "amount": 782.01
+          },
+          {
+            "name": "Bortezomib + Doxorubicin (pegyliert, liposomal)",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "context_de": "Bortezomib in Kombination mit pegyliertem liposomalen Doxorubicin (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)",
+            "components": [
+              {
+                "name": "Bortezomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "amount": 5635.52,
+                "context_de": "Bortezomib in Kombination mit pegyliertem liposomalen Doxorubicin (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)"
+              },
+              {
+                "name": "Doxorubicin (pegyliert, liposomal)",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "amount": 17470.64,
+                "context_de": "Bortezomib in Kombination mit pegyliertem liposomalen Doxorubicin (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)"
+              }
+            ],
+            "amount": 23106.16
+          },
+          {
+            "name": "Bortezomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "context_de": "Bortezomib in Kombination mit Dexamethason (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)",
+            "components": [
+              {
+                "name": "Bortezomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "low": 2817.76,
+                "high": 5635.52,
+                "context_de": "Bortezomib in Kombination mit Dexamethason (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "low": 106.18,
+                "high": 170.97,
+                "context_de": "Bortezomib in Kombination mit Dexamethason (kommt nur für mindestens doppelt-refraktäre Personen, die für eine Triplett-Therapie nicht geeignet sind, infrage)"
+              }
+            ],
+            "low": 2923.94,
+            "high": 5806.49
+          },
+          {
+            "name": "Daratumumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "Daratumumab Monotherapie (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Duplett- Therapie nicht geeignet sind, infrage)",
+            "amount": 128106.78
+          },
+          {
+            "name": "Cyclophosphamid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "Cyclophosphamid als Monotherapie (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Duplett-Therapie nicht geeignet sind, infrage)",
+            "low": 567.5,
+            "high": 5492.89
+          },
+          {
+            "name": "Cyclophosphamid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "note": "The G-BA could not quantify this cost.",
+            "context_de": "Cyclophosphamid in Kombination mit Dexamethason (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Duplett-Therapie nicht geeignet sind, infrage)",
+            "components": [
+              {
+                "name": "Cyclophosphamid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "note": "The G-BA could not quantify this cost.",
+                "context_de": "Cyclophosphamid in Kombination mit Dexamethason (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Duplett-Therapie nicht geeignet sind, infrage)"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "note": "The G-BA could not quantify this cost.",
+                "context_de": "Cyclophosphamid in Kombination mit Dexamethason (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Duplett-Therapie nicht geeignet sind, infrage)"
+              }
+            ]
+          },
+          {
+            "name": "Melphalan",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "Melphalan als Monotherapie (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Duplett-Therapie nicht geeignet sind, infrage)",
+            "amount": 615.29
+          },
+          {
+            "name": "Melphalan + Prednison",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "Melphalan in Kombination mit Prednisolon oder Prednison (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Duplett-Therapie nicht geeignet sind, infrage)",
+            "components": [
+              {
+                "name": "Melphalan",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "low": 411.77,
+                "high": 615.29,
+                "context_de": "Melphalan in Kombination mit Prednisolon oder Prednison (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Duplett-Therapie nicht geeignet sind, infrage)"
+              },
+              {
+                "name": "Prednison",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "low": 135.98,
+                "high": 203.19,
+                "context_de": "Melphalan in Kombination mit Prednisolon oder Prednison (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Duplett-Therapie nicht geeignet sind, infrage)"
+              }
+            ],
+            "low": 547.75,
+            "high": 818.48
+          },
+          {
+            "name": "Melphalan + Prednisolon",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Melphalan",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "low": 411.77,
+                "high": 615.29,
+                "context_de": "Melphalan in Kombination mit Prednisolon oder Prednison (kommt nur für mindestens dreifach refraktäre Personen, die für eine Triplett- oder Duplett-Therapie nicht geeignet sind, infrage)"
+              },
+              {
+                "name": "Prednisolon",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "low": 65.15,
+                "high": 97.35
+              }
+            ],
+            "low": 476.92,
+            "high": 712.64
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2026-04-01-D-1244-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2026-04-01-D-1244-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2026-04-01-D-1244-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1330/",
+      "sha256": "bb391ecbea9d625f4840b7ffb9232013a97e3c8684fb1b74a0340eb4465760ca"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8042/2026-10-01_AM-RL-XII_Belantamab-Mafodotin_D-1244_BAnz.pdf",
+      "sha256": "c51c81978d24e15cc40cbeb8c080cf5b6cc04905a3343226367f0044d0ac7138",
+      "pages": 18
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12994/2026-10-01_AM-RL-XII_Belantamab-Mafodotin_D-1244_TrG.pdf",
+      "sha256": "ab16d17609647afe4c2757bde904b52642b901d289ec1141985a43fc8439fa86",
+      "pages": 46
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38828951/",
+      "sha256": "0780361cfa66a1d8c976bc6e9fed548c4d47c87321f1543f8db16ddb8b5b3ac7",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

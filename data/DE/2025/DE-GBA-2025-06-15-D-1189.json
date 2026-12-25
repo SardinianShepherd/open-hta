@@ -1,0 +1,1384 @@
+{
+  "record_id": "DE-GBA-2025-06-15-D-1189",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Opdivo",
+    "indication": "First-line treatment of adults with unresectable or metastatic colorectal cancer with mismatch repair deficiency or high microsatellite instability",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 3
+  },
+  "product": {
+    "active_substance": "Nivolumab",
+    "metadata_source": "procedure",
+    "brand": "Opdivo",
+    "active_substance_de": "Nivolumab",
+    "company": "Bristol-Myers Squibb GmbH & Co. KGaA"
+  },
+  "indication": {
+    "approved_wording_de": "Opdivo ist in Kombination mit Ipilimumab zur Behandlung des Kolorektalkarzinoms mit Mismatch-Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität bei Erwachsenen in den folgenden Fällen indiziert: – Erstlinientherapie des nicht resezierbaren oder metastasierten Kolorektalkarzinoms",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung",
+    "authorisation_date": "2024-12-19",
+    "indication_extension_date": "2024-12-19",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Colorectal cancer",
+    "regimen": "Nivolumab with ipilimumab",
+    "biomarker": "MSI-H or dMMR",
+    "stage": "Unresectable or metastatic",
+    "prior_therapy_condition": "First line",
+    "population": "First-line treatment of adults with unresectable or metastatic colorectal cancer with mismatch repair deficiency or high microsatellite instability"
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-06-15-D-1189",
+    "procedure_start": "2025-06-15",
+    "decision_date": "2025-12-18",
+    "decision_url": "https://www.g-ba.de/beschluesse/7596/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit ruling for the population in scope.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "First-line treatment of adults with unresectable or metastatic colorectal cancer with mismatch repair deficiency or high microsatellite instability",
+    "group_ids": [
+      "DE-GBA-2025-06-15-D-1189-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2025-06-15-D-1189-01",
+      "label": "a",
+      "population": "First-line treatment of adults with unresectable or metastatic colorectal cancer with mismatch repair deficiency or high microsatellite instability",
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 560,
+        "high": 1800,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab als Monotherapie",
+          "name_de": "Pembrolizumab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "CA209-8HW",
+        "KEYNOTE 177"
+      ],
+      "additional_evidence_ids": [
+        "BUCHER"
+      ],
+      "lead_trial_basis": "The G-BA considered the Bucher analysis submitted during consultation and rejected it for the added-benefit assessment.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Pembrolizumab monotherapy"
+      },
+      "decision_basis": "The G-BA found no proven added benefit for nivolumab plus ipilimumab over pembrolizumab. There was no head-to-head study. Differences in biomarker testing made the indirect survival estimate too uncertain, and the remaining patient-relevant evidence was insufficient.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "BUCHER",
+          "analysis_ids": [
+            "GBA_1_OS"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Biomarker ascertainment differed between studies and could modify the effect. The G-BA rejected the marginal survival result and the comparison overall.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "PFS",
+          "evidence_id": "BUCHER",
+          "analysis_ids": [
+            "GBA_1_PFS"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The manufacturer included this endpoint in the indirect comparison. The G-BA rejected the comparison overall because trial similarity was uncertain and patient-relevant evidence was limited.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "ORR",
+          "evidence_id": "BUCHER",
+          "analysis_ids": [
+            "GBA_1_ORR"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The manufacturer included this endpoint in the indirect comparison. The G-BA rejected the comparison overall because trial similarity was uncertain and patient-relevant evidence was limited.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "BUCHER",
+          "analysis_ids": [
+            "GBA_1_SAE"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The manufacturer included this endpoint in the indirect comparison. The G-BA rejected the comparison overall because trial similarity was uncertain and patient-relevant evidence was limited.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "BUCHER",
+          "analysis_ids": [
+            "GBA_1_SEVERE_AE"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The manufacturer included this endpoint in the indirect comparison. The G-BA rejected the comparison overall because trial similarity was uncertain and patient-relevant evidence was limited.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "BUCHER",
+          "analysis_ids": [
+            "GBA_1_AE_STOP"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The manufacturer included this endpoint in the indirect comparison. The G-BA rejected the comparison overall because trial similarity was uncertain and patient-relevant evidence was limited.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "BUCHER",
+          "analysis_ids": [
+            "GBA_1_HRQOL"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "No comparative quality-of-life result was supplied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                10
+              ]
+            }
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The proportion of centrally confirmed dMMR or MSI-H tumours in KEYNOTE 177 was unknown.",
+          "The survival result was only narrowly statistically significant."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall survival (OS)",
+            "text": "The manufacturer submitted an adjusted indirect comparison during consultation. The hazard ratio was 0.59 (95% CI 0.36–0.99, p = 0.046). The G-BA considered the estimate too close to the statistical threshold to withstand the uncertainty about cross-trial comparability.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Biomarker testing and trial comparability",
+            "text": "In CA209-8HW, central testing confirmed the local dMMR or MSI-H result in 85% of first-line combination recipients and 83% of chemotherapy recipients. Death proportions varied markedly with confirmation status, suggesting possible effect modification. KEYNOTE 177 used different local tests and had no central confirmation. The G-BA could not assume a similar mix of patients.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Coverage of patient-relevant outcomes",
+            "text": "CA209-8HW had no pembrolizumab arm. With survival central to the decision and limited evidence on other patient-relevant outcomes, the G-BA rejected the indirect comparison as a whole. Quality-of-life data for the comparison were absent.",
+            "endpoint_codes": [
+              "OS",
+              "PFS",
+              "ORR",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP",
+              "HRQOL"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "– Pembrolizumab als Monotherapie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "CA209-8HW",
+      "role": "Registration study and input to a rejected indirect comparison",
+      "design": {
+        "phase": null,
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "839 adults with metastatic or recurrent unresectable colorectal cancer with locally confirmed dMMR or MSI-H.",
+        "eligibility": "Allocation 2:2:1. Chemotherapy was limited to patients with zero or one previous systemic treatment. The submitted indirect comparison used only first-line combination and chemotherapy recipients (202 versus 101).",
+        "interventions": [
+          "Nivolumab + ipilimumab (354)"
+        ],
+        "trial_control_arms": [
+          "Nivolumab alone (353)",
+          "Investigator’s choice of mFOLFOX6 or FOLFIRI, with or without bevacizumab or cetuximab (132)"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "timing": "Ongoing since 2019. The dossier used 2023-10-12 without OS results. A later submission used interim OS at 2025-04-30. Nivolumab was limited to two years and crossover after confirmed progression was allowed.",
+        "design_note": "Unspecified design characteristics are not detailed in the G-BA study description."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/39602630/",
+        "doi": "10.1056/nejmoa2402141",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "39602630"
+      },
+      "primary_endpoints": [
+        "First-line PFS versus chemotherapy",
+        "PFS versus nivolumab regardless of treatment line"
+      ],
+      "secondary_endpoints": [
+        "OS",
+        "Morbidity",
+        "Quality of life",
+        "Safety"
+      ],
+      "endpoints": [
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB7_PFS_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/39602630/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "255 patients with centrally confirmed MSI-H or dMMR metastatic colorectal cancer, first-line primary analysis",
+              "intervention": "Nivolumab + ipilimumab",
+              "comparator": "Chemotherapy",
+              "measurement": "24-month PFS and two-sided stratified log-rank test for PFS",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 72,
+                  "ci95": [
+                    64,
+                    79
+                  ]
+                },
+                "comparator": {
+                  "percent": 14,
+                  "ci95": [
+                    6,
+                    25
+                  ]
+                },
+                "effect": {
+                  "measure": "P value",
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "First prespecified interim comparison, median follow-up 31.5 months. No exact cutoff in the abstract."
+            },
+            {
+              "id": "PUB7_PFS_2",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/39602630/",
+              "role": "supportive",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "255 patients with centrally confirmed MSI-H or dMMR metastatic colorectal cancer, first-line primary analysis",
+              "intervention": "Nivolumab + ipilimumab",
+              "comparator": "Chemotherapy",
+              "measurement": "Difference in restricted mean progression-free survival time through 24 months",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "effect": {
+                  "measure": "Mean difference",
+                  "ci95": [
+                    8.4,
+                    12.9
+                  ],
+                  "unit": "months",
+                  "estimate": 10.6
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "First prespecified interim comparison, median follow-up 31.5 months. No exact cutoff in the abstract."
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_TRAE",
+          "label": "Severe treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB7_SEVERE_TRAE_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/39602630/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Safety analysis of the first-line comparison",
+              "intervention": "Nivolumab + ipilimumab",
+              "comparator": "Chemotherapy",
+              "measurement": "Grade 3–4 treatment-related events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 23
+                },
+                "comparator": {
+                  "percent": 48
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "First prespecified interim comparison, median follow-up 31.5 months. No exact cutoff in the abstract."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Severe treatment-related adverse events",
+          "definition": "Grade 3–4 treatment-related events"
+        }
+      ],
+      "registry_id": "NCT04008030",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+      "group_ids": [
+        "DE-GBA-2025-06-15-D-1189-01"
+      ]
+    },
+    {
+      "trial_id": "KEYNOTE 177",
+      "role": "Comparator study for a rejected indirect comparison",
+      "design": {
+        "phase": null,
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "307 adults with metastatic colorectal cancer and locally confirmed MSI-H or dMMR.",
+        "eligibility": "No prior systemic treatment for metastatic disease. Previous adjuvant chemotherapy had to end at least six months before study entry.",
+        "interventions": [
+          "Pembrolizumab (153)"
+        ],
+        "trial_control_arms": [
+          "Investigator’s choice of mFOLFOX6 or FOLFIRI, with or without bevacizumab or cetuximab (154)"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "timing": "Completed, 2015–2023. The indirect comparison used OS at 2021-02-19 and harms at 2020-02-19. Crossover was allowed after progression and a 30-day washout.",
+        "design_note": "Unspecified design characteristics are not detailed in the G-BA study description."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/33264544/",
+        "doi": "10.1056/nejmoa2017699",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "33264544"
+      },
+      "primary_endpoints": [
+        "OS",
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "Morbidity",
+        "Quality of life",
+        "Safety"
+      ],
+      "endpoints": [
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB7B_PFS_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33264544/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "First-line MSI-H or dMMR metastatic colorectal cancer",
+              "intervention": "Pembrolizumab",
+              "comparator": "Fluorouracil-based chemotherapy with or without targeted therapy",
+              "measurement": "Median progression-free survival",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "median": 16.5,
+                  "unit": "months"
+                },
+                "comparator": {
+                  "median": 8.2,
+                  "unit": "months"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.45,
+                    0.8
+                  ],
+                  "p_value": 0.0002,
+                  "p_operator": "=",
+                  "estimate": 0.6
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "Second interim analysis at median follow-up of 32.4 months. Exact date absent from the abstract."
+            }
+          ]
+        },
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB7B_OS_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33264544/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "First-line MSI-H or dMMR metastatic colorectal cancer",
+              "intervention": "Pembrolizumab",
+              "comparator": "Fluorouracil-based chemotherapy with or without targeted therapy",
+              "measurement": "Deaths at interim analysis while OS data were immature",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "events": 56
+                },
+                "comparator": {
+                  "events": 69
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "Second interim analysis at median follow-up of 32.4 months. Exact date absent from the abstract."
+            }
+          ]
+        },
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB7B_ORR_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33264544/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "First-line MSI-H or dMMR metastatic colorectal cancer",
+              "intervention": "Pembrolizumab",
+              "comparator": "Fluorouracil-based chemotherapy with or without targeted therapy",
+              "measurement": "Complete or partial response per RECIST 1.1",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 43.8
+                },
+                "comparator": {
+                  "percent": 33.1
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "Second interim analysis at median follow-up of 32.4 months. Exact date absent from the abstract."
+            }
+          ]
+        },
+        {
+          "code": "DOR",
+          "label": "Duration of response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB7B_DOR_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33264544/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Patients with an overall response",
+              "intervention": "Pembrolizumab",
+              "comparator": "Fluorouracil-based chemotherapy with or without targeted therapy",
+              "measurement": "Responses ongoing at 24 months",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 83
+                },
+                "comparator": {
+                  "percent": 35
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "Second interim analysis at median follow-up of 32.4 months. Exact date absent from the abstract."
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_TRAE",
+          "label": "Severe treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB7B_SEVERE_TRAE_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33264544/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Safety analysis",
+              "intervention": "Pembrolizumab",
+              "comparator": "Fluorouracil-based chemotherapy with or without targeted therapy",
+              "measurement": "Grade ≥3 treatment-related adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 22
+                },
+                "comparator": {
+                  "percent": 66
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "Second interim analysis at median follow-up of 32.4 months. Exact date absent from the abstract."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Severe treatment-related adverse events",
+          "definition": "Grade ≥3 treatment-related adverse events"
+        }
+      ],
+      "registry_id": "NCT02563002",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+      "group_ids": [
+        "DE-GBA-2025-06-15-D-1189-01"
+      ]
+    }
+  ],
+  "additional_evidence": [
+    {
+      "evidence_id": "BUCHER",
+      "type": "Adjusted indirect comparison",
+      "question": "Does nivolumab plus ipilimumab improve outcomes over pembrolizumab? ",
+      "population": "First-line treatment of adults with unresectable or metastatic colorectal cancer with mismatch repair deficiency or high microsatellite instability",
+      "intervention": "Nivolumab + ipilimumab",
+      "comparator": "Pembrolizumab",
+      "methodology": "Bucher comparison via investigator-selected chemotherapy. Outcomes included survival, progression, response, serious and severe events and discontinuation for toxicity.",
+      "contributing_studies": [
+        "CA209-8HW",
+        "KEYNOTE 177"
+      ],
+      "gba_acceptance": "Rejected because biomarker ascertainment and the proportion of truly positive tumours could differ, potentially modifying treatment effects.",
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_1_OS",
+              "source": "reasons",
+              "locator": "Written reasons, page 9, adjusted indirect comparison of overall survival",
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "population": "First-line, locally confirmed dMMR or MSI-H colorectal cancer",
+              "measurement": "Bucher-adjusted indirect comparison through physician-selected chemotherapy.",
+              "data_cutoff": null,
+              "intervention": "Nivolumab + ipilimumab",
+              "comparator": "Pembrolizumab",
+              "analysis_type": "Bucher adjusted indirect comparison",
+              "status": "rejected",
+              "data": {
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,59 [0,36; 0,99] 0,046",
+                  "estimate": 0.59,
+                  "ci95": [
+                    0.36,
+                    0.99
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.046
+                }
+              },
+              "cutoff_note": "CA209-8HW OS cutoff 2025-04-30 and KEYNOTE 177 OS cutoff 2021-02-19.",
+              "group_ids": [
+                "DE-GBA-2025-06-15-D-1189-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/40-268-12195/2025-12-18_AM-RL-XII_Nivolumab_D-1189_TrG.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_1_PFS",
+              "source": "reasons",
+              "locator": "Written reasons, p. 7, Progression-free survival",
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "population": "First-line, locally confirmed dMMR or MSI-H colorectal cancer",
+              "measurement": "Progression-free survival",
+              "data_cutoff": null,
+              "intervention": "Nivolumab + ipilimumab",
+              "comparator": "Pembrolizumab",
+              "analysis_type": "Evidence gap",
+              "status": "rejected",
+              "data": null,
+              "gap_reason": "The manufacturer included this endpoint in the indirect comparison. The G-BA rejected the comparison overall because trial similarity was uncertain and patient-relevant evidence was limited.",
+              "cutoff_note": "The reasons identify the KEYNOTE 177 safety cutoff of 2020-02-19 without a common analysis date.",
+              "group_ids": [
+                "DE-GBA-2025-06-15-D-1189-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/40-268-12195/2025-12-18_AM-RL-XII_Nivolumab_D-1189_TrG.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "ORR",
+          "label": "Overall response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_1_ORR",
+              "source": "reasons",
+              "locator": "Written reasons, p. 7, Overall response rate",
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "population": "First-line, locally confirmed dMMR or MSI-H colorectal cancer",
+              "measurement": "Overall response rate",
+              "data_cutoff": null,
+              "intervention": "Nivolumab + ipilimumab",
+              "comparator": "Pembrolizumab",
+              "analysis_type": "Evidence gap",
+              "status": "rejected",
+              "data": null,
+              "gap_reason": "The manufacturer included this endpoint in the indirect comparison. The G-BA rejected the comparison overall because trial similarity was uncertain and patient-relevant evidence was limited.",
+              "cutoff_note": "The reasons identify the KEYNOTE 177 safety cutoff of 2020-02-19 without a common analysis date.",
+              "group_ids": [
+                "DE-GBA-2025-06-15-D-1189-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/40-268-12195/2025-12-18_AM-RL-XII_Nivolumab_D-1189_TrG.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_1_SAE",
+              "source": "reasons",
+              "locator": "Written reasons, p. 7, Serious adverse events",
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "population": "First-line, locally confirmed dMMR or MSI-H colorectal cancer",
+              "measurement": "Serious adverse events",
+              "data_cutoff": null,
+              "intervention": "Nivolumab + ipilimumab",
+              "comparator": "Pembrolizumab",
+              "analysis_type": "Evidence gap",
+              "status": "rejected",
+              "data": null,
+              "gap_reason": "The manufacturer included this endpoint in the indirect comparison. The G-BA rejected the comparison overall because trial similarity was uncertain and patient-relevant evidence was limited.",
+              "cutoff_note": "The reasons identify the KEYNOTE 177 safety cutoff of 2020-02-19 without a common analysis date.",
+              "group_ids": [
+                "DE-GBA-2025-06-15-D-1189-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/40-268-12195/2025-12-18_AM-RL-XII_Nivolumab_D-1189_TrG.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_1_SEVERE_AE",
+              "source": "reasons",
+              "locator": "Written reasons, p. 7, Severe adverse events",
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "population": "First-line, locally confirmed dMMR or MSI-H colorectal cancer",
+              "measurement": "Severe adverse events",
+              "data_cutoff": null,
+              "intervention": "Nivolumab + ipilimumab",
+              "comparator": "Pembrolizumab",
+              "analysis_type": "Evidence gap",
+              "status": "rejected",
+              "data": null,
+              "gap_reason": "The manufacturer included this endpoint in the indirect comparison. The G-BA rejected the comparison overall because trial similarity was uncertain and patient-relevant evidence was limited.",
+              "cutoff_note": "The reasons identify the KEYNOTE 177 safety cutoff of 2020-02-19 without a common analysis date.",
+              "group_ids": [
+                "DE-GBA-2025-06-15-D-1189-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/40-268-12195/2025-12-18_AM-RL-XII_Nivolumab_D-1189_TrG.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_1_AE_STOP",
+              "source": "reasons",
+              "locator": "Written reasons, p. 7, Discontinuation due to adverse events",
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "population": "First-line, locally confirmed dMMR or MSI-H colorectal cancer",
+              "measurement": "Discontinuation due to adverse events",
+              "data_cutoff": null,
+              "intervention": "Nivolumab + ipilimumab",
+              "comparator": "Pembrolizumab",
+              "analysis_type": "Evidence gap",
+              "status": "rejected",
+              "data": null,
+              "gap_reason": "The manufacturer included this endpoint in the indirect comparison. The G-BA rejected the comparison overall because trial similarity was uncertain and patient-relevant evidence was limited.",
+              "cutoff_note": "The reasons identify the KEYNOTE 177 safety cutoff of 2020-02-19 without a common analysis date.",
+              "group_ids": [
+                "DE-GBA-2025-06-15-D-1189-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/40-268-12195/2025-12-18_AM-RL-XII_Nivolumab_D-1189_TrG.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "HRQOL",
+          "label": "Health-related quality of life",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_1_HRQOL",
+              "source": "decision",
+              "locator": "Page 3, Health-related quality of life",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                }
+              ],
+              "population": "First-line, locally confirmed dMMR or MSI-H colorectal cancer",
+              "measurement": "Health-related quality of life",
+              "data_cutoff": null,
+              "intervention": "Nivolumab + ipilimumab",
+              "comparator": "Pembrolizumab",
+              "analysis_type": "Evidence gap",
+              "status": "unavailable",
+              "data": null,
+              "gap_reason": "No comparative quality-of-life result was supplied.",
+              "cutoff_note": "No comparative quality-of-life analysis was available.",
+              "group_ids": [
+                "DE-GBA-2025-06-15-D-1189-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7596/2025-12-18_AM-RL-XII_Nivolumab_D-1189_BAnz.pdf#page=3"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2025-06-15-D-1189-01"
+      ]
+    }
+  ],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-10-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Nivolumab + Ipilimumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "period_de": "Erstes Behandlungsjahr",
+            "context_de": "Initiale Behandlung Folgebehandlung",
+            "components": [
+              {
+                "name": "Nivolumab",
+                "amount": 11626.4,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Initiale Behandlung"
+              },
+              {
+                "name": "Ipilimumab",
+                "amount": 26331.84,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Initiale Behandlung"
+              },
+              {
+                "name": "Initiale Behandlung: gesamt",
+                "amount": 37958.24,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Initiale Behandlung"
+              },
+              {
+                "name": "Nivolumab",
+                "amount": 58132.0,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Folgebehandlung"
+              }
+            ],
+            "amount": 96090.24
+          },
+          {
+            "name": "Nivolumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "period_de": "Zweites Behandlungsjahr",
+            "amount": 75571.6
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "period_de": "Erstes Behandlungsjahr und Folgejahre",
+            "amount": 81438.79
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2025-06-15-D-1189-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2025-06-15-D-1189-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2025-06-15-D-1189-R02"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/1/paper_gap"
+        ],
+        "id": "DE-GBA-2025-06-15-D-1189-R03"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1170/",
+      "sha256": "95adbf79d53f2f40c983888b0885430f225ae402c8a4f93cbb3f0dc936e77eeb"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7596/2025-12-18_AM-RL-XII_Nivolumab_D-1189_BAnz.pdf",
+      "sha256": "5e4c975006ea9a70debe1ed572be660872a180686a426923758f66c73cb31546",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12195/2025-12-18_AM-RL-XII_Nivolumab_D-1189_TrG.pdf",
+      "sha256": "ef234166a912e6fc1c47e04759ad248e6587b262eb6e6f158ce6a770f1ca574e",
+      "pages": 20
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39602630/",
+      "sha256": "77cc685a01a7a5dd9d0425c140ff81eae87cd71a1ab41d9b8afddcbf188ef83c",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    },
+    "publication2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33264544/",
+      "sha256": "27a82caf6f7267a76f5f76cd060800bb834a5e7904f6d604bf4552dac7e854a6",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

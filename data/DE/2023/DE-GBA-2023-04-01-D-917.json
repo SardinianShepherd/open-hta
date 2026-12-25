@@ -1,0 +1,823 @@
+{
+  "record_id": "DE-GBA-2023-04-01-D-917",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Dupixent",
+    "indication": "Adults and adolescents aged 12 years or older with eosinophilic oesophagitis inadequately controlled by conventional medication, or for whom it is unsuitable or intolerable",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Dupilumab",
+    "metadata_source": "procedure",
+    "brand": "Dupixent",
+    "active_substance_de": "Dupilumab",
+    "company": "Sanofi-Aventis Deutschland GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Eosinophile Ösophagitis (EoE) Dupixent ist angezeigt zur Behandlung der eosinophilen Ösophagitis bei Erwachsenen und Jugendlichen ab 12 Jahren mit einem Körpergewicht von mindestens 40 kg, die mit einer konventionellen medikamentösen Therapie unzureichend therapiert sind, diese nicht vertragen oder für die eine solche Therapie nicht in Betracht kommt.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2023-01-23",
+    "indication_extension_date": "2023-01-23",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Eosinophilic oesophagitis",
+    "regimen": "Dupilumab",
+    "biomarker": null,
+    "stage": "Aged at least 12 years and weighing at least 40 kg",
+    "prior_therapy_condition": "Inadequate response, intolerance or unsuitability for conventional therapy",
+    "population": "Adults and adolescents aged 12 years or older with eosinophilic oesophagitis inadequately controlled by conventional medication, or for whom it is unsuitable or intolerable"
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-04-01-D-917",
+    "procedure_start": "2023-04-01",
+    "decision_date": "2023-09-21",
+    "decision_url": "https://www.g-ba.de/beschluesse/6169/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit conclusion for this population.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults and adolescents aged 12 years or older with eosinophilic oesophagitis inadequately controlled by conventional medication, or for whom it is unsuitable or intolerable",
+    "group_ids": [
+      "DE-GBA-2023-04-01-D-917-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2023-04-01-D-917-01",
+      "label": "a",
+      "population": "Adults and adolescents aged 12 years or older with eosinophilic oesophagitis inadequately controlled by conventional medication, or for whom it is unsuitable or intolerable",
+      "population_de": "Erwachsene und Jugendliche ab 12 Jahren mit eosinophiler Ösophagitis (EoE), die durch eine konventionelle medikamentöse Therapie unzureichend therapiert sind, diese nicht vertragen, oder für die eine solche Therapie nicht in Betracht kommt",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 3900,
+        "high": 4400,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates. The decision gives two approximate figures joined by “und”. They are stored as the lower and upper estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Budesonid",
+          "name_de": "Budesonid",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Protonenpumpeninhibitoren (PPI)",
+          "name_de": "Protonenpumpeninhibitoren (PPI)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1",
+            "/economic_evidence/0/comparator_cost/options/2",
+            "/economic_evidence/0/comparator_cost/options/3",
+            "/economic_evidence/0/comparator_cost/options/4",
+            "/economic_evidence/0/comparator_cost/options/5"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "LIBERTY EoE TREET"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA rejected parts A and B of EE-1774. Part C provided no concurrent control.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Physician-directed therapy selected from budesonide and proton pump inhibitors"
+      },
+      "decision_basis": "Added benefit was unproven because the placebo regimen restricted access to guideline-directed treatment changes.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The protocol restricted both switching after proton pump inhibitor failure and access to budesonide."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Access to therapy after treatment failure",
+            "text": "Patients had already failed high-dose proton pump inhibition. The 69% receiving it at screening had to continue it unchanged, and the others could not start it. The protocol barred routine topical corticosteroid treatment, including budesonide. Exceptional rescue treatment did not provide the guideline-directed option to switch therapy after inadequate response.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          },
+          {
+            "topic": "Comparative evidence from the trial phases",
+            "text": "These restrictions affected both placebo-controlled parts of EE-1774. The additional fortnightly regimen was outside the assessed dosing schedule, and all extension participants received dupilumab. No trial phase therefore established comparative benefit for any outcome against the required treatment.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Therapie nach ärztlicher Maßgabe unter Auswahl von Budesonid sowie Protonenpumpeninhibitoren (PPI)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The G-BA rejected parts A and B of EE-1774. Part C provided no concurrent control.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "LIBERTY EoE TREET",
+      "role": "EE-1774, submitted placebo comparison excluded",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind in parts A and B for 24 weeks",
+        "population": "Patients aged at least 12 with biopsy-confirmed eosinophilic oesophagitis after eight weeks of high-dose proton pump inhibition",
+        "eligibility": "At least 15 eosinophils per high-power field in at least two oesophageal regions, four or more dysphagia episodes over two weeks and Dysphagia Symptom Questionnaire score ≥10",
+        "interventions": [
+          "Dupilumab 300 mg weekly",
+          "Dupilumab 300 mg every two weeks in part B only"
+        ],
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods and Results"
+          },
+          {
+            "source": "publication",
+            "locator": "Title and abstract, trial design"
+          }
+        ],
+        "analysis_sets": "Histology analyses in part A included 42 weekly and 39 placebo. Part B had 80 weekly, 81 every two weeks and 79 placebo. The G-BA excluded the fortnightly regimen and part C, a 28-week extension without placebo."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/36546624/",
+        "doi": "10.1056/nejmoa2205982",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "36546624"
+      },
+      "primary_endpoints": [
+        "Peak count ≤6 eosinophils per high-power field",
+        "Change in Dysphagia Symptom Questionnaire score"
+      ],
+      "secondary_endpoints": [
+        "Quality of life",
+        "Safety"
+      ],
+      "endpoints": [
+        {
+          "code": "HIST_REM",
+          "label": "Histologic remission",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB41_HIST_REM_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36546624/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Part A",
+              "intervention": "Dupilumab 300 mg weekly",
+              "comparator": "Placebo",
+              "measurement": "≤6 eosinophils per high-power field at week 24",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 42,
+                  "events": 25,
+                  "percent": 60
+                },
+                "comparator": {
+                  "n": 39,
+                  "events": 2,
+                  "percent": 5
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    40,
+                    71
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 55
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB41_HIST_REM_2",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36546624/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Part B",
+              "intervention": "Dupilumab 300 mg weekly",
+              "comparator": "Placebo",
+              "measurement": "≤6 eosinophils per high-power field at week 24",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 80,
+                  "events": 47,
+                  "percent": 59
+                },
+                "comparator": {
+                  "n": 79,
+                  "events": 5,
+                  "percent": 6
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    41,
+                    66
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 54
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB41_HIST_REM_3",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36546624/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Part B",
+              "intervention": "Dupilumab 300 mg every two weeks",
+              "comparator": "Placebo",
+              "measurement": "≤6 eosinophils per high-power field at week 24, nonsignificant under hierarchical testing",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 81,
+                  "events": 49,
+                  "percent": 60
+                },
+                "comparator": {
+                  "n": 79,
+                  "events": 5,
+                  "percent": 6
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    43,
+                    69
+                  ],
+                  "estimate": 56
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Histologic remission",
+          "definition": "≤6 eosinophils per high-power field at week 24"
+        },
+        {
+          "code": "DSQ",
+          "label": "Dysphagia Symptom Questionnaire",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "PUB41_DSQ_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36546624/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Part A",
+              "intervention": "Dupilumab 300 mg weekly",
+              "comparator": "Placebo",
+              "measurement": "Mean change to week 24",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "effect": {
+                  "measure": "Mean difference",
+                  "ci95": [
+                    -19.11,
+                    -5.54
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": -12.32
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB41_DSQ_2",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36546624/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Part B",
+              "intervention": "Dupilumab 300 mg weekly",
+              "comparator": "Placebo",
+              "measurement": "Mean change to week 24",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "effect": {
+                  "measure": "Mean difference",
+                  "ci95": [
+                    -14.81,
+                    -5.02
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": -9.92
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB41_DSQ_3",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36546624/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Part B",
+              "intervention": "Dupilumab 300 mg every two weeks",
+              "comparator": "Placebo",
+              "measurement": "Mean change to week 24",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "effect": {
+                  "measure": "Mean difference",
+                  "ci95": [
+                    -5.42,
+                    4.41
+                  ],
+                  "estimate": -0.51
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Dysphagia Symptom Questionnaire",
+          "definition": "Mean change to week 24"
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB41_SAE_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36546624/",
+              "role": "safety",
+              "analysis_type": "pooled",
+              "locator": "Abstract, Methods and Results",
+              "population": "Parts A and B combined",
+              "intervention": "Weekly dupilumab",
+              "comparator": "Placebo",
+              "measurement": "Serious adverse events in Parts A and B",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "events": 7
+                },
+                "comparator": {
+                  "events": 1
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB41_SAE_2",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36546624/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Part B",
+              "intervention": "Dupilumab every two weeks",
+              "comparator": null,
+              "measurement": "Serious adverse events on every-other-week dosing",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "events": 1
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03633617",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+      "group_ids": [
+        "DE-GBA-2023-04-01-D-917-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-09-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Dupilumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "amount": 31291.26
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Budesonid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "low": 2102.98,
+            "high": 3625.98
+          },
+          {
+            "name": "Omeprazol",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "context_de": "Protonenpumpeninhibitoren",
+            "low": 70.66,
+            "high": 84.94
+          },
+          {
+            "name": "Esomeprazol",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "low": 68.99,
+            "high": 84.44
+          },
+          {
+            "name": "Pantoprazol",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "low": 65.52,
+            "high": 81.25
+          },
+          {
+            "name": "Rabeprazol",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "low": 66.15,
+            "high": 77.88
+          },
+          {
+            "name": "Lansoprazol",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "low": 66.15,
+            "high": 79.89
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2023-04-01-D-917-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2023-04-01-D-917-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2023-04-01-D-917-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/945/",
+      "sha256": "7c8afc8783b40a1293c9ec51b657644bad4ec9305c2304d94016d73347aded89"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6169/2023-09-21_AM-RL-XII_Dupilumab_D-917_BAnz.pdf",
+      "sha256": "ec4677bbb00b9550cd1e6f5033340164d40ae346d0c1d07a52bd3c0bab4d555f",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9778/2023-09-21_AM-RL-XII_Dupilumab_D-917_TrG.pdf",
+      "sha256": "804903e0e3689cd902567197406e1b574114493f78faefb35130570531ce84c7",
+      "pages": 18
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36546624/",
+      "sha256": "89096d9ba31e6cdd0f3fad26979274adecbb7c136f699d28e742a1de8a583fa9",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

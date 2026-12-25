@@ -1,0 +1,2161 @@
+{
+  "record_id": "DE-GBA-2025-08-01-D-1230",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Ordspono",
+    "indication": "Adults with relapsed or refractory diffuse large B-cell lymphoma after at least two lines of systemic therapy",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 1
+  },
+  "product": {
+    "active_substance": "Odronextamab",
+    "metadata_source": "procedure",
+    "brand": "Ordspono",
+    "active_substance_de": "Odronextamab",
+    "company": "Regeneron GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Ordspono als Monotherapie wird angewendet zur Behandlung von erwachsenen Patienten mit rezidiviertem oder refraktärem diffus großzelligem B-Zell-Lymphom (r/r DLBCL) nach zwei oder mehr systemischen Therapielinien.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2024-08-22",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Diffuse large B-cell lymphoma",
+    "regimen": "Odronextamab",
+    "biomarker": null,
+    "stage": "Relapsed or refractory",
+    "prior_therapy_condition": "At least two previous systemic therapies",
+    "population": "Adults with relapsed or refractory diffuse large B-cell lymphoma after at least two lines of systemic therapy"
+  },
+  "assessment": {
+    "scope": "initial_assessment",
+    "scope_label": "Initial assessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-08-01-D-1230",
+    "procedure_start": "2025-08-01",
+    "decision_date": "2026-01-22",
+    "decision_url": "https://www.g-ba.de/beschluesse/7658/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Suitability for CAR T-cell therapy or stem cell transplantation"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to suitability for CAR T-cell therapy or stem cell transplantation.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      }
+    ],
+    "target_population": "Adults with relapsed or refractory diffuse large B-cell lymphoma after at least two lines of systemic therapy",
+    "group_ids": [
+      "DE-GBA-2025-08-01-D-1230-01",
+      "DE-GBA-2025-08-01-D-1230-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2025-08-01-D-1230-01",
+      "label": "a",
+      "population": "Adults with relapsed or refractory diffuse large B-cell lymphoma after at least two lines of systemic therapy, eligible for CAR T-cell therapy or stem cell transplantation",
+      "population_de": "Erwachsene mit rezidiviertem oder refraktärem diffus großzelligem B-Zell-Lymphom (DLBCL) nach mindestens zwei vorherigen systemischen Therapien, die für eine CAR-T- Zelltherapie oder Stammzelltransplantation infrage kommen",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 600,
+        "high": 1240,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Tisagenlecleucel",
+          "name_de": "Tisagenlecleucel",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Axicabtagen-Ciloleucel",
+          "name_de": "Axicabtagen-Ciloleucel",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Lisocabtagen maraleucel",
+          "name_de": "Lisocabtagen maraleucel",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "einer Induktionstherapie mit o R-GDP (Rituximab, Gemcitabin, Dexamethason, Cisplatin) oder o R-DHAP (Rituximab, Dexamethason, Cisplatin, Cytarabin) oder o R-ICE (Rituximab, Ifosfamid, Carboplatin, Etoposid) gefolgt von einer Hochdosistherapie mit autologer Stammzelltransplantation bei Ansprechen auf die Induktionstherapie",
+          "name_de": "einer Induktionstherapie mit o R-GDP (Rituximab, Gemcitabin, Dexamethason, Cisplatin) oder o R-DHAP (Rituximab, Dexamethason, Cisplatin, Cytarabin) oder o R-ICE (Rituximab, Ifosfamid, Carboplatin, Etoposid) gefolgt von einer Hochdosistherapie mit autologer Stammzelltransplantation bei Ansprechen auf die Induktionstherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/3",
+            "/economic_evidence/0/comparator_cost/options/4",
+            "/economic_evidence/0/comparator_cost/options/5",
+            "/economic_evidence/0/comparator_cost/options/6",
+            "/economic_evidence/0/comparator_cost/options/7",
+            "/economic_evidence/0/comparator_cost/options/8",
+            "/economic_evidence/0/comparator_cost/options/9"
+          ]
+        },
+        {
+          "name": "einer Induktionstherapie mit o R-GDP (Rituximab, Gemcitabin, Dexamethason, Cisplatin) oder o R-DHAP (Rituximab, Dexamethason, Cisplatin, Cytarabin) oder o R-ICE (Rituximab, Ifosfamid, Carboplatin, Etoposid) gefolgt von einer Hochdosistherapie mit allogener Stammzelltransplantation bei Ansprechen auf die Induktionstherapie",
+          "name_de": "einer Induktionstherapie mit o R-GDP (Rituximab, Gemcitabin, Dexamethason, Cisplatin) oder o R-DHAP (Rituximab, Dexamethason, Cisplatin, Cytarabin) oder o R-ICE (Rituximab, Ifosfamid, Carboplatin, Etoposid) gefolgt von einer Hochdosistherapie mit allogener Stammzelltransplantation bei Ansprechen auf die Induktionstherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/3",
+            "/economic_evidence/0/comparator_cost/options/4",
+            "/economic_evidence/0/comparator_cost/options/5",
+            "/economic_evidence/0/comparator_cost/options/10",
+            "/economic_evidence/0/comparator_cost/options/11",
+            "/economic_evidence/0/comparator_cost/options/12",
+            "/economic_evidence/0/comparator_cost/options/13"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ELM-1",
+        "ELM-2"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "Neither ELM-1 nor ELM-2 included a comparison with CAR T-cell therapy or transplantation.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Individualised CAR T-cell therapy with tisagenlecleucel, axicabtagene ciloleucel or lisocabtagene maraleucel, or R-GDP, R-DHAP or R-ICE followed in responders by high-dose therapy and autologous or allogeneic transplantation"
+      },
+      "decision_basis": "The G-BA found no proven added benefit for odronextamab. Neither ELM-1 nor ELM-2 included a comparison with CAR T-cell therapy or transplantation.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "No indirect comparison was conducted."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Choice of external controls",
+            "text": "Neither ELM-1 nor ELM-2 included a comparison with CAR T-cell therapy or transplantation. The sponsor considered it impractical to account for all relevant differences between heavily pretreated patients across studies and therefore did not compare individual study arms indirectly.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Individualisierte Therapie unter Auswahl von − Tisagenlecleucel, − Axicabtagen-Ciloleucel, − Lisocabtagen maraleucel, − einer Induktionstherapie mit o R-GDP (Rituximab, Gemcitabin, Dexamethason, Cisplatin) oder o R-DHAP (Rituximab, Dexamethason, Cisplatin, Cytarabin) oder o R-ICE (Rituximab, Ifosfamid, Carboplatin, Etoposid) gefolgt von einer Hochdosistherapie mit autologer Stammzelltransplantation bei Ansprechen auf die Induktionstherapie und − einer Induktionstherapie mit o R-GDP (Rituximab, Gemcitabin, Dexamethason, Cisplatin) oder o R-DHAP (Rituximab, Dexamethason, Cisplatin, Cytarabin) oder o R-ICE (Rituximab, Ifosfamid, Carboplatin, Etoposid) gefolgt von einer Hochdosistherapie mit allogener Stammzelltransplantation bei Ansprechen auf die Induktionstherapie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "Neither ELM-1 nor ELM-2 included a comparison with CAR T-cell therapy or transplantation.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2025-08-01-D-1230-02",
+      "label": "b",
+      "population": "Adults with relapsed or refractory diffuse large B-cell lymphoma after at least two lines of systemic therapy, ineligible for both CAR T-cell therapy and stem cell transplantation",
+      "population_de": "Erwachsene mit rezidiviertem oder refraktärem diffus großzelligem B-Zell-Lymphom (DLBCL) nach mindestens zwei vorherigen systemischen Therapien, die für eine CAR-T- Zelltherapie und Stammzelltransplantation nicht infrage kommen",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 360,
+        "high": 890,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Polatuzumab Vedotin in Kombination mit Bendamustin und Rituximab",
+          "name_de": "Polatuzumab Vedotin in Kombination mit Bendamustin und Rituximab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Tafasitamab in Kombination mit Lenalidomid",
+          "name_de": "Tafasitamab in Kombination mit Lenalidomid",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ELM-1",
+        "ELM-2"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "Neither ELM-1 nor ELM-2 included a comparison with the specified antibody combinations.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "comparator": "Polatuzumab vedotin with bendamustine and rituximab, or tafasitamab with lenalidomide"
+      },
+      "decision_basis": "The G-BA found no proven added benefit for odronextamab. Neither ELM-1 nor ELM-2 included a comparison with the specified antibody combinations.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "No indirect comparison was conducted."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Choice of external controls",
+            "text": "Neither ELM-1 nor ELM-2 included a comparison with the specified antibody combinations. The sponsor considered it impractical to account for all relevant differences between heavily pretreated patients across studies and therefore did not compare individual study arms indirectly.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Polatuzumab Vedotin in Kombination mit Bendamustin und Rituximab oder − Tafasitamab in Kombination mit Lenalidomid",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "Neither ELM-1 nor ELM-2 included a comparison with the specified antibody combinations.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "ELM-1",
+      "role": "Ongoing single-arm study excluded for absence of a control",
+      "design": {
+        "phase": "I",
+        "randomised": false,
+        "masking": "Single-arm with independent response review",
+        "population": "Adults with relapsed or refractory CD20-positive B-cell malignancies. The G-BA focused on diffuse large B-cell lymphoma after at least two systemic treatment lines.",
+        "eligibility": "The published phase I trial required prior CD20-directed therapy, a measurable lesion and ECOG performance status 0 or 1.",
+        "interventions": [
+          "Odronextamab"
+        ],
+        "trial_control_arms": [],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Methods and Findings"
+          }
+        ],
+        "timing": "The publication covers 145 patients at ten sites through 25 September 2021. The G-BA describes the later 17-centre study with data cuts on 20 December 2022 and 22 January 2024.",
+        "analysis": "The G-BA describes independent Lugano response as the primary outcome. At the later cut 60 patients had received dosing consistent with the product information."
+      },
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681157/",
+        "doi": "10.1016/s2352-3026(22)00072-2",
+        "extraction_basis": "Main article and abstract",
+        "pmid": "35366963",
+        "registry": "https://clinicaltrials.gov/study/NCT02290951"
+      },
+      "primary_endpoints": [
+        "AE"
+      ],
+      "secondary_endpoints": [
+        "ORR",
+        "CR"
+      ],
+      "endpoints": [
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Any treatment-emergent event",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Dose escalation and expansion, all treated B-cell lymphoma patients",
+              "locator": "Results, safety",
+              "data": {
+                "intervention": {
+                  "n": 145,
+                  "events": 145,
+                  "percent": 100
+                }
+              },
+              "id": "PUB-122-122b-01",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681157/",
+              "status": "reported",
+              "data_cutoff": "2021-09-25",
+              "cutoff_note": null
+            },
+            {
+              "role": "primary",
+              "measurement": "Dose-limiting toxicities during escalation up to 320 mg once weekly",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Phase I dose-escalation cohort (94 enrolled). The report does not give a separate evaluable denominator for this statement.",
+              "locator": "Abstract, Findings, dose escalation",
+              "data": {
+                "intervention": {
+                  "events": 0
+                }
+              },
+              "id": "PUB-122-122b-DLT",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681157/",
+              "status": "reported",
+              "data_cutoff": "2021-09-25",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Grade ≥3 treatment-emergent events",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Dose escalation and expansion, all treated B-cell lymphoma patients",
+              "locator": "Results, safety",
+              "data": {
+                "intervention": {
+                  "n": 145,
+                  "events": 119,
+                  "percent": 82
+                }
+              },
+              "id": "PUB-122-122b-02",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681157/",
+              "status": "reported",
+              "data_cutoff": "2021-09-25",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Serious treatment-emergent adverse events",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Dose escalation and expansion, all treated B-cell lymphoma patients",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 145,
+                  "events": 89,
+                  "percent": 61
+                }
+              },
+              "id": "PUB-122-122b-03",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681157/",
+              "status": "reported",
+              "data_cutoff": "2021-09-25",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Discontinuation due to treatment-emergent adverse events",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Dose escalation and expansion, all treated B-cell lymphoma patients",
+              "locator": "Results, safety",
+              "data": {
+                "intervention": {
+                  "n": 145,
+                  "events": 12,
+                  "percent": 8
+                }
+              },
+              "id": "PUB-122-122b-04",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681157/",
+              "status": "reported",
+              "data_cutoff": "2021-09-25",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Treatment-related deaths",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Dose escalation and expansion, all treated B-cell lymphoma patients",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 145,
+                  "events": 4
+                }
+              },
+              "id": "PUB-122-122b-05",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681157/",
+              "status": "reported",
+              "data_cutoff": "2021-09-25",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Overall response",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Response-evaluable B-cell lymphoma patients",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 142,
+                  "events": 72,
+                  "percent": 51,
+                  "ci95": [
+                    42,
+                    59
+                  ]
+                }
+              },
+              "id": "PUB-122-122b-06",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681157/",
+              "status": "reported",
+              "data_cutoff": "2021-09-25",
+              "cutoff_note": null
+            },
+            {
+              "role": "secondary",
+              "measurement": "Response to doses ≥80 mg",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Diffuse large B-cell lymphoma without prior CAR T-cell therapy",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 15,
+                  "events": 8,
+                  "percent": 53
+                }
+              },
+              "id": "PUB-122-122b-07",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681157/",
+              "status": "reported",
+              "data_cutoff": "2021-09-25",
+              "cutoff_note": null
+            },
+            {
+              "role": "secondary",
+              "measurement": "Response to doses ≥80 mg",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Diffuse large B-cell lymphoma after CAR T-cell therapy",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 30,
+                  "events": 10,
+                  "percent": 33
+                }
+              },
+              "id": "PUB-122-122b-09",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681157/",
+              "status": "reported",
+              "data_cutoff": "2021-09-25",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "CR",
+          "label": "Complete response",
+          "section": "clinical",
+          "code_status": "provisional",
+          "source_term": "Complete response",
+          "definition": "Complete response to doses ≥80 mg",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Complete response to doses ≥80 mg",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Diffuse large B-cell lymphoma without prior CAR T-cell therapy",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 15,
+                  "events": 8,
+                  "percent": 53
+                }
+              },
+              "id": "PUB-122-122b-08",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681157/",
+              "status": "reported",
+              "data_cutoff": "2021-09-25",
+              "cutoff_note": null
+            },
+            {
+              "role": "secondary",
+              "measurement": "Complete response to doses ≥80 mg",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Diffuse large B-cell lymphoma after CAR T-cell therapy",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 30,
+                  "events": 8,
+                  "percent": 27
+                }
+              },
+              "id": "PUB-122-122b-10",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681157/",
+              "status": "reported",
+              "data_cutoff": "2021-09-25",
+              "cutoff_note": null
+            }
+          ]
+        }
+      ],
+      "primary_endpoint_source": "publication",
+      "registry_id": "NCT02290951",
+      "group_ids": [
+        "DE-GBA-2025-08-01-D-1230-01",
+        "DE-GBA-2025-08-01-D-1230-02"
+      ]
+    },
+    {
+      "trial_id": "ELM-2",
+      "role": "Ongoing single-arm study excluded for absence of a control",
+      "design": {
+        "phase": "II",
+        "randomised": false,
+        "masking": "Single-arm with independent response review",
+        "population": "Adults with relapsed or refractory diffuse large B-cell lymphoma after at least two lines of systemic therapy",
+        "eligibility": "Relevant lymphoma cohort in a multi-cohort study of B-cell malignancies.",
+        "interventions": [
+          "Odronextamab"
+        ],
+        "trial_control_arms": [],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ],
+        "timing": "Since November 2019 at 92 centres. Cuts on 31 January and 20 October 2023.",
+        "analysis": "The G-BA describes independent Lugano response as the primary outcome. At the later cut 141 patients had received dosing consistent with the product information."
+      },
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003196/",
+        "doi": "10.1038/s43018-025-00921-6",
+        "extraction_basis": "Main article and abstract",
+        "pmid": "40097657",
+        "registry": "https://clinicaltrials.gov/study/NCT03888105"
+      },
+      "primary_endpoints": [
+        "ORR"
+      ],
+      "secondary_endpoints": [
+        "CR",
+        "DOR",
+        "PFS",
+        "OS"
+      ],
+      "endpoints": [
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Independent central review",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Relapsed or refractory diffuse large B-cell lymphoma",
+              "locator": "Table 2",
+              "data": {
+                "intervention": {
+                  "n": 127,
+                  "events": 66,
+                  "percent": 52,
+                  "ci95": [
+                    42.9,
+                    60.9
+                  ]
+                }
+              },
+              "id": "PUB-122-122-01",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003196/",
+              "status": "reported",
+              "data_cutoff": "2023-08-18",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "CR",
+          "label": "Complete response",
+          "section": "clinical",
+          "code_status": "provisional",
+          "source_term": "Complete response",
+          "definition": "Complete response by independent central review",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Complete response by independent central review",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Relapsed or refractory diffuse large B-cell lymphoma",
+              "locator": "Table 2",
+              "data": {
+                "intervention": {
+                  "n": 127,
+                  "events": 40,
+                  "percent": 31.5,
+                  "ci95": [
+                    23.5,
+                    40.3
+                  ]
+                }
+              },
+              "id": "PUB-122-122-02",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003196/",
+              "status": "reported",
+              "data_cutoff": "2023-08-18",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "DOR",
+          "label": "Duration of response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Median duration of response",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Responders",
+              "locator": "Results, response duration",
+              "data": {
+                "intervention": {
+                  "n": 66,
+                  "unit": "months",
+                  "median": 10.2,
+                  "median_ci95": [
+                    5,
+                    17.9
+                  ]
+                }
+              },
+              "id": "PUB-122-122-03",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003196/",
+              "status": "reported",
+              "data_cutoff": "2023-08-18",
+              "cutoff_note": null
+            },
+            {
+              "role": "secondary",
+              "measurement": "Median duration of complete response",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Complete responders",
+              "locator": "Results, response duration",
+              "data": {
+                "intervention": {
+                  "n": 40,
+                  "unit": "months",
+                  "median": 17.9,
+                  "median_ci95_note": "Unreported bound was not estimable or not reached.",
+                  "median_ci95": [
+                    10.2,
+                    null
+                  ]
+                }
+              },
+              "id": "PUB-122-122-04",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003196/",
+              "status": "reported",
+              "data_cutoff": "2023-08-18",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Median progression-free survival",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Relapsed or refractory diffuse large B-cell lymphoma",
+              "locator": "Results, survival",
+              "data": {
+                "intervention": {
+                  "n": 127,
+                  "unit": "months",
+                  "median": 4.4,
+                  "median_ci95": [
+                    3.6,
+                    5.9
+                  ]
+                }
+              },
+              "id": "PUB-122-122-05",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003196/",
+              "status": "reported",
+              "data_cutoff": "2023-08-18",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Median overall survival",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Relapsed or refractory diffuse large B-cell lymphoma",
+              "locator": "Results, survival",
+              "data": {
+                "intervention": {
+                  "n": 127,
+                  "unit": "months",
+                  "median": 9.2,
+                  "median_ci95": [
+                    6.5,
+                    12.7
+                  ]
+                }
+              },
+              "id": "PUB-122-122-06",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003196/",
+              "status": "reported",
+              "data_cutoff": "2023-08-18",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Any adverse event",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Relapsed or refractory diffuse large B-cell lymphoma",
+              "locator": "Table 3",
+              "data": {
+                "intervention": {
+                  "n": 127,
+                  "events": 126,
+                  "percent": 99.2
+                }
+              },
+              "id": "PUB-122-122-07",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003196/",
+              "status": "reported",
+              "data_cutoff": "2023-08-18",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade ≥3 adverse event",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Relapsed or refractory diffuse large B-cell lymphoma",
+              "locator": "Table 3",
+              "data": {
+                "intervention": {
+                  "n": 127,
+                  "events": 107,
+                  "percent": 84.3
+                }
+              },
+              "id": "PUB-122-122-08",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003196/",
+              "status": "reported",
+              "data_cutoff": "2023-08-18",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Serious adverse event",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Relapsed or refractory diffuse large B-cell lymphoma",
+              "locator": "Table 3",
+              "data": {
+                "intervention": {
+                  "n": 127,
+                  "events": 82,
+                  "percent": 64.6
+                }
+              },
+              "id": "PUB-122-122-09",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003196/",
+              "status": "reported",
+              "data_cutoff": "2023-08-18",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Discontinuation due to adverse events",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Relapsed or refractory diffuse large B-cell lymphoma",
+              "locator": "Table 3",
+              "data": {
+                "intervention": {
+                  "n": 127,
+                  "events": 17,
+                  "percent": 13.4
+                }
+              },
+              "id": "PUB-122-122-10",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003196/",
+              "status": "reported",
+              "data_cutoff": "2023-08-18",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Fatal adverse event",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Relapsed or refractory diffuse large B-cell lymphoma",
+              "locator": "Table 3",
+              "data": {
+                "intervention": {
+                  "n": 127,
+                  "events": 20,
+                  "percent": 15.7
+                }
+              },
+              "id": "PUB-122-122-11",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003196/",
+              "status": "reported",
+              "data_cutoff": "2023-08-18",
+              "cutoff_note": null
+            },
+            {
+              "role": "safety",
+              "measurement": "Treatment-related deaths",
+              "intervention": "Odronextamab",
+              "comparator": null,
+              "population": "Relapsed or refractory diffuse large B-cell lymphoma",
+              "locator": "Table 3",
+              "data": {
+                "intervention": {
+                  "n": 127,
+                  "events": 5,
+                  "percent": 3.9
+                }
+              },
+              "id": "PUB-122-122-12",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003196/",
+              "status": "reported",
+              "data_cutoff": "2023-08-18",
+              "cutoff_note": null
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03888105",
+      "group_ids": [
+        "DE-GBA-2025-08-01-D-1230-01",
+        "DE-GBA-2025-08-01-D-1230-02"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2025-11-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Odronextamab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ],
+            "low": 358941.59,
+            "high": 363437.85
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Axicabtagen-Ciloleucel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ],
+            "context_de": "Individualisierte Therapie unter Auswahl von Tisagenlecleucel, Axicabtagen-Ciloleucel und Lisocabtagen maraleucel",
+            "amount": 230621.0
+          },
+          {
+            "name": "Lisocabtagen maraleucel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ],
+            "amount": 227500.0
+          },
+          {
+            "name": "Tisagenlecleucel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ],
+            "amount": 239000.0
+          },
+          {
+            "name": "R-GDP",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ],
+            "context_de": "Induktionstherapie mit R-GDP, R-DHAP oder R-ICE gefolgt von einer Hochdosistherapie mit autologer bzw. allogener Stammzelltransplantation bei Ansprechen auf die Induktionstherapie Induktionschemotherapien R-GDP (Rituximab + Gemcitabin + Dexamethason + Cisplatin); 2 – 3 Zyklen",
+            "components": [
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "low": 5383.8,
+                "high": 8413.88,
+                "context_de": "Induktionstherapie mit R-GDP, R-DHAP oder R-ICE gefolgt von einer Hochdosistherapie mit autologer bzw. allogener Stammzelltransplantation bei Ansprechen auf die Induktionstherapie Induktionschemotherapien R-GDP (Rituximab + Gemcitabin + Dexamethason + Cisplatin); 2 – 3 Zyklen"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "low": 719.68,
+                "high": 1079.52,
+                "context_de": "Induktionstherapie mit R-GDP, R-DHAP oder R-ICE gefolgt von einer Hochdosistherapie mit autologer bzw. allogener Stammzelltransplantation bei Ansprechen auf die Induktionstherapie Induktionschemotherapien R-GDP (Rituximab + Gemcitabin + Dexamethason + Cisplatin); 2 – 3 Zyklen"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 44.52,
+                "high": 79.82,
+                "context_de": "Induktionstherapie mit R-GDP, R-DHAP oder R-ICE gefolgt von einer Hochdosistherapie mit autologer bzw. allogener Stammzelltransplantation bei Ansprechen auf die Induktionstherapie Induktionschemotherapien R-GDP (Rituximab + Gemcitabin + Dexamethason + Cisplatin); 2 – 3 Zyklen"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 231.86,
+                "high": 347.79,
+                "context_de": "Induktionstherapie mit R-GDP, R-DHAP oder R-ICE gefolgt von einer Hochdosistherapie mit autologer bzw. allogener Stammzelltransplantation bei Ansprechen auf die Induktionstherapie Induktionschemotherapien R-GDP (Rituximab + Gemcitabin + Dexamethason + Cisplatin); 2 – 3 Zyklen"
+              }
+            ],
+            "low": 6379.86,
+            "high": 9921.01
+          },
+          {
+            "name": "R-DHAP",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "context_de": "R-DHAP (Rituximab + Dexamethason + Cytarabin + Cisplatin); 2 – 3 Zyklen inklusive optionaler Einmalgabe von Rituximab vor Therapiebeginn",
+            "components": [
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 5383.8,
+                "high": 10767.6,
+                "context_de": "R-DHAP (Rituximab + Dexamethason + Cytarabin + Cisplatin); 2 – 3 Zyklen inklusive optionaler Einmalgabe von Rituximab vor Therapiebeginn"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 44.52,
+                "high": 79.82,
+                "context_de": "R-DHAP (Rituximab + Dexamethason + Cytarabin + Cisplatin); 2 – 3 Zyklen inklusive optionaler Einmalgabe von Rituximab vor Therapiebeginn"
+              },
+              {
+                "name": "Cytarabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 577.36,
+                "high": 866.04,
+                "context_de": "R-DHAP (Rituximab + Dexamethason + Cytarabin + Cisplatin); 2 – 3 Zyklen inklusive optionaler Einmalgabe von Rituximab vor Therapiebeginn"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 286.88,
+                "high": 430.32,
+                "context_de": "R-DHAP (Rituximab + Dexamethason + Cytarabin + Cisplatin); 2 – 3 Zyklen inklusive optionaler Einmalgabe von Rituximab vor Therapiebeginn"
+              }
+            ],
+            "low": 6292.56,
+            "high": 12143.78
+          },
+          {
+            "name": "R-ICE",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "context_de": "R-ICE (Rituximab + Ifosfamid + Carboplatin + Etoposid); 2 – 3 Zyklen inklusive Einmalgabe von Rituximab vor Therapiebeginn",
+            "components": [
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 8413.88,
+                "high": 10767.6,
+                "context_de": "R-ICE (Rituximab + Ifosfamid + Carboplatin + Etoposid); 2 – 3 Zyklen inklusive Einmalgabe von Rituximab vor Therapiebeginn"
+              },
+              {
+                "name": "Ifosfamid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 672.4,
+                "high": 1008.6,
+                "context_de": "R-ICE (Rituximab + Ifosfamid + Carboplatin + Etoposid); 2 – 3 Zyklen inklusive Einmalgabe von Rituximab vor Therapiebeginn"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 726.4,
+                "high": 1185.0,
+                "context_de": "R-ICE (Rituximab + Ifosfamid + Carboplatin + Etoposid); 2 – 3 Zyklen inklusive Einmalgabe von Rituximab vor Therapiebeginn"
+              },
+              {
+                "name": "Etoposid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 460.68,
+                "high": 691.02,
+                "context_de": "R-ICE (Rituximab + Ifosfamid + Carboplatin + Etoposid); 2 – 3 Zyklen inklusive Einmalgabe von Rituximab vor Therapiebeginn"
+              }
+            ],
+            "low": 10273.36,
+            "high": 13652.22
+          },
+          {
+            "name": "Stammzellentnahme + Hochdosischemotherapie mit autologer Stammzelltransplantation",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "context_de": "Hochdosischemotherapie mit autologer Stammzelltransplantation",
+            "components": [
+              {
+                "name": "Stammzellentnahme",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 3701.58,
+                "high": 4440.07,
+                "context_de": "Hochdosischemotherapie mit autologer Stammzelltransplantation"
+              },
+              {
+                "name": "Hochdosischemotherapie mit autologer Stammzelltransplantation",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 28304.67,
+                "context_de": "Hochdosischemotherapie mit autologer Stammzelltransplantation"
+              }
+            ],
+            "low": 32006.25,
+            "high": 32744.74
+          },
+          {
+            "name": "R-GDP + Stammzellentnahme + Hochdosischemotherapie mit autologer Stammzelltransplantation",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "context_de": "Gesamt",
+            "components": [
+              {
+                "name": "R-GDP",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 6379.86,
+                "high": 9921.01,
+                "context_de": "Gesamt"
+              },
+              {
+                "name": "Stammzellentnahme",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 3701.58,
+                "high": 4440.07,
+                "context_de": "Gesamt"
+              },
+              {
+                "name": "Hochdosischemotherapie mit autologer Stammzelltransplantation",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 28304.67,
+                "context_de": "Gesamt"
+              }
+            ],
+            "low": 38386.11,
+            "high": 42665.75
+          },
+          {
+            "name": "R-ICE + Stammzellentnahme + Hochdosischemotherapie mit autologer Stammzelltransplantation",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "R-ICE",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 10273.36,
+                "high": 13652.22
+              },
+              {
+                "name": "Stammzellentnahme",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 3701.58,
+                "high": 4440.07
+              },
+              {
+                "name": "Hochdosischemotherapie mit autologer Stammzelltransplantation",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 28304.67
+              }
+            ],
+            "low": 42279.61,
+            "high": 46396.96
+          },
+          {
+            "name": "R-DHAP + Stammzellentnahme + Hochdosischemotherapie mit autologer Stammzelltransplantation",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ],
+            "context_de": "mit autologer Stammzelltransplantation",
+            "components": [
+              {
+                "name": "R-DHAP",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 6292.56,
+                "high": 12143.78
+              },
+              {
+                "name": "Stammzellentnahme",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "low": 3701.58,
+                "high": 4440.07
+              },
+              {
+                "name": "Hochdosischemotherapie mit autologer Stammzelltransplantation",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 28304.67
+              }
+            ],
+            "low": 38298.81,
+            "high": 44888.52
+          },
+          {
+            "name": "Stammzellentnahme/Bezug + Hochdosischemotherapie mit allogener Stammzelltransplantation",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "note": "The G-BA could not quantify this cost.",
+            "context_de": "Hochdosischemotherapie mit allogener Stammzelltransplantation",
+            "components": [
+              {
+                "name": "Stammzellentnahme/Bezug",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "note": "The G-BA could not quantify this cost.",
+                "context_de": "Hochdosischemotherapie mit allogener Stammzelltransplantation"
+              },
+              {
+                "name": "Hochdosischemotherapie mit allogener Stammzelltransplantation",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 54438.6,
+                "high": 62018.26,
+                "context_de": "Hochdosischemotherapie mit allogener Stammzelltransplantation"
+              }
+            ]
+          },
+          {
+            "name": "R-GDP + Stammzellentnahme/Bezug + Hochdosischemotherapie mit allogener Stammzelltransplantation",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "note": "The G-BA could not quantify this cost.",
+            "context_de": "Gesamt",
+            "components": [
+              {
+                "name": "R-GDP",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 6379.86,
+                "high": 9921.01,
+                "context_de": "Gesamt"
+              },
+              {
+                "name": "Stammzellentnahme/Bezug",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "note": "The G-BA could not quantify this cost.",
+                "context_de": "Gesamt"
+              },
+              {
+                "name": "Hochdosischemotherapie mit allogener Stammzelltransplantation",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 54438.6,
+                "high": 62018.26,
+                "context_de": "Gesamt"
+              }
+            ]
+          },
+          {
+            "name": "R-ICE + Stammzellentnahme/Bezug + Hochdosischemotherapie mit allogener Stammzelltransplantation",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "note": "The G-BA could not quantify this cost.",
+            "components": [
+              {
+                "name": "R-ICE",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 10273.36,
+                "high": 13652.22
+              },
+              {
+                "name": "Stammzellentnahme/Bezug",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "note": "The G-BA could not quantify this cost."
+              },
+              {
+                "name": "Hochdosischemotherapie mit allogener Stammzelltransplantation",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 54438.6,
+                "high": 62018.26
+              }
+            ]
+          },
+          {
+            "name": "R-DHAP + Stammzellentnahme/Bezug + Hochdosischemotherapie mit allogener Stammzelltransplantation",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "note": "The G-BA could not quantify this cost.",
+            "components": [
+              {
+                "name": "R-DHAP",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 6292.56,
+                "high": 12143.78
+              },
+              {
+                "name": "Stammzellentnahme/Bezug",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "note": "The G-BA could not quantify this cost."
+              },
+              {
+                "name": "Hochdosischemotherapie mit allogener Stammzelltransplantation",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 54438.6,
+                "high": 62018.26
+              }
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2025-08-01-D-1230-01"
+    },
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2025-11-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Odronextamab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "low": 358941.59,
+            "high": 363437.85
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Polatuzumab Vedotin + Bendamustin + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Polatuzumab Vedotin + Bendamustin + Rituximab",
+            "components": [
+              {
+                "name": "Polatuzumab Vedotin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 44950.8,
+                "context_de": "Polatuzumab Vedotin + Bendamustin + Rituximab"
+              },
+              {
+                "name": "Bendamustin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 6148.05,
+                "context_de": "Polatuzumab Vedotin + Bendamustin + Rituximab"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 16151.4,
+                "context_de": "Polatuzumab Vedotin + Bendamustin + Rituximab"
+              }
+            ],
+            "amount": 67250.25
+          },
+          {
+            "name": "Tafasitamab + Lenalidomid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Tafasitamab + Lenalidomid",
+            "components": [
+              {
+                "name": "Tafasitamab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 101821.5,
+                "context_de": "Tafasitamab + Lenalidomid"
+              },
+              {
+                "name": "Lenalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 428.68,
+                "context_de": "Tafasitamab + Lenalidomid"
+              }
+            ],
+            "amount": 102250.18
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            10
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2025-08-01-D-1230-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "issue": "ELM-1 outcome hierarchy",
+      "note": "The G-BA describes independently assessed response as primary in both studies. The phase I ELM-1 report specifies safety, including dose-limiting toxicity, as primary and response as secondary.",
+      "handling": "The trial fields describe the original phase I report. The assessment retains the G-BA interpretation for the relevant cohort.",
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        },
+        {
+          "source": "publication",
+          "locator": "Methods, outcomes"
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/primary_endpoints"
+      ],
+      "id": "DE-GBA-2025-08-01-D-1230-CL01",
+      "action": "warning",
+      "category": "source_discrepancy"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2025-08-01-D-1230-CL01"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2025-08-01-D-1230-R01"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1248/",
+      "sha256": "8a76e9830a1d8e5c8c7c9de02a1e28db6a52030303b3ad1e561bbd739696817f"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7658/2026-01-22_AM-RL-XII_Odronextamab_D-1230_BAnz.pdf",
+      "sha256": "e79e422fd9c94598cea972c8e474fa9887ce7dfb4a6a896a9196f300c00df0d0",
+      "pages": 12
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12282/2026-01-22_AM-RL-XII_Odronextamab_D-1230_TrG.pdf",
+      "sha256": "7ba23b7c5069b33ad69afd4cfc91bf45bbcdf1b1b1cde91b5d07c8e2f650ac37",
+      "pages": 36
+    },
+    "publication": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681157/",
+      "sha256": "c146d177b0b50382284e1aaa2a7f956c862dacf2747880e798f98d8b3a8aa8a5",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    },
+    "publication2": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003196/",
+      "sha256": "194e24ef244e68c86fb25d9b5793d40f748d13343ae46292e8ba9b93b2fd4d3c",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

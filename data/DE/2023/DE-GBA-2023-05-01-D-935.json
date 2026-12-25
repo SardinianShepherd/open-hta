@@ -1,0 +1,5908 @@
+{
+  "record_id": "DE-GBA-2023-05-01-D-935",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Libtayo",
+    "indication": "Adults receiving first-line treatment for metastatic or locally advanced non-small cell lung cancer (NSCLC) without EGFR, ALK or ROS1 alterations and with tumour PD-L1 expression ≥1%. Patients with locally advanced disease were ineligible for definitive chemoradiotherapy.",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 5
+  },
+  "product": {
+    "active_substance": "Cemiplimab",
+    "metadata_source": "procedure",
+    "brand": "Libtayo",
+    "active_substance_de": "Cemiplimab",
+    "company": "Sanofi-Aventis Deutschland GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Libtayo ist indiziert in Kombination mit platinbasierter Chemotherapie für die Erstlinienbehandlung von erwachsenen Patienten mit NSCLC, das PD-L1 (in ≥ 1 % der Tumorzellen) exprimiert und keine EGFR-, ALK- oder ROS1-Aberrationen aufweist. Die Behandlung ist bestimmt für: • Patienten mit lokal fortgeschrittenem NSCLC, die keine Kandidaten für eine definitive Radiochemotherapie sind, oder • Patienten mit metastasiertem NSCLC",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2023-03-24",
+    "indication_extension_date": "2023-03-24",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Non-small cell lung cancer",
+    "regimen": "Cemiplimab with platinum-based chemotherapy",
+    "biomarker": "PD-L1 expression ≥1% and no EGFR, ALK or ROS1 aberrations",
+    "stage": "Locally advanced or metastatic",
+    "prior_therapy_condition": "First line",
+    "population": "Adults receiving first-line treatment for metastatic or locally advanced non-small cell lung cancer (NSCLC) without EGFR, ALK or ROS1 alterations and with tumour PD-L1 expression ≥1%. Patients with locally advanced disease were ineligible for definitive chemoradiotherapy."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-05-01-D-935",
+    "procedure_start": "2023-05-01",
+    "decision_date": "2023-10-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/6232/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "PD-L1 expression"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to PD-L1 expression.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "target_population": "Adults receiving first-line treatment for metastatic or locally advanced non-small cell lung cancer (NSCLC) without EGFR, ALK or ROS1 alterations and with tumour PD-L1 expression ≥1%. Patients with locally advanced disease were ineligible for definitive chemoradiotherapy.",
+    "group_ids": [
+      "DE-GBA-2023-05-01-D-935-01",
+      "DE-GBA-2023-05-01-D-935-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2023-05-01-D-935-01",
+      "label": "a",
+      "population": "Adults receiving first-line treatment for metastatic or locally advanced non-small cell lung cancer (NSCLC) without EGFR, ALK or ROS1 alterations and with tumour PD-L1 expression ≥50%. Patients with locally advanced disease were ineligible for definitive chemoradiotherapy.",
+      "population_de": "Erwachsene mit einem lokal fortgeschrittenen oder metastasierten NSCLC mit einer PD-L1-Expression ≥ 50 % ohne EGFR-, ALK- oder ROS1-Aberrationen; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 4680,
+        "high": 6680,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              22,
+              23
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab als Monotherapie",
+          "name_de": "Pembrolizumab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Atezolizumab als Monotherapie",
+          "name_de": "Atezolizumab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Cemiplimab als Monotherapie",
+          "name_de": "Cemiplimab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/3",
+            "/economic_evidence/0/comparator_cost/options/4",
+            "/economic_evidence/0/comparator_cost/options/5"
+          ]
+        },
+        {
+          "name": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem plattenepithelialen NSCLC)",
+          "name_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem plattenepithelialen NSCLC)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/15",
+            "/economic_evidence/0/comparator_cost/options/16"
+          ]
+        },
+        {
+          "name": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht- plattenepithelialen NSCLC)",
+          "name_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht- plattenepithelialen NSCLC)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/17",
+            "/economic_evidence/0/comparator_cost/options/18"
+          ]
+        },
+        {
+          "name": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht-plattenepithelialen NSCLC)",
+          "name_de": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht-plattenepithelialen NSCLC)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/6",
+            "/economic_evidence/0/comparator_cost/options/7",
+            "/economic_evidence/0/comparator_cost/options/8",
+            "/economic_evidence/0/comparator_cost/options/9",
+            "/economic_evidence/0/comparator_cost/options/10",
+            "/economic_evidence/0/comparator_cost/options/11"
+          ]
+        },
+        {
+          "name": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht-plattenepithelialen NSCLC)",
+          "name_de": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht-plattenepithelialen NSCLC)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/12",
+            "/economic_evidence/0/comparator_cost/options/13",
+            "/economic_evidence/0/comparator_cost/options/14"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "EMPOWER-Lung-3",
+        "KEYNOTE-024",
+        "KEYNOTE-042"
+      ],
+      "additional_evidence_ids": [
+        "BUCHER-1-NS",
+        "BUCHER-1-SQ"
+      ],
+      "lead_trial_basis": "The manufacturer linked EMPOWER-Lung 3 to KEYNOTE-024 and KEYNOTE-042 through platinum chemotherapy separately for squamous and non-squamous tumours.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "comparator": "Pembrolizumab monotherapy in the submitted indirect comparisons"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of cemiplimab with platinum-based chemotherapy. There was no direct comparison with the designated alternatives. The indirect comparisons with pembrolizumab monotherapy used populations selected by different criteria.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "The asymmetric selection compromised both histology-specific indirect comparisons."
+        ],
+        "limitations": [
+          "The asymmetric selection compromised both histology-specific indirect comparisons."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Selection for carboplatin treatment",
+            "text": "A retrospective survey of carboplatin suitability excluded 34–43% of patients assigned to carboplatin in KEYNOTE-024 and KEYNOTE-042. EMPOWER-Lung 3 had no equivalent restriction. The G-BA could not establish that the remaining populations were comparable, and no alternative analyses using the complete KEYNOTE populations were supplied.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Pembrolizumab als Monotherapie oder − Atezolizumab als Monotherapie oder − Cemiplimab als Monotherapie oder − Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem plattenepithelialen NSCLC) oder − Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht- plattenepithelialen NSCLC) oder − Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht-plattenepithelialen NSCLC) oder − Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht-plattenepithelialen NSCLC)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The manufacturer linked EMPOWER-Lung 3 to KEYNOTE-024 and KEYNOTE-042 through platinum chemotherapy separately for squamous and non-squamous tumours.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2023-05-01-D-935-02",
+      "label": "b",
+      "population": "Adults receiving first-line treatment for metastatic or locally advanced non-small cell lung cancer (NSCLC) without EGFR, ALK or ROS1 alterations and with tumour PD-L1 expression ≥1% to <50%. Patients with locally advanced disease were ineligible for definitive chemoradiotherapy.",
+      "population_de": "Erwachsene mit einem lokal fortgeschrittenen oder metastasierten NSCLC mit einer PD-L1-Expression ≥ 1 % bis < 50 % ohne EGFR-, ALK- oder ROS1-Aberrationen; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 4860,
+        "high": 6220,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              22,
+              23
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht- plattenepithelialen NSCLC)",
+          "name_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht- plattenepithelialen NSCLC)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/15",
+            "/economic_evidence/1/comparator_cost/options/16"
+          ]
+        },
+        {
+          "name": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem plattenepithelialen NSCLC)",
+          "name_de": "Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem plattenepithelialen NSCLC)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/13",
+            "/economic_evidence/1/comparator_cost/options/14"
+          ]
+        },
+        {
+          "name": "Atezolizumab als Monotherapie (nur für Patientinnen und Patienten mit einer PD-L1- Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen)",
+          "name_de": "Atezolizumab als Monotherapie (nur für Patientinnen und Patienten mit einer PD-L1- Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht-plattenepithelialen NSCLC)",
+          "name_de": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht-plattenepithelialen NSCLC)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/4",
+            "/economic_evidence/1/comparator_cost/options/5",
+            "/economic_evidence/1/comparator_cost/options/6",
+            "/economic_evidence/1/comparator_cost/options/7",
+            "/economic_evidence/1/comparator_cost/options/8",
+            "/economic_evidence/1/comparator_cost/options/9"
+          ]
+        },
+        {
+          "name": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht-plattenepithelialen NSCLC)",
+          "name_de": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht-plattenepithelialen NSCLC)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/10",
+            "/economic_evidence/1/comparator_cost/options/11",
+            "/economic_evidence/1/comparator_cost/options/12"
+          ]
+        },
+        {
+          "name": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1",
+            "/economic_evidence/1/comparator_cost/options/2",
+            "/economic_evidence/1/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie (nur für Patientinnen und Patienten mit ECOG PS 2)",
+          "name_de": "Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie (nur für Patientinnen und Patienten mit ECOG PS 2)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/18",
+            "/economic_evidence/1/comparator_cost/options/19",
+            "/economic_evidence/1/comparator_cost/options/20",
+            "/economic_evidence/1/comparator_cost/options/21",
+            "/economic_evidence/1/comparator_cost/options/22"
+          ]
+        },
+        {
+          "name": "Carboplatin in Kombination mit nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 2)",
+          "name_de": "Carboplatin in Kombination mit nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 2)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/17"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "EMPOWER-Lung-3",
+        "KEYNOTE-189",
+        "KEYNOTE-407"
+      ],
+      "additional_evidence_ids": [
+        "BUCHER-2-NS",
+        "BUCHER-2-SQ"
+      ],
+      "lead_trial_basis": "The manufacturer linked EMPOWER-Lung 3 to KEYNOTE-189 and KEYNOTE-407 through platinum chemotherapy separately for squamous and non-squamous tumours.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 4,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "comparator": "Pembrolizumab plus platinum-based chemotherapy in the submitted indirect comparisons"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of cemiplimab with platinum-based chemotherapy. There was no direct comparison with the designated alternatives. The indirect comparisons with pembrolizumab plus platinum-based chemotherapy used populations selected by different criteria.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "The asymmetric selection compromised both histology-specific indirect comparisons."
+        ],
+        "limitations": [
+          "The asymmetric selection compromised both histology-specific indirect comparisons.",
+          "The KEYNOTE subsets included patients with PD-L1 below 1%."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16,
+              17,
+              18,
+              19,
+              20
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Selection for carboplatin treatment",
+            "text": "A retrospective survey of carboplatin suitability excluded 48% of patients assigned to carboplatin in KEYNOTE-189 and 23% in KEYNOTE-407. EMPOWER-Lung 3 had no equivalent restriction. The G-BA could not establish that the remaining populations were comparable, and no alternative analyses using the complete KEYNOTE populations were supplied.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "PD-L1 eligibility in the comparator studies",
+            "text": "The target was PD-L1 expression from 1% to below 50%. The submitted subsets included patients with expression below 1% in both arms (49% versus 52% in KEYNOTE-189 and 45% versus 50% in KEYNOTE-407). This added to the uncertainty about comparability.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  18,
+                  20
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht- plattenepithelialen NSCLC) oder − Pembrolizumab in Kombination mit Carboplatin und entweder Paclitaxel oder nab- Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem plattenepithelialen NSCLC) oder − Atezolizumab als Monotherapie (nur für Patientinnen und Patienten mit einer PD-L1- Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen) oder − Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht-plattenepithelialen NSCLC) oder − Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1 und einem nicht-plattenepithelialen NSCLC) oder − Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie (nur für Patientinnen und Patienten mit ECOG PS 2) oder − Carboplatin in Kombination mit nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 2)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The manufacturer linked EMPOWER-Lung 3 to KEYNOTE-189 and KEYNOTE-407 through platinum chemotherapy separately for squamous and non-squamous tumours.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16,
+              17,
+              18,
+              19,
+              20
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "EMPOWER-Lung-3",
+      "role": "Pivotal study",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "466 adults with advanced NSCLC",
+        "eligibility": "Eligible for first-line chemotherapy.",
+        "interventions": [
+          "Cemiplimab plus platinum-based chemotherapy (312)"
+        ],
+        "trial_control_arms": [
+          "Placebo plus platinum-based chemotherapy (154)"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              13,
+              17
+            ]
+          }
+        ],
+        "cutoffs": "Interim 3 January 2021 and primary 14 June 2021. Post hoc cutoff 14 June 2022 supplied for the assessment."
+      },
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671806/",
+        "doi": "10.1038/s41591-022-01977-y",
+        "extraction_basis": "Primary paper, full text and abstract",
+        "pmid": "36008722"
+      },
+      "primary_endpoints": [
+        "OS"
+      ],
+      "secondary_endpoints": [
+        "HRQOL",
+        "AE"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB21_OS_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671806/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract",
+              "population": "All randomised participants with advanced NSCLC",
+              "intervention": "Cemiplimab and chemotherapy",
+              "comparator": "Placebo and chemotherapy",
+              "measurement": "Median overall survival",
+              "status": "reported",
+              "data_cutoff": "2021-06-14",
+              "data": {
+                "intervention": {
+                  "n": 312,
+                  "median": 21.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    15.5,
+                    null
+                  ]
+                },
+                "comparator": {
+                  "n": 154,
+                  "median": 13,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.9,
+                    16.1
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.53,
+                    0.93
+                  ],
+                  "p_value": 0.014,
+                  "p_operator": "=",
+                  "estimate": 0.71
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB21_PFS_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671806/",
+              "role": "key_secondary",
+              "analysis_type": "overall",
+              "locator": "Results, progression-free survival",
+              "population": "All randomised participants with advanced NSCLC",
+              "intervention": "Cemiplimab and chemotherapy",
+              "comparator": "Placebo and chemotherapy",
+              "measurement": "Median progression-free survival",
+              "status": "reported",
+              "data_cutoff": "2021-06-14",
+              "data": {
+                "intervention": {
+                  "n": 312,
+                  "median": 8.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.4,
+                    9.3
+                  ]
+                },
+                "comparator": {
+                  "n": 154,
+                  "median": 5,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.3,
+                    6.2
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.44,
+                    0.7
+                  ],
+                  "p_value": 0.0001,
+                  "p_operator": "<",
+                  "estimate": 0.56
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, progression-free survival"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB21_ORR_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671806/",
+              "role": "key_secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "All randomised participants with advanced NSCLC",
+              "intervention": "Cemiplimab and chemotherapy",
+              "comparator": "Placebo and chemotherapy",
+              "measurement": "Objective response",
+              "status": "reported",
+              "data_cutoff": "2021-06-14",
+              "data": {
+                "intervention": {
+                  "n": 312,
+                  "events": 135,
+                  "percent": 43.3,
+                  "ci95": [
+                    37.7,
+                    49
+                  ]
+                },
+                "comparator": {
+                  "n": 154,
+                  "events": 35,
+                  "percent": 22.7,
+                  "ci95": [
+                    16.4,
+                    30.2
+                  ]
+                },
+                "effect": {
+                  "measure": "OR",
+                  "ci95": [
+                    1.72,
+                    4.19
+                  ],
+                  "p_value": 0.0001,
+                  "p_operator": "<",
+                  "estimate": 2.68
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "CR",
+          "label": "Complete response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB21_CR_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671806/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "All randomised participants with advanced NSCLC",
+              "intervention": "Cemiplimab and chemotherapy",
+              "comparator": "Placebo and chemotherapy",
+              "measurement": "Complete response",
+              "status": "reported",
+              "data_cutoff": "2021-06-14",
+              "data": {
+                "intervention": {
+                  "n": 312,
+                  "events": 8,
+                  "percent": 2.6
+                },
+                "comparator": {
+                  "n": 154,
+                  "events": 0
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "DOR",
+          "label": "Duration of response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB21_DOR_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671806/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Results, Figure 3a",
+              "population": "Responders",
+              "intervention": "Cemiplimab and chemotherapy",
+              "comparator": "Placebo and chemotherapy",
+              "measurement": "Median duration of response",
+              "status": "reported",
+              "data_cutoff": "2021-06-14",
+              "data": {
+                "intervention": {
+                  "n": 135,
+                  "median": 15.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    12.4,
+                    null
+                  ]
+                },
+                "comparator": {
+                  "n": 35,
+                  "median": 7.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.3,
+                    12.6
+                  ]
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, Figure 3a"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "HRQOL",
+          "label": "Health-related quality of life",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "PUB21_HRQOL_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671806/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Results, quality of life",
+              "population": "All randomised participants with advanced NSCLC",
+              "intervention": "Cemiplimab and chemotherapy",
+              "comparator": "Placebo and chemotherapy",
+              "measurement": "EORTC QLQ-C30 global health status, overall LS mean change",
+              "status": "reported",
+              "data_cutoff": "2021-06-14",
+              "data": {
+                "intervention": {
+                  "mean": 1.69,
+                  "ci95": [
+                    0.2,
+                    3.19
+                  ]
+                },
+                "comparator": {
+                  "mean": 1.08,
+                  "ci95": [
+                    -1.34,
+                    3.51
+                  ]
+                },
+                "effect": {
+                  "measure": "Mean difference",
+                  "ci95": [
+                    -2.23,
+                    3.45
+                  ],
+                  "p_value": 0.673,
+                  "p_operator": "=",
+                  "estimate": 0.61
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, quality of life"
+                }
+              ]
+            },
+            {
+              "id": "PUB21_HRQOL_2",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671806/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Results, Extended Data Figure 2a",
+              "population": "All randomised participants with advanced NSCLC",
+              "intervention": "Cemiplimab and chemotherapy",
+              "comparator": "Placebo and chemotherapy",
+              "measurement": "EORTC QLQ-C30 global health status, time to definitive deterioration",
+              "status": "reported",
+              "data_cutoff": "2021-06-14",
+              "data": {
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.51,
+                    1.19
+                  ],
+                  "p_value": 0.248,
+                  "p_operator": "=",
+                  "estimate": 0.78
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, Extended Data Figure 2a"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Health-related quality of life",
+          "definition": "EORTC QLQ-C30 global health status, overall LS mean change"
+        },
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB21_AE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671806/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 3",
+              "population": "Safety population",
+              "intervention": "Cemiplimab and chemotherapy",
+              "comparator": "Placebo and chemotherapy",
+              "measurement": "Adverse events",
+              "status": "reported",
+              "data_cutoff": "2021-06-14",
+              "data": {
+                "intervention": {
+                  "n": 312,
+                  "events": 299,
+                  "percent": 95.8
+                },
+                "comparator": {
+                  "n": 153,
+                  "events": 144,
+                  "percent": 94.1
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB21_SEVERE_AE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671806/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 3",
+              "population": "Safety population, grade ≥3 for severe events",
+              "intervention": "Cemiplimab and chemotherapy",
+              "comparator": "Placebo and chemotherapy",
+              "measurement": "Severe adverse events",
+              "status": "reported",
+              "data_cutoff": "2021-06-14",
+              "data": {
+                "intervention": {
+                  "n": 312,
+                  "events": 136,
+                  "percent": 43.6
+                },
+                "comparator": {
+                  "n": 153,
+                  "events": 48,
+                  "percent": 31.4
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB21_AE_STOP_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671806/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 3",
+              "population": "Safety population",
+              "intervention": "Cemiplimab and chemotherapy",
+              "comparator": "Placebo and chemotherapy",
+              "measurement": "Discontinuation due to adverse events",
+              "status": "reported",
+              "data_cutoff": "2021-06-14",
+              "data": {
+                "intervention": {
+                  "n": 312,
+                  "events": 16,
+                  "percent": 5.1
+                },
+                "comparator": {
+                  "n": 153,
+                  "events": 4,
+                  "percent": 2.6
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2023-05-01-D-935-01",
+        "DE-GBA-2023-05-01-D-935-02"
+      ],
+      "registry_id": "NCT03409614"
+    },
+    {
+      "trial_id": "KEYNOTE-024",
+      "role": "Input trial for a submitted indirect comparison",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Open label",
+        "population": "305 patients with metastatic NSCLC and PD-L1 expression ≥50%",
+        "eligibility": "First-line treatment, ECOG 0–1.",
+        "interventions": [
+          "Pembrolizumab (154)"
+        ],
+        "trial_control_arms": [
+          "Platinum doublet (151)"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ],
+        "analysis_set": "Second interim analysis on 9 May 2016, selected non-squamous disease."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/27718847/",
+        "doi": "10.1056/nejmoa1606774",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "27718847"
+      },
+      "primary_endpoints": [
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "OS",
+        "AE",
+        "HRQOL"
+      ],
+      "endpoints": [
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB21E_PFS_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/27718847/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "305 randomised participants with advanced NSCLC and PD-L1 TPS ≥50%",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "measurement": "Median progression-free survival",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "median": 10.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.7,
+                    null
+                  ]
+                },
+                "comparator": {
+                  "median": 6,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.2,
+                    6.2
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.37,
+                    0.68
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.5
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB21E_OS_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/27718847/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "305 randomised participants with advanced NSCLC and PD-L1 TPS ≥50%",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "measurement": "Estimated survival at 6 months",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 80.2
+                },
+                "comparator": {
+                  "percent": 72.4
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.41,
+                    0.89
+                  ],
+                  "p_value": 0.005,
+                  "p_operator": "=",
+                  "estimate": 0.6
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB21E_ORR_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/27718847/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "305 randomised participants with advanced NSCLC and PD-L1 TPS ≥50%",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "measurement": "Objective response",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 44.8
+                },
+                "comparator": {
+                  "percent": 27.8
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "DOR",
+          "label": "Duration of response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB21E_DOR_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/27718847/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Responders",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "measurement": "Median response duration",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "median": "not reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "median": 6.3,
+                  "unit": "months"
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_TRAE",
+          "label": "Severe treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB21E_SEVERE_TRAE_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/27718847/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Treated population",
+              "intervention": "Pembrolizumab",
+              "comparator": "Platinum-based chemotherapy",
+              "measurement": "Grade 3–5 treatment-related adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 26.6
+                },
+                "comparator": {
+                  "percent": 53.3
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Severe treatment-related adverse events",
+          "definition": "Grade 3–5 treatment-related adverse events"
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2023-05-01-D-935-01"
+      ],
+      "registry_id": "NCT02142738",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    },
+    {
+      "trial_id": "KEYNOTE-042",
+      "role": "Input trial for a submitted indirect comparison",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Open label",
+        "population": "1,274 patients with locally advanced or metastatic NSCLC and PD-L1 expression ≥1%",
+        "eligibility": "First-line treatment, ECOG 0–1.",
+        "interventions": [
+          "Pembrolizumab (637)"
+        ],
+        "trial_control_arms": [
+          "Carboplatin and paclitaxel or pemetrexed (637)"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ],
+        "analysis_set": "Second interim analysis on 26 February 2018, selected squamous and non-squamous disease with PD-L1 ≥50%."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/30955977/",
+        "doi": "10.1016/s0140-6736(18)32409-7",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "30955977"
+      },
+      "primary_endpoints": [
+        "OS"
+      ],
+      "secondary_endpoints": [
+        "AE"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB21D_OS_1",
+              "source": "publication3",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/30955977/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Hierarchically tested primary population, PD-L1 TPS ≥50%, 599 participants",
+              "intervention": "Pembrolizumab",
+              "comparator": "Chemotherapy",
+              "measurement": "Median overall survival",
+              "status": "reported",
+              "data_cutoff": "2018-02-26",
+              "data": {
+                "intervention": {
+                  "median": 20,
+                  "unit": "months",
+                  "median_ci95": [
+                    15.4,
+                    24.9
+                  ]
+                },
+                "comparator": {
+                  "median": 12.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    10.4,
+                    14.2
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.56,
+                    0.85
+                  ],
+                  "p_value": 0.0003,
+                  "p_operator": "=",
+                  "estimate": 0.69
+                }
+              },
+              "references": [
+                {
+                  "source": "publication3",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ]
+            },
+            {
+              "id": "PUB21D_OS_2",
+              "source": "publication3",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/30955977/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Hierarchically tested primary population, PD-L1 TPS ≥20%, 818 participants",
+              "intervention": "Pembrolizumab",
+              "comparator": "Chemotherapy",
+              "measurement": "Median overall survival",
+              "status": "reported",
+              "data_cutoff": "2018-02-26",
+              "data": {
+                "intervention": {
+                  "median": 17.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    15.3,
+                    22.1
+                  ]
+                },
+                "comparator": {
+                  "median": 13,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.6,
+                    15.3
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.64,
+                    0.92
+                  ],
+                  "p_value": 0.002,
+                  "p_operator": "=",
+                  "estimate": 0.77
+                }
+              },
+              "references": [
+                {
+                  "source": "publication3",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ]
+            },
+            {
+              "id": "PUB21D_OS_3",
+              "source": "publication3",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/30955977/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Hierarchically tested primary population, PD-L1 TPS ≥1%, 1274 participants",
+              "intervention": "Pembrolizumab",
+              "comparator": "Chemotherapy",
+              "measurement": "Median overall survival",
+              "status": "reported",
+              "data_cutoff": "2018-02-26",
+              "data": {
+                "intervention": {
+                  "n": 637,
+                  "median": 16.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    13.9,
+                    19.7
+                  ]
+                },
+                "comparator": {
+                  "n": 637,
+                  "median": 12.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.3,
+                    13.3
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.71,
+                    0.93
+                  ],
+                  "p_value": 0.0018,
+                  "p_operator": "=",
+                  "estimate": 0.81
+                }
+              },
+              "references": [
+                {
+                  "source": "publication3",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_TRAE",
+          "label": "Severe treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB21D_SEVERE_TRAE_1",
+              "source": "publication3",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/30955977/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Treated population, grade ≥3 severe treatment-related events",
+              "intervention": "Pembrolizumab",
+              "comparator": "Chemotherapy",
+              "measurement": "Severe treatment-related adverse events",
+              "status": "reported",
+              "data_cutoff": "2018-02-26",
+              "data": {
+                "intervention": {
+                  "n": 636,
+                  "events": 113,
+                  "percent": 18
+                },
+                "comparator": {
+                  "n": 615,
+                  "events": 252,
+                  "percent": 41
+                }
+              },
+              "references": [
+                {
+                  "source": "publication3",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Severe treatment-related adverse events",
+          "definition": "Severe treatment-related adverse events"
+        },
+        {
+          "code": "TRAE_FATAL",
+          "label": "Fatal treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB21D_TRAE_FATAL_1",
+              "source": "publication3",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/30955977/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Treated population",
+              "intervention": "Pembrolizumab",
+              "comparator": "Chemotherapy",
+              "measurement": "Fatal treatment-related adverse events",
+              "status": "reported",
+              "data_cutoff": "2018-02-26",
+              "data": {
+                "intervention": {
+                  "n": 636,
+                  "events": 13,
+                  "percent": 2
+                },
+                "comparator": {
+                  "n": 615,
+                  "events": 14,
+                  "percent": 2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication3",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Fatal treatment-related adverse events",
+          "definition": "Fatal treatment-related adverse events"
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2023-05-01-D-935-01"
+      ],
+      "registry_id": "NCT02220894",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    },
+    {
+      "trial_id": "KEYNOTE-189",
+      "role": "Input trial for a submitted indirect comparison",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "616 adults with metastatic non-squamous NSCLC",
+        "eligibility": "ECOG 0–1 with no previous systemic treatment in the metastatic setting.",
+        "interventions": [
+          "Pembrolizumab plus pemetrexed with cisplatin or carboplatin (410)"
+        ],
+        "trial_control_arms": [
+          "Chemotherapy with pemetrexed with cisplatin or carboplatin (206)"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17,
+              18,
+              19,
+              20
+            ]
+          }
+        ],
+        "analysis_set": "Interim cutoff 8 November 2017. Target PD-L1 1–49%. The submitted subset included patients with PD-L1 <1% (49% vs 52% in the intervention and control arms respectively)."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/29658856/",
+        "doi": "10.1056/nejmoa1801005",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "29658856"
+      },
+      "primary_endpoints": [
+        "OS",
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "AE",
+        "HRQOL"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB21B_OS_1",
+              "source": "publication4",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/29658856/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "616 randomised patients with metastatic nonsquamous NSCLC",
+              "intervention": "Pembrolizumab plus chemotherapy",
+              "comparator": "Placebo plus chemotherapy",
+              "measurement": "Overall survival at 12 months",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 69.2,
+                  "ci95": [
+                    64.1,
+                    73.8
+                  ]
+                },
+                "comparator": {
+                  "percent": 49.4,
+                  "ci95": [
+                    42.1,
+                    56.2
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.38,
+                    0.64
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.49
+                }
+              },
+              "references": [
+                {
+                  "source": "publication4",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB21B_PFS_1",
+              "source": "publication4",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/29658856/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "616 randomised patients with metastatic nonsquamous NSCLC",
+              "intervention": "Pembrolizumab plus chemotherapy",
+              "comparator": "Placebo plus chemotherapy",
+              "measurement": "Median progression-free survival",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "median": 8.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.6,
+                    9.2
+                  ]
+                },
+                "comparator": {
+                  "median": 4.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.7,
+                    5.5
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.43,
+                    0.64
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.52
+                }
+              },
+              "references": [
+                {
+                  "source": "publication4",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB21B_SEVERE_AE_1",
+              "source": "publication4",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/29658856/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Safety population",
+              "intervention": "Pembrolizumab plus chemotherapy",
+              "comparator": "Placebo plus chemotherapy",
+              "measurement": "Grade ≥3 adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 67.2
+                },
+                "comparator": {
+                  "percent": 65.8
+                }
+              },
+              "references": [
+                {
+                  "source": "publication4",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2023-05-01-D-935-02"
+      ],
+      "registry_id": "NCT02578680",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    },
+    {
+      "trial_id": "KEYNOTE-407",
+      "role": "Input trial for a submitted indirect comparison",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "559 adults with metastatic squamous NSCLC",
+        "eligibility": "ECOG 0–1 with no previous systemic treatment in the metastatic setting.",
+        "interventions": [
+          "Pembrolizumab plus carboplatin with a taxane (278)"
+        ],
+        "trial_control_arms": [
+          "Chemotherapy with carboplatin with a taxane (281)"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18,
+              19,
+              20
+            ]
+          }
+        ],
+        "analysis_set": "Interim cutoff 3 April 2018. Target PD-L1 1–49%. The submitted subset included patients with PD-L1 <1% (45% vs 50% in the intervention and control arms respectively)."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/30280635/",
+        "doi": "10.1056/nejmoa1810865",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "30280635"
+      },
+      "primary_endpoints": [
+        "OS",
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "AE",
+        "HRQOL"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB21C_OS_1",
+              "source": "publication5",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/30280635/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "559 randomised patients with metastatic squamous NSCLC",
+              "intervention": "Pembrolizumab plus chemotherapy",
+              "comparator": "Placebo plus chemotherapy",
+              "measurement": "Median overall survival",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "median": 15.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    13.2,
+                    null
+                  ]
+                },
+                "comparator": {
+                  "median": 11.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    9.5,
+                    14.8
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.49,
+                    0.85
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.64
+                }
+              },
+              "references": [
+                {
+                  "source": "publication5",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB21C_PFS_1",
+              "source": "publication5",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/30280635/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "559 randomised patients with metastatic squamous NSCLC",
+              "intervention": "Pembrolizumab plus chemotherapy",
+              "comparator": "Placebo plus chemotherapy",
+              "measurement": "Median progression-free survival",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "median": 6.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.2,
+                    8.3
+                  ]
+                },
+                "comparator": {
+                  "median": 4.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.3,
+                    5.7
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.45,
+                    0.7
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.56
+                }
+              },
+              "references": [
+                {
+                  "source": "publication5",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB21C_SEVERE_AE_1",
+              "source": "publication5",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/30280635/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Safety population",
+              "intervention": "Pembrolizumab plus chemotherapy",
+              "comparator": "Placebo plus chemotherapy",
+              "measurement": "Grade ≥3 adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 69.8
+                },
+                "comparator": {
+                  "percent": 68.2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication5",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB21C_AE_STOP_1",
+              "source": "publication5",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/30280635/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Safety population",
+              "intervention": "Pembrolizumab plus chemotherapy",
+              "comparator": "Placebo plus chemotherapy",
+              "measurement": "Discontinuation of treatment because of adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 13.3
+                },
+                "comparator": {
+                  "percent": 6.4
+                }
+              },
+              "references": [
+                {
+                  "source": "publication5",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2023-05-01-D-935-02"
+      ],
+      "registry_id": "NCT02775435",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    }
+  ],
+  "additional_evidence": [
+    {
+      "evidence_id": "BUCHER-1-NS",
+      "group_ids": [
+        "DE-GBA-2023-05-01-D-935-01"
+      ],
+      "type": "Adjusted indirect comparison",
+      "question": "How did the combination compare with monotherapy?",
+      "population": "Non-squamous NSCLC, PD-L1 ≥50%. EMPOWER-Lung 3 contributed 48 vs 21 patients.",
+      "intervention": "Cemiplimab plus platinum-based chemotherapy",
+      "comparator": "Pembrolizumab monotherapy",
+      "methodology": "Bucher comparison through pemetrexed with carboplatin or cisplatin. The two KEYNOTE trials were pooled by meta-analysis.",
+      "contributing_studies": [
+        "EMPOWER-Lung-3",
+        "KEYNOTE-024",
+        "KEYNOTE-042"
+      ],
+      "gba_acceptance": "Excluded. The selection of patients for carboplatin differed between trials.",
+      "endpoints": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "evidence_id": "BUCHER-1-SQ",
+      "group_ids": [
+        "DE-GBA-2023-05-01-D-935-01"
+      ],
+      "type": "Adjusted indirect comparison",
+      "question": "How did the combination compare with monotherapy?",
+      "population": "Squamous NSCLC, PD-L1 ≥50%. EMPOWER-Lung 3 contributed 35 vs 21 patients.",
+      "intervention": "Cemiplimab plus platinum-based chemotherapy",
+      "comparator": "Pembrolizumab monotherapy",
+      "methodology": "Bucher comparison through paclitaxel plus carboplatin.",
+      "contributing_studies": [
+        "EMPOWER-Lung-3",
+        "KEYNOTE-042"
+      ],
+      "gba_acceptance": "Excluded. The selection of patients for carboplatin differed between trials.",
+      "endpoints": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "evidence_id": "BUCHER-2-NS",
+      "group_ids": [
+        "DE-GBA-2023-05-01-D-935-02"
+      ],
+      "type": "Adjusted indirect comparison",
+      "question": "How did the first-line combinations compare?",
+      "population": "Non-squamous NSCLC, PD-L1 ≥1% to <50%. EMPOWER-Lung 3 contributed 53 vs 22 patients.",
+      "intervention": "Cemiplimab plus platinum-based chemotherapy",
+      "comparator": "Pembrolizumab plus platinum-based chemotherapy",
+      "methodology": "Bucher comparison through pemetrexed with carboplatin or cisplatin.",
+      "contributing_studies": [
+        "EMPOWER-Lung-3",
+        "KEYNOTE-189"
+      ],
+      "gba_acceptance": "Excluded. The selection of patients for carboplatin differed between trials.",
+      "endpoints": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "evidence_id": "BUCHER-2-SQ",
+      "group_ids": [
+        "DE-GBA-2023-05-01-D-935-02"
+      ],
+      "type": "Adjusted indirect comparison",
+      "question": "How did the first-line combinations compare?",
+      "population": "Squamous NSCLC, PD-L1 ≥1% to <50%. EMPOWER-Lung 3 contributed 9 vs 23 patients.",
+      "intervention": "Cemiplimab plus platinum-based chemotherapy",
+      "comparator": "Pembrolizumab plus platinum-based chemotherapy",
+      "methodology": "Bucher comparison through paclitaxel plus carboplatin.",
+      "contributing_studies": [
+        "EMPOWER-Lung-3",
+        "KEYNOTE-407"
+      ],
+      "gba_acceptance": "Excluded. The selection of patients for carboplatin differed between trials.",
+      "endpoints": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ]
+    }
+  ],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2023-10-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Cemiplimab + Carboplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 80879.55
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 17088.19
+              },
+              {
+                "name": "Subtotal, Carboplatin + Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 25806.46
+              }
+            ],
+            "amount": 106686.01
+          },
+          {
+            "name": "Cemiplimab + Cisplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 80879.55
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 1984.12
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 17088.19
+              },
+              {
+                "name": "Subtotal, Cisplatin + Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 19072.31
+              }
+            ],
+            "amount": 99951.86
+          },
+          {
+            "name": "Cemiplimab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 80879.55
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 16629.01
+              },
+              {
+                "name": "Subtotal, Carboplatin + Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 25347.28
+              }
+            ],
+            "amount": 106226.83
+          },
+          {
+            "name": "Cemiplimab + Cisplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 80879.55
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 2266.87
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 16629.01
+              },
+              {
+                "name": "Subtotal, Cisplatin + Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 18895.88
+              }
+            ],
+            "amount": 99775.43
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "low": 64877.81,
+            "high": 68557.39
+          },
+          {
+            "name": "Cemiplimab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "amount": 80879.55
+          },
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "amount": 93515.26
+          },
+          {
+            "name": "Nivolumab + Ipilimumab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Nivolumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 73035.63
+              },
+              {
+                "name": "Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 54832.1
+              },
+              {
+                "name": "Subtotal, Nivolumab + Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 127867.73
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 1002.1
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 1911.38
+              },
+              {
+                "name": "Subtotal, Carboplatin + Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 2913.48
+              }
+            ],
+            "condition": "Two cycles of platinum-based chemotherapy.",
+            "amount": 130781.21
+          },
+          {
+            "name": "Nivolumab + Ipilimumab + Carboplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Nivolumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 73035.63
+              },
+              {
+                "name": "Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 54832.1
+              },
+              {
+                "name": "Subtotal, Nivolumab + Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 127867.73
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 1002.1
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 1964.16
+              },
+              {
+                "name": "Subtotal, Carboplatin + Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 2966.26
+              }
+            ],
+            "condition": "Two cycles of platinum-based chemotherapy.",
+            "amount": 130833.99
+          },
+          {
+            "name": "Nivolumab + Ipilimumab + Cisplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Nivolumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 73035.63
+              },
+              {
+                "name": "Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 54832.1
+              },
+              {
+                "name": "Subtotal, Nivolumab + Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 127867.73
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 228.06
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 1964.16
+              },
+              {
+                "name": "Subtotal, Cisplatin + Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 2192.22
+              }
+            ],
+            "condition": "Two cycles of platinum-based chemotherapy.",
+            "amount": 130059.95
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "low": 111302.28,
+            "high": 114215.76,
+            "condition": "Four to six induction cycles with 840 mg atezolizumab and 7.5 mg/kg bevacizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 10506.88,
+                "high": 15760.32,
+                "condition": "840 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 8486.88,
+                "high": 12730.32,
+                "condition": "7.5 mg/kg bevacizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 3822.76,
+                "high": 5734.14,
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 52797.07,
+                "high": 58050.51,
+                "condition": "840 mg atezolizumab",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 24187.61,
+                "high": 28431.05,
+                "condition": "7.5 mg/kg bevacizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "low": 107622.7,
+            "high": 110536.18,
+            "condition": "Four to six induction cycles with 1200 mg atezolizumab and 7.5 mg/kg bevacizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 14914.44,
+                "high": 22371.66,
+                "condition": "1200 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 8486.88,
+                "high": 12730.32,
+                "condition": "7.5 mg/kg bevacizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 3822.76,
+                "high": 5734.14,
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 42506.15,
+                "high": 49963.37,
+                "condition": "1200 mg atezolizumab",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 24187.61,
+                "high": 28431.05,
+                "condition": "7.5 mg/kg bevacizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "low": 111039.61,
+            "high": 113953.09,
+            "condition": "Four to six induction cycles with 1680 mg atezolizumab and 7.5 mg/kg bevacizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 21013.76,
+                "high": 31520.64,
+                "condition": "1680 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 8486.88,
+                "high": 12730.32,
+                "condition": "7.5 mg/kg bevacizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 3822.76,
+                "high": 5734.14,
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 36774.08,
+                "high": 47280.96,
+                "condition": "1680 mg atezolizumab",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 24187.61,
+                "high": 28431.05,
+                "condition": "7.5 mg/kg bevacizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "low": 147720.13,
+            "high": 150633.61,
+            "condition": "Four to six induction cycles with 840 mg atezolizumab and 15 mg/kg bevacizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 10506.88,
+                "high": 15760.32,
+                "condition": "840 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 16858.8,
+                "high": 25288.2,
+                "condition": "15 mg/kg bevacizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 3822.76,
+                "high": 5734.14,
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 52797.07,
+                "high": 58050.51,
+                "condition": "840 mg atezolizumab",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 48047.58,
+                "high": 56476.98,
+                "condition": "15 mg/kg bevacizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "low": 144040.55,
+            "high": 146954.03,
+            "condition": "Four to six induction cycles with 1200 mg atezolizumab and 15 mg/kg bevacizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 14914.44,
+                "high": 22371.66,
+                "condition": "1200 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 16858.8,
+                "high": 25288.2,
+                "condition": "15 mg/kg bevacizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 3822.76,
+                "high": 5734.14,
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 42506.15,
+                "high": 49963.37,
+                "condition": "1200 mg atezolizumab",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 48047.58,
+                "high": 56476.98,
+                "condition": "15 mg/kg bevacizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "low": 147457.46,
+            "high": 150370.94,
+            "condition": "Four to six induction cycles with 1680 mg atezolizumab and 15 mg/kg bevacizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 21013.76,
+                "high": 31520.64,
+                "condition": "1680 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 16858.8,
+                "high": 25288.2,
+                "condition": "15 mg/kg bevacizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 3822.76,
+                "high": 5734.14,
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 36774.08,
+                "high": 47280.96,
+                "condition": "1680 mg atezolizumab",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 48047.58,
+                "high": 56476.98,
+                "condition": "15 mg/kg bevacizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Carboplatin + nab-Paclitaxel → Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "low": 80342.07,
+            "high": 86234.41,
+            "condition": "Four to six induction cycles with 840 mg atezolizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 10506.88,
+                "high": 15760.32,
+                "condition": "840 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 9780.48,
+                "high": 14670.72,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 52797.07,
+                "high": 58050.51,
+                "condition": "840 mg atezolizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Carboplatin + nab-Paclitaxel → Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "low": 76662.49,
+            "high": 82554.83,
+            "condition": "Four to six induction cycles with 1200 mg atezolizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 14914.44,
+                "high": 22371.66,
+                "condition": "1200 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 9780.48,
+                "high": 14670.72,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 42506.15,
+                "high": 49963.37,
+                "condition": "1200 mg atezolizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Carboplatin + nab-Paclitaxel → Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "low": 80079.4,
+            "high": 85971.74,
+            "condition": "Four to six induction cycles with 1680 mg atezolizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 21013.76,
+                "high": 31520.64,
+                "condition": "1680 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 9780.48,
+                "high": 14670.72,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 36774.08,
+                "high": 47280.96,
+                "condition": "1680 mg atezolizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 93515.26
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 16629.01
+              }
+            ],
+            "amount": 118862.53
+          },
+          {
+            "name": "Pembrolizumab + Carboplatin + nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 93515.26
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 42545.09
+              }
+            ],
+            "amount": 144778.61
+          },
+          {
+            "name": "Pembrolizumab + Pemetrexed + Cisplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 93515.26
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 17088.19
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 1984.12
+              }
+            ],
+            "amount": 112587.57
+          },
+          {
+            "name": "Pembrolizumab + Pemetrexed + Carboplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 93515.26
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 17088.19
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              }
+            ],
+            "amount": 119321.72
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts. For the atezolizumab combinations, the price cells and totals specify bevacizumab at 7.5 or 15 mg/kg. Some headings instead read 15.5 mg/kg.",
+      "group_id": "DE-GBA-2023-05-01-D-935-01"
+    },
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2023-10-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Cemiplimab + Carboplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 80879.55
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 17088.19
+              },
+              {
+                "name": "Subtotal, Carboplatin + Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 25806.46
+              }
+            ],
+            "amount": 106686.01
+          },
+          {
+            "name": "Cemiplimab + Cisplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 80879.55
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 1984.12
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 17088.19
+              },
+              {
+                "name": "Subtotal, Cisplatin + Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 19072.31
+              }
+            ],
+            "amount": 99951.86
+          },
+          {
+            "name": "Cemiplimab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 80879.55
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 16629.01
+              },
+              {
+                "name": "Subtotal, Carboplatin + Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 25347.28
+              }
+            ],
+            "amount": 106226.83
+          },
+          {
+            "name": "Cemiplimab + Cisplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16,
+                  17
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 80879.55
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 2266.87
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 16629.01
+              },
+              {
+                "name": "Subtotal, Cisplatin + Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 18895.88
+              }
+            ],
+            "amount": 99775.43
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ],
+            "low": 64877.81,
+            "high": 68557.39
+          },
+          {
+            "name": "Nivolumab + Ipilimumab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Nivolumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 73035.63
+              },
+              {
+                "name": "Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 54832.1
+              },
+              {
+                "name": "Subtotal, Nivolumab + Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 127867.73
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 1002.1
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 1911.38
+              },
+              {
+                "name": "Subtotal, Carboplatin + Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 2913.48
+              }
+            ],
+            "condition": "Two cycles of platinum-based chemotherapy.",
+            "amount": 130781.21
+          },
+          {
+            "name": "Nivolumab + Ipilimumab + Carboplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Nivolumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 73035.63
+              },
+              {
+                "name": "Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 54832.1
+              },
+              {
+                "name": "Subtotal, Nivolumab + Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 127867.73
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 1002.1
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 1964.16
+              },
+              {
+                "name": "Subtotal, Carboplatin + Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 2966.26
+              }
+            ],
+            "condition": "Two cycles of platinum-based chemotherapy.",
+            "amount": 130833.99
+          },
+          {
+            "name": "Nivolumab + Ipilimumab + Cisplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Nivolumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 73035.63
+              },
+              {
+                "name": "Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 54832.1
+              },
+              {
+                "name": "Subtotal, Nivolumab + Ipilimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 127867.73
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 228.06
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 1964.16
+              },
+              {
+                "name": "Subtotal, Cisplatin + Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "amount": 2192.22
+              }
+            ],
+            "condition": "Two cycles of platinum-based chemotherapy.",
+            "amount": 130059.95
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17,
+                  18,
+                  19
+                ]
+              }
+            ],
+            "low": 111302.28,
+            "high": 114215.76,
+            "condition": "Four to six induction cycles with 840 mg atezolizumab and 7.5 mg/kg bevacizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17,
+                      18
+                    ]
+                  }
+                ],
+                "low": 10506.88,
+                "high": 15760.32,
+                "condition": "840 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 8486.88,
+                "high": 12730.32,
+                "condition": "7.5 mg/kg bevacizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 3822.76,
+                "high": 5734.14,
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 52797.07,
+                "high": 58050.51,
+                "condition": "840 mg atezolizumab",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 24187.61,
+                "high": 28431.05,
+                "condition": "7.5 mg/kg bevacizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17,
+                  18,
+                  19
+                ]
+              }
+            ],
+            "low": 107622.7,
+            "high": 110536.18,
+            "condition": "Four to six induction cycles with 1200 mg atezolizumab and 7.5 mg/kg bevacizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17,
+                      18
+                    ]
+                  }
+                ],
+                "low": 14914.44,
+                "high": 22371.66,
+                "condition": "1200 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 8486.88,
+                "high": 12730.32,
+                "condition": "7.5 mg/kg bevacizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 3822.76,
+                "high": 5734.14,
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 42506.15,
+                "high": 49963.37,
+                "condition": "1200 mg atezolizumab",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 24187.61,
+                "high": 28431.05,
+                "condition": "7.5 mg/kg bevacizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17,
+                  18,
+                  19
+                ]
+              }
+            ],
+            "low": 111039.61,
+            "high": 113953.09,
+            "condition": "Four to six induction cycles with 1680 mg atezolizumab and 7.5 mg/kg bevacizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17,
+                      18
+                    ]
+                  }
+                ],
+                "low": 21013.76,
+                "high": 31520.64,
+                "condition": "1680 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 8486.88,
+                "high": 12730.32,
+                "condition": "7.5 mg/kg bevacizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 3822.76,
+                "high": 5734.14,
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 36774.08,
+                "high": 47280.96,
+                "condition": "1680 mg atezolizumab",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 24187.61,
+                "high": 28431.05,
+                "condition": "7.5 mg/kg bevacizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17,
+                  18,
+                  19
+                ]
+              }
+            ],
+            "low": 147720.13,
+            "high": 150633.61,
+            "condition": "Four to six induction cycles with 840 mg atezolizumab and 15 mg/kg bevacizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17,
+                      18
+                    ]
+                  }
+                ],
+                "low": 10506.88,
+                "high": 15760.32,
+                "condition": "840 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 16858.8,
+                "high": 25288.2,
+                "condition": "15 mg/kg bevacizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 3822.76,
+                "high": 5734.14,
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 52797.07,
+                "high": 58050.51,
+                "condition": "840 mg atezolizumab",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 48047.58,
+                "high": 56476.98,
+                "condition": "15 mg/kg bevacizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17,
+                  18,
+                  19
+                ]
+              }
+            ],
+            "low": 144040.55,
+            "high": 146954.03,
+            "condition": "Four to six induction cycles with 1200 mg atezolizumab and 15 mg/kg bevacizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17,
+                      18
+                    ]
+                  }
+                ],
+                "low": 14914.44,
+                "high": 22371.66,
+                "condition": "1200 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 16858.8,
+                "high": 25288.2,
+                "condition": "15 mg/kg bevacizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 3822.76,
+                "high": 5734.14,
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 42506.15,
+                "high": 49963.37,
+                "condition": "1200 mg atezolizumab",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 48047.58,
+                "high": 56476.98,
+                "condition": "15 mg/kg bevacizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin → Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17,
+                  18,
+                  19
+                ]
+              }
+            ],
+            "low": 147457.46,
+            "high": 150370.94,
+            "condition": "Four to six induction cycles with 1680 mg atezolizumab and 15 mg/kg bevacizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17,
+                      18
+                    ]
+                  }
+                ],
+                "low": 21013.76,
+                "high": 31520.64,
+                "condition": "1680 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 16858.8,
+                "high": 25288.2,
+                "condition": "15 mg/kg bevacizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 3822.76,
+                "high": 5734.14,
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 36774.08,
+                "high": 47280.96,
+                "condition": "1680 mg atezolizumab",
+                "period": "Maintenance"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "low": 48047.58,
+                "high": 56476.98,
+                "condition": "15 mg/kg bevacizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Carboplatin + nab-Paclitaxel → Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  19
+                ]
+              }
+            ],
+            "low": 80342.07,
+            "high": 86234.41,
+            "condition": "Four to six induction cycles with 840 mg atezolizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "low": 10506.88,
+                "high": 15760.32,
+                "condition": "840 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "low": 9780.48,
+                "high": 14670.72,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "low": 52797.07,
+                "high": 58050.51,
+                "condition": "840 mg atezolizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Carboplatin + nab-Paclitaxel → Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  19
+                ]
+              }
+            ],
+            "low": 76662.49,
+            "high": 82554.83,
+            "condition": "Four to six induction cycles with 1200 mg atezolizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "low": 14914.44,
+                "high": 22371.66,
+                "condition": "1200 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "low": 9780.48,
+                "high": 14670.72,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "low": 42506.15,
+                "high": 49963.37,
+                "condition": "1200 mg atezolizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Carboplatin + nab-Paclitaxel → Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  19
+                ]
+              }
+            ],
+            "low": 80079.4,
+            "high": 85971.74,
+            "condition": "Four to six induction cycles with 1680 mg atezolizumab, followed by maintenance.",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "low": 21013.76,
+                "high": 31520.64,
+                "condition": "1680 mg atezolizumab",
+                "period": "Induction"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "low": 2004.2,
+                "high": 3006.3,
+                "period": "Induction"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "low": 9780.48,
+                "high": 14670.72,
+                "period": "Induction"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "low": 36774.08,
+                "high": 47280.96,
+                "condition": "1680 mg atezolizumab",
+                "period": "Maintenance"
+              }
+            ]
+          },
+          {
+            "name": "Pembrolizumab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  19,
+                  20
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      19
+                    ]
+                  }
+                ],
+                "amount": 93515.26
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "amount": 16629.01
+              }
+            ],
+            "amount": 118862.53
+          },
+          {
+            "name": "Pembrolizumab + Carboplatin + nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  20
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "amount": 93515.26
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "amount": 42545.09
+              }
+            ],
+            "amount": 144778.61
+          },
+          {
+            "name": "Pembrolizumab + Pemetrexed + Cisplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  20
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "amount": 93515.26
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "amount": 17088.19
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "amount": 1984.12
+              }
+            ],
+            "amount": 112587.57
+          },
+          {
+            "name": "Pembrolizumab + Pemetrexed + Carboplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  20
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "amount": 93515.26
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "amount": 17088.19
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              }
+            ],
+            "amount": 119321.72
+          },
+          {
+            "name": "Carboplatin + nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  20
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "amount": 42545.09
+              }
+            ],
+            "condition": "ECOG performance status 2.",
+            "amount": 51263.36
+          },
+          {
+            "name": "Carboplatin + Vinorelbin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  20
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              },
+              {
+                "name": "Vinorelbin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      20
+                    ]
+                  }
+                ],
+                "low": 4717.11,
+                "high": 5686.6
+              }
+            ],
+            "condition": "ECOG performance status 2.",
+            "low": 13435.38,
+            "high": 14404.87
+          },
+          {
+            "name": "Carboplatin + Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  21
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      21
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      21
+                    ]
+                  }
+                ],
+                "amount": 8056.2
+              }
+            ],
+            "condition": "ECOG performance status 2.",
+            "amount": 16774.47
+          },
+          {
+            "name": "Carboplatin + Docetaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  21
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      21
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              },
+              {
+                "name": "Docetaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      21
+                    ]
+                  }
+                ],
+                "amount": 8523.22
+              }
+            ],
+            "condition": "ECOG performance status 2.",
+            "amount": 17241.49
+          },
+          {
+            "name": "Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  21
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      21
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      21
+                    ]
+                  }
+                ],
+                "amount": 16629.01
+              }
+            ],
+            "condition": "ECOG performance status 2.",
+            "amount": 25347.28
+          },
+          {
+            "name": "Carboplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  21
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      21
+                    ]
+                  }
+                ],
+                "amount": 8718.27
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      21
+                    ]
+                  }
+                ],
+                "amount": 17088.19
+              }
+            ],
+            "condition": "ECOG performance status 2.",
+            "amount": 25806.46
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts. For the atezolizumab combinations, the price cells and totals specify bevacizumab at 7.5 or 15 mg/kg. Some headings instead read 15.5 mg/kg.",
+      "group_id": "DE-GBA-2023-05-01-D-935-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2023-05-01-D-935-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/1/paper_gap"
+        ],
+        "id": "DE-GBA-2023-05-01-D-935-R02"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/2/paper_gap"
+        ],
+        "id": "DE-GBA-2023-05-01-D-935-R03"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/3/paper_gap"
+        ],
+        "id": "DE-GBA-2023-05-01-D-935-R04"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/4/paper_gap"
+        ],
+        "id": "DE-GBA-2023-05-01-D-935-R05"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/952/",
+      "sha256": "aea754e53cfbd808c42541f12ec2360c53a0ed5c2b9f696618edfbd454a7e2cf"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6232/2023-10-19_AM-RL-XII_Cemiplimab_D-935_BAnz.pdf",
+      "sha256": "be6158233538393410c33e88bead3c7a2fe151e6bf130c2524c60776b1e8ce2e",
+      "pages": 27
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9885/2023-10-19_AM-RL-XII_Cemiplimab_D-935_TrG.pdf",
+      "sha256": "9ff7031482d8e81066fde12c4507d53e1e7c2550c6d8fec803ab637a1b34408c",
+      "pages": 51
+    },
+    "publication": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671806/",
+      "sha256": "c52ac73e1ab1784d5becfee1b5e3a911b10429f1d348ebcba1736241c9fd31fe",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    },
+    "publication2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27718847/",
+      "sha256": "c96f8923a7a140c987aadd21cb9a15582936182d2d72f55699119b9b9b497c6c",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    },
+    "publication3": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30955977/",
+      "sha256": "a5b596dd86dd7213dc62e62bd7def27e3aa25d5fcd96c161fb9fe594cb38f0c0",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    },
+    "publication4": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29658856/",
+      "sha256": "b5bf0fed855f6e839909a3d6092f2c18667e8396a9a37f9ec3948ff82f8a409f",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    },
+    "publication5": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30280635/",
+      "sha256": "cacaf01e6bac316f9a7e6769005fdf0a1c63da729799bec212430309cea4aa3f",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

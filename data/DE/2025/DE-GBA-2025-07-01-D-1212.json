@@ -1,0 +1,3620 @@
+{
+  "record_id": "DE-GBA-2025-07-01-D-1212",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Opdivo",
+    "indication": "Adjuvant treatment of adults with oesophageal or gastro-oesophageal junction carcinoma and residual pathological disease after neoadjuvant chemoradiotherapy",
+    "patient_groups": 1,
+    "added_benefit": "minor",
+    "certainty": "hint",
+    "source_inconsistencies": 1,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Nivolumab",
+    "metadata_source": "procedure",
+    "brand": "Opdivo",
+    "active_substance_de": "Nivolumab",
+    "company": "Bristol-Myers Squibb GmbH & Co. KGaA"
+  },
+  "indication": {
+    "approved_wording_de": "Opdivo ist als Monotherapie zur adjuvanten Behandlung der Karzinome des Ösophagus oder des gastroösophagealen Übergangs bei Erwachsenen mit pathologischer Resterkrankung nach vorheriger neoadjuvanter Chemoradiotherapie indiziert.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2021-07-28",
+    "indication_extension_date": "2021-07-28",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Oesophageal or gastro-oesophageal junction cancer",
+    "regimen": "Nivolumab as adjuvant therapy",
+    "biomarker": null,
+    "stage": "Residual pathological disease",
+    "prior_therapy_condition": "After neoadjuvant chemoradiotherapy and resection",
+    "population": "Adjuvant treatment of adults with oesophageal or gastro-oesophageal junction carcinoma and residual pathological disease after neoadjuvant chemoradiotherapy"
+  },
+  "assessment": {
+    "scope": "reassessment",
+    "scope_label": "Reassessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-07-01-D-1212",
+    "procedure_start": "2025-07-01",
+    "decision_date": "2025-12-18",
+    "decision_url": "https://www.g-ba.de/beschluesse/7592/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit ruling for the population in scope.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adjuvant treatment of adults with oesophageal or gastro-oesophageal junction carcinoma and residual pathological disease after neoadjuvant chemoradiotherapy",
+    "group_ids": [
+      "DE-GBA-2025-07-01-D-1212-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2025-07-01-D-1212-01",
+      "label": "a",
+      "population": "Adjuvant treatment of adults with oesophageal or gastro-oesophageal junction carcinoma and residual pathological disease after neoadjuvant chemoradiotherapy",
+      "population_de": "Erwachsene mit einem Karzinom des Ösophagus oder des gastroösophagealen Übergangs und pathologischer Resterkrankung nach vorangegangener neoadjuvanter Radiochemotherapie; adjuvante Behandlung",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 580,
+        "high": 910,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Beobachtendes Abwarten",
+          "name_de": "Beobachtendes Abwarten",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "CA209-577"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The final CA209-577 analysis used placebo as an adequate implementation of watchful waiting.",
+      "hta_conclusion": {
+        "extent": "minor",
+        "certainty_grade": "hint",
+        "rating_de": "Anhaltspunkt für einen geringen Zusatznutzen",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Watchful waiting"
+      },
+      "decision_basis": "The G-BA found a hint of minor added benefit for adjuvant nivolumab over watchful waiting. Fewer recurrences and longer disease-free survival outweighed more treatment discontinuations and specific toxicities. No significant overall survival difference emerged. Variation in survival and health status effects across patients and competing reasons for stopping treatment limited certainty.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_OS",
+            "GBA_1_OS_3_2_15",
+            "GBA_1_OS_3_2_16",
+            "GBA_1_OS_4_1_2",
+            "GBA_1_OS_4_1_3",
+            "GBA_1_OS_4_1_4"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in overall survival for the full population.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RECURRENCE",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_RECURRENCE"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited fewer recurrences or deaths as evidence of preventing failure of potentially curative treatment.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "LOCAL_REC",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_LOCAL_REC"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The decision reports this component descriptively. The G-BA assessed the combined outcome.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "REG_REC",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_REG_REC"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The decision reports this component descriptively. The G-BA assessed the combined outcome.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DISTANT_REC",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_DISTANT_REC"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The decision reports this component descriptively. The G-BA assessed the combined outcome.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DEATH_NO_REC",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_DEATH_NO_REC"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The decision reports this component descriptively. The G-BA assessed the combined outcome.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DFS",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_DFS"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA considered the longer time to recurrence or death a benefit in this curative setting.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_EQ_5D_VAS",
+            "GBA_1_EQ_5D_VAS_MEN",
+            "GBA_1_EQ_5D_VAS_WOMEN"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The overall result showed no significant difference. Opposing effects by sex affected certainty and did not establish separate ratings.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FACT_E",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_FACT_E"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference emerged in total FACT-E score. The full instrument was no longer collected during survival follow-up.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FACT_E_PHYS",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_FACT_E_PHYS"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA relied on the total score and presented this domain without a separate judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FACT_E_SOC",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_FACT_E_SOC"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA relied on the total score and presented this domain without a separate judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FACT_E_EMO",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_FACT_E_EMO"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA relied on the total score and presented this domain without a separate judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FACT_E_FUNC",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_FACT_E_FUNC"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA relied on the total score and presented this domain without a separate judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FACT_E_OES",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_FACT_E_OES"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA relied on the total score and presented this domain without a separate judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_AE"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The decision presents the total frequency of adverse events for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_SAE"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_SEVERE_AE"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in severe adverse events (ctcae grade 3 or 4).",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_AE_STOP"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA weighed the higher risk of treatment discontinuation due to an adverse event against the intervention.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "rating_impact": "detracts",
+          "status": "assessed",
+          "agency_direction": "unfavourable"
+        },
+        {
+          "endpoint_code": "IM_AE",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_IM_AE"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Any-grade immune-mediated events were supplementary.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "IM_SAE",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_IM_SAE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified more serious immune-mediated adverse events and counted this against nivolumab in the safety assessment.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "rating_impact": "detracts",
+          "status": "assessed",
+          "agency_direction": "unfavourable"
+        },
+        {
+          "endpoint_code": "IM_SEVERE_AE",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_IM_SEVERE_AE"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference emerged in severe immune-mediated events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SKIN_AE",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_SKIN_AE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified more skin and subcutaneous tissue disorders and counted this against nivolumab in the safety assessment.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "rating_impact": "detracts",
+          "status": "assessed",
+          "agency_direction": "unfavourable"
+        },
+        {
+          "endpoint_code": "INF_SEVERE_AE",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_INF_SEVERE_AE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified more severe infections and infestations and counted this against nivolumab in the safety assessment.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "rating_impact": "detracts",
+          "status": "assessed",
+          "agency_direction": "unfavourable"
+        },
+        {
+          "endpoint_code": "BLOOD_SEVERE_AE",
+          "evidence_id": "CA209-577",
+          "analysis_ids": [
+            "GBA_1_BLOOD_SEVERE_AE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified more severe blood and lymphatic system disorders and counted this against nivolumab in the safety assessment.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "rating_impact": "detracts",
+          "status": "assessed",
+          "agency_direction": "unfavourable"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "RECURRENCE",
+          "DFS",
+          "AE_STOP",
+          "IM_SAE",
+          "SKIN_AE",
+          "INF_SEVERE_AE",
+          "BLOOD_SEVERE_AE"
+        ],
+        "limitations": [
+          "The observed survival and health status interactions limited confidence in a single population-wide estimate.",
+          "Stopping treatment for other reasons prevented subsequent recording of discontinuation due to adverse events."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Recurrence and disease-free survival (DFS)",
+            "text": "The G-BA considered recurrence or death a failure of potentially curative treatment. Events occurred in 62.8% with nivolumab and 70.6% with watchful waiting. Median disease-free survival increased from 10.8 to 21.3 months. Preventing recurrence was the principal benefit.",
+            "endpoint_codes": [
+              "RECURRENCE",
+              "LOCAL_REC",
+              "REG_REC",
+              "DISTANT_REC",
+              "DEATH_NO_REC",
+              "DFS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall survival (OS)",
+            "text": "Median overall survival was 51.71 versus 35.25 months, without a statistically significant difference (HR 0.85, 95% CI 0.70–1.03). The G-BA saw differences by tumour site and pathological tumour stage. These patterns did not recur in disease-free survival, so they did not justify separate ratings.",
+            "endpoint_codes": [
+              "OS",
+              "DFS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Health status and quality of life",
+            "text": "Neither EQ-5D VAS nor the FACT-E total score showed a significant difference overall. The health status analysis favoured women receiving nivolumab and showed a disadvantage for men. Other patient-relevant outcomes did not show the same interaction.",
+            "endpoint_codes": [
+              "EQ_5D_VAS",
+              "FACT_E",
+              "FACT_E_PHYS",
+              "FACT_E_SOC",
+              "FACT_E_EMO",
+              "FACT_E_FUNC",
+              "FACT_E_OES"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "More patients stopped nivolumab because of adverse events (13.9% versus 6.2%). The G-BA found no significant differences in overall serious or grade 3 or 4 events. The excess of discontinuations and specific harms counted against nivolumab.",
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Immune-mediated and other specific adverse events",
+            "text": "Serious immune-mediated events were more frequent with nivolumab (6.8% versus 3.1%). Severe immune-mediated events did not differ significantly. The G-BA also identified more skin disorders, severe infections and severe blood and lymphatic disorders.",
+            "endpoint_codes": [
+              "IM_AE",
+              "IM_SAE",
+              "IM_SEVERE_AE",
+              "SKIN_AE",
+              "INF_SEVERE_AE",
+              "BLOOD_SEVERE_AE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Variation in treatment effects and competing events",
+            "text": "The trial and the survival and recurrence results had low risk of bias. The interactions by site, stage and sex nevertheless limited confidence in a common effect for the population. Patients who stopped therapy for another reason could no longer stop it because of toxicity, further limiting confidence in discontinuation results.",
+            "endpoint_codes": [
+              "OS",
+              "RECURRENCE",
+              "DFS",
+              "EQ_5D_VAS",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "- Beobachtendes Abwarten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "CA209-577",
+      "role": "Pivotal randomised trial",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "794 adults initially diagnosed with stage II or III oesophageal or gastro-oesophageal junction carcinoma, disease-free after surgery.",
+        "eligibility": "Prior platinum-based chemoradiotherapy followed by R0 resection with residual disease (≥ypT1 or ≥ypN1), ECOG 0 or 1. Allocation 2:1 stratified by PD-L1, pathological nodal status and histology.",
+        "interventions": [
+          "Nivolumab (532)"
+        ],
+        "trial_control_arms": [
+          "Placebo (262), accepted as watchful waiting"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "timing": "170 centres, July 2016 to November 2024. The final survival analysis on 2024-11-07 fulfilled the reassessment requirement. Earlier dates listed in the reasons are 2024-03-18, 2021-01-04 and 2022-01-25."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/33789008/",
+        "doi": "10.1056/nejmoa2032125",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "33789008"
+      },
+      "primary_endpoints": [
+        "DFS"
+      ],
+      "secondary_endpoints": [
+        "OS",
+        "Recurrence",
+        "EQ_5D_VAS",
+        "FACT-E",
+        "Adverse events"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_1_OS",
+              "source": "decision",
+              "locator": "Page 3, Gesamtüberleben",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    6
+                  ]
+                }
+              ],
+              "population": "All randomised patients in CA209-577",
+              "measurement": "Time from randomisation to death from any cause. Stratified Cox model and log-rank test.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Time to event",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "51,71 [41,03; 61,63] 299 (56,2)",
+                  "n": 532,
+                  "events": 299,
+                  "percent": 56.2,
+                  "median": 51.71,
+                  "unit": "months",
+                  "median_ci95": [
+                    41.03,
+                    61.63
+                  ]
+                },
+                "comparator": {
+                  "text": "35,25 [30,72; 48,76] 162 (61,8)",
+                  "n": 262,
+                  "events": 162,
+                  "percent": 61.8,
+                  "median": 35.25,
+                  "unit": "months",
+                  "median_ci95": [
+                    30.72,
+                    48.76
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,85 [0,70; 1,03]; 0,106b",
+                  "estimate": 0.85,
+                  "ci95": [
+                    0.7,
+                    1.03
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.106
+                },
+                "source_cells": [
+                  "532",
+                  "51,71 [41,03; 61,63] 299 (56,2)",
+                  "262",
+                  "35,25 [30,72; 48,76] 162 (61,8)",
+                  "0,85 [0,70; 1,03]; 0,106b"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=3"
+            },
+            {
+              "id": "GBA_1_OS_3_2_15",
+              "source": "decision",
+              "locator": "Page 3, Karzinome des Ösophagus",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    6
+                  ]
+                }
+              ],
+              "population": "Oesophageal carcinoma",
+              "measurement": "Overall survival by Oesophageal carcinoma. Interaction used to assess population-wide certainty.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Effect modification considered by the G-BA",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "49,5 [36,6; 65,4] 177 (56,4)",
+                  "n": 314,
+                  "events": 177,
+                  "percent": 56.4,
+                  "median": 49.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    36.6,
+                    65.4
+                  ]
+                },
+                "comparator": {
+                  "text": "31,4 [24,4; 36,6] 105 (68,6)",
+                  "n": 153,
+                  "events": 105,
+                  "percent": 68.6,
+                  "median": 31.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    24.4,
+                    36.6
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,69 [0,55, 0,88]; 0,003",
+                  "estimate": 0.69,
+                  "ci95": [
+                    0.55,
+                    0.88
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.003
+                },
+                "source_cells": [
+                  "Karzinome des Ösophagus",
+                  "314",
+                  "49,5 [36,6; 65,4] 177 (56,4)",
+                  "153",
+                  "31,4 [24,4; 36,6] 105 (68,6)",
+                  "0,69 [0,55, 0,88]; 0,003"
+                ],
+                "interaction": {
+                  "p_operator": "=",
+                  "p_value": 0.015
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=3"
+            },
+            {
+              "id": "GBA_1_OS_3_2_16",
+              "source": "decision",
+              "locator": "Page 3, Karzinome des gastroösophage- alen Übergangs",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    6
+                  ]
+                }
+              ],
+              "population": "Gastro-oesophageal junction carcinoma",
+              "measurement": "Overall survival by Gastro-oesophageal junction carcinoma. Interaction used to assess population-wide certainty.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Effect modification considered by the G-BA",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "54,9 [39,2; 78,6] 122 (56,0)",
+                  "n": 218,
+                  "events": 122,
+                  "percent": 56.0,
+                  "median": 54.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    39.2,
+                    78.6
+                  ]
+                },
+                "comparator": {
+                  "text": "64,2 [35,2; n. b.] 57 (52,3)",
+                  "n": 109,
+                  "events": 57,
+                  "percent": 52.3,
+                  "median": 64.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    35.2,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "1,14 [0,83, 1,56]; 0,418",
+                  "estimate": 1.14,
+                  "ci95": [
+                    0.83,
+                    1.56
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.418
+                },
+                "source_cells": [
+                  "Karzinome des gastroösophage- alen Übergangs",
+                  "218",
+                  "54,9 [39,2; 78,6] 122 (56,0)",
+                  "109",
+                  "64,2 [35,2; n. b.] 57 (52,3)",
+                  "1,14 [0,83, 1,56]; 0,418"
+                ],
+                "interaction": {
+                  "p_operator": "=",
+                  "p_value": 0.015
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=3"
+            },
+            {
+              "id": "GBA_1_OS_4_1_2",
+              "source": "decision",
+              "locator": "Page 4, ypT0",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "population": "Pathological tumour status ypT0",
+              "measurement": "Overall survival by Pathological tumour status ypT0. Interaction used to assess population-wide certainty.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Effect modification considered by the G-BA",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "78,8 (34,0; n. e.) 13 (44,8)",
+                  "n": 29,
+                  "events": 13,
+                  "percent": 44.8,
+                  "median": 78.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    34.0,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "20,1 (8,3; 47,9) 13 (81,3)",
+                  "n": 16,
+                  "events": 13,
+                  "percent": 81.3,
+                  "median": 20.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.3,
+                    47.9
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,39 (0,18; 0,84); 0,0132",
+                  "estimate": 0.39,
+                  "ci95": [
+                    0.18,
+                    0.84
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0132
+                },
+                "source_cells": [
+                  "ypT0",
+                  "29",
+                  "78,8 (34,0; n. e.) 13 (44,8)",
+                  "16",
+                  "20,1 (8,3; 47,9) 13 (81,3)",
+                  "0,39 (0,18; 0,84); 0,0132"
+                ],
+                "interaction": {
+                  "p_operator": "=",
+                  "p_value": 0.0065
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=4"
+            },
+            {
+              "id": "GBA_1_OS_4_1_3",
+              "source": "decision",
+              "locator": "Page 4, ypT1/ypT2",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "population": "Pathological tumour status ypT1/ypT2",
+              "measurement": "Overall survival by Pathological tumour status ypT1/ypT2. Interaction used to assess population-wide certainty.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Effect modification considered by the G-BA",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "78,6 (50,7; n. e.) 99 (48,3)",
+                  "n": 205,
+                  "events": 99,
+                  "percent": 48.3,
+                  "median": 78.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    50.7,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "34,8 (26,2; 56,7) 65 (61,3)",
+                  "n": 106,
+                  "events": 65,
+                  "percent": 61.3,
+                  "median": 34.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    26.2,
+                    56.7
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,68 (0,50; 0,94); 0,0170",
+                  "estimate": 0.68,
+                  "ci95": [
+                    0.5,
+                    0.94
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.017
+                },
+                "source_cells": [
+                  "ypT1/ypT2",
+                  "205",
+                  "78,6 (50,7; n. e.) 99 (48,3)",
+                  "106",
+                  "34,8 (26,2; 56,7) 65 (61,3)",
+                  "0,68 (0,50; 0,94); 0,0170"
+                ],
+                "interaction": {
+                  "p_operator": "=",
+                  "p_value": 0.0065
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=4"
+            },
+            {
+              "id": "GBA_1_OS_4_1_4",
+              "source": "decision",
+              "locator": "Page 4, ypT3/ypT4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "population": "Pathological tumour status ypT3/ypT4",
+              "measurement": "Overall survival by Pathological tumour status ypT3/ypT4. Interaction used to assess population-wide certainty.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Effect modification considered by the G-BA",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "39,1 (31,1; 50,0) 186 (62,8)",
+                  "n": 296,
+                  "events": 186,
+                  "percent": 62.8,
+                  "median": 39.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    31.1,
+                    50.0
+                  ]
+                },
+                "comparator": {
+                  "text": "42,4 (31,7; 62,9) 84 (60,0)",
+                  "n": 140,
+                  "events": 84,
+                  "percent": 60.0,
+                  "median": 42.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    31.7,
+                    62.9
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "1,07 (0,83; 1,39); 0,5875",
+                  "estimate": 1.07,
+                  "ci95": [
+                    0.83,
+                    1.39
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.5875
+                },
+                "source_cells": [
+                  "ypT3/ypT4",
+                  "296",
+                  "39,1 (31,1; 50,0) 186 (62,8)",
+                  "140",
+                  "42,4 (31,7; 62,9) 84 (60,0)",
+                  "1,07 (0,83; 1,39); 0,5875"
+                ],
+                "interaction": {
+                  "p_operator": "=",
+                  "p_value": 0.0065
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "RECURRENCE",
+          "label": "Recurrence rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_1_RECURRENCE",
+              "source": "decision",
+              "locator": "Page 4, Rezidivrate",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "population": "All randomised patients in CA209-577",
+              "measurement": "Recurrence or death, stratified Cochran–Mantel–Haenszel analysis.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "– 334 (62,8)d",
+                  "n": 532,
+                  "events": 334,
+                  "percent": 62.8
+                },
+                "comparator": {
+                  "text": "– 185 (70,6)d",
+                  "n": 262,
+                  "events": 185,
+                  "percent": 70.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "Relatives Risiko: 0,89 [0,81; 0,98]e; 0,030",
+                  "estimate": 0.89,
+                  "ci95": [
+                    0.81,
+                    0.98
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.03
+                },
+                "source_cells": [
+                  "Rezidivrate",
+                  "532",
+                  "– 334 (62,8)d",
+                  "262",
+                  "– 185 (70,6)d",
+                  "Relatives Risiko: 0,89 [0,81; 0,98]e; 0,030"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Rezidivrate",
+          "definition": "Recurrence or death, stratified Cochran–Mantel–Haenszel analysis."
+        },
+        {
+          "code": "LOCAL_REC",
+          "label": "Local recurrence",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_1_LOCAL_REC",
+              "source": "decision",
+              "locator": "Page 4, Lokalrezidiv",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "population": "All randomised patients in CA209-577",
+              "measurement": "Component of recurrence or death. Local recurrence.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "– 39 (7,3)",
+                  "n": 532,
+                  "events": 39,
+                  "percent": 7.3
+                },
+                "comparator": {
+                  "text": "– 15 (5,7)",
+                  "n": 262,
+                  "events": 15,
+                  "percent": 5.7
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "–",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                },
+                "source_cells": [
+                  "Lokalrezidiv",
+                  "532",
+                  "– 39 (7,3)",
+                  "262",
+                  "– 15 (5,7)",
+                  "–"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Lokalrezidiv",
+          "definition": "Component of recurrence or death. Local recurrence."
+        },
+        {
+          "code": "REG_REC",
+          "label": "Regional recurrence",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_1_REG_REC",
+              "source": "decision",
+              "locator": "Page 4, Regionäres Rezidiv",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "population": "All randomised patients in CA209-577",
+              "measurement": "Component of recurrence or death. Regional recurrence.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "– 41 (7,7)d",
+                  "n": 532,
+                  "events": 41,
+                  "percent": 7.7
+                },
+                "comparator": {
+                  "text": "– 27 (10,3)",
+                  "n": 262,
+                  "events": 27,
+                  "percent": 10.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "–",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                },
+                "source_cells": [
+                  "Regionäres Rezidiv",
+                  "532",
+                  "– 41 (7,7)d",
+                  "262",
+                  "– 27 (10,3)",
+                  "–"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Regionäres Rezidiv",
+          "definition": "Component of recurrence or death. Regional recurrence."
+        },
+        {
+          "code": "DISTANT_REC",
+          "label": "Distant metastases",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_1_DISTANT_REC",
+              "source": "decision",
+              "locator": "Page 4, Fern- metastasen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "population": "All randomised patients in CA209-577",
+              "measurement": "Component of recurrence or death. Distant metastases.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "– 205 (38,5)d",
+                  "n": 532,
+                  "events": 205,
+                  "percent": 38.5
+                },
+                "comparator": {
+                  "text": "– 127 (48,5)d",
+                  "n": 262,
+                  "events": 127,
+                  "percent": 48.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "–",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                },
+                "source_cells": [
+                  "Fern- metastasen",
+                  "532",
+                  "– 205 (38,5)d",
+                  "262",
+                  "– 127 (48,5)d",
+                  "–"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Fern- metastasen",
+          "definition": "Component of recurrence or death. Distant metastases."
+        },
+        {
+          "code": "DEATH_NO_REC",
+          "label": "Death without recurrence",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_1_DEATH_NO_REC",
+              "source": "decision",
+              "locator": "Page 4, Tod ohne Rezidiv",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "population": "All randomised patients in CA209-577",
+              "measurement": "Component of recurrence or death. Death without recurrence.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "– 49 (9,2)d",
+                  "n": 532,
+                  "events": 49,
+                  "percent": 9.2
+                },
+                "comparator": {
+                  "text": "– 16 (6,1)d",
+                  "n": 262,
+                  "events": 16,
+                  "percent": 6.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "–",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                },
+                "source_cells": [
+                  "Tod ohne Rezidiv",
+                  "532",
+                  "– 49 (9,2)d",
+                  "262",
+                  "– 16 (6,1)d",
+                  "–"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Tod ohne Rezidiv",
+          "definition": "Component of recurrence or death. Death without recurrence."
+        },
+        {
+          "code": "DFS",
+          "label": "Disease-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB3_DFS_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33789008/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Resected oesophageal or gastroesophageal junction cancer with residual disease after chemoradiotherapy",
+              "intervention": "Adjuvant nivolumab",
+              "comparator": "Placebo",
+              "measurement": "Median disease-free survival and hazard of recurrence or death",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 532,
+                  "median": 22.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    16.6,
+                    34
+                  ]
+                },
+                "comparator": {
+                  "n": 262,
+                  "median": 11,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.3,
+                    14.3
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "confidence_level_percent": 96.4,
+                  "confidence_interval": [
+                    0.56,
+                    0.86
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.69
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "Median follow-up 24.4 months. Exact cutoff absent from the abstract."
+            },
+            {
+              "id": "GBA_1_DFS",
+              "source": "decision",
+              "locator": "Page 4, Krankheitsfreies Überleben",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "population": "All randomised patients in CA209-577",
+              "measurement": "Time to local or regional recurrence, distant metastasis or death without recurrence. Stratified Cox model and log-rank test.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Time to event",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "21,3 [16,62; 29,50] 334 (62,8)d",
+                  "n": 532,
+                  "events": 334,
+                  "percent": 62.8,
+                  "median": 21.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    16.62,
+                    29.5
+                  ]
+                },
+                "comparator": {
+                  "text": "10,8 [8,31; 14,32] 185 (70,6)d",
+                  "n": 262,
+                  "events": 185,
+                  "percent": 70.6,
+                  "median": 10.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.31,
+                    14.32
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,76 [0,63; 0,91]; 0,003b AD=10,5 Monate",
+                  "estimate": 0.76,
+                  "ci95": [
+                    0.63,
+                    0.91
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.003,
+                  "absolute_difference": 10.5,
+                  "absolute_difference_unit": "months"
+                },
+                "source_cells": [
+                  "Krankheitsfreies Überleben",
+                  "532",
+                  "21,3 [16,62; 29,50] 334 (62,8)d",
+                  "262",
+                  "10,8 [8,31; 14,32] 185 (70,6)d",
+                  "0,76 [0,63; 0,91]; 0,003b AD=10,5 Monate"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_1_EQ_5D_VAS",
+              "source": "decision",
+              "locator": "Page 4, EQ-5D VAS (Zeit bis zur Verschlechterungf)",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "population": "Patients with evaluable outcome data in CA209-577",
+              "measurement": "Time to deterioration combining single and confirmed worsening.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Time to event",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [50,92; n. b.] 106 (21,3)",
+                  "n": 497,
+                  "events": 106,
+                  "percent": 21.3,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    50.92,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. 40 (16,2)",
+                  "n": 247,
+                  "events": 40,
+                  "percent": 16.2,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "1,30 [0,90; 1,88]; 0,160b",
+                  "estimate": 1.3,
+                  "ci95": [
+                    0.9,
+                    1.88
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.16
+                },
+                "source_cells": [
+                  "497",
+                  "n. e. [50,92; n. b.] 106 (21,3)",
+                  "247",
+                  "n. e. 40 (16,2)",
+                  "1,30 [0,90; 1,88]; 0,160b"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=4"
+            },
+            {
+              "id": "GBA_1_EQ_5D_VAS_MEN",
+              "source": "decision",
+              "locator": "Page 4, männlich",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "population": "Men",
+              "measurement": "Time to deterioration. The sex interaction affected the G-BA certainty judgement.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Effect modification considered by the G-BA",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [50,63; n. b.] 97 (23,2)",
+                  "n": 418,
+                  "events": 97,
+                  "percent": 23.2,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    50.63,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. 29 (13,7)",
+                  "n": 212,
+                  "events": 29,
+                  "percent": 13.7,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "1,77 [1,17; 2,68]; 0,008",
+                  "estimate": 1.77,
+                  "ci95": [
+                    1.17,
+                    2.68
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.008
+                },
+                "source_cells": [
+                  "männlich",
+                  "418",
+                  "n. e. [50,63; n. b.] 97 (23,2)",
+                  "212",
+                  "n. e. 29 (13,7)",
+                  "1,77 [1,17; 2,68]; 0,008"
+                ],
+                "interaction": {
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=4"
+            },
+            {
+              "id": "GBA_1_EQ_5D_VAS_WOMEN",
+              "source": "decision",
+              "locator": "Page 4, weiblich",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "population": "Women",
+              "measurement": "Time to deterioration. The sex interaction affected the G-BA certainty judgement.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Effect modification considered by the G-BA",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [48,66; n. b.] 9 (11,4)",
+                  "n": 79,
+                  "events": 9,
+                  "percent": 11.4,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    48.66,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. [27,01; n. b.] 11 (31,4)",
+                  "n": 35,
+                  "events": 11,
+                  "percent": 31.4,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    27.01,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,31 [0,13; 0,75]; 0,014",
+                  "estimate": 0.31,
+                  "ci95": [
+                    0.13,
+                    0.75
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.014
+                },
+                "source_cells": [
+                  "weiblich",
+                  "79",
+                  "n. e. [48,66; n. b.] 9 (11,4)",
+                  "35",
+                  "n. e. [27,01; n. b.] 11 (31,4)",
+                  "0,31 [0,13; 0,75]; 0,014"
+                ],
+                "interaction": {
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "FACT_E",
+          "label": "FACT-E total score",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_1_FACT_E",
+              "source": "decision",
+              "locator": "Page 5, Gesamtscore",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "population": "Patients with evaluable outcome data in CA209-577",
+              "measurement": "Time to deterioration, combining single and confirmed deterioration. FACT-E total score.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Time to event",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. 40 (8,3)",
+                  "n": 484,
+                  "events": 40,
+                  "percent": 8.3,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "n. e. 20 (8,1)",
+                  "n": 248,
+                  "events": 20,
+                  "percent": 8.1,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "1,02 [0,60; 1,75]b; 0,956g",
+                  "estimate": 1.02,
+                  "ci95": [
+                    0.6,
+                    1.75
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.956
+                },
+                "source_cells": [
+                  "Gesamtscore",
+                  "484",
+                  "n. e. 40 (8,3)",
+                  "248",
+                  "n. e. 20 (8,1)",
+                  "1,02 [0,60; 1,75]b; 0,956g"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Gesamtscore",
+          "definition": "Time to deterioration, combining single and confirmed deterioration. FACT-E total score."
+        },
+        {
+          "code": "FACT_E_PHYS",
+          "label": "FACT-E physical well-being",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_1_FACT_E_PHYS",
+              "source": "decision",
+              "locator": "Page 5, körperliches Wohlbefinden",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "population": "Patients with evaluable outcome data in CA209-577",
+              "measurement": "Time to deterioration, combining single and confirmed deterioration. FACT-E physical well-being.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Time to event",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. 80 (16,2)",
+                  "n": 495,
+                  "events": 80,
+                  "percent": 16.2,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "n. e. 38 (15,2)",
+                  "n": 250,
+                  "events": 38,
+                  "percent": 15.2,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "1,14 [0,77; 1,68]b",
+                  "estimate": 1.14,
+                  "ci95": [
+                    0.77,
+                    1.68
+                  ]
+                },
+                "source_cells": [
+                  "körperliches Wohlbefinden",
+                  "495",
+                  "n. e. 80 (16,2)",
+                  "250",
+                  "n. e. 38 (15,2)",
+                  "1,14 [0,77; 1,68]b"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "körperliches Wohlbefinden",
+          "definition": "Time to deterioration, combining single and confirmed deterioration. FACT-E physical well-being."
+        },
+        {
+          "code": "FACT_E_SOC",
+          "label": "FACT-E social and family well-being",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_1_FACT_E_SOC",
+              "source": "decision",
+              "locator": "Page 5, soziales / familiäres Wohlbefinden",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "population": "Patients with evaluable outcome data in CA209-577",
+              "measurement": "Time to deterioration, combining single and confirmed deterioration. FACT-E social and family well-being.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Time to event",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "18,00 [16,85; n. b.] 65 (13,1)",
+                  "n": 495,
+                  "events": 65,
+                  "percent": 13.1,
+                  "median": 18.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    16.85,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. [15,90; n. b.] 31 (12,4)",
+                  "n": 250,
+                  "events": 31,
+                  "percent": 12.4,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    15.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "1,03 [0,67; 1,60]b",
+                  "estimate": 1.03,
+                  "ci95": [
+                    0.67,
+                    1.6
+                  ]
+                },
+                "source_cells": [
+                  "soziales / familiäres Wohlbefinden",
+                  "495",
+                  "18,00 [16,85; n. b.] 65 (13,1)",
+                  "250",
+                  "n. e. [15,90; n. b.] 31 (12,4)",
+                  "1,03 [0,67; 1,60]b"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "soziales / familiäres Wohlbefinden",
+          "definition": "Time to deterioration, combining single and confirmed deterioration. FACT-E social and family well-being."
+        },
+        {
+          "code": "FACT_E_EMO",
+          "label": "FACT-E emotional well-being",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_1_FACT_E_EMO",
+              "source": "decision",
+              "locator": "Page 5, emotionales Wohlbefinden",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "population": "Patients with evaluable outcome data in CA209-577",
+              "measurement": "Time to deterioration, combining single and confirmed deterioration. FACT-E emotional well-being.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Time to event",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [16,16; n. b.] 85 (17,3)",
+                  "n": 492,
+                  "events": 85,
+                  "percent": 17.3,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    16.16,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. 37 (14,9)",
+                  "n": 249,
+                  "events": 37,
+                  "percent": 14.9,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "1,20 [0,81; 1,77]b",
+                  "estimate": 1.2,
+                  "ci95": [
+                    0.81,
+                    1.77
+                  ]
+                },
+                "source_cells": [
+                  "emotionales Wohlbefinden",
+                  "492",
+                  "n. e. [16,16; n. b.] 85 (17,3)",
+                  "249",
+                  "n. e. 37 (14,9)",
+                  "1,20 [0,81; 1,77]b"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "emotionales Wohlbefinden",
+          "definition": "Time to deterioration, combining single and confirmed deterioration. FACT-E emotional well-being."
+        },
+        {
+          "code": "FACT_E_FUNC",
+          "label": "FACT-E functional well-being",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_1_FACT_E_FUNC",
+              "source": "decision",
+              "locator": "Page 5, funktionales Wohlbefinden",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "population": "Patients with evaluable outcome data in CA209-577",
+              "measurement": "Time to deterioration, combining single and confirmed deterioration. FACT-E functional well-being.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Time to event",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "16,46 [16,16; n. b.] 87 (17,6)",
+                  "n": 493,
+                  "events": 87,
+                  "percent": 17.6,
+                  "median": 16.46,
+                  "unit": "months",
+                  "median_ci95": [
+                    16.16,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. [16,13; n. b.] 35 (14,1)",
+                  "n": 249,
+                  "events": 35,
+                  "percent": 14.1,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    16.13,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "1,22 [0,82; 1,82]b",
+                  "estimate": 1.22,
+                  "ci95": [
+                    0.82,
+                    1.82
+                  ]
+                },
+                "source_cells": [
+                  "funktionales Wohlbefinden",
+                  "493",
+                  "16,46 [16,16; n. b.] 87 (17,6)",
+                  "249",
+                  "n. e. [16,13; n. b.] 35 (14,1)",
+                  "1,22 [0,82; 1,82]b"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "funktionales Wohlbefinden",
+          "definition": "Time to deterioration, combining single and confirmed deterioration. FACT-E functional well-being."
+        },
+        {
+          "code": "FACT_E_OES",
+          "label": "FACT-E oesophageal cancer subscale",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_1_FACT_E_OES",
+              "source": "decision",
+              "locator": "Page 5, Ösophagus- karzinom- spezifische Subskala",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "population": "Patients with evaluable outcome data in CA209-577",
+              "measurement": "Time to deterioration, combining single and confirmed deterioration. FACT-E oesophageal cancer subscale.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Time to event",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. 59 (11,9)",
+                  "n": 494,
+                  "events": 59,
+                  "percent": 11.9,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "text": "n. e. [57,10; n. b.] 32 (12,9)",
+                  "n": 249,
+                  "events": 32,
+                  "percent": 12.9,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    57.1,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "1,01 [0,65; 1,57]b",
+                  "estimate": 1.01,
+                  "ci95": [
+                    0.65,
+                    1.57
+                  ]
+                },
+                "source_cells": [
+                  "Ösophagus- karzinom- spezifische Subskala",
+                  "494",
+                  "n. e. 59 (11,9)",
+                  "249",
+                  "n. e. [57,10; n. b.] 32 (12,9)",
+                  "1,01 [0,65; 1,57]b"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Ösophagus- karzinom- spezifische Subskala",
+          "definition": "Time to deterioration, combining single and confirmed deterioration. FACT-E oesophageal cancer subscale."
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_1_AE",
+              "source": "decision",
+              "locator": "Page 5, Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "population": "Safety population, 532 nivolumab and 260 placebo recipients",
+              "measurement": "Participants with at least one event. Any adverse event. ",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "515 (96,8)",
+                  "n": 532,
+                  "events": 515,
+                  "percent": 96.8
+                },
+                "comparator": {
+                  "text": "241 (92,7)",
+                  "n": 260,
+                  "events": 241,
+                  "percent": 92.7
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "–",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                },
+                "source_cells": [
+                  "532",
+                  "515 (96,8)",
+                  "260",
+                  "241 (92,7)",
+                  "–"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_1_SAE",
+              "source": "decision",
+              "locator": "Page 5, Schwerwiegende unerwünschte Ereignisse (SUE)",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "population": "Safety population, 532 nivolumab and 260 placebo recipients",
+              "measurement": "Participants with at least one event. Serious adverse events. ",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "175 (32,9)",
+                  "n": 532,
+                  "events": 175,
+                  "percent": 32.9
+                },
+                "comparator": {
+                  "text": "82 (31,5)",
+                  "n": 260,
+                  "events": 82,
+                  "percent": 31.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "1,04 [0,84; 1,30]; 0,736",
+                  "estimate": 1.04,
+                  "ci95": [
+                    0.84,
+                    1.3
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.736
+                },
+                "source_cells": [
+                  "532",
+                  "175 (32,9)",
+                  "260",
+                  "82 (31,5)",
+                  "1,04 [0,84; 1,30]; 0,736"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_1_SEVERE_AE",
+              "source": "decision",
+              "locator": "Page 5, Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "population": "Safety population, 532 nivolumab and 260 placebo recipients",
+              "measurement": "Participants with at least one event. Severe adverse events (CTCAE grade 3 or 4). ",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "220 (41,4)",
+                  "n": 532,
+                  "events": 220,
+                  "percent": 41.4
+                },
+                "comparator": {
+                  "text": "95 (36,5)",
+                  "n": 260,
+                  "events": 95,
+                  "percent": 36.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "1,13 [0,94; 1,37]; 0,196",
+                  "estimate": 1.13,
+                  "ci95": [
+                    0.94,
+                    1.37
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.196
+                },
+                "source_cells": [
+                  "532",
+                  "220 (41,4)",
+                  "260",
+                  "95 (36,5)",
+                  "1,13 [0,94; 1,37]; 0,196"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_1_AE_STOP",
+              "source": "decision",
+              "locator": "Page 5, Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "population": "Safety population, 532 nivolumab and 260 placebo recipients",
+              "measurement": "Participants with at least one event. Treatment discontinuation due to an adverse event. ",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "74 (13,9)",
+                  "n": 532,
+                  "events": 74,
+                  "percent": 13.9
+                },
+                "comparator": {
+                  "text": "16 (6,2)",
+                  "n": 260,
+                  "events": 16,
+                  "percent": 6.2
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "2,26 [1,34; 3,81]; 0,001",
+                  "estimate": 2.26,
+                  "ci95": [
+                    1.34,
+                    3.81
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.001
+                },
+                "source_cells": [
+                  "532",
+                  "74 (13,9)",
+                  "260",
+                  "16 (6,2)",
+                  "2,26 [1,34; 3,81]; 0,001"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "IM_AE",
+          "label": "Immune-mediated adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_1_IM_AE",
+              "source": "decision",
+              "locator": "Page 5, Immunver- mittelte UEs (ergänzend dargestellt)",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "population": "Safety population, 532 nivolumab and 260 placebo recipients",
+              "measurement": "Patients experiencing immune-mediated adverse events.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "379 (71,2)",
+                  "n": 532,
+                  "events": 379,
+                  "percent": 71.2
+                },
+                "comparator": {
+                  "text": "144 (55,4)",
+                  "n": 260,
+                  "events": 144,
+                  "percent": 55.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "–",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                },
+                "source_cells": [
+                  "Immunver- mittelte UEs (ergänzend dargestellt)",
+                  "532",
+                  "379 (71,2)",
+                  "260",
+                  "144 (55,4)",
+                  "–"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Immunver- mittelte UEs (ergänzend dargestellt)",
+          "definition": "Patients experiencing immune-mediated adverse events."
+        },
+        {
+          "code": "IM_SAE",
+          "label": "Serious immune-mediated adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_1_IM_SAE",
+              "source": "decision",
+              "locator": "Page 5, Immunver- mittelte SUEs",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "population": "Safety population, 532 nivolumab and 260 placebo recipients",
+              "measurement": "Patients experiencing serious immune-mediated adverse events.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "36 (6,8)",
+                  "n": 532,
+                  "events": 36,
+                  "percent": 6.8
+                },
+                "comparator": {
+                  "text": "8 (3,1)",
+                  "n": 260,
+                  "events": 8,
+                  "percent": 3.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "2,20 [1,04; 4,66]; 0,034",
+                  "estimate": 2.2,
+                  "ci95": [
+                    1.04,
+                    4.66
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.034
+                },
+                "source_cells": [
+                  "Immunver- mittelte SUEs",
+                  "532",
+                  "36 (6,8)",
+                  "260",
+                  "8 (3,1)",
+                  "2,20 [1,04; 4,66]; 0,034"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Immunver- mittelte SUEs",
+          "definition": "Patients experiencing serious immune-mediated adverse events."
+        },
+        {
+          "code": "IM_SEVERE_AE",
+          "label": "Severe immune-mediated adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_1_IM_SEVERE_AE",
+              "source": "decision",
+              "locator": "Page 6, Immunver- mittelte schwere UEs",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "population": "Safety population, 532 nivolumab and 260 placebo recipients",
+              "measurement": "Patients experiencing severe immune-mediated adverse events.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "48 (9,0)",
+                  "n": 532,
+                  "events": 48,
+                  "percent": 9.0
+                },
+                "comparator": {
+                  "text": "14 (5,4)",
+                  "n": 260,
+                  "events": 14,
+                  "percent": 5.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "1,68 [0,94; 2,98]; 0,090",
+                  "estimate": 1.68,
+                  "ci95": [
+                    0.94,
+                    2.98
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.09
+                },
+                "source_cells": [
+                  "Immunver- mittelte schwere UEs",
+                  "532",
+                  "48 (9,0)",
+                  "260",
+                  "14 (5,4)",
+                  "1,68 [0,94; 2,98]; 0,090"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Immunver- mittelte schwere UEs",
+          "definition": "Patients experiencing severe immune-mediated adverse events."
+        },
+        {
+          "code": "SKIN_AE",
+          "label": "Skin and subcutaneous tissue disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_1_SKIN_AE",
+              "source": "decision",
+              "locator": "Page 6, Erkrankungen der Haut und des Unterhaut- gewebes (SOC, UEs)",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "population": "Safety population, 532 nivolumab and 260 placebo recipients",
+              "measurement": "Patients experiencing skin and subcutaneous tissue disorders.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "209 (39,3)",
+                  "n": 532,
+                  "events": 209,
+                  "percent": 39.3
+                },
+                "comparator": {
+                  "text": "62 (23,8)",
+                  "n": 260,
+                  "events": 62,
+                  "percent": 23.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "1,65 [1,29; 2,10]; <0,001",
+                  "estimate": 1.65,
+                  "ci95": [
+                    1.29,
+                    2.1
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                },
+                "source_cells": [
+                  "Erkrankungen der Haut und des Unterhaut- gewebes (SOC, UEs)",
+                  "532",
+                  "209 (39,3)",
+                  "260",
+                  "62 (23,8)",
+                  "1,65 [1,29; 2,10]; <0,001"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Erkrankungen der Haut und des Unterhaut- gewebes (SOC, UEs)",
+          "definition": "Patients experiencing skin and subcutaneous tissue disorders."
+        },
+        {
+          "code": "INF_SEVERE_AE",
+          "label": "Severe infections and infestations",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_1_INF_SEVERE_AE",
+              "source": "decision",
+              "locator": "Page 6, Infektionen und parasitäre Erkrankungen (SOC, schwere UEs)",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "population": "Safety population, 532 nivolumab and 260 placebo recipients",
+              "measurement": "Patients experiencing severe infections and infestations.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "45 (8,5)",
+                  "n": 532,
+                  "events": 45,
+                  "percent": 8.5
+                },
+                "comparator": {
+                  "text": "10 (3,8)",
+                  "n": 260,
+                  "events": 10,
+                  "percent": 3.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "2,20 [1,13; 4,30]; 0,017",
+                  "estimate": 2.2,
+                  "ci95": [
+                    1.13,
+                    4.3
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.017
+                },
+                "source_cells": [
+                  "Infektionen und parasitäre Erkrankungen (SOC, schwere UEs)",
+                  "532",
+                  "45 (8,5)",
+                  "260",
+                  "10 (3,8)",
+                  "2,20 [1,13; 4,30]; 0,017"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Infektionen und parasitäre Erkrankungen (SOC, schwere UEs)",
+          "definition": "Patients experiencing severe infections and infestations."
+        },
+        {
+          "code": "BLOOD_SEVERE_AE",
+          "label": "Severe blood and lymphatic system disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_1_BLOOD_SEVERE_AE",
+              "source": "decision",
+              "locator": "Page 6, Erkrankungen des Blutes und des Lymph- systems (SOC, schwere UEs)",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "population": "Safety population, 532 nivolumab and 260 placebo recipients",
+              "measurement": "Patients experiencing severe blood and lymphatic system disorders.",
+              "data_cutoff": "2024-11-07",
+              "intervention": "Nivolumab",
+              "comparator": "Watchful waiting (placebo)",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "20 (3,8)",
+                  "n": 532,
+                  "events": 20,
+                  "percent": 3.8
+                },
+                "comparator": {
+                  "text": "2 (0,8)",
+                  "n": 260,
+                  "events": 2,
+                  "percent": 0.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "4,89 [1,15; 20,75]h; 0,017",
+                  "estimate": 4.89,
+                  "ci95": [
+                    1.15,
+                    20.75
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.017
+                },
+                "source_cells": [
+                  "Erkrankungen des Blutes und des Lymph- systems (SOC, schwere UEs)",
+                  "532",
+                  "20 (3,8)",
+                  "260",
+                  "2 (0,8)",
+                  "4,89 [1,15; 20,75]h; 0,017"
+                ]
+              },
+              "group_ids": [
+                "DE-GBA-2025-07-01-D-1212-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Erkrankungen des Blutes und des Lymph- systems (SOC, schwere UEs)",
+          "definition": "Patients experiencing severe blood and lymphatic system disorders."
+        },
+        {
+          "code": "SEVERE_TRAE",
+          "label": "Severe treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB3_SEVERE_TRAE_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33789008/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Safety analysis",
+              "intervention": "Adjuvant nivolumab",
+              "comparator": "Placebo",
+              "measurement": "Investigator-attributed grade 3–4 adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 532,
+                  "events": 71,
+                  "percent": 13
+                },
+                "comparator": {
+                  "n": 260,
+                  "events": 15,
+                  "percent": 6
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "Median follow-up 24.4 months. Exact cutoff absent from the abstract."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Severe treatment-related adverse events",
+          "definition": "Investigator-attributed grade 3–4 adverse events"
+        },
+        {
+          "code": "TRAE_STOP",
+          "label": "Discontinuation due to treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB3_TRAE_STOP_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33789008/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Safety analysis",
+              "intervention": "Adjuvant nivolumab",
+              "comparator": "Placebo",
+              "measurement": "Discontinuation due to treatment-related adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 9
+                },
+                "comparator": {
+                  "percent": 3
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "Median follow-up 24.4 months. Exact cutoff absent from the abstract."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Discontinuation due to treatment-related adverse events",
+          "definition": "Discontinuation due to treatment-related adverse events"
+        }
+      ],
+      "registry_id": "NCT02743494",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+      "group_ids": [
+        "DE-GBA-2025-07-01-D-1212-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-10-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Nivolumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Initiale Behandlung (Woche 1-16)",
+                "amount": 23252.8,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "Nivolumab"
+              },
+              {
+                "name": "Folgebehandlung (ab Woche 17)",
+                "amount": 52318.8,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "Nivolumab"
+              }
+            ],
+            "amount": 75571.6
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Beobachtendes Abwarten",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "note": "The G-BA could not quantify this cost."
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2025-07-01-D-1212-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "issue": "Recurrence counts differ between reports",
+      "note": "The decision reports 334 versus 185 events. Footnote d gives study report counts of 329 (61.8%) versus 183 (69.8%), regional recurrences 39 versus 27, distant metastases 204 versus 126 and deaths without recurrence 47 versus 15.",
+      "handling": "Retained the decision table counts. The G-BA states that the differences do not affect the disease-free survival estimate.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            6
+          ]
+        }
+      ],
+      "id": "DE-GBA-2025-07-01-D-1212-CL01",
+      "action": "warning",
+      "category": "source_discrepancy",
+      "field_paths": [
+        "/pivotal_trials",
+        "/patient_groups"
+      ]
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2025-07-01-D-1212-CL01"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2025-07-01-D-1212-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2025-07-01-D-1212-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1240/",
+      "sha256": "5ff0295e44c7c151b4193c24f3ea168468c761db0c86aecd766c15c489e1ea74"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf",
+      "sha256": "37713d0f4d521a9c204b2be6305ae564039f7a1d4ad35ac1d8c9b2ef614a02ee",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12191/2025-12-18_AM-RL-XII_Nivolumab_D-1212_TrG.pdf",
+      "sha256": "716e1d0accae192a6427799ddb9b1c454e08005ba19cfd2e66274349fe5bc24c",
+      "pages": 18
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33789008/",
+      "sha256": "02696d7121e131fff891c84b75fee6f35f3bc0fe8e8460021eb6881d8b993635",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

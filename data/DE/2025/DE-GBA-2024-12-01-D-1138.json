@@ -1,0 +1,1177 @@
+{
+  "record_id": "DE-GBA-2024-12-01-D-1138",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Darzalex",
+    "indication": "Adults with newly diagnosed multiple myeloma eligible for autologous stem cell transplantation.",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Daratumumab",
+    "metadata_source": "procedure",
+    "brand": "Darzalex",
+    "active_substance_de": "Daratumumab",
+    "company": "Janssen-Cilag GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Darzalex ist indiziert in Kombination mit Bortezomib, Lenalidomid und Dexamethason für die Behandlung erwachsener Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2024-10-21",
+    "indication_extension_date": "2024-10-21",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Multiple myeloma",
+    "regimen": "Daratumumab with bortezomib, lenalidomide and dexamethasone",
+    "biomarker": null,
+    "stage": "Newly diagnosed, transplant eligible",
+    "prior_therapy_condition": "First line",
+    "population": "Adults with newly diagnosed multiple myeloma eligible for autologous stem cell transplantation."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-12-01-D-1138",
+    "procedure_start": "2024-12-01",
+    "decision_date": "2025-05-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/7208/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit ruling for the population in scope.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults with newly diagnosed multiple myeloma eligible for autologous stem cell transplantation.",
+    "group_ids": [
+      "DE-GBA-2024-12-01-D-1138-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2024-12-01-D-1138-01",
+      "label": "a",
+      "population": "Adults with newly diagnosed multiple myeloma eligible for autologous stem cell transplantation.",
+      "population_de": "Erwachsene mit neu diagnostiziertem Multiplen Myelom, die für eine autologe Stammzell- transplantation geeignet sind",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1750,
+        "high": 1910,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Bortezomib + Thalidomid + Dexamethason (VTd)",
+          "name_de": "Bortezomib + Thalidomid + Dexamethason (VTd)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Bortezomib + Cyclophosphamid + Dexamethason (VCd) [nur für Patientinnen und Patienten mit einer peripheren Polyneuropathie oder einem erhöhten Risiko für die Entwicklung einer peripheren Polyneuropathie; vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie]",
+          "name_de": "Bortezomib + Cyclophosphamid + Dexamethason (VCd) [nur für Patientinnen und Patienten mit einer peripheren Polyneuropathie oder einem erhöhten Risiko für die Entwicklung einer peripheren Polyneuropathie; vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie]",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Daratumumab + Bortezomib + Thalidomid + Dexamethason (D-VTd)",
+          "name_de": "Daratumumab + Bortezomib + Thalidomid + Dexamethason (D-VTd)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "PERSEUS"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA excluded PERSEUS because its induction and consolidation regimens in the control arm differed from the specified treatment pathways.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": null
+      },
+      "decision_basis": "The G-BA found no proven added benefit of daratumumab with bortezomib, lenalidomide and dexamethasone. PERSEUS used bortezomib, lenalidomide and dexamethasone (VRd) for both induction and consolidation in the control arm. Neither phase matched the specified treatment sequence.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "Evidence for VRd induction in transplant-eligible patients was insufficient.",
+          "Routine consolidation after transplantation lacked a demonstrated survival benefit."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Induction before transplantation",
+            "text": "The G-BA specified bortezomib, thalidomide and dexamethasone with or without daratumumab, or a cyclophosphamide combination for patients with peripheral neuropathy or at increased risk. The EMA could establish neither superiority nor non-inferiority of VRd against standard induction for transplant-eligible patients. The G-BA identified no suitable new evidence to resolve that issue.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Consolidation and maintenance",
+            "text": "After high-dose melphalan and transplantation, the G-BA accepted two cycles of daratumumab with bortezomib, thalidomide and dexamethasone only after induction with the same regimen. The trial instead gave controls two more VRd cycles. Subsequent lenalidomide maintenance matched the standard but could not resolve this difference.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "- eine Induktionstherapie bestehend aus: - Bortezomib + Thalidomid + Dexamethason (VTd) oder - Bortezomib + Cyclophosphamid + Dexamethason (VCd) [nur für Patientinnen und Patienten mit einer peripheren Polyneuropathie oder einem erhöhten Risiko für die Entwicklung einer peripheren Polyneuropathie; vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie] oder - Daratumumab + Bortezomib + Thalidomid + Dexamethason (D-VTd) - gefolgt von einer Hochdosistherapie mit Melphalan und anschließender autologer Stammzelltransplantation - gefolgt von einer Konsolidierungstherapie mit D-VTd (nur bei Anwendung einer Induktionstherapie mit D-VTd) gefolgt von einer Erhaltungstherapie mit Lenalidomid",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The G-BA excluded PERSEUS because its induction and consolidation regimens in the control arm differed from the specified treatment pathways.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "PERSEUS",
+      "role": "The G-BA excluded PERSEUS because its induction and consolidation regimens in the control arm differed from the specified treatment pathways.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "Adults with newly diagnosed multiple myeloma eligible for autologous stem cell transplantation. ECOG performance status ≤2.",
+        "eligibility": "Adults with newly diagnosed multiple myeloma eligible for autologous stem cell transplantation. ECOG performance status ≤2.",
+        "interventions": [
+          "Daratumumab plus VRd followed by daratumumab plus lenalidomide maintenance"
+        ],
+        "trial_control_arms": [
+          "VRd followed by lenalidomide maintenance"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Methods and results"
+          }
+        ],
+        "regimen": "Four 28-day induction cycles preceded stem cell mobilisation, high-dose melphalan and autologous transplantation. Two 28-day consolidation cycles repeated induction treatment. Maintenance continued in 28-day cycles until progression or unacceptable toxicity. VRd combines bortezomib, lenalidomide and dexamethasone.",
+        "timing": "Ongoing at assessment, in Europe and Australia since December 2018. Completion was projected for November 2029.",
+        "randomised_n": 709
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38084760/",
+        "doi": "10.1056/nejmoa2312054",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "38084760",
+        "registry": "https://clinicaltrials.gov/study/NCT03710603"
+      },
+      "primary_endpoints": [
+        "Progression-free survival"
+      ],
+      "secondary_endpoints": [
+        "Overall survival",
+        "Morbidity",
+        "Health-related quality of life",
+        "Adverse events"
+      ],
+      "endpoints": [
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Progression-free survival at 48 months",
+              "intervention": "Daratumumab plus VRd and daratumumab plus lenalidomide maintenance",
+              "comparator": "VRd and lenalidomide maintenance",
+              "population": "709 randomized transplant-eligible patients with newly diagnosed myeloma",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 84.3
+                },
+                "comparator": {
+                  "percent": 67.7
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.42,
+                  "ci95": [
+                    0.3,
+                    0.59
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "id": "PUB-86-86-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38084760/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Median follow-up of 47.5 months."
+            }
+          ]
+        },
+        {
+          "code": "CR",
+          "label": "Complete response",
+          "section": "clinical",
+          "code_status": "provisional",
+          "source_term": "Complete response",
+          "definition": "Complete response or better",
+          "analyses": [
+            {
+              "role": "key secondary",
+              "measurement": "Complete response or better",
+              "intervention": "Daratumumab plus VRd and daratumumab plus lenalidomide maintenance",
+              "comparator": "VRd and lenalidomide maintenance",
+              "population": "709 randomized transplant-eligible patients with newly diagnosed myeloma",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 87.9
+                },
+                "comparator": {
+                  "percent": 70.1
+                },
+                "effect": {
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "id": "PUB-86-86-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38084760/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Median follow-up of 47.5 months."
+            }
+          ]
+        },
+        {
+          "code": "MRD_NEG",
+          "label": "Minimal residual disease negativity",
+          "section": "clinical",
+          "code_status": "provisional",
+          "source_term": "Minimal residual disease negativity",
+          "definition": "Minimal residual disease negative status",
+          "analyses": [
+            {
+              "role": "key secondary",
+              "measurement": "Minimal residual disease negative status",
+              "intervention": "Daratumumab plus VRd and daratumumab plus lenalidomide maintenance",
+              "comparator": "VRd and lenalidomide maintenance",
+              "population": "709 randomized transplant-eligible patients with newly diagnosed myeloma",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 75.2
+                },
+                "comparator": {
+                  "percent": 47.5
+                },
+                "effect": {
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "id": "PUB-86-86-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38084760/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Median follow-up of 47.5 months."
+            }
+          ]
+        },
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Deaths at analysis",
+              "intervention": "Daratumumab plus VRd and daratumumab plus lenalidomide maintenance",
+              "comparator": "VRd and lenalidomide maintenance",
+              "population": "709 randomized transplant-eligible patients with newly diagnosed myeloma",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "events": 34
+                },
+                "comparator": {
+                  "events": 44
+                }
+              },
+              "id": "PUB-86-86-04",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38084760/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Median follow-up of 47.5 months."
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Serious adverse events",
+              "intervention": "Daratumumab plus VRd and daratumumab plus lenalidomide maintenance",
+              "comparator": "VRd and lenalidomide maintenance",
+              "population": "Treatment safety analysis",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 57.0
+                },
+                "comparator": {
+                  "percent": 49.3
+                }
+              },
+              "id": "PUB-86-86-05",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38084760/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Median follow-up of 47.5 months."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03710603",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2024-12-01-D-1138-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2025-04-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Daratumumab in Kombination mit Bortezomib, Lenalidomid und Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "context_de": "Daratumumab in Kombination mit Bortezomib, Lenalidomid und Dexamethason Induktion Hochdosischemotherapie und anschließende autologe Stammzelltransplantation Konsolidierung Erhaltung Gesamt",
+            "components": [
+              {
+                "name": "Daratumumab",
+                "amount": 71418.0,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Bortezomib",
+                "amount": 2805.44,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Lenalidomid",
+                "amount": 142.89,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Dexamethason",
+                "amount": 104.31,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Gesamt Induktion",
+                "amount": 74470.64,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Hochdosischemotherapie mit autologer Stammzelltransplantation",
+                "amount": 26244.72,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Hochdosischemotherapie und anschließende autologe Stammzelltransplantation"
+              },
+              {
+                "name": "Daratumumab",
+                "amount": 23806.0,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Konsolidierung"
+              },
+              {
+                "name": "Bortezomib",
+                "amount": 1402.72,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Konsolidierung"
+              },
+              {
+                "name": "Lenalidomid",
+                "amount": 71.45,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Konsolidierung"
+              },
+              {
+                "name": "Dexamethason",
+                "amount": 81.95,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Konsolidierung"
+              },
+              {
+                "name": "Gesamt Konsolidierung",
+                "amount": 25362.12,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Konsolidierung"
+              },
+              {
+                "name": "Daratumumab",
+                "amount": 36899.3,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Erhaltung"
+              },
+              {
+                "name": "Lenalidomid",
+                "amount": 295.31,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Erhaltung"
+              },
+              {
+                "name": "Gesamt Erhaltung",
+                "amount": 37194.61,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Erhaltung"
+              }
+            ],
+            "amount": 163272.09
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Bortezomib + Thalidomid + Dexamethason (VTd)",
+            "low": 31766.61,
+            "high": 42848.77,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ],
+            "context_de": "Bortezomib + Thalidomid + Dexamethason (VTd) Induktion Hochdosistherapie mit Melphalan und anschließende autologe Stammzelltransplantation Erhaltung Gesamt",
+            "components": [
+              {
+                "name": "Bortezomib",
+                "low": 2805.44,
+                "high": 4208.16,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Thalidomid",
+                "low": 2166.24,
+                "high": 11914.32,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Dexamethason",
+                "low": 159.64,
+                "high": 186.26,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Gesamt Induktion",
+                "low": 5131.32,
+                "high": 16308.74,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Hochdosistherapie mit Melphalan und anschließende autologe Stammzelltransplantation",
+                "amount": 26244.72,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "context_de": "Hochdosistherapie mit Melphalan und anschließende autologe Stammzelltransplantation"
+              },
+              {
+                "name": "Lenalidomid",
+                "low": 295.31,
+                "high": 390.57,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "value_de": "295,31 € (bei 6 Zyklen Induktionstherapie) – 390,57 € (bei 4 Zyklen Induktionstherapie)",
+                "context_de": "Erhaltung"
+              }
+            ]
+          },
+          {
+            "name": "Bortezomib + Cyclophosphamid + Dexamethason (VCd) (nur für Patientinnen und Patienten mit einer peripheren Polyneuropathie oder einem erhöhten Risiko für die Entwicklung einer peripheren Polyneuropathie; vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie)",
+            "low": 29118.5,
+            "high": 29842.28,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ],
+            "context_de": "Bortezomib + Cyclophosphamid + Dexamethason (VCd) (nur für Patientinnen und Patienten mit einer peripheren Polyneuropathie oder einem erhöhten Risiko für die Entwicklung einer peripheren Polyneuropathie; vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie) Induktion Hochdosistherapie mit Melphalan und anschließende autologe Stammzelltransplantation Erhaltung Gesamt",
+            "components": [
+              {
+                "name": "Bortezomib",
+                "low": 2104.08,
+                "high": 2805.44,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Cyclophosphamid",
+                "low": 133.75,
+                "high": 194.27,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Dexamethason",
+                "amount": 159.64,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Gesamt Induktion",
+                "low": 2397.47,
+                "high": 3159.35,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Hochdosistherapie mit Melphalan und anschließende autologe Stammzelltransplantation",
+                "amount": 26244.72,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "context_de": "Hochdosistherapie mit Melphalan und anschließende autologe Stammzelltransplantation"
+              },
+              {
+                "name": "Lenalidomid",
+                "low": 438.21,
+                "high": 476.31,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "value_de": "438,21 € (bei 4 Zyklen Induktionstherapie) – 476,31 € (bei 3 Zyklen Induktionstherapie)",
+                "context_de": "Erhaltung"
+              }
+            ]
+          },
+          {
+            "name": "Daratumumab + Bortezomib + Thalidomid + Dexamethason (D-VTd)",
+            "amount": 132567.75,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ],
+            "context_de": "Daratumumab + Bortezomib + Thalidomid + Dexamethason (D-VTd) Induktion Hochdosistherapie mit Melphalan und anschließende autologe Stammzelltransplantation Konsolidierung Erhaltung Gesamt",
+            "components": [
+              {
+                "name": "Daratumumab",
+                "amount": 71418.0,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Bortezomib",
+                "amount": 2805.44,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Thalidomid",
+                "amount": 4332.48,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Dexamethason",
+                "amount": 60.22,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Gesamt Induktion",
+                "amount": 78616.14,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Induktion"
+              },
+              {
+                "name": "Hochdosistherapie mit Melphalan und anschließende autologe Stammzelltransplantation",
+                "amount": 26244.72,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Hochdosistherapie mit Melphalan und anschließende autologe Stammzelltransplantation"
+              },
+              {
+                "name": "Daratumumab",
+                "amount": 23806.0,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Konsolidierung"
+              },
+              {
+                "name": "Bortezomib",
+                "amount": 1402.72,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Konsolidierung"
+              },
+              {
+                "name": "Thalidomid",
+                "amount": 2166.24,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Konsolidierung"
+              },
+              {
+                "name": "Dexamethason",
+                "amount": 36.62,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Konsolidierung"
+              },
+              {
+                "name": "Gesamt Konsolidierung",
+                "amount": 27411.58,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Konsolidierung"
+              },
+              {
+                "name": "Lenalidomid",
+                "amount": 295.31,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "context_de": "Erhaltung"
+              }
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2024-12-01-D-1138-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2024-12-01-D-1138-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2024-12-01-D-1138-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1154/",
+      "sha256": "6ec480f3c462f6738536ecd97ad67833e505418eadc5a71ff2998848b4fd9ff1"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7208/2025-05-15_AM-RL-XII_Daratumumab_D-1138_BAnz.pdf",
+      "sha256": "a7894b9d93acd4ad136e2e660f30a8cbbede29172336a3a9d3df11dfcbdacfe2",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11487/2025-05-15_AM-RL-XII_Daratumumab_D-1138_TrG.pdf",
+      "sha256": "cd65957c6e5e7ca3061ecf7cd7b4b9a288e4c48f611c86f7965dc0966d77f727",
+      "pages": 27
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38084760/",
+      "sha256": "f6ef1b432f548d0b5a1efc720e75216627ac563e02b7725fbec9078e651556c8",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

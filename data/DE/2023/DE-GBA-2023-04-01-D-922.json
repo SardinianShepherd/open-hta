@@ -1,0 +1,2857 @@
+{
+  "record_id": "DE-GBA-2023-04-01-D-922",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Imfinzi",
+    "indication": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma.",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 3
+  },
+  "product": {
+    "active_substance": "Durvalumab",
+    "metadata_source": "procedure",
+    "brand": "Imfinzi",
+    "active_substance_de": "Durvalumab",
+    "company": "AstraZeneca GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "IMFINZI in Kombination mit Tremelimumab ist angezeigt bei Erwachsenen zur Erstlinienbehandlung des fortgeschrittenen oder nicht resezierbaren hepatozellulären Karzinoms (HCC)",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2023-01-30",
+    "indication_extension_date": "2023-01-30",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Hepatocellular carcinoma",
+    "regimen": "Durvalumab with tremelimumab",
+    "biomarker": null,
+    "stage": "Advanced or unresectable",
+    "prior_therapy_condition": "First line",
+    "population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [
+      {
+        "date": "2024-10-08",
+        "effective_date": "2024-10-10",
+        "change": "Revised the estimated GKV population to 1,440–4,150 in group a and 460–1,320 in group b.",
+        "references": [
+          {
+            "source": "amendment",
+            "pdf_pages": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-04-01-D-922",
+    "procedure_start": "2023-04-01",
+    "decision_date": "2023-10-05",
+    "decision_url": "https://www.g-ba.de/beschluesse/6203/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Child-Pugh class or absence of cirrhosis"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to child-Pugh class or absence of cirrhosis.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma.",
+    "group_ids": [
+      "DE-GBA-2023-04-01-D-922-01",
+      "DE-GBA-2023-04-01-D-922-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2023-04-01-D-922-01",
+      "label": "a",
+      "population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma with Child-Pugh A cirrhosis or no cirrhosis.",
+      "population_de": "Erwachsene mit fortgeschrittenem oder nicht resezierbarem hepatozellulärem Karzinom (HCC) mit Child-Pugh A oder keiner Leberzirrhose; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1440,
+        "high": 4150,
+        "approximate": true,
+        "note": "The October 2024 amendment revised the estimated statutory health insurance (GKV) population.",
+        "references": [
+          {
+            "source": "amendment",
+            "pdf_pages": [
+              1
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Atezolizumab in Kombination mit Bevacizumab",
+          "name_de": "Atezolizumab in Kombination mit Bevacizumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "HIMALAYA",
+        "IMbrave150"
+      ],
+      "additional_evidence_ids": [
+        "HCC-BUCHER"
+      ],
+      "lead_trial_basis": "HIMALAYA and IMbrave150 were linked through sorafenib. There was no direct comparison.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Atezolizumab plus bevacizumab"
+      },
+      "decision_basis": "The G-BA found no proven added benefit for tremelimumab with durvalumab over atezolizumab with bevacizumab. The adjusted indirect comparison showed no relevant difference in survival or serious adverse events. Other endpoints were uncertain or unsuitable.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "HIMALAYA",
+          "analysis_ids": [
+            "GBA_HIMALAYA_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA presented total adverse events for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                10
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "IMbrave150",
+          "analysis_ids": [
+            "GBA_IMbrave150_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA presented total adverse events for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "HCC-BUCHER",
+          "analysis_ids": [
+            "GBA_HCC_BUCHER_OS_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in overall survival.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "HCC-BUCHER",
+          "analysis_ids": [
+            "GBA_HCC_BUCHER_SAE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "HCC-BUCHER",
+          "analysis_ids": [
+            "GBA_HCC_BUCHER_SEVERE_AE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No advantage or disadvantage was established. Unequal observation periods limited interpretation of the severe event estimate.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "HCC-BUCHER",
+          "analysis_ids": [
+            "GBA_HCC_BUCHER_AE_STOP_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Variable follow-up and open treatment assignment made discontinuation data too unreliable for indirect comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SYM",
+          "evidence_id": "HCC-BUCHER",
+          "analysis_ids": [
+            "GBA_HCC_BUCHER_SYM_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Unequal observation periods required time to first deterioration. HIMALAYA lacked these analyses, and open treatment increased bias.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HEALTH",
+          "evidence_id": "HCC-BUCHER",
+          "analysis_ids": [
+            "GBA_HCC_BUCHER_HEALTH_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Unequal observation periods required time to first deterioration. HIMALAYA lacked these analyses, and open treatment increased bias.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "HCC-BUCHER",
+          "analysis_ids": [
+            "GBA_HCC_BUCHER_HRQOL_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Unequal observation periods required time to first deterioration. HIMALAYA lacked these analyses, and open treatment increased bias.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "PRO_CTCAE",
+          "evidence_id": "HCC-BUCHER",
+          "analysis_ids": [
+            "GBA_HCC_BUCHER_PRO_CTCAE_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Only HIMALAYA collected PRO-CTCAE, and the dossier lacked a suitable analysis.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "IMMUNE_AE",
+          "evidence_id": "HCC-BUCHER",
+          "analysis_ids": [
+            "GBA_HCC_BUCHER_IMMUNE_AE_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Definitions were not reconciled. IMbrave150 lacked a suitable aggregate analysis.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "BLEED_AE",
+          "evidence_id": "HCC-BUCHER",
+          "analysis_ids": [
+            "GBA_HCC_BUCHER_BLEED_AE_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The dossier supplied no bleeding results for indirect comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "The indirect evidence offered no reliable advantage in benefits or harms."
+        ],
+        "limitations": [
+          "The trials differed in disease cause and observation time.",
+          "Patient-reported outcomes and several safety endpoints could not be compared reliably."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Comparability of the trials",
+            "text": "The studies differed in hepatitis B prevalence, nonviral disease and follow-up. Despite these differences the G-BA considered them similar enough to compare through their common sorafenib arms.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall survival (OS)",
+            "text": "Although each combination prolonged survival compared with sorafenib, the adjusted indirect estimate showed no significant difference between combinations (HR 1.18, 95% CI 0.89–1.57).",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Symptoms, health status and quality of life",
+            "text": "Unequal observation times required time to first deterioration for the EORTC instruments and health status measures. HIMALAYA lacked suitable analyses and the open trials also left subjective responses vulnerable to bias.",
+            "endpoint_codes": [
+              "SYM",
+              "HEALTH",
+              "HRQOL"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  7,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "The G-BA found no significant difference in serious events. Unequal time on treatment limited interpretation of grade ≥3 events. This limitation and the open design prevented comparison of discontinuations. The G-BA could establish no overall difference in harm.",
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  6,
+                  8,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  10,
+                  9,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Immune toxicity, bleeding and patient-reported harms",
+            "text": "The studies lacked comparable definitions and adequate summary data for immune-mediated events. The dossier supplied no usable comparison of bleeding or patient-reported side effects.",
+            "endpoint_codes": [
+              "IMMUNE_AE",
+              "BLEED_AE",
+              "PRO_CTCAE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          4
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Atezolizumab in Kombination mit Bevacizumab",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2023-04-01-D-922-02",
+      "label": "b",
+      "population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma with Child-Pugh B cirrhosis.",
+      "population_de": "Erwachsene mit fortgeschrittenem oder nicht resezierbarem hepatozellulärem Karzinom (HCC) mit Child-Pugh B; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 460,
+        "high": 1320,
+        "approximate": true,
+        "note": "The October 2024 amendment revised the estimated statutory health insurance (GKV) population.",
+        "references": [
+          {
+            "source": "amendment",
+            "pdf_pages": [
+              1
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Best-Supportive-Care",
+          "name_de": "Best-Supportive-Care",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No relevant data were submitted for this group.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Best supportive care"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of tremelimumab with durvalumab over best supportive care in Child-Pugh B disease.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No comparison with supportive care was available."
+        ],
+        "limitations": [
+          "No comparison with supportive care was available."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              11,
+              12
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Applicability to Child-Pugh B disease",
+            "text": "The two trials in the indirect comparison enrolled patients with Child-Pugh A liver function. They could not establish relative benefits or harms against supportive care in Child-Pugh B disease.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9,
+                  11,
+                  12
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Best-Supportive-Care",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "No relevant data were submitted for this group.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              11,
+              12
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "HIMALAYA",
+      "role": "Input trial for a submitted indirect comparison",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Open label",
+        "population": "782 participants in the two relevant arms of a four-arm trial.",
+        "eligibility": "No prior systemic therapy, ineligible for locoregional therapy, BCLC B or C, Child-Pugh A and ECOG 0–1.",
+        "interventions": [
+          "Tremelimumab plus durvalumab"
+        ],
+        "trial_control_arms": [
+          "Sorafenib"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods"
+          }
+        ],
+        "cutoffs": "Response interim 2 September 2019, survival interim 22 May 2020 and final survival 27 August 2021. Only the last was used."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38319892/",
+        "doi": "10.1056/evidoa2100070",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "38319892"
+      },
+      "primary_endpoints": [
+        "OS"
+      ],
+      "secondary_endpoints": [
+        "AE",
+        "HRQOL"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB30R1_OS_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38319892/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract",
+              "population": "All randomised patients with unresectable hepatocellular carcinoma",
+              "intervention": "STRIDE (tremelimumab plus durvalumab)",
+              "comparator": "Sorafenib",
+              "measurement": "Median overall survival, superiority comparison",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 393,
+                  "median": 16.43,
+                  "unit": "months",
+                  "median_ci95": [
+                    14.16,
+                    19.58
+                  ]
+                },
+                "comparator": {
+                  "n": 389,
+                  "median": 13.77,
+                  "unit": "months",
+                  "median_ci95": [
+                    12.25,
+                    16.13
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "confidence_level_percent": 96.02,
+                  "confidence_interval": [
+                    0.65,
+                    0.93
+                  ],
+                  "p_value": 0.0035,
+                  "p_operator": "=",
+                  "estimate": 0.78
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB30R1_OS_2",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38319892/",
+              "role": "key_secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract",
+              "population": "All randomised patients with unresectable hepatocellular carcinoma",
+              "intervention": "Durvalumab monotherapy",
+              "comparator": "Sorafenib",
+              "measurement": "Median overall survival, noninferiority margin 1.08",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 389,
+                  "median": 16.56,
+                  "unit": "months",
+                  "median_ci95": [
+                    14.06,
+                    19.12
+                  ]
+                },
+                "comparator": {
+                  "n": 389,
+                  "median": 13.77,
+                  "unit": "months",
+                  "median_ci95": [
+                    12.25,
+                    16.13
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "confidence_level_percent": 95.67,
+                  "confidence_interval": [
+                    0.73,
+                    1.03
+                  ],
+                  "estimate": 0.86
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB30R1_OS_3",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38319892/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract",
+              "population": "All randomised patients with unresectable hepatocellular carcinoma",
+              "intervention": "STRIDE (tremelimumab plus durvalumab)",
+              "comparator": "Sorafenib",
+              "measurement": "Overall survival at 36 months",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 30.7
+                },
+                "comparator": {
+                  "percent": 20.2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB30R1_OS_4",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38319892/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract",
+              "population": "All randomised patients with unresectable hepatocellular carcinoma",
+              "intervention": "Durvalumab monotherapy",
+              "comparator": "Sorafenib",
+              "measurement": "Overall survival at 36 months",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 24.7
+                },
+                "comparator": {
+                  "percent": 20.2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "population": "Randomised patients in the relevant arms",
+              "data_cutoff": "2021-08-27",
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Sorafenib",
+              "analysis_type": "direct",
+              "id": "GBA_HIMALAYA_OS_1",
+              "source": "decision",
+              "source_endpoint": "Gesamtüberleben",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Gesamtüberleben",
+              "measurement": "Time to death from any cause.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 393,
+                  "events": 262,
+                  "percent": 66.7,
+                  "median": 16.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    14.2,
+                    19.6
+                  ]
+                },
+                "comparator": {
+                  "n": 389,
+                  "events": 293,
+                  "percent": 75.3,
+                  "median": 13.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    12.3,
+                    16.1
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.78,
+                  "ci95": [
+                    0.66,
+                    0.92
+                  ],
+                  "absolute_difference_months": 2.6,
+                  "p_value": 0.004,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Treated patients in the relevant arms",
+              "data_cutoff": "2021-08-27",
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Sorafenib",
+              "analysis_type": "direct",
+              "id": "GBA_HIMALAYA_AE_1",
+              "source": "decision",
+              "source_endpoint": "Unerwünschte Ereignisse gesamt",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Unerwünschte Ereignisse gesamt",
+              "measurement": "Time to first event. Any adverse event.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 388,
+                  "events": 378,
+                  "percent": 97.4,
+                  "median": 0.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.5,
+                    0.6
+                  ]
+                },
+                "comparator": {
+                  "n": 374,
+                  "events": 357,
+                  "percent": 95.5,
+                  "median": 0.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.3,
+                    0.4
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Treated patients in the relevant arms",
+              "data_cutoff": "2021-08-27",
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Sorafenib",
+              "analysis_type": "direct",
+              "id": "GBA_HIMALAYA_SAE_1",
+              "source": "decision",
+              "source_endpoint": "Schwerwiegende unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Schwerwiegende unerwünschte Ereignisse",
+              "measurement": "Time to first event. Serious adverse events.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 388,
+                  "events": 157,
+                  "percent": 40.5,
+                  "median": 20.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    14.1,
+                    33
+                  ]
+                },
+                "comparator": {
+                  "n": 374,
+                  "events": 111,
+                  "percent": 29.7,
+                  "median": 31.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    23.8,
+                    null
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.3,
+                  "ci95": [
+                    1.02,
+                    1.66
+                  ],
+                  "p_value": 0.034,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB30R1_SEVERE_AE_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38319892/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract",
+              "population": "Safety population",
+              "intervention": "STRIDE (tremelimumab plus durvalumab)",
+              "comparator": "Sorafenib",
+              "measurement": "Grade 3–4 treatment-emergent adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 50.5
+                },
+                "comparator": {
+                  "percent": 52.4
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB30R1_SEVERE_AE_2",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38319892/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract",
+              "population": "Safety population",
+              "intervention": "Durvalumab monotherapy",
+              "comparator": "Sorafenib",
+              "measurement": "Grade 3–4 treatment-emergent adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 37.1
+                },
+                "comparator": {
+                  "percent": 52.4
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "population": "Treated patients in the relevant arms",
+              "data_cutoff": "2021-08-27",
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Sorafenib",
+              "analysis_type": "direct",
+              "id": "GBA_HIMALAYA_SEVERE_AE_1",
+              "source": "decision",
+              "source_endpoint": "Schwere unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Schwere unerwünschte Ereignisse",
+              "measurement": "Time to first event. Severe adverse events (CTCAE grade ≥3).",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 388,
+                  "events": 211,
+                  "percent": 54.4,
+                  "median": 7.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.7,
+                    11.1
+                  ]
+                },
+                "comparator": {
+                  "n": 374,
+                  "events": 210,
+                  "percent": 56.1,
+                  "median": 4.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.8,
+                    6.1
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.8,
+                  "ci95": [
+                    0.66,
+                    0.97
+                  ],
+                  "absolute_difference_months": 2.9,
+                  "p_value": 0.022,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Treated patients in the relevant arms",
+              "data_cutoff": "2021-08-27",
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Sorafenib",
+              "analysis_type": "direct",
+              "id": "GBA_HIMALAYA_AE_STOP_1",
+              "source": "decision",
+              "source_endpoint": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "measurement": "Time to first event. Discontinuation due to adverse events.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 388,
+                  "events": 53,
+                  "percent": 13.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "comparator": {
+                  "n": 374,
+                  "events": 63,
+                  "percent": 16.8,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.74,
+                  "ci95": [
+                    0.51,
+                    1.06
+                  ],
+                  "p_value": 0.099,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=7"
+            }
+          ]
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2023-04-01-D-922-01"
+      ],
+      "registry_id": "NCT03298451",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    },
+    {
+      "trial_id": "IMbrave150",
+      "role": "Input trial for a submitted indirect comparison",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Open label",
+        "population": "558 patients with locally advanced, metastatic or unresectable hepatocellular carcinoma including the China cohort.",
+        "eligibility": "No prior systemic therapy, Child-Pugh A and ECOG 0–1.",
+        "interventions": [
+          "Atezolizumab plus bevacizumab"
+        ],
+        "trial_control_arms": [
+          "Sorafenib"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9
+            ]
+          }
+        ],
+        "allocation": "2:1",
+        "cutoffs": "29 August 2019 initial analysis, 29 November 2019 safety update, 31 August 2020 EMA-requested survival update."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/32402160/",
+        "doi": "10.1056/nejmoa1915745",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "32402160"
+      },
+      "primary_endpoints": [
+        "OS",
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "AE",
+        "HRQOL"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB30R2_OS_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/32402160/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Intention-to-treat population with previously untreated unresectable hepatocellular carcinoma",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "measurement": "Overall survival at 12 months",
+              "status": "reported",
+              "data_cutoff": "2019-08-29",
+              "data": {
+                "intervention": {
+                  "n": 336,
+                  "percent": 67.2,
+                  "ci95": [
+                    61.3,
+                    73.1
+                  ]
+                },
+                "comparator": {
+                  "n": 165,
+                  "percent": 54.6,
+                  "ci95": [
+                    45.2,
+                    64
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.42,
+                    0.79
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.58
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ]
+            },
+            {
+              "population": "Randomised patients in the relevant arms",
+              "data_cutoff": "2020-08-31",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "analysis_type": "direct",
+              "id": "GBA_IMbrave150_OS_1",
+              "source": "decision",
+              "source_endpoint": "Gesamtüberleben",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Gesamtüberleben",
+              "measurement": "Time to death from any cause.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 375,
+                  "events": 196,
+                  "percent": 52.3,
+                  "median": 19.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    17.1,
+                    23.7
+                  ]
+                },
+                "comparator": {
+                  "n": 183,
+                  "events": 110,
+                  "percent": 60.1,
+                  "median": 13.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.4,
+                    16.9
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.66,
+                  "ci95": [
+                    0.52,
+                    0.83
+                  ],
+                  "absolute_difference_months": 6,
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Treated patients in the relevant arms",
+              "data_cutoff": "2019-11-29",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "analysis_type": "direct",
+              "id": "GBA_IMbrave150_AE_1",
+              "source": "decision",
+              "source_endpoint": "Unerwünschte Ereignisse gesamt",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Unerwünschte Ereignisse gesamt",
+              "measurement": "Time to first event. Any adverse event.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 368,
+                  "events": 361,
+                  "percent": 98.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reported"
+                },
+                "comparator": {
+                  "n": 174,
+                  "events": 171,
+                  "percent": 98.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reported"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Treated patients in the relevant arms",
+              "data_cutoff": "2019-11-29",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "analysis_type": "direct",
+              "id": "GBA_IMbrave150_SAE_1",
+              "source": "decision",
+              "source_endpoint": "Schwerwiegende unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Schwerwiegende unerwünschte Ereignisse",
+              "measurement": "Time to first event. Serious adverse events.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 368,
+                  "events": 146,
+                  "percent": 39.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reported"
+                },
+                "comparator": {
+                  "n": 174,
+                  "events": 52,
+                  "percent": 29.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reported"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.1,
+                  "ci95": [
+                    0.8,
+                    1.51
+                  ],
+                  "p_value": 0.57,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB30R2_SEVERE_AE_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/32402160/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Participants who received at least one dose",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "measurement": "Grade 3 or 4 adverse events",
+              "status": "reported",
+              "data_cutoff": "2019-08-29",
+              "data": {
+                "intervention": {
+                  "n": 329,
+                  "percent": 56.5
+                },
+                "comparator": {
+                  "n": 156,
+                  "percent": 55.1
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ]
+            },
+            {
+              "population": "Treated patients in the relevant arms",
+              "data_cutoff": "2019-11-29",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "analysis_type": "direct",
+              "id": "GBA_IMbrave150_SEVERE_AE_1",
+              "source": "decision",
+              "source_endpoint": "Schwere unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, Schwere unerwünschte Ereignisse",
+              "measurement": "Time to first event. Severe adverse events (CTCAE grade ≥3).",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 368,
+                  "events": 236,
+                  "percent": 64.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reported"
+                },
+                "comparator": {
+                  "n": 174,
+                  "events": 104,
+                  "percent": 59.8,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reported"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.8,
+                  "ci95": [
+                    0.63,
+                    1.01
+                  ],
+                  "p_value": 0.065,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Treated patients in the relevant arms",
+              "data_cutoff": "2019-11-29",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "analysis_type": "direct",
+              "id": "GBA_IMbrave150_AE_STOP_1",
+              "source": "decision",
+              "source_endpoint": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "measurement": "Time to first event. Discontinuation due to adverse events.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 368,
+                  "events": 62,
+                  "percent": 16.8,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reported"
+                },
+                "comparator": {
+                  "n": 174,
+                  "events": 19,
+                  "percent": 10.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reported"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.06,
+                  "ci95": [
+                    0.63,
+                    1.79
+                  ],
+                  "p_value": 0.815,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB30R2_PFS_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/32402160/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Intention-to-treat population with previously untreated unresectable hepatocellular carcinoma",
+              "intervention": "Atezolizumab plus bevacizumab",
+              "comparator": "Sorafenib",
+              "measurement": "Median progression-free survival",
+              "status": "reported",
+              "data_cutoff": "2019-08-29",
+              "data": {
+                "intervention": {
+                  "n": 336,
+                  "median": 6.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.7,
+                    8.3
+                  ]
+                },
+                "comparator": {
+                  "n": 165,
+                  "median": 4.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    4,
+                    5.6
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.47,
+                    0.76
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.59
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2023-04-01-D-922-01"
+      ],
+      "registry_id": "NCT03434379",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    }
+  ],
+  "additional_evidence": [
+    {
+      "evidence_id": "HCC-BUCHER",
+      "group_ids": [
+        "DE-GBA-2023-04-01-D-922-01"
+      ],
+      "type": "Adjusted indirect comparison",
+      "question": "How do first-line immunotherapy combinations compare?",
+      "population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma with Child-Pugh A cirrhosis or no cirrhosis.",
+      "intervention": "Tremelimumab plus durvalumab",
+      "comparator": "Atezolizumab plus bevacizumab",
+      "methodology": "Bucher comparison using sorafenib as common control.",
+      "contributing_studies": [
+        "HIMALAYA",
+        "IMbrave150"
+      ],
+      "gba_acceptance": "Sufficiently similar for overall survival and some safety endpoints. Interpretation of grade ≥3 events was uncertain.",
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma with Child-Pugh A cirrhosis or no cirrhosis.",
+              "data_cutoff": null,
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Atezolizumab plus bevacizumab",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "Different trial cutoffs. See the linked inputs.",
+              "input_analysis_ids": [
+                "GBA_HIMALAYA_OS_1",
+                "GBA_IMbrave150_OS_1"
+              ],
+              "id": "GBA_HCC_BUCHER_OS_1",
+              "source": "decision",
+              "source_endpoint": "Gesamtüberleben",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Gesamtüberleben",
+              "measurement": "Bucher comparison of time to death.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": {
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.18,
+                  "ci95": [
+                    0.89,
+                    1.57
+                  ],
+                  "p_value": 0.246,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma with Child-Pugh A cirrhosis or no cirrhosis.",
+              "data_cutoff": null,
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Atezolizumab plus bevacizumab",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "Different trial cutoffs. See the linked inputs.",
+              "input_analysis_ids": [
+                "GBA_HIMALAYA_SAE_1",
+                "GBA_IMbrave150_SAE_1"
+              ],
+              "id": "GBA_HCC_BUCHER_SAE_1",
+              "source": "decision",
+              "source_endpoint": "Schwerwiegende unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Schwerwiegende unerwünschte Ereignisse",
+              "measurement": "Bucher comparison of time to serious adverse events.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": {
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.18,
+                  "ci95": [
+                    0.79,
+                    1.76
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma with Child-Pugh A cirrhosis or no cirrhosis.",
+              "data_cutoff": null,
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Atezolizumab plus bevacizumab",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "Different trial cutoffs. See the linked inputs.",
+              "input_analysis_ids": [
+                "GBA_HIMALAYA_SEVERE_AE_1",
+                "GBA_IMbrave150_SEVERE_AE_1"
+              ],
+              "id": "GBA_HCC_BUCHER_SEVERE_AE_1",
+              "source": "decision",
+              "source_endpoint": "Schwere unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, Schwere unerwünschte Ereignisse",
+              "measurement": "Bucher comparison of time to severe adverse events (CTCAE grade ≥3).",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": {
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1,
+                  "ci95": [
+                    0.74,
+                    1.35
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma with Child-Pugh A cirrhosis or no cirrhosis.",
+              "data_cutoff": null,
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Atezolizumab plus bevacizumab",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "Different trial cutoffs. See the linked inputs.",
+              "input_analysis_ids": [
+                "GBA_HIMALAYA_AE_STOP_1",
+                "GBA_IMbrave150_AE_STOP_1"
+              ],
+              "id": "GBA_HCC_BUCHER_AE_STOP_1",
+              "source": "decision",
+              "source_endpoint": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "measurement": "Bucher comparison of time to discontinuation due to adverse events.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": null,
+              "gap_reason": "Variable follow-up and open treatment assignment made discontinuation data too unreliable for indirect comparison.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "SYM",
+          "label": "EORTC QLQ-C30 and QLQ-HCC18 symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma with Child-Pugh A cirrhosis or no cirrhosis.",
+              "data_cutoff": null,
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Atezolizumab plus bevacizumab",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "Different trial cutoffs. See the linked inputs.",
+              "id": "GBA_HCC_BUCHER_SYM_1",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30 and QLQ-HCC18 symptoms",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, EORTC QLQ-C30 and QLQ-HCC18 symptoms",
+              "measurement": "EORTC QLQ-C30 and QLQ-HCC18 symptoms, first deterioration or change.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": null,
+              "gap_reason": "Unequal observation periods required time to first deterioration. HIMALAYA lacked these analyses, and open treatment increased bias.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "EORTC QLQ-C30 and QLQ-HCC18 symptoms",
+          "definition": "EORTC QLQ-C30 and QLQ-HCC18 symptoms, first deterioration or change."
+        },
+        {
+          "code": "HEALTH",
+          "label": "EQ-5D VAS and PGIC",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma with Child-Pugh A cirrhosis or no cirrhosis.",
+              "data_cutoff": null,
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Atezolizumab plus bevacizumab",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "Different trial cutoffs. See the linked inputs.",
+              "id": "GBA_HCC_BUCHER_HEALTH_1",
+              "source": "decision",
+              "source_endpoint": "EQ-5D VAS and PGIC",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EQ-5D VAS and PGIC",
+              "measurement": "EQ-5D VAS and PGIC, first deterioration or change.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": null,
+              "gap_reason": "Unequal observation periods required time to first deterioration. HIMALAYA lacked these analyses, and open treatment increased bias.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "EQ-5D VAS and PGIC",
+          "definition": "EQ-5D VAS and PGIC, first deterioration or change."
+        },
+        {
+          "code": "HRQOL",
+          "label": "Health-related quality of life on the EORTC QLQ-C30 and QLQ-HCC18",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma with Child-Pugh A cirrhosis or no cirrhosis.",
+              "data_cutoff": null,
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Atezolizumab plus bevacizumab",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "Different trial cutoffs. See the linked inputs.",
+              "id": "GBA_HCC_BUCHER_HRQOL_1",
+              "source": "decision",
+              "source_endpoint": "Health-related quality of life on the EORTC QLQ-C30 and QLQ-HCC18",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Health-related quality of life on the EORTC QLQ-C30 and QLQ-HCC18",
+              "measurement": "Health-related quality of life on the EORTC QLQ-C30 and QLQ-HCC18, first deterioration or change.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": null,
+              "gap_reason": "Unequal observation periods required time to first deterioration. HIMALAYA lacked these analyses, and open treatment increased bias.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "PRO_CTCAE",
+          "label": "Patient-reported side effects",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma with Child-Pugh A cirrhosis or no cirrhosis.",
+              "data_cutoff": null,
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Atezolizumab plus bevacizumab",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "Different trial cutoffs. See the linked inputs.",
+              "id": "GBA_HCC_BUCHER_PRO_CTCAE_1",
+              "source": "decision",
+              "source_endpoint": "PRO-CTCAE",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, PRO-CTCAE",
+              "measurement": "Patient-reported symptomatic toxicity.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": null,
+              "gap_reason": "Only HIMALAYA collected PRO-CTCAE, and the dossier lacked a suitable analysis.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "PRO-CTCAE",
+          "definition": "Patient-reported symptomatic toxicity."
+        },
+        {
+          "code": "IMMUNE_AE",
+          "label": "Immune-mediated events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma with Child-Pugh A cirrhosis or no cirrhosis.",
+              "data_cutoff": null,
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Atezolizumab plus bevacizumab",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "Different trial cutoffs. See the linked inputs.",
+              "id": "GBA_HCC_BUCHER_IMMUNE_AE_1",
+              "source": "decision",
+              "source_endpoint": "Immunvermittelte UE",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, Immunvermittelte UE",
+              "measurement": "Immune-mediated adverse events.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": null,
+              "gap_reason": "Definitions were not reconciled. IMbrave150 lacked a suitable aggregate analysis.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Immunvermittelte UE",
+          "definition": "Immune-mediated adverse events."
+        },
+        {
+          "code": "BLEED_AE",
+          "label": "Bleeding events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for advanced or unresectable hepatocellular carcinoma with Child-Pugh A cirrhosis or no cirrhosis.",
+              "data_cutoff": null,
+              "intervention": "Tremelimumab plus durvalumab",
+              "comparator": "Atezolizumab plus bevacizumab",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "Different trial cutoffs. See the linked inputs.",
+              "id": "GBA_HCC_BUCHER_BLEED_AE_1",
+              "source": "decision",
+              "source_endpoint": "Blutungen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, Blutungen",
+              "measurement": "Any, serious or severe bleeding.",
+              "status": "unavailable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-922-01"
+              ],
+              "data": null,
+              "gap_reason": "The dossier supplied no bleeding results for indirect comparison.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Blutungen",
+          "definition": "Any, serious or severe bleeding."
+        }
+      ],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            9,
+            10,
+            11
+          ]
+        }
+      ]
+    }
+  ],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2023-09-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Durvalumab + Tremelimumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Durvalumab + Tremelimumab",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 76394.37,
+                "context_de": "Durvalumab + Tremelimumab"
+              },
+              {
+                "name": "Tremelimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 24649.73,
+                "context_de": "Durvalumab + Tremelimumab"
+              }
+            ],
+            "amount": 101044.1
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Atezolizumab + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Atezolizumab + Bevacizumab",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 64877.81,
+                "high": 68557.39,
+                "context_de": "Atezolizumab + Bevacizumab"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 73335.78,
+                "context_de": "Atezolizumab + Bevacizumab"
+              }
+            ],
+            "low": 138213.59,
+            "high": 141893.17
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2023-04-01-D-922-01"
+    },
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2023-09-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Durvalumab + Tremelimumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "context_de": "Durvalumab + Tremelimumab",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 76394.37,
+                "context_de": "Durvalumab + Tremelimumab"
+              },
+              {
+                "name": "Tremelimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 24649.73,
+                "context_de": "Durvalumab + Tremelimumab"
+              }
+            ],
+            "amount": 101044.1
+          },
+          {
+            "name": "Best-Supportive-Care",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "note": "Costs vary by patient."
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Best-Supportive-Care",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "context_de": "Best-Supportive-Care"
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts. When best supportive care is the comparator, its costs also apply on the intervention side.",
+      "group_id": "DE-GBA-2023-04-01-D-922-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2023-04-01-D-922-S01",
+      "references": [
+        {
+          "source": "amendment",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "field_paths": [
+        "/patient_groups/0/estimated_eligible_population/low",
+        "/patient_groups/0/estimated_eligible_population/high",
+        "/patient_groups/1/estimated_eligible_population/low",
+        "/patient_groups/1/estimated_eligible_population/high"
+      ],
+      "category": "resolution_history",
+      "action": "applied_amendment",
+      "issue": "Subsequent resolution",
+      "note": "Revised the estimated GKV population to 1,440–4,150 in group a and 460–1,320 in group b.",
+      "handling": "Applied the change within its stated scope. The original benefit grades are unchanged.",
+      "applied_values": {
+        "/patient_groups/0/estimated_eligible_population/low": 1440,
+        "/patient_groups/0/estimated_eligible_population/high": 4150,
+        "/patient_groups/1/estimated_eligible_population/low": 460,
+        "/patient_groups/1/estimated_eligible_population/high": 1320
+      }
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2023-04-01-D-922-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2023-04-01-D-922-R02"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/1/paper_gap"
+        ],
+        "id": "DE-GBA-2023-04-01-D-922-R03"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/941/",
+      "sha256": "fc79d2ecd7dad1c9902ecd000a7a724d55c2e1dd0ef57636a1cd5a594851d0b8"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6203/2023-10-05_AM-RL-XII_Durvalumab_D-922_BAnz.pdf",
+      "sha256": "0941a3f3105b25ff933362a3292b6c50cddcf9708def23dfff7f84d4692d426f",
+      "pages": 13
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9826/2023-10-05_AM-RL-XII_Durvalumab_D-922_TrG.pdf",
+      "sha256": "c24477c657de1ef153c856784c6711ea0bf00404a3caa7b5d53ed76848b9100a",
+      "pages": 24
+    },
+    "amendment": {
+      "url": "https://www.g-ba.de/downloads/39-261-6849/2024-10-08_AM-RL-XII_Durvalumab_D-922_Patientenzahlen_BAnz.pdf",
+      "sha256": "c0e399d465fcaf7a3a85d41220ff4003f1732337c8dbbd88996579e6dcd01955",
+      "pages": 2
+    },
+    "amendment_reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10879/2024-10-08_AM-RL-XII_Durvalumab_D-922_Patientenzahlen_TrG.pdf",
+      "sha256": "57a92c0f1677c9ca5604e0e75dfabcabfa96573678e790d97fb1f823aaa08bef",
+      "pages": 4
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38319892/",
+      "sha256": "ebbc760a934b3b714108387139946e556399f45997a166f07e81b00444ff2454",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    },
+    "publication2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32402160/",
+      "sha256": "660d083c09fb8f6cea460886cfe021d00038ab3cd1c31676c19fe1342f1706cb",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

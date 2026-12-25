@@ -1,0 +1,4448 @@
+{
+  "record_id": "DE-GBA-2024-10-01-D-1108",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Keytruda",
+    "indication": "Adults with locally advanced or early triple-negative breast cancer at high risk of recurrence receiving neoadjuvant and adjuvant treatment",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Pembrolizumab",
+    "metadata_source": "procedure",
+    "brand": "Keytruda",
+    "active_substance_de": "Pembrolizumab",
+    "company": "MSD Sharp & Dohme GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Keytruda ist in Kombination mit Chemotherapie zur neoadjuvanten und anschließend nach Operation als Monotherapie zur adjuvanten Behandlung des lokal fortgeschrittenen oder frühen triple-negativen Mammakarzinoms mit hohem Rezidivrisiko bei Erwachsenen angezeigt.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2022-05-19",
+    "indication_extension_date": "2022-05-19",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Triple-negative breast cancer",
+    "regimen": "Pembrolizumab with chemotherapy before surgery, then pembrolizumab alone",
+    "biomarker": "Triple negative",
+    "stage": "Locally advanced or early with high risk of recurrence",
+    "prior_therapy_condition": null,
+    "population": "Adults with locally advanced or early triple-negative breast cancer at high risk of recurrence receiving neoadjuvant and adjuvant treatment"
+  },
+  "assessment": {
+    "scope": "reassessment",
+    "scope_label": "Reassessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-10-01-D-1108",
+    "procedure_start": "2024-10-01",
+    "decision_date": "2025-03-20",
+    "decision_url": "https://www.g-ba.de/beschluesse/7116/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Chemotherapy regimen used with pembrolizumab"
+    ],
+    "segmentation_rationale": "Two regimens received separate rulings for the same patient population. The population counts overlap.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      }
+    ],
+    "target_population": "Adults with locally advanced or early triple-negative breast cancer at high risk of recurrence receiving neoadjuvant and adjuvant treatment",
+    "group_ids": [
+      "DE-GBA-2024-10-01-D-1108-01",
+      "DE-GBA-2024-10-01-D-1108-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2024-10-01-D-1108-01",
+      "label": "a",
+      "population": "Adults with locally advanced or early triple-negative breast cancer at high risk of recurrence receiving neoadjuvant and adjuvant treatment with pembrolizumab and paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, followed by pembrolizumab alone",
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder frühem triple-negativen Mammakarzinom mit hohem Rezidivrisiko; neoadjuvante und adjuvante Therapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "amount": null,
+        "approximate": true,
+        "shared_estimate": {
+          "low": 2440,
+          "high": 2610,
+          "group_ids": [
+            "DE-GBA-2024-10-01-D-1108-01",
+            "DE-GBA-2024-10-01-D-1108-02"
+          ]
+        },
+        "note": "The G-BA reports a combined GKV estimate for these groups. No separate estimate is available. Count the total once.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Eine individualisierte Taxan- und Anthrazyklin-basierte neoadjuvante Chemotherapie unter Auswahl von: – Cyclophosphamid – Docetaxel – Doxorubicin – Epirubicin – Paclitaxel – Carboplatin gefolgt von beobachtendem Abwarten nach Operation",
+          "name_de": "Eine individualisierte Taxan- und Anthrazyklin-basierte neoadjuvante Chemotherapie unter Auswahl von: – Cyclophosphamid – Docetaxel – Doxorubicin – Epirubicin – Paclitaxel – Carboplatin gefolgt von beobachtendem Abwarten nach Operation",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0",
+            "/economic_evidence/0/comparator_cost/options/1",
+            "/economic_evidence/0/comparator_cost/options/2",
+            "/economic_evidence/0/comparator_cost/options/3"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "KEYNOTE-522"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The control arm of KEYNOTE-522 received matched placebo with the chemotherapy sequence and then placebo after surgery, implementing watchful waiting.",
+      "hta_conclusion": {
+        "extent": "minor",
+        "certainty_grade": "indication",
+        "rating_de": "Hinweis auf einen geringen Zusatznutzen",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "comparator": "Paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then watchful waiting"
+      },
+      "decision_basis": "The G-BA found an indication of minor added benefit over the same chemotherapy followed by watchful waiting. Longer survival and fewer failures of curative treatment outweighed additional serious toxicity and treatment discontinuations. Certainty reflected one double-blind randomised trial with low study-level risk of bias.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_OS"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA judged the improvement in survival relevant.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "FAILURE",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_FAILURE"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited fewer failures of curative treatment.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "DEATH",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_DEATH"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Component of failure of curative treatment, reported without a separate judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DIST_MET",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_DIST_MET"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Component of failure of curative treatment, reported without a separate judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DIST_REL",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_DIST_REL"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Component of failure of curative treatment, reported without a separate judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PROG_DEF",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_PROG_DEF"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Component of failure of curative treatment, reported without a separate judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PROG_OP",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_PROG_OP"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Component of failure of curative treatment, reported without a separate judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "LOCAL_REL",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_LOCAL_REL"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Component of failure of curative treatment, reported without a separate judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "MARGIN",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_MARGIN"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Component of failure of curative treatment, reported without a separate judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SECOND_PRIMARY",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_SECOND_PRIMARY"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Component of failure of curative treatment, reported without a separate judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EFS",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_EFS"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "Longer event-free survival supported prevention of failure of curative treatment.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "PCR",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_PCR"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA presented this unvalidated surrogate only as supplementary evidence.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BCS",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_BCS"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in breast-conserving operations.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SYM_C30",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_SYM_C30"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Assessments excluded variable gaps between phases and the period after discontinuation. Progression or relapse ended observation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SYM_BR23",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_SYM_BR23"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Assessments excluded variable gaps between phases and the period after discontinuation. Progression or relapse ended observation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_EQ_5D_VAS"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Assessments excluded variable gaps between phases and the period after discontinuation. Progression or relapse ended observation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_HRQOL"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Assessments excluded variable gaps between phases and the period after discontinuation. Progression or relapse ended observation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HRQOL_BR23",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_HRQOL_BR23"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Assessments excluded variable gaps between phases and the period after discontinuation. Progression or relapse ended observation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_AE"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA included adverse events for descriptive context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_SAE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA weighed the excess of serious adverse events against efficacy benefits.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "rating_impact": "detracts",
+          "status": "assessed",
+          "agency_direction": "unfavourable"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_SEVERE_AE"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in severe adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_AE_STOP"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA weighed the excess of treatment discontinuation due to adverse events against efficacy benefits.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "rating_impact": "detracts",
+          "status": "assessed",
+          "agency_direction": "unfavourable"
+        },
+        {
+          "endpoint_code": "IM_AE",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_IM_AE"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA included immune-mediated adverse events for descriptive context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "IM_SAE",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_IM_SAE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for serious immune-mediated events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "IM_SEVERE",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_IM_SEVERE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe immune-mediated events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "BLOOD_SAE",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_BLOOD_SAE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for serious blood and lymphatic disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "INJURY_SAE",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_INJURY_SAE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for serious injury, poisoning and procedural complications.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "ENDO",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_ENDO"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe endocrine disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "GI_SEVERE",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_GI_SEVERE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe gastrointestinal disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "GENERAL",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_GENERAL"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe general disorders and administration site conditions.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "LIVER",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_LIVER"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe hepatobiliary disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SKIN_SEVERE",
+          "evidence_id": "KEYNOTE-522",
+          "analysis_ids": [
+            "GBA_SKIN_SEVERE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe skin and subcutaneous disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "OS",
+          "FAILURE",
+          "EFS",
+          "SAE",
+          "AE_STOP"
+        ],
+        "limitations": [
+          "Gaps between phases and after discontinuation made patient-reported outcomes uninterpretable."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall survival (OS)",
+            "text": "At the seventh cutoff, 14.7% versus 21.8% had died (HR 0.66). The G-BA judged the survival gain relevant. Neither arm had reached median survival.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  13
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "OS"
+            ]
+          },
+          {
+            "topic": "Failure of curative treatment and event-free survival (EFS)",
+            "text": "The composite captured death, progression preventing surgery, positive margins, local or distant relapse, distant metastases and second primary tumours. Fewer patients had an event (20.3% versus 29.2%) and event-free survival improved (HR 0.65). Both analyses supported recurrence prevention, a central goal of curative treatment.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  13
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "FAILURE",
+              "DEATH",
+              "DIST_MET",
+              "DIST_REL",
+              "PROG_DEF",
+              "PROG_OP",
+              "LOCAL_REL",
+              "MARGIN",
+              "SECOND_PRIMARY",
+              "EFS"
+            ]
+          },
+          {
+            "topic": "Pathological complete response (pCR) and breast-conserving surgery",
+            "text": "Pathological complete response was more frequent but lacked validation as a surrogate for treatment effects on survival. The G-BA presented it for context only. Breast-conserving surgery rates did not differ significantly.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "PCR",
+              "BCS"
+            ]
+          },
+          {
+            "topic": "Patient-reported outcomes",
+            "text": "Longitudinal analyses to month 12 omitted variable intervals around surgery and immediately after discontinuation. Follow-up stopped for progression or recurrence. The G-BA could not interpret EORTC QLQ-C30 and QLQ-BR23 symptoms and quality of life or EQ-5D VAS health status.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "SYM_C30",
+              "SYM_BR23",
+              "EQ_5D_VAS",
+              "HRQOL",
+              "HRQOL_BR23"
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "Serious events affected 43.6% versus 28.5% and discontinuation of at least one component 29.9% versus 15.4%. Grade ≥3 events did not differ significantly. Follow-up was already complete at the fourth cutoff. The G-BA weighed these harms against longer survival and fewer failures of curative therapy.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ]
+          },
+          {
+            "topic": "Specific safety concerns",
+            "text": "Serious and severe immune-mediated events were more frequent with pembrolizumab. The G-BA also identified more serious blood and lymphatic disorders and injuries, poisonings or procedural complications, and more severe endocrine, gastrointestinal, general or administration site, hepatobiliary and skin disorders.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "IM_AE",
+              "IM_SAE",
+              "IM_SEVERE",
+              "BLOOD_SAE",
+              "INJURY_SAE",
+              "ENDO",
+              "GI_SEVERE",
+              "GENERAL",
+              "LIVER",
+              "SKIN_SEVERE"
+            ]
+          },
+          {
+            "topic": "Study design and certainty",
+            "text": "Randomisation and double blinding supported low study-level risk of bias. The G-BA based its indication-level certainty on this single trial.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "OS",
+              "EFS",
+              "FAILURE",
+              "SAE",
+              "AE_STOP"
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Eine individualisierte Taxan- und Anthrazyklin-basierte neoadjuvante Chemotherapie unter Auswahl von: – Cyclophosphamid – Docetaxel – Doxorubicin – Epirubicin – Paclitaxel – Carboplatin gefolgt von beobachtendem Abwarten nach Operation",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2024-10-01-D-1108-02",
+      "label": "b",
+      "population": "Adults with locally advanced or early triple-negative breast cancer at high risk of recurrence receiving neoadjuvant and adjuvant treatment with other neoadjuvant chemotherapy combinations alongside pembrolizumab, followed by pembrolizumab alone",
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder frühem triple-negativen Mammakarzinom mit hohem Rezidivrisiko; neoadjuvante und adjuvante Therapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "amount": null,
+        "approximate": true,
+        "shared_estimate": {
+          "low": 2440,
+          "high": 2610,
+          "group_ids": [
+            "DE-GBA-2024-10-01-D-1108-01",
+            "DE-GBA-2024-10-01-D-1108-02"
+          ]
+        },
+        "note": "The G-BA reports a combined GKV estimate for these groups. No separate estimate is available. Count the total once.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Eine individualisierte Taxan- und Anthrazyklin-basierte neoadjuvante Chemotherapie unter Auswahl von: – Cyclophosphamid – Docetaxel – Doxorubicin – Epirubicin – Paclitaxel – Carboplatin gefolgt von beobachtendem Abwarten nach Operation",
+          "name_de": "Eine individualisierte Taxan- und Anthrazyklin-basierte neoadjuvante Chemotherapie unter Auswahl von: – Cyclophosphamid – Docetaxel – Doxorubicin – Epirubicin – Paclitaxel – Carboplatin gefolgt von beobachtendem Abwarten nach Operation",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/1",
+            "/economic_evidence/1/comparator_cost/options/2",
+            "/economic_evidence/1/comparator_cost/options/3"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "KEYNOTE-522 tested only one sequence. The company supplied no suitable data for other combinations.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "comparator": "Individualised taxane- and anthracycline-based neoadjuvant chemotherapy followed by watchful waiting after surgery"
+      },
+      "decision_basis": "The G-BA found no proof of added benefit over individualised chemotherapy and watchful waiting for other chemotherapy partners. It could not extrapolate the KEYNOTE-522 results.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "Transferability of treatment effects to other chemotherapy partners was unsupported."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              14
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Applicability to other chemotherapy regimens",
+            "text": "The authorisation did not specify the accompanying chemotherapy. No submitted evidence or established medical knowledge supported transferring the benefits and harms of the tested sequence to other chemotherapy partners.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  14
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Eine individualisierte Taxan- und Anthrazyklin-basierte neoadjuvante Chemotherapie unter Auswahl von: – Cyclophosphamid – Docetaxel – Doxorubicin – Epirubicin – Paclitaxel – Carboplatin gefolgt von beobachtendem Abwarten nach Operation",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "KEYNOTE-522 tested only one sequence. The company supplied no suitable data for other combinations.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              14
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "KEYNOTE-522",
+      "role": "Ongoing double-blind trial reassessed at the seventh cutoff, with earlier completed analyses retained.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "Adults with locally advanced or early triple-negative breast cancer at high risk of recurrence receiving neoadjuvant and adjuvant treatment",
+        "eligibility": "Non-metastatic disease, untreated at this stage.",
+        "interventions": [
+          "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab"
+        ],
+        "trial_control_arms": [
+          "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "allocation": "2:1",
+        "stratification": [
+          "Nodal status",
+          "Tumour size",
+          "Carboplatin schedule"
+        ],
+        "timing": "Two blocks of four three-week chemotherapy cycles before surgery. Fourth cutoff on 23 March 2021 and seventh on 22 March 2024.",
+        "analysis_sets": "Safety analyses included 783 and 389 patients.",
+        "randomised_n": 1174,
+        "randomised_by_arm": [
+          {
+            "arm": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+            "n": 784
+          },
+          {
+            "arm": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+            "n": 390
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/32101663/",
+        "doi": "10.1056/nejmoa1910549",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "32101663",
+        "registry": "https://clinicaltrials.gov/study/NCT03036488"
+      },
+      "primary_endpoints": [
+        "Pathological complete response",
+        "Event-free survival"
+      ],
+      "secondary_endpoints": [
+        "Overall survival",
+        "Breast-conserving surgery",
+        "Patient-reported outcomes",
+        "Adverse events"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "source_term": "Gesamtüberleben",
+          "definition": "Time from randomisation to death from any cause.",
+          "analyses": [
+            {
+              "id": "GBA_OS",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 7], Gesamtüberleben",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Time from randomisation to death from any cause.",
+              "data_cutoff": "2024-03-22",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "statistical_test": "Cox model stratified by nodal status, tumour size and carboplatin schedule.",
+              "data": {
+                "intervention": {
+                  "n": 784,
+                  "text": "n. e. 115 (14,7)",
+                  "events": 115,
+                  "percent": 14.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 390,
+                  "text": "n. e. 85 (21,8)",
+                  "events": 85,
+                  "percent": 21.8,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,66 [0,50; 0,87] 0,003c",
+                  "estimate": 0.66,
+                  "ci95": [
+                    0.5,
+                    0.87
+                  ],
+                  "p_value": 0.003,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "FAILURE",
+          "label": "Failure of curative treatment",
+          "section": "clinical",
+          "source_term": "Ereignisrate",
+          "definition": "Proportion with a qualifying event in the curative treatment composite.",
+          "analyses": [
+            {
+              "id": "GBA_FAILURE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 7], Ereignisrate",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Proportion with a qualifying event in the curative treatment composite.",
+              "data_cutoff": "2024-03-22",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG asymptotic relative risk interval and unconditional exact CSZ test.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "159 (20,3)",
+                  "n": 784,
+                  "events": 159,
+                  "percent": 20.3
+                },
+                "comparator": {
+                  "text": "114 (29,2)",
+                  "n": 390,
+                  "events": 114,
+                  "percent": 29.2
+                },
+                "effect": {
+                  "text": "0,69 [0,56; 0,85] < 0,001",
+                  "measure": "RR",
+                  "estimate": 0.69,
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "ci95": [
+                    0.56,
+                    0.85
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "DEATH",
+          "label": "Death as first event",
+          "section": "clinical",
+          "source_term": "Todesfall",
+          "definition": "Death as first event as first qualifying event.",
+          "analyses": [
+            {
+              "id": "GBA_DEATH",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 7], Todesfall",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Death as first event as first qualifying event.",
+              "data_cutoff": "2024-03-22",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 784,
+                  "text": "19 (2,4)",
+                  "events": 19,
+                  "percent": 2.4
+                },
+                "comparator": {
+                  "n": 390,
+                  "text": "13 (3,3)",
+                  "events": 13,
+                  "percent": 3.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "DIST_MET",
+          "label": "Distant metastases",
+          "section": "clinical",
+          "source_term": "Fernmetastasen",
+          "definition": "Distant metastases as first qualifying event.",
+          "analyses": [
+            {
+              "id": "GBA_DIST_MET",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 7], Fernmetastasen",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Distant metastases as first qualifying event.",
+              "data_cutoff": "2024-03-22",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 784,
+                  "text": "4 (0,5)",
+                  "events": 4,
+                  "percent": 0.5
+                },
+                "comparator": {
+                  "n": 390,
+                  "text": "1 (0,3)",
+                  "events": 1,
+                  "percent": 0.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "DIST_REL",
+          "label": "Distant recurrence",
+          "section": "clinical",
+          "source_term": "Fernrezidiv",
+          "definition": "Distant recurrence as first qualifying event.",
+          "analyses": [
+            {
+              "id": "GBA_DIST_REL",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 7], Fernrezidiv",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Distant recurrence as first qualifying event.",
+              "data_cutoff": "2024-03-22",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 784,
+                  "text": "77 (9,8)",
+                  "events": 77,
+                  "percent": 9.8
+                },
+                "comparator": {
+                  "n": 390,
+                  "text": "56 (14,4)",
+                  "events": 56,
+                  "percent": 14.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "PROG_DEF",
+          "label": "Local progression preventing definitive surgery",
+          "section": "clinical",
+          "source_term": "lokale Progression, die eine definitive Operation verhindert",
+          "definition": "Local progression preventing definitive surgery as first qualifying event.",
+          "analyses": [
+            {
+              "id": "GBA_PROG_DEF",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 7], lokale Progression, die eine definitive Operation verhindert",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Local progression preventing definitive surgery as first qualifying event.",
+              "data_cutoff": "2024-03-22",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 784,
+                  "text": "1 (0,1)",
+                  "events": 1,
+                  "percent": 0.1
+                },
+                "comparator": {
+                  "n": 390,
+                  "text": "0 (0)",
+                  "events": 0,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "PROG_OP",
+          "label": "Local progression precluding surgery",
+          "section": "clinical",
+          "source_term": "lokale Progression, die eine Operation verhindert",
+          "definition": "Local progression precluding surgery as first qualifying event.",
+          "analyses": [
+            {
+              "id": "GBA_PROG_OP",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 7], lokale Progression, die eine Operation verhindert",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Local progression precluding surgery as first qualifying event.",
+              "data_cutoff": "2024-03-22",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 784,
+                  "text": "3 (0,4)",
+                  "events": 3,
+                  "percent": 0.4
+                },
+                "comparator": {
+                  "n": 390,
+                  "text": "4 (1,0)",
+                  "events": 4,
+                  "percent": 1.0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "LOCAL_REL",
+          "label": "Local recurrence",
+          "section": "clinical",
+          "source_term": "Lokalrezidiv",
+          "definition": "Local recurrence as first qualifying event.",
+          "analyses": [
+            {
+              "id": "GBA_LOCAL_REL",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 7], Lokalrezidiv",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Local recurrence as first qualifying event.",
+              "data_cutoff": "2024-03-22",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 784,
+                  "text": "33 (4,2)",
+                  "events": 33,
+                  "percent": 4.2
+                },
+                "comparator": {
+                  "n": 390,
+                  "text": "20 (5,1)",
+                  "events": 20,
+                  "percent": 5.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "MARGIN",
+          "label": "Positive margin at last surgery",
+          "section": "clinical",
+          "source_term": "positiver Resektionsrand bei der letzten",
+          "definition": "Positive margin at last surgery as first qualifying event.",
+          "analyses": [
+            {
+              "id": "GBA_MARGIN",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 7, 5], positiver Resektionsrand bei der letzten",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Positive margin at last surgery as first qualifying event.",
+              "data_cutoff": "2024-03-22",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 784,
+                  "text": "6 (0,8)",
+                  "events": 6,
+                  "percent": 0.8
+                },
+                "comparator": {
+                  "n": 390,
+                  "text": "10 (2,6)",
+                  "events": 10,
+                  "percent": 2.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "SECOND_PRIMARY",
+          "label": "Second primary tumour",
+          "section": "clinical",
+          "source_term": "zweiter primärer Tumor",
+          "definition": "Second primary tumour as first qualifying event.",
+          "analyses": [
+            {
+              "id": "GBA_SECOND_PRIMARY",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 7], zweiter primärer Tumor",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Second primary tumour as first qualifying event.",
+              "data_cutoff": "2024-03-22",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 784,
+                  "text": "16 (2,0)",
+                  "events": 16,
+                  "percent": 2.0
+                },
+                "comparator": {
+                  "n": 390,
+                  "text": "10 (2,6)",
+                  "events": 10,
+                  "percent": 2.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "EFS",
+          "label": "Event-free survival",
+          "section": "clinical",
+          "source_term": "ereignisfreies Überleben",
+          "definition": "Time to first failure of curative treatment.",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Progression precluding surgery, recurrence, second primary tumor or death",
+              "intervention": "Neoadjuvant pembrolizumab plus chemotherapy then adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant placebo plus chemotherapy then adjuvant placebo",
+              "population": "Intention-to-treat population with early triple-negative breast cancer",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 784,
+                  "events": 58,
+                  "percent": 7.4
+                },
+                "comparator": {
+                  "n": 390,
+                  "events": 46,
+                  "percent": 11.8
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.63,
+                  "ci95": [
+                    0.43,
+                    0.93
+                  ]
+                }
+              },
+              "id": "PUB-108-108-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/32101663/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "First interim report. Median follow-up for event-free survival was 15.5 months."
+            },
+            {
+              "id": "GBA_EFS",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 7], ereignisfreies Überleben",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Time to first failure of curative treatment.",
+              "data_cutoff": "2024-03-22",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "statistical_test": "Cox model stratified by nodal status, tumour size and carboplatin schedule.",
+              "data": {
+                "intervention": {
+                  "n": 784,
+                  "text": "n. e.",
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 390,
+                  "text": "n. e.",
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,65 [0,51; 0,83] < 0,001c",
+                  "estimate": 0.65,
+                  "ci95": [
+                    0.51,
+                    0.83
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "PCR",
+          "label": "Pathological complete response",
+          "section": "clinical",
+          "source_term": "Pathologische Komplettremission",
+          "definition": "No invasive tumour in breast or nodes (ypT0/Tis ypN0).",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Pathological complete response at definitive surgery",
+              "intervention": "Neoadjuvant pembrolizumab plus chemotherapy then adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant placebo plus chemotherapy then adjuvant placebo",
+              "population": "First 602 randomized patients",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 64.8,
+                  "ci95": [
+                    59.9,
+                    69.5
+                  ]
+                },
+                "comparator": {
+                  "percent": 51.2,
+                  "ci95": [
+                    44.1,
+                    58.3
+                  ]
+                },
+                "effect": {
+                  "measure": "Difference pp",
+                  "estimate": 13.6,
+                  "ci95": [
+                    5.4,
+                    21.8
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "id": "PUB-108-108-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/32101663/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "First interim report. Median follow-up for event-free survival was 15.5 months."
+            },
+            {
+              "id": "GBA_PCR",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 7], Pathologische Komplettremission",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "No invasive tumour in breast or nodes (ypT0/Tis ypN0).",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG asymptotic relative risk interval and unconditional exact CSZ test.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "494 (63,0)",
+                  "n": 784,
+                  "events": 494,
+                  "percent": 63.0
+                },
+                "comparator": {
+                  "text": "217 (55,6)",
+                  "n": 390,
+                  "events": 217,
+                  "percent": 55.6
+                },
+                "effect": {
+                  "text": "1,13 [1,02; 1,26] 0,016",
+                  "measure": "RR",
+                  "estimate": 1.13,
+                  "p_operator": "=",
+                  "p_value": 0.016,
+                  "ci95": [
+                    1.02,
+                    1.26
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "BCS",
+          "label": "Breast-conserving surgery",
+          "section": "clinical",
+          "source_term": "brusterhaltende Operation",
+          "definition": "Proportion who could undergo breast-conserving surgery.",
+          "analyses": [
+            {
+              "id": "GBA_BCS",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 7], brusterhaltende Operation",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Proportion who could undergo breast-conserving surgery.",
+              "data_cutoff": "2024-03-22",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "statistical_test": "Cochran–Mantel–Haenszel method stratified by nodal status, tumour size and carboplatin schedule.",
+              "data": {
+                "intervention": {
+                  "n": 784,
+                  "text": "354 (45,2)",
+                  "events": 354,
+                  "percent": 45.2
+                },
+                "comparator": {
+                  "n": 390,
+                  "text": "178 (45,6)",
+                  "events": 178,
+                  "percent": 45.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "0,99 [0,87; 1,13] 0,889e",
+                  "estimate": 0.99,
+                  "ci95": [
+                    0.87,
+                    1.13
+                  ],
+                  "p_value": 0.889,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "SYM_C30",
+          "label": "EORTC QLQ-C30 symptoms",
+          "section": "pro",
+          "source_term": "EORTC QLQ-C30 symptoms",
+          "definition": "EORTC QLQ-C30 symptoms by constrained longitudinal analysis to month 12.",
+          "analyses": [
+            {
+              "id": "GBA_SYM_C30",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 5, EORTC QLQ-C30 symptoms",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "EORTC QLQ-C30 symptoms by constrained longitudinal analysis to month 12.",
+              "data_cutoff": "2024-03-22",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Assessments excluded variable gaps between phases and the period after discontinuation. Progression or relapse ended observation.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "SYM_BR23",
+          "label": "EORTC QLQ-BR23 symptoms",
+          "section": "pro",
+          "source_term": "EORTC QLQ-BR23 symptoms",
+          "definition": "EORTC QLQ-BR23 symptoms by constrained longitudinal analysis to month 12.",
+          "analyses": [
+            {
+              "id": "GBA_SYM_BR23",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 5, EORTC QLQ-BR23 symptoms",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "EORTC QLQ-BR23 symptoms by constrained longitudinal analysis to month 12.",
+              "data_cutoff": "2024-03-22",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Assessments excluded variable gaps between phases and the period after discontinuation. Progression or relapse ended observation.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "source_term": "Health status (EQ-5D VAS)",
+          "definition": "Health status (EQ-5D VAS) by constrained longitudinal analysis to month 12.",
+          "analyses": [
+            {
+              "id": "GBA_EQ_5D_VAS",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 5, Health status (EQ-5D VAS)",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Health status (EQ-5D VAS) by constrained longitudinal analysis to month 12.",
+              "data_cutoff": "2024-03-22",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Assessments excluded variable gaps between phases and the period after discontinuation. Progression or relapse ended observation.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "HRQOL",
+          "label": "EORTC QLQ-C30 quality of life",
+          "section": "pro",
+          "source_term": "EORTC QLQ-C30 quality of life",
+          "definition": "EORTC QLQ-C30 quality of life by constrained longitudinal analysis to month 12.",
+          "analyses": [
+            {
+              "id": "GBA_HRQOL",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 5, EORTC QLQ-C30 quality of life",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "EORTC QLQ-C30 quality of life by constrained longitudinal analysis to month 12.",
+              "data_cutoff": "2024-03-22",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Assessments excluded variable gaps between phases and the period after discontinuation. Progression or relapse ended observation.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "HRQOL_BR23",
+          "label": "EORTC QLQ-BR23 quality of life",
+          "section": "pro",
+          "source_term": "EORTC QLQ-BR23 quality of life",
+          "definition": "EORTC QLQ-BR23 quality of life by constrained longitudinal analysis to month 12.",
+          "analyses": [
+            {
+              "id": "GBA_HRQOL_BR23",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 5, EORTC QLQ-BR23 quality of life",
+              "population": "KEYNOTE-522 randomised population",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "EORTC QLQ-BR23 quality of life by constrained longitudinal analysis to month 12.",
+              "data_cutoff": "2024-03-22",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Assessments excluded variable gaps between phases and the period after discontinuation. Progression or relapse ended observation.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "source_term": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+          "definition": "Patients with at least one event for adverse events.",
+          "analyses": [
+            {
+              "id": "GBA_AE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 7], Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+              "population": "KEYNOTE-522 randomised population (safety population)",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Patients with at least one event for adverse events.",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 783,
+                  "text": "777 (99,2)",
+                  "events": 777,
+                  "percent": 99.2
+                },
+                "comparator": {
+                  "n": 389,
+                  "text": "389 (100)",
+                  "events": 389,
+                  "percent": 100
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "source_term": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+          "definition": "Patients with at least one event for serious adverse events.",
+          "analyses": [
+            {
+              "id": "GBA_SAE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 7], Schwerwiegende unerwünschte Ereignisse (SUE)",
+              "population": "KEYNOTE-522 randomised population (safety population)",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Patients with at least one event for serious adverse events.",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG asymptotic relative risk interval and unconditional exact CSZ test.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "341 (43,6)",
+                  "n": 783,
+                  "events": 341,
+                  "percent": 43.6
+                },
+                "comparator": {
+                  "text": "111 (28,5)",
+                  "n": 389,
+                  "events": 111,
+                  "percent": 28.5
+                },
+                "effect": {
+                  "text": "1,53 [1,28; 1,82] < 0,001",
+                  "measure": "RR",
+                  "estimate": 1.53,
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "ci95": [
+                    1.28,
+                    1.82
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "source_term": "Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)",
+          "definition": "Patients with at least one event for severe adverse events. Severe events are CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade ≥3 treatment-related adverse events",
+              "intervention": "Neoadjuvant pembrolizumab plus chemotherapy then adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant placebo plus chemotherapy then adjuvant placebo",
+              "population": "Safety analysis across all treatment phases",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 78
+                },
+                "comparator": {
+                  "percent": 73
+                }
+              },
+              "id": "PUB-108-108-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/32101663/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "First interim report. Median follow-up for event-free survival was 15.5 months."
+            },
+            {
+              "id": "GBA_SEVERE_AE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 7], Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)",
+              "population": "KEYNOTE-522 randomised population (safety population)",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Patients with at least one event for severe adverse events. Severe events are CTCAE grade ≥3.",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG asymptotic relative risk interval and unconditional exact CSZ test.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "645 (82,4)",
+                  "n": 783,
+                  "events": 645,
+                  "percent": 82.4
+                },
+                "comparator": {
+                  "text": "306 (78,7)",
+                  "n": 389,
+                  "events": 306,
+                  "percent": 78.7
+                },
+                "effect": {
+                  "text": "1,05 [0,99; 1,11] 0,128",
+                  "measure": "RR",
+                  "estimate": 1.05,
+                  "p_operator": "=",
+                  "p_value": 0.128,
+                  "ci95": [
+                    0.99,
+                    1.11
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "source_term": "Therapieabbrüche aufgrund von unerwünschten Ereignisseng",
+          "definition": "Discontinuation of at least one component due to an adverse event.",
+          "analyses": [
+            {
+              "id": "GBA_AE_STOP",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 7], Therapieabbrüche aufgrund von unerwünschten Ereignisseng",
+              "population": "KEYNOTE-522 randomised population (safety population)",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Discontinuation of at least one component due to an adverse event.",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG asymptotic relative risk interval and unconditional exact CSZ test.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "234 (29,9)",
+                  "n": 783,
+                  "events": 234,
+                  "percent": 29.9
+                },
+                "comparator": {
+                  "text": "60 (15,4)",
+                  "n": 389,
+                  "events": 60,
+                  "percent": 15.4
+                },
+                "effect": {
+                  "text": "1,94 [1,50; 2,50] < 0,001",
+                  "measure": "RR",
+                  "estimate": 1.94,
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "ci95": [
+                    1.5,
+                    2.5
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "IM_AE",
+          "label": "Immune-mediated adverse events",
+          "section": "safety",
+          "source_term": "Immunver- mittelte UE (ergänzend dargestellt)",
+          "definition": "Patients with at least one event for immune-mediated adverse events.",
+          "analyses": [
+            {
+              "id": "GBA_IM_AE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 7], Immunver- mittelte UE (ergänzend dargestellt)",
+              "population": "KEYNOTE-522 randomised population (safety population)",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Patients with at least one event for immune-mediated adverse events.",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 783,
+                  "text": "341 (43,6)",
+                  "events": 341,
+                  "percent": 43.6
+                },
+                "comparator": {
+                  "n": 389,
+                  "text": "85 (21,9)",
+                  "events": 85,
+                  "percent": 21.9
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "IM_SAE",
+          "label": "Serious immune-mediated events",
+          "section": "safety",
+          "source_term": "Immunver- mittelte SUE",
+          "definition": "Patients with at least one event for serious immune-mediated events.",
+          "analyses": [
+            {
+              "id": "GBA_IM_SAE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 7], Immunver- mittelte SUE",
+              "population": "KEYNOTE-522 randomised population (safety population)",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Patients with at least one event for serious immune-mediated events.",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG asymptotic relative risk interval and unconditional exact CSZ test.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "83 (10,6)",
+                  "n": 783,
+                  "events": 83,
+                  "percent": 10.6
+                },
+                "comparator": {
+                  "text": "5 (1,3)",
+                  "n": 389,
+                  "events": 5,
+                  "percent": 1.3
+                },
+                "effect": {
+                  "text": "8,25 [3,37; 20,17] < 0,001",
+                  "measure": "RR",
+                  "estimate": 8.25,
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "ci95": [
+                    3.37,
+                    20.17
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "IM_SEVERE",
+          "label": "Severe immune-mediated events",
+          "section": "safety",
+          "source_term": "Immunver- mittelte schwere UEh",
+          "definition": "Patients with at least one event for severe immune-mediated events. Severe events are CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "id": "GBA_IM_SEVERE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 7], Immunver- mittelte schwere UEh",
+              "population": "KEYNOTE-522 randomised population (safety population)",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Patients with at least one event for severe immune-mediated events. Severe events are CTCAE grade ≥3.",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG asymptotic relative risk interval and unconditional exact CSZ test.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "117 (14,9)",
+                  "n": 783,
+                  "events": 117,
+                  "percent": 14.9
+                },
+                "comparator": {
+                  "text": "8 (2,1)",
+                  "n": 389,
+                  "events": 8,
+                  "percent": 2.1
+                },
+                "effect": {
+                  "text": "7,27 [3,59; 14,72] < 0,001",
+                  "measure": "RR",
+                  "estimate": 7.27,
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "ci95": [
+                    3.59,
+                    14.72
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "BLOOD_SAE",
+          "label": "Serious blood and lymphatic disorders",
+          "section": "safety",
+          "source_term": "Erkrankungen des Blutes und des Lymphsystems (SOC, SUE)",
+          "definition": "Patients with at least one event for serious blood and lymphatic disorders.",
+          "analyses": [
+            {
+              "id": "GBA_BLOOD_SAE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 7], Erkrankungen des Blutes und des Lymphsystems (SOC, SUE)",
+              "population": "KEYNOTE-522 randomised population (safety population)",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Patients with at least one event for serious blood and lymphatic disorders.",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG asymptotic relative risk interval and unconditional exact CSZ test.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "154 (19,7)",
+                  "n": 783,
+                  "events": 154,
+                  "percent": 19.7
+                },
+                "comparator": {
+                  "text": "58 (14,9)",
+                  "n": 389,
+                  "events": 58,
+                  "percent": 14.9
+                },
+                "effect": {
+                  "text": "1,32 [1,00; 1,74] 0,047",
+                  "measure": "RR",
+                  "estimate": 1.32,
+                  "p_operator": "=",
+                  "p_value": 0.047,
+                  "ci95": [
+                    1.0,
+                    1.74
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "INJURY_SAE",
+          "label": "Serious injury, poisoning and procedural complications",
+          "section": "safety",
+          "source_term": "Verletzung, Vergiftung und durch Eingriffe bedingte Komplikationen (SOC, SUE)",
+          "definition": "Patients with at least one event for serious injury, poisoning and procedural complications.",
+          "analyses": [
+            {
+              "id": "GBA_INJURY_SAE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 7], Verletzung, Vergiftung und durch Eingriffe bedingte Komplikationen (SOC, SUE)",
+              "population": "KEYNOTE-522 randomised population (safety population)",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Patients with at least one event for serious injury, poisoning and procedural complications.",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG asymptotic relative risk interval and unconditional exact CSZ test.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "23 (2,9)",
+                  "n": 783,
+                  "events": 23,
+                  "percent": 2.9
+                },
+                "comparator": {
+                  "text": "4 (1,0)",
+                  "n": 389,
+                  "events": 4,
+                  "percent": 1.0
+                },
+                "effect": {
+                  "text": "2,86 [0,99; 8,20] 0,041",
+                  "measure": "RR",
+                  "estimate": 2.86,
+                  "p_operator": "=",
+                  "p_value": 0.041,
+                  "ci95": [
+                    0.99,
+                    8.2
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "ENDO",
+          "label": "Severe endocrine disorders",
+          "section": "safety",
+          "source_term": "Endokrine Erkrankungen",
+          "definition": "Patients with at least one event for severe endocrine disorders. Severe events are CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "id": "GBA_ENDO",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 7], Endokrine Erkrankungen",
+              "population": "KEYNOTE-522 randomised population (safety population)",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Patients with at least one event for severe endocrine disorders. Severe events are CTCAE grade ≥3.",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG asymptotic relative risk interval and unconditional exact CSZ test.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "25 (3,2)",
+                  "n": 783,
+                  "events": 25,
+                  "percent": 3.2
+                },
+                "comparator": {
+                  "text": "0 (0)",
+                  "n": 389,
+                  "events": 0,
+                  "percent": 0.0
+                },
+                "effect": {
+                  "text": "25,37 [1,55; 415,62] < 0,001",
+                  "measure": "RR",
+                  "estimate": 25.37,
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "ci95": [
+                    1.55,
+                    415.62
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "GI_SEVERE",
+          "label": "Severe gastrointestinal disorders",
+          "section": "safety",
+          "source_term": "Erkrankungen des Gastrointestinal- trakts (SOC, schwere UEh)",
+          "definition": "Patients with at least one event for severe gastrointestinal disorders. Severe events are CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "id": "GBA_GI_SEVERE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [7, 7], Erkrankungen des Gastrointestinal- trakts (SOC, schwere UEh)",
+              "population": "KEYNOTE-522 randomised population (safety population)",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Patients with at least one event for severe gastrointestinal disorders. Severe events are CTCAE grade ≥3.",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG asymptotic relative risk interval and unconditional exact CSZ test.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "92 (11,7)",
+                  "n": 783,
+                  "events": 92,
+                  "percent": 11.7
+                },
+                "comparator": {
+                  "text": "28 (7,2)",
+                  "n": 389,
+                  "events": 28,
+                  "percent": 7.2
+                },
+                "effect": {
+                  "text": "1,63 [1,09; 2,45] 0,016",
+                  "measure": "RR",
+                  "estimate": 1.63,
+                  "p_operator": "=",
+                  "p_value": 0.016,
+                  "ci95": [
+                    1.09,
+                    2.45
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "GENERAL",
+          "label": "Severe general disorders and administration site conditions",
+          "section": "safety",
+          "source_term": "Allgemeine Erkrankungen und Beschwerden am Verabreichungs- ort (SOC, schwere UEh)",
+          "definition": "Patients with at least one event for severe general disorders and administration site conditions. Severe events are CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "id": "GBA_GENERAL",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [7, 7], Allgemeine Erkrankungen und Beschwerden am Verabreichungs- ort (SOC, schwere UEh)",
+              "population": "KEYNOTE-522 randomised population (safety population)",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Patients with at least one event for severe general disorders and administration site conditions. Severe events are CTCAE grade ≥3.",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG asymptotic relative risk interval and unconditional exact CSZ test.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "90 (11,5)",
+                  "n": 783,
+                  "events": 90,
+                  "percent": 11.5
+                },
+                "comparator": {
+                  "text": "24 (6,2)",
+                  "n": 389,
+                  "events": 24,
+                  "percent": 6.2
+                },
+                "effect": {
+                  "text": "1,86 [1,21; 2,87] 0,004",
+                  "measure": "RR",
+                  "estimate": 1.86,
+                  "p_operator": "=",
+                  "p_value": 0.004,
+                  "ci95": [
+                    1.21,
+                    2.87
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "LIVER",
+          "label": "Severe hepatobiliary disorders",
+          "section": "safety",
+          "source_term": "Leber- und Gallenerkrank- ungen (SOC, schwere UEh)",
+          "definition": "Patients with at least one event for severe hepatobiliary disorders. Severe events are CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "id": "GBA_LIVER",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [7, 7], Leber- und Gallenerkrank- ungen (SOC, schwere UEh)",
+              "population": "KEYNOTE-522 randomised population (safety population)",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Patients with at least one event for severe hepatobiliary disorders. Severe events are CTCAE grade ≥3.",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG asymptotic relative risk interval and unconditional exact CSZ test.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "24 (3,1)",
+                  "n": 783,
+                  "events": 24,
+                  "percent": 3.1
+                },
+                "comparator": {
+                  "text": "2 (0,5)",
+                  "n": 389,
+                  "events": 2,
+                  "percent": 0.5
+                },
+                "effect": {
+                  "text": "5,96 [1,42; 25,10] 0,005",
+                  "measure": "RR",
+                  "estimate": 5.96,
+                  "p_operator": "=",
+                  "p_value": 0.005,
+                  "ci95": [
+                    1.42,
+                    25.1
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "SKIN_SEVERE",
+          "label": "Severe skin and subcutaneous disorders",
+          "section": "safety",
+          "source_term": "Erkrankungen der Haut und des Unterhautzell- gewebes (SOC, schwere UEh)",
+          "definition": "Patients with at least one event for severe skin and subcutaneous disorders. Severe events are CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "id": "GBA_SKIN_SEVERE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [7, 7], Erkrankungen der Haut und des Unterhautzell- gewebes (SOC, schwere UEh)",
+              "population": "KEYNOTE-522 randomised population (safety population)",
+              "intervention": "Pembrolizumab with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then adjuvant pembrolizumab",
+              "comparator": "Placebo with paclitaxel and carboplatin followed by doxorubicin or epirubicin with cyclophosphamide before surgery, then placebo",
+              "measurement": "Patients with at least one event for severe skin and subcutaneous disorders. Severe events are CTCAE grade ≥3.",
+              "data_cutoff": "2021-03-23",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG asymptotic relative risk interval and unconditional exact CSZ test.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1108-01"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "49 (6,3)",
+                  "n": 783,
+                  "events": 49,
+                  "percent": 6.3
+                },
+                "comparator": {
+                  "text": "3 (0,8)",
+                  "n": 389,
+                  "events": 3,
+                  "percent": 0.8
+                },
+                "effect": {
+                  "text": "8,11 [2,55; 25,87] < 0,001",
+                  "measure": "RR",
+                  "estimate": 8.11,
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "ci95": [
+                    2.55,
+                    25.87
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Treatment-related deaths",
+              "intervention": "Neoadjuvant pembrolizumab plus chemotherapy then adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant placebo plus chemotherapy then adjuvant placebo",
+              "population": "Safety analysis across all treatment phases",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "events": 3,
+                  "percent": 0.4
+                },
+                "comparator": {
+                  "events": 1,
+                  "percent": 0.3
+                }
+              },
+              "id": "PUB-108-108-04",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/32101663/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "First interim report. Median follow-up for event-free survival was 15.5 months."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03036488",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2024-10-01-D-1108-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-03-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab in Kombination mit Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "period": "Neoadjuvant",
+            "context_de": "Neoadjuvante Therapie: Pembrolizumab in Kombination mit Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "amount": 41406.88,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 4888.56,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Carboplatin",
+                "low": 1268.44,
+                "high": 1316.04,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Doxorubicin",
+                "amount": 1281.12,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Cyclophosphamid",
+                "amount": 115.01,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid"
+              }
+            ],
+            "amount": 50276.05
+          },
+          {
+            "name": "Pembrolizumab in Kombination mit Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "period": "Neoadjuvant",
+            "context_de": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "amount": 41406.88,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 4888.56,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Carboplatin",
+                "low": 1268.44,
+                "high": 1316.04,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Epirubicin",
+                "amount": 1874.28,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Cyclophosphamid",
+                "amount": 115.01,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid"
+              }
+            ],
+            "amount": 50869.21
+          },
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "period": "Adjuvant",
+            "context_de": "Adjuvante Therapie: Pembrolizumab Monotherapie",
+            "low": 46582.74,
+            "high": 51758.6
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "period": "Neoadjuvant",
+            "context_de": "Eine individualisierte Taxan- und Anthrazyklin-basierte neoadjuvante Chemotherapie unter Auswahl von: Cyclophosphamid, Docetaxel, Doxorubicin, Epirubicin, Paclitaxel, Carboplatin gefolgt von beobachtendem Abwarten nach Operation. Neoadjuvante Therapie: Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid",
+            "components": [
+              {
+                "name": "Paclitaxel",
+                "amount": 4888.56,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Carboplatin",
+                "low": 1268.44,
+                "high": 1316.04,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Doxorubicin",
+                "amount": 1281.12,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Cyclophosphamid",
+                "amount": 115.01,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid"
+              }
+            ],
+            "amount": 8869.17
+          },
+          {
+            "name": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "period": "Neoadjuvant",
+            "components": [
+              {
+                "name": "Paclitaxel",
+                "amount": 4888.56,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Carboplatin",
+                "low": 1268.44,
+                "high": 1316.04,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Epirubicin",
+                "amount": 1874.28,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Cyclophosphamid",
+                "amount": 115.01,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid"
+              }
+            ],
+            "amount": 9462.33
+          },
+          {
+            "name": "Docetaxel in Kombination mit Doxorubicin und Cyclophosphamid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "period": "Neoadjuvant",
+            "components": [
+              {
+                "name": "Doxorubicin",
+                "amount": 5102.28,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Docetaxel in Kombination mit Doxorubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Cyclophosphamid",
+                "amount": 401.25,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Docetaxel in Kombination mit Doxorubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Docetaxel",
+                "amount": 12311.28,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Docetaxel in Kombination mit Doxorubicin und Cyclophosphamid"
+              }
+            ],
+            "amount": 17814.81
+          },
+          {
+            "name": "Beobachtendes Abwarten",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "period": "Adjuvant",
+            "context_de": "Adjuvante Therapie:"
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2024-10-01-D-1108-01"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-03-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "period": "Neoadjuvant",
+            "context_de": "Neoadjuvante Therapie: Pembrolizumab in Kombination mit einer anderen als die in der Zulassungsstudie genannte Chemotherapie",
+            "amount": 41406.88
+          },
+          {
+            "name": "andere Chemotherapie",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "note": "The G-BA could not quantify this cost.",
+            "period": "Neoadjuvant"
+          },
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "period": "Adjuvant",
+            "context_de": "Adjuvante Therapie: Pembrolizumab Monotherapie",
+            "low": 46582.74,
+            "high": 51758.6
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "period": "Neoadjuvant",
+            "context_de": "Eine individualisierte Taxan- und Anthrazyklin-basierte neoadjuvante Chemotherapie unter Auswahl von: Cyclophosphamid, Docetaxel, Doxorubicin, Epirubicin, Paclitaxel, Carboplatin gefolgt von beobachtendem Abwarten nach Operation. Neoadjuvante Therapie: Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid",
+            "components": [
+              {
+                "name": "Paclitaxel",
+                "amount": 4888.56,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Carboplatin",
+                "low": 1268.44,
+                "high": 1316.04,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Doxorubicin",
+                "amount": 1281.12,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Cyclophosphamid",
+                "amount": 115.01,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Doxorubicin und Cyclophosphamid"
+              }
+            ],
+            "amount": 8869.17
+          },
+          {
+            "name": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "period": "Neoadjuvant",
+            "components": [
+              {
+                "name": "Paclitaxel",
+                "amount": 4888.56,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Carboplatin",
+                "low": 1268.44,
+                "high": 1316.04,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Epirubicin",
+                "amount": 1874.28,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Cyclophosphamid",
+                "amount": 115.01,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Paclitaxel und Carboplatin gefolgt von Epirubicin und Cyclophosphamid"
+              }
+            ],
+            "amount": 9462.33
+          },
+          {
+            "name": "Docetaxel in Kombination mit Doxorubicin und Cyclophosphamid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "period": "Neoadjuvant",
+            "components": [
+              {
+                "name": "Doxorubicin",
+                "amount": 5102.28,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Docetaxel in Kombination mit Doxorubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Cyclophosphamid",
+                "amount": 401.25,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Docetaxel in Kombination mit Doxorubicin und Cyclophosphamid"
+              },
+              {
+                "name": "Docetaxel",
+                "amount": 12311.28,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "context_de": "Docetaxel in Kombination mit Doxorubicin und Cyclophosphamid"
+              }
+            ],
+            "amount": 17814.81
+          },
+          {
+            "name": "Beobachtendes Abwarten",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "period": "Adjuvant",
+            "context_de": "Adjuvante Therapie:"
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            12,
+            13
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2024-10-01-D-1108-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2024-10-01-D-1108-CL1",
+      "action": "audit",
+      "issue": "Result table discrepancy",
+      "note": "For serious blood disorders and serious injury, poisoning or procedural complications, reported risk ratio intervals touch or include unity while p-values are below 0.05.",
+      "handling": "Retain both as printed. The decision uses different methods for intervals and tests, and the G-BA explicitly considered both harms.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/endpoints"
+      ],
+      "category": "source_variation"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2024-10-01-D-1108-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2024-10-01-D-1108-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1131/",
+      "sha256": "3a58124b2247cc08a8d88df35ca0da94fff3c47d19e5db89cfe48dbcdd23ca3c"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7116/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_BAnz.pdf",
+      "sha256": "b2e74c139071362b745bd7f8291651322af3fc3368b02e675cfb00b24879a64f",
+      "pages": 15
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11312/2025-03-20_AM-RL-XII_Pembrolizumab_D-1108_TrG.pdf",
+      "sha256": "7c6dfc9941c22c4d91cbb728a52874063cd83a113853630d2f7a67bb0f67d52e",
+      "pages": 32
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32101663/",
+      "sha256": "d9a4826ca9f1fbe3fea5c5a26ac0e0d6c5f96e3927cd1c8de110aff1953132b7",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

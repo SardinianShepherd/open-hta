@@ -1,0 +1,4528 @@
+{
+  "record_id": "DE-GBA-2023-04-01-D-920",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Imfinzi",
+    "indication": "Adults receiving first-line treatment for unresectable or metastatic biliary tract cancer.",
+    "patient_groups": 1,
+    "added_benefit": "minor",
+    "certainty": "indication",
+    "source_inconsistencies": 2,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Durvalumab",
+    "metadata_source": "procedure",
+    "brand": "Imfinzi",
+    "active_substance_de": "Durvalumab",
+    "company": "AstraZeneca GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Imfinzi in Kombination mit Gemcitabin und Cisplatin ist angezeigt bei Erwachsenen zur Erstlinienbehandlung nicht resezierbarer oder metastasierter biliärer Tumore (BTC).",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2022-12-16",
+    "indication_extension_date": "2022-12-16",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Biliary tract cancer",
+    "regimen": "Durvalumab with gemcitabine and cisplatin",
+    "biomarker": null,
+    "stage": "Unresectable or metastatic",
+    "prior_therapy_condition": "First line",
+    "population": "Adults receiving first-line treatment for unresectable or metastatic biliary tract cancer."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-04-01-D-920",
+    "procedure_start": "2023-04-01",
+    "decision_date": "2023-10-05",
+    "decision_url": "https://www.g-ba.de/beschluesse/6200/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit conclusion for this population.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults receiving first-line treatment for unresectable or metastatic biliary tract cancer.",
+    "group_ids": [
+      "DE-GBA-2023-04-01-D-920-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2023-04-01-D-920-01",
+      "label": "a",
+      "population": "Adults receiving first-line treatment for unresectable or metastatic biliary tract cancer.",
+      "population_de": "Erwachsene mit nicht resezierbaren oder metastasierten biliären Tumoren (BTC); Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "amount": 1800,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Cisplatin in Kombination mit Gemcitabin (vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie)",
+          "name_de": "Cisplatin in Kombination mit Gemcitabin (vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "TOPAZ-1"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "TOPAZ-1 pooled the global and China extension cohorts for the G-BA assessment.",
+      "hta_conclusion": {
+        "extent": "minor",
+        "certainty_grade": "indication",
+        "rating_de": "Hinweis auf einen geringen Zusatznutzen",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Cisplatin plus gemcitabine"
+      },
+      "decision_basis": "The G-BA found an indication of minor added benefit for durvalumab plus cisplatin and gemcitabine compared with the two chemotherapy drugs alone. Longer survival drove the rating. Specific adverse effects and drainage difficulties did not change the overall assessments of morbidity or harms. The G-BA judged study and outcome bias low.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_OS_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited the median survival gain of 1.7 months.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "PFS",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_PFS_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA disagreed internally about the patient relevance of progression based on imaging. The result did not alter the rating.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_SYM",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_C30_SYM_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in fatigue.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_SYM",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_C30_SYM_2"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in nausea and vomiting.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_SYM",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_C30_SYM_3"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in pain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_SYM",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_C30_SYM_4"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in dyspnoea.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_SYM",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_C30_SYM_5"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in insomnia.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_SYM",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_C30_SYM_6"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in appetite loss.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_SYM",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_C30_SYM_7"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in constipation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_SYM",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_C30_SYM_8"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in diarrhoea.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BIL_SYM",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_BIL_SYM_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in pain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BIL_SYM",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_BIL_SYM_2"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in fatigue.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BIL_SYM",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_BIL_SYM_3"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in jaundice.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BIL_SYM",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_BIL_SYM_4"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in difficulty eating.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BIL_SYM",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_BIL_SYM_5"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in treatment side effects.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BIL_SYM",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_BIL_SYM_6"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA noted earlier drainage difficulties despite a neutral overall morbidity assessment.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "PGIS",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_PGIS_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in PGIS deterioration.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_EQ_5D_VAS_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in health status deterioration.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_FUNC",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_C30_FUNC_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in global health.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_FUNC",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_C30_FUNC_2"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in physical function.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_FUNC",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_C30_FUNC_3"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in role function.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_FUNC",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_C30_FUNC_4"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in emotional function.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_FUNC",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_C30_FUNC_5"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in cognitive function.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_FUNC",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_C30_FUNC_6"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in social function.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BIL_QOL",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_BIL_QOL_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in anxiety.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BIL_QOL",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_BIL_QOL_2"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA identified no relevant difference in concern about weight loss.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA presented total adverse events for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_SAE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_SEVERE_AE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in severe adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_AE_STOP_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in discontinuation due to adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "IMMUNE_ORIGINAL",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_IMMUNE_ORIGINAL_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The G-BA used revised pooled data because extra liver, biliary and cytopenia queries could include events unrelated to immune mechanisms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "IMMUNE_SAE",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_IMMUNE_SAE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in serious immune-mediated events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "IMMUNE_SEVERE",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_IMMUNE_SEVERE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in grade ≥3 immune-mediated events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SKIN_AE",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_SKIN_AE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified more cases of skin and subcutaneous tissue disorders with durvalumab.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "FEVER_SAE",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_FEVER_SAE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified more cases of serious fever with durvalumab.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "ANAEMIA_SAE",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_ANAEMIA_SAE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified more cases of serious anaemia with durvalumab.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "CHOLANGITIS_SEVERE",
+          "evidence_id": "TOPAZ-1",
+          "analysis_ids": [
+            "GBA_TOPAZ_1_CHOLANGITIS_SEVERE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified more cases of severe cholangitis with durvalumab.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "The survival gain was small and other outcome categories showed no relevant overall differences."
+        ],
+        "limitations": [
+          "The G-BA assessed pooled cohorts at different cutoff dates and required revised immune-mediated event analyses."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall survival (OS)",
+            "text": "Median survival increased from 10.9 to 12.6 months. The G-BA considered this a small gain. Risk of bias was low in this double-blind trial, including for survival.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Progression-free survival (PFS)",
+            "text": "The hazard ratio favoured treatment. A change on a scan can precede symptoms, and the study counted death separately in overall survival. Members of the G-BA differed on the relevance of this composite to patients. It did not change the rating.",
+            "endpoint_codes": [
+              "PFS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Symptoms and general health",
+            "text": "Drainage difficulties on the QLQ-BIL21 worsened earlier with durvalumab. No other symptom scale, global symptom severity (PGIS) or EQ-5D visual analogue scale result showed a relevant difference. The G-BA judged morbidity neutral overall.",
+            "endpoint_codes": [
+              "C30_SYM",
+              "BIL_SYM",
+              "PGIS",
+              "EQ_5D_VAS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  8,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Health-related quality of life",
+            "text": "No relevant difference in time to deterioration was found on the QLQ-C30 global health and functioning scales or the biliary module measures of anxiety and worry about weight loss.",
+            "endpoint_codes": [
+              "C30_FUNC",
+              "BIL_QOL"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  6,
+                  8,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "The G-BA found no significant differences in serious events, grade ≥3 events or discontinuations due to toxicity. The overall safety assessment was neutral despite individual disadvantages.",
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Specific safety concerns",
+            "text": "Skin disorders, serious fever, serious anaemia and severe cholangitis were more frequent with durvalumab. The G-BA used revised pooled analyses excluding additional diagnostic queries that could mix other events with immune toxicity. Serious and grade ≥3 immune-mediated events showed no significant difference.",
+            "endpoint_codes": [
+              "IMMUNE_ORIGINAL",
+              "IMMUNE_SAE",
+              "IMMUNE_SEVERE",
+              "SKIN_AE",
+              "FEVER_SAE",
+              "ANAEMIA_SAE",
+              "CHOLANGITIS_SEVERE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          3,
+          6
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "- Cisplatin in Kombination mit Gemcitabin (vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "TOPAZ-1",
+      "role": "Pivotal study",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "810 adults with unresectable or metastatic biliary tract cancer.",
+        "eligibility": "No previous systemic treatment of advanced disease. At least six months since any prior curative radiotherapy or chemotherapy.",
+        "interventions": [
+          "Durvalumab plus cisplatin and gemcitabine"
+        ],
+        "trial_control_arms": [
+          "Placebo plus cisplatin and gemcitabine"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          },
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              8
+            ]
+          }
+        ],
+        "allocation": "1:1 stratified by disease status and primary site. Global cohort 341 vs 344. China extension 64 vs 61.",
+        "treatment": "Up to eight three-week chemotherapy cycles followed by durvalumab or placebo every four weeks.",
+        "methods": "Stratified Cox models and log-rank tests for time-to-event endpoints. Unconditional exact tests for safety."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38319896/",
+        "doi": "10.1056/evidoa2200015",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "38319896"
+      },
+      "primary_endpoints": [
+        "OS"
+      ],
+      "secondary_endpoints": [
+        "PFS",
+        "HRQOL",
+        "AE"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB32_OS_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38319896/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract",
+              "population": "TOPAZ-1 randomised population with advanced biliary tract cancer",
+              "intervention": "Durvalumab with gemcitabine and cisplatin",
+              "comparator": "Placebo with gemcitabine and cisplatin",
+              "measurement": "Time to death and observed deaths at data cutoff",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 341,
+                  "events": 198,
+                  "percent": 58.1
+                },
+                "comparator": {
+                  "n": 344,
+                  "events": 226,
+                  "percent": 65.7
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.66,
+                    0.97
+                  ],
+                  "p_value": 0.021,
+                  "p_operator": "=",
+                  "estimate": 0.8
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB32_OS_2",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38319896/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract",
+              "population": "TOPAZ-1 randomised population with advanced biliary tract cancer",
+              "intervention": "Durvalumab with gemcitabine and cisplatin",
+              "comparator": "Placebo with gemcitabine and cisplatin",
+              "measurement": "Estimated survival at 24 months",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 24.9,
+                  "ci95": [
+                    17.9,
+                    32.5
+                  ]
+                },
+                "comparator": {
+                  "percent": 10.4,
+                  "ci95": [
+                    4.7,
+                    18.8
+                  ]
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2022-02-25, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2022-02-25",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_OS_1",
+              "source": "decision",
+              "source_endpoint": "Gesamtüberleben",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Gesamtüberleben",
+              "measurement": "Time to death from any cause.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 290,
+                  "percent": 71.6,
+                  "median": 12.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.1,
+                    13.6
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 327,
+                  "percent": 80.7,
+                  "median": 10.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    9.7,
+                    11.7
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.77,
+                  "ci95": [
+                    0.66,
+                    0.9
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "absolute_difference_months": 1.7
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB32_PFS_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38319896/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract",
+              "population": "TOPAZ-1 randomised population with advanced biliary tract cancer",
+              "intervention": "Durvalumab with gemcitabine and cisplatin",
+              "comparator": "Placebo with gemcitabine and cisplatin",
+              "measurement": "Time to progression or death",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.63,
+                    0.89
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "=",
+                  "estimate": 0.75
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_PFS_1",
+              "source": "decision",
+              "source_endpoint": "Progressionsfreies Überleben",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Progressionsfreies Überleben",
+              "measurement": "Investigator-assessed progression or death.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 325,
+                  "percent": 80.2,
+                  "median": 7.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.4,
+                    7.4
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 344,
+                  "percent": 84.9,
+                  "median": 5.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.4,
+                    5.9
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.76,
+                  "ci95": [
+                    0.65,
+                    0.88
+                  ],
+                  "p_value": 0.0005,
+                  "p_operator": "=",
+                  "absolute_difference_months": 1.5
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "C30_SYM",
+          "label": "Disease symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_C30_SYM_1",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30, fatigue. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 183,
+                  "percent": 45.2,
+                  "median": 1.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.4,
+                    2.1
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 188,
+                  "percent": 46.4,
+                  "median": 1.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.4,
+                    2.2
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.02,
+                  "ci95": [
+                    0.83,
+                    1.26
+                  ],
+                  "p_value": 0.824,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=4"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_C30_SYM_2",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30, nausea and vomiting. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 168,
+                  "percent": 41.5,
+                  "median": 2.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.6,
+                    2.8
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 164,
+                  "percent": 40.5,
+                  "median": 2.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.1,
+                    3.6
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.07,
+                  "ci95": [
+                    0.86,
+                    1.32
+                  ],
+                  "p_value": 0.641,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=4"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_C30_SYM_3",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30, pain. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 147,
+                  "percent": 36.6,
+                  "median": 3.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.9,
+                    4.9
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 144,
+                  "percent": 35.6,
+                  "median": 4.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.5,
+                    6.2
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.11,
+                  "ci95": [
+                    0.88,
+                    1.39
+                  ],
+                  "p_value": 0.378,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=5"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_C30_SYM_4",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30, dyspnoea. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 123,
+                  "percent": 30.4,
+                  "median": 4.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.5,
+                    8.7
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 121,
+                  "percent": 29.9,
+                  "median": 5.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.5,
+                    9.8
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.04,
+                  "ci95": [
+                    0.81,
+                    1.34
+                  ],
+                  "p_value": 0.815,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=5"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_C30_SYM_5",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30, insomnia. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 124,
+                  "percent": 30.6,
+                  "median": 5.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.2,
+                    6.7
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 121,
+                  "percent": 29.9,
+                  "median": 5.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.7,
+                    9.4
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.0,
+                  "ci95": [
+                    0.78,
+                    1.29
+                  ],
+                  "p_value": 0.853,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=5"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_C30_SYM_6",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30, appetite loss. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 142,
+                  "percent": 35.1,
+                  "median": 3.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.9,
+                    5.1
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 145,
+                  "percent": 35.8,
+                  "median": 3.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.4,
+                    5.6
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.97,
+                  "ci95": [
+                    0.77,
+                    1.22
+                  ],
+                  "p_value": 0.759,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=5"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_C30_SYM_7",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30, constipation. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 135,
+                  "percent": 33.3,
+                  "median": 4.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.2,
+                    9.2
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 139,
+                  "percent": 34.3,
+                  "median": 3.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.5,
+                    9.2
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.97,
+                  "ci95": [
+                    0.76,
+                    1.23
+                  ],
+                  "p_value": 0.711,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=5"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_C30_SYM_8",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30, diarrhoea. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 81,
+                  "percent": 20.0,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 84,
+                  "percent": 20.7,
+                  "median": 11.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    9.2,
+                    null
+                  ],
+                  "reported_median_ci95": [
+                    9.2,
+                    "Not calculable"
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.95,
+                  "ci95": [
+                    0.7,
+                    1.29
+                  ],
+                  "p_value": 0.899,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "EORTC QLQ-C30",
+          "definition": "EORTC QLQ-C30, fatigue. Time to first deterioration of ≥10 points from baseline."
+        },
+        {
+          "code": "BIL_SYM",
+          "label": "Biliary cancer symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_BIL_SYM_1",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-BIL21",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EORTC QLQ-BIL21",
+              "measurement": "EORTC QLQ-BIL21, pain. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 86,
+                  "percent": 21.2,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 92,
+                  "percent": 22.7,
+                  "median": 8.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.6,
+                    null
+                  ],
+                  "reported_median_ci95": [
+                    6.6,
+                    "Not calculable"
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.98,
+                  "ci95": [
+                    0.73,
+                    1.32
+                  ],
+                  "p_value": 0.885,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=5"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_BIL_SYM_2",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-BIL21",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EORTC QLQ-BIL21",
+              "measurement": "EORTC QLQ-BIL21, fatigue. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 165,
+                  "percent": 40.7,
+                  "median": 1.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.4,
+                    2.1
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 166,
+                  "percent": 41.0,
+                  "median": 2.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.5,
+                    2.9
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.16,
+                  "ci95": [
+                    0.93,
+                    1.44
+                  ],
+                  "p_value": 0.188,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=5"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_BIL_SYM_3",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-BIL21",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EORTC QLQ-BIL21",
+              "measurement": "EORTC QLQ-BIL21, jaundice. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 119,
+                  "percent": 29.4,
+                  "median": 5.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.6,
+                    7.5
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 123,
+                  "percent": 30.4,
+                  "median": 4.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.9,
+                    7.5
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.98,
+                  "ci95": [
+                    0.76,
+                    1.26
+                  ],
+                  "p_value": 0.913,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=5"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_BIL_SYM_4",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-BIL21",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EORTC QLQ-BIL21",
+              "measurement": "EORTC QLQ-BIL21, difficulty eating. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 133,
+                  "percent": 32.8,
+                  "median": 3.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.8,
+                    4.9
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 116,
+                  "percent": 28.6,
+                  "median": 5.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.9,
+                    9.2
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.22,
+                  "ci95": [
+                    0.95,
+                    1.57
+                  ],
+                  "p_value": 0.124,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=5"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_BIL_SYM_5",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-BIL21",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EORTC QLQ-BIL21",
+              "measurement": "EORTC QLQ-BIL21, treatment side effects. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 173,
+                  "percent": 42.7,
+                  "median": 1.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.4,
+                    2.1
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 172,
+                  "percent": 42.5,
+                  "median": 2.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.6,
+                    2.9
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.16,
+                  "ci95": [
+                    0.93,
+                    1.43
+                  ],
+                  "p_value": 0.236,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=5"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_BIL_SYM_6",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-BIL21",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, EORTC QLQ-BIL21",
+              "measurement": "EORTC QLQ-BIL21, drainage difficulties. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 49,
+                  "percent": 12.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 31,
+                  "percent": 7.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.67,
+                  "ci95": [
+                    1.07,
+                    2.65
+                  ],
+                  "p_value": 0.024,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "EORTC QLQ-BIL21",
+          "definition": "EORTC QLQ-BIL21, pain. Time to first deterioration of ≥10 points from baseline."
+        },
+        {
+          "code": "PGIS",
+          "label": "Patient global impression of severity",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_PGIS_1",
+              "source": "decision",
+              "source_endpoint": "PGIS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, PGIS",
+              "measurement": "Time to first worsening to 5 or 6 on the 0–6 severity scale.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 27,
+                  "percent": 6.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 19,
+                  "percent": 4.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.38,
+                  "ci95": [
+                    0.77,
+                    2.51
+                  ],
+                  "p_value": 0.316,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "PGIS",
+          "definition": "Time to first worsening to 5 or 6 on the 0–6 severity scale."
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_EQ_5D_VAS_1",
+              "source": "decision",
+              "source_endpoint": "EQ-5D VAS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, EQ-5D VAS",
+              "measurement": "Time to first deterioration of ≥15 points.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 104,
+                  "percent": 25.7,
+                  "median": 8.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.6,
+                    null
+                  ],
+                  "reported_median_ci95": [
+                    5.6,
+                    "Not calculable"
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 109,
+                  "percent": 26.9,
+                  "median": 7.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.8,
+                    10.2
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.9,
+                  "ci95": [
+                    0.69,
+                    1.18
+                  ],
+                  "p_value": 0.421,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "C30_FUNC",
+          "label": "Function and global health",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_C30_FUNC_1",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30, global health. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 145,
+                  "percent": 35.8,
+                  "median": 4.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.8,
+                    6.3
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 145,
+                  "percent": 35.8,
+                  "median": 4.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.4,
+                    6.7
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.96,
+                  "ci95": [
+                    0.76,
+                    1.21
+                  ],
+                  "p_value": 0.746,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=6"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_C30_FUNC_2",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30, physical function. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 141,
+                  "percent": 34.8,
+                  "median": 3.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.8,
+                    6.5
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 138,
+                  "percent": 34.1,
+                  "median": 4.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.2,
+                    6.5
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.02,
+                  "ci95": [
+                    0.8,
+                    1.29
+                  ],
+                  "p_value": 0.839,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=6"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_C30_FUNC_3",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30, role function. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 166,
+                  "percent": 41.0,
+                  "median": 2.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.1,
+                    2.9
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 171,
+                  "percent": 42.2,
+                  "median": 2.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.1,
+                    3.5
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.03,
+                  "ci95": [
+                    0.83,
+                    1.28
+                  ],
+                  "p_value": 0.74,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=6"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_C30_FUNC_4",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30, emotional function. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 100,
+                  "percent": 24.7,
+                  "median": 12.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.8,
+                    null
+                  ],
+                  "reported_median_ci95": [
+                    5.8,
+                    "Not calculable"
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 111,
+                  "percent": 27.4,
+                  "median": 6.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.3,
+                    null
+                  ],
+                  "reported_median_ci95": [
+                    4.3,
+                    "Not calculable"
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.85,
+                  "ci95": [
+                    0.65,
+                    1.11
+                  ],
+                  "p_value": 0.228,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=6"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_C30_FUNC_5",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30, cognitive function. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 158,
+                  "percent": 39.0,
+                  "median": 3.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.8,
+                    3.6
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 142,
+                  "percent": 35.1,
+                  "median": 3.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.8,
+                    5.4
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.12,
+                  "ci95": [
+                    0.89,
+                    1.41
+                  ],
+                  "p_value": 0.283,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=6"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_C30_FUNC_6",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30, social function. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 152,
+                  "percent": 37.5,
+                  "median": 3.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.1,
+                    4.5
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 142,
+                  "percent": 35.1,
+                  "median": 3.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.7,
+                    5.6
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.08,
+                  "ci95": [
+                    0.86,
+                    1.35
+                  ],
+                  "p_value": 0.45,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "EORTC QLQ-C30",
+          "definition": "EORTC QLQ-C30, global health. Time to first deterioration of ≥10 points from baseline."
+        },
+        {
+          "code": "BIL_QOL",
+          "label": "Biliary cancer quality of life",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_BIL_QOL_1",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-BIL21",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, EORTC QLQ-BIL21",
+              "measurement": "EORTC QLQ-BIL21, anxiety. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 91,
+                  "percent": 22.5,
+                  "median": 11.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.7,
+                    null
+                  ],
+                  "reported_median_ci95": [
+                    6.7,
+                    "Not calculable"
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 92,
+                  "percent": 22.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.96,
+                  "ci95": [
+                    0.71,
+                    1.28
+                  ],
+                  "p_value": 0.67,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=7"
+            },
+            {
+              "population": "Pooled global and China extension cohorts",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2021-08-11, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2021-08-11",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_BIL_QOL_2",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-BIL21",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, EORTC QLQ-BIL21",
+              "measurement": "EORTC QLQ-BIL21, concern about weight loss. Time to first deterioration of ≥10 points from baseline.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 405,
+                  "events": 97,
+                  "percent": 24.0,
+                  "median": 9.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.3,
+                    null
+                  ],
+                  "reported_median_ci95": [
+                    6.3,
+                    "Not calculable"
+                  ]
+                },
+                "comparator": {
+                  "n": 405,
+                  "events": 85,
+                  "percent": 21.0,
+                  "median": 17.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    9.2,
+                    null
+                  ],
+                  "reported_median_ci95": [
+                    9.2,
+                    "Not calculable"
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.22,
+                  "ci95": [
+                    0.91,
+                    1.64
+                  ],
+                  "p_value": 0.185,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "EORTC QLQ-BIL21",
+          "definition": "EORTC QLQ-BIL21, anxiety. Time to first deterioration of ≥10 points from baseline."
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts, safety population",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2022-02-25, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2022-02-25",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_AE_1",
+              "source": "decision",
+              "source_endpoint": "Unerwünschte Ereignisse gesamt",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, Unerwünschte Ereignisse gesamt",
+              "measurement": "Any adverse event.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 402,
+                  "events": 399,
+                  "percent": 99.3
+                },
+                "comparator": {
+                  "n": 403,
+                  "events": 399,
+                  "percent": 99
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts, safety population",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2022-02-25, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2022-02-25",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_SAE_1",
+              "source": "decision",
+              "source_endpoint": "Schwerwiegende unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, Schwerwiegende unerwünschte Ereignisse",
+              "measurement": "Serious adverse events.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 402,
+                  "events": 190,
+                  "percent": 47.3
+                },
+                "comparator": {
+                  "n": 403,
+                  "events": 171,
+                  "percent": 42.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.11,
+                  "ci95": [
+                    0.96,
+                    1.3
+                  ],
+                  "p_value": 0.212,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB32_SEVERE_AE_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38319896/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract",
+              "population": "Safety population",
+              "intervention": "Durvalumab with gemcitabine and cisplatin",
+              "comparator": "Placebo with gemcitabine and cisplatin",
+              "measurement": "Grade 3 or 4 adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 75.7
+                },
+                "comparator": {
+                  "percent": 77.8
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "population": "Pooled global and China extension cohorts, safety population",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2022-02-25, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2022-02-25",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_SEVERE_AE_1",
+              "source": "decision",
+              "source_endpoint": "Schwere unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, Schwere unerwünschte Ereignisse",
+              "measurement": "Severe adverse events (CTCAE grade ≥3).",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 402,
+                  "events": 313,
+                  "percent": 77.9
+                },
+                "comparator": {
+                  "n": 403,
+                  "events": 315,
+                  "percent": 78.2
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.98,
+                  "ci95": [
+                    0.7,
+                    1.39
+                  ],
+                  "p_value": 0.956,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts, safety population",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2022-02-25, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2022-02-25",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_AE_STOP_1",
+              "source": "decision",
+              "source_endpoint": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 7, Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "measurement": "Discontinuation due to adverse events.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 402,
+                  "events": 56,
+                  "percent": 13.9
+                },
+                "comparator": {
+                  "n": 403,
+                  "events": 57,
+                  "percent": 14.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1,
+                  "ci95": [
+                    0.93,
+                    1.07
+                  ],
+                  "p_value": 0.948,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "IMMUNE_ORIGINAL",
+          "label": "Original events of special interest",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts, safety population",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2022-02-25, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2022-02-25",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_IMMUNE_ORIGINAL_1",
+              "source": "decision",
+              "source_endpoint": "AESI",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 8, AESI",
+              "measurement": "Dossier analysis with additional standard MedDRA queries.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": null,
+              "gap_reason": "The G-BA used revised pooled data because extra liver, biliary and cytopenia queries could include events unrelated to immune mechanisms.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "AESI",
+          "definition": "Dossier analysis with additional standard MedDRA queries."
+        },
+        {
+          "code": "IMMUNE_SAE",
+          "label": "Serious immune-mediated events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts, safety population",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2022-02-25, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2022-02-25",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_IMMUNE_SAE_1",
+              "source": "decision",
+              "source_endpoint": "Immunvermittelte SUEs",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 8, Immunvermittelte SUEs",
+              "measurement": "Serious immune-mediated events. Pooled analysis excluding additional MedDRA queries.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 402,
+                  "events": 15,
+                  "percent": 3.7
+                },
+                "comparator": {
+                  "n": 403,
+                  "events": 14,
+                  "percent": 3.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.07,
+                  "ci95": [
+                    0.57,
+                    2.2
+                  ],
+                  "p_value": 0.902,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Immunvermittelte SUEs",
+          "definition": "Serious immune-mediated events. Pooled analysis excluding additional MedDRA queries."
+        },
+        {
+          "code": "IMMUNE_SEVERE",
+          "label": "Grade ≥3 immune-mediated events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts, safety population",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2022-02-25, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2022-02-25",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_IMMUNE_SEVERE_1",
+              "source": "decision",
+              "source_endpoint": "Immunvermittelte schwere UEs",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 8, Immunvermittelte schwere UEs",
+              "measurement": "Grade ≥3 immune-mediated events. Pooled analysis excluding additional MedDRA queries.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 402,
+                  "events": 15,
+                  "percent": 3.7
+                },
+                "comparator": {
+                  "n": 403,
+                  "events": 14,
+                  "percent": 3.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.07,
+                  "ci95": [
+                    0.57,
+                    2.2
+                  ],
+                  "p_value": 0.902,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Immunvermittelte schwere UEs",
+          "definition": "Grade ≥3 immune-mediated events. Pooled analysis excluding additional MedDRA queries."
+        },
+        {
+          "code": "SKIN_AE",
+          "label": "Skin and subcutaneous tissue disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts, safety population",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2022-02-25, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2022-02-25",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_SKIN_AE_1",
+              "source": "decision",
+              "source_endpoint": "Erkrankungen der Haut und des Unterhautgewebes",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 8, Erkrankungen der Haut und des Unterhautgewebes",
+              "measurement": "Skin and subcutaneous tissue disorders.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 402,
+                  "events": 158,
+                  "percent": 39.3
+                },
+                "comparator": {
+                  "n": 403,
+                  "events": 102,
+                  "percent": 25.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.55,
+                  "ci95": [
+                    1.26,
+                    1.91
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Erkrankungen der Haut und des Unterhautgewebes",
+          "definition": "Skin and subcutaneous tissue disorders."
+        },
+        {
+          "code": "FEVER_SAE",
+          "label": "Serious fever",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts, safety population",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2022-02-25, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2022-02-25",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_FEVER_SAE_1",
+              "source": "decision",
+              "source_endpoint": "Fieber",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 8, Fieber",
+              "measurement": "Serious fever.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 402,
+                  "events": 18,
+                  "percent": 3.7
+                },
+                "comparator": {
+                  "n": 403,
+                  "events": 8,
+                  "percent": 2
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.26,
+                  "ci95": [
+                    0.99,
+                    5.13
+                  ],
+                  "p_value": 0.048,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Fieber",
+          "definition": "Serious fever."
+        },
+        {
+          "code": "ANAEMIA_SAE",
+          "label": "Serious anaemia",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts, safety population",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2022-02-25, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2022-02-25",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_ANAEMIA_SAE_1",
+              "source": "decision",
+              "source_endpoint": "Anämie",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 8, Anämie",
+              "measurement": "Serious anaemia.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 402,
+                  "events": 14,
+                  "percent": 3.5
+                },
+                "comparator": {
+                  "n": 403,
+                  "events": 5,
+                  "percent": 1.2
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.81,
+                  "ci95": [
+                    1.02,
+                    7.72
+                  ],
+                  "p_value": 0.039,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Anämie",
+          "definition": "Serious anaemia."
+        },
+        {
+          "code": "CHOLANGITIS_SEVERE",
+          "label": "Severe cholangitis",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Pooled global and China extension cohorts, safety population",
+              "data_cutoff": null,
+              "intervention": "Durvalumab plus cisplatin and gemcitabine",
+              "comparator": "Placebo plus cisplatin and gemcitabine",
+              "analysis_type": "direct",
+              "cutoff_note": "Global cohort 2022-02-25, China extension 2022-10-14.",
+              "cohort_cutoffs": {
+                "global_cohort": "2022-02-25",
+                "china_extension": "2022-10-14"
+              },
+              "id": "GBA_TOPAZ_1_CHOLANGITIS_SEVERE_1",
+              "source": "decision",
+              "source_endpoint": "Cholangitis",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 8, Cholangitis",
+              "measurement": "Severe cholangitis. Pooled analysis excluding additional MedDRA queries.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-920-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 402,
+                  "events": 23,
+                  "percent": 5.7
+                },
+                "comparator": {
+                  "n": 403,
+                  "events": 11,
+                  "percent": 2.7
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.1,
+                  "ci95": [
+                    1.04,
+                    4.24
+                  ],
+                  "p_value": 0.039,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Cholangitis",
+          "definition": "Severe cholangitis. Pooled analysis excluding additional MedDRA queries."
+        },
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB32_ORR_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38319896/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract",
+              "population": "TOPAZ-1 randomised population with advanced biliary tract cancer",
+              "intervention": "Durvalumab with gemcitabine and cisplatin",
+              "comparator": "Placebo with gemcitabine and cisplatin",
+              "measurement": "Objective response",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 26.7
+                },
+                "comparator": {
+                  "percent": 18.7
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2023-04-01-D-920-01"
+      ],
+      "registry_id": "NCT03875235",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2023-09-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Durvalumab + Gemcitabin + Cisplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "context_de": "Durvalumab in Kombination mit Gemcitabin und Cisplatin",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 88147.35,
+                "context_de": "Durvalumab in Kombination mit Gemcitabin und Cisplatin"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 2936.8,
+                "context_de": "Durvalumab in Kombination mit Gemcitabin und Cisplatin"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 657.92,
+                "context_de": "Durvalumab in Kombination mit Gemcitabin und Cisplatin"
+              }
+            ],
+            "amount": 91742.07
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Gemcitabin + Cisplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "context_de": "Cisplatin in Kombination mit Gemcitabin (vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie)",
+            "components": [
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 2936.8,
+                "context_de": "Cisplatin in Kombination mit Gemcitabin (vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie)"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 657.92,
+                "context_de": "Cisplatin in Kombination mit Gemcitabin (vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie)"
+              }
+            ],
+            "amount": 3594.72
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2023-04-01-D-920-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2023-04-01-D-920-CL01",
+      "level": 2,
+      "category": "source_discrepancy",
+      "action": "warning",
+      "issue": "Pain and fever percentages",
+      "note": "For durvalumab the decision gives 147 of 405 (36.6%) for pain and 18 of 402 (3.7%) for serious fever. These percentages do not correspond to their counts.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/endpoints"
+      ],
+      "handling": "Retained the reported figures without recalculation. The fever CI and exact p-value also differ in significance because of the methods in footnote h."
+    },
+    {
+      "id": "DE-GBA-2023-04-01-D-920-CL02",
+      "level": 2,
+      "category": "source_discrepancy",
+      "action": "warning",
+      "issue": "Severe events and discontinuations",
+      "note": "The printed RRs and intervals for grade ≥3 events and discontinuations appear inconsistent with their respective arm counts.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/endpoints"
+      ],
+      "handling": "Retained the figures in the sequence shown in the decision and the G-BA judgement of no significant difference."
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2023-04-01-D-920-CL01",
+      "DE-GBA-2023-04-01-D-920-CL02"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2023-04-01-D-920-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2023-04-01-D-920-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/935/",
+      "sha256": "2c2086da959ee91cf859490b149ff979334d5240e706eff62c2c384a98671eb8"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6200/2023-10-05_AM-RL-XII_Durvalumab_D-920_BAnz.pdf",
+      "sha256": "437cb1501d5e8909a54bc4dcf0370cace9a08975ad587c1690f235f3166ffc7b",
+      "pages": 11
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9823/2023-10-05_AM-RL-XII_Durvalumab_D-920_TrG.pdf",
+      "sha256": "254729e87d29c224d6b6bbbc2fedcb132efd46d06822e12e29a65226beaa1320",
+      "pages": 22
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38319896/",
+      "sha256": "8d011d7bae3fb813d65122e32b31ac0f7e91f7d47fc2a6db09988a25c019fc03",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

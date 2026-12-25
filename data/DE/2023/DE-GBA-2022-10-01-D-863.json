@@ -1,0 +1,3080 @@
+{
+  "record_id": "DE-GBA-2022-10-01-D-863",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Nexpovio",
+    "indication": "Adults with multiple myeloma after at least one prior therapy",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Selinexor",
+    "metadata_source": "procedure",
+    "brand": "Nexpovio",
+    "active_substance_de": "Selinexor",
+    "company": "Stemline Therapeutics B.V."
+  },
+  "indication": {
+    "approved_wording_de": "Nexpovio ist in Kombination mit Bortezomib und Dexamethason für die Behandlung des Multiplen Myeloms bei erwachsenen Patienten indiziert, die zuvor mindestens eine Therapie erhalten haben.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2022-07-18",
+    "indication_extension_date": "2022-07-18",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Multiple myeloma",
+    "regimen": "Selinexor with bortezomib and dexamethasone",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": "At least one prior therapy",
+    "population": "Adults with multiple myeloma after at least one prior therapy"
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-10-01-D-863",
+    "procedure_start": "2022-10-01",
+    "decision_date": "2023-03-16",
+    "decision_url": "https://www.g-ba.de/beschluesse/5903/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit conclusion for this population.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      }
+    ],
+    "target_population": "Adults with multiple myeloma after at least one prior therapy",
+    "group_ids": [
+      "DE-GBA-2022-10-01-D-863-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2022-10-01-D-863-01",
+      "label": "a",
+      "population": "Adults with multiple myeloma after at least one prior therapy",
+      "population_de": "Erwachsene mit multiplem Myelom, die mindestens eine vorherige Therapie erhalten haben",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 4700,
+        "high": 7000,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Bortezomib in Kombination mit pegyliertem liposomalen Doxorubicin",
+          "name_de": "Bortezomib in Kombination mit pegyliertem liposomalen Doxorubicin",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Bortezomib in Kombination mit Dexamethason",
+          "name_de": "Bortezomib in Kombination mit Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Lenalidomid in Kombination mit Dexamethason",
+          "name_de": "Lenalidomid in Kombination mit Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/7"
+          ]
+        },
+        {
+          "name": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason",
+          "name_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/6"
+          ]
+        },
+        {
+          "name": "Carfilzomib in Kombination mit Lenalidomid und Dexamethason",
+          "name_de": "Carfilzomib in Kombination mit Lenalidomid und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Carfilzomib in Kombination mit Dexamethason",
+          "name_de": "Carfilzomib in Kombination mit Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Daratumumab in Kombination mit Lenalidomid und Dexamethason",
+          "name_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/4"
+          ]
+        },
+        {
+          "name": "Daratumumab in Kombination mit Bortezomib und Dexamethason",
+          "name_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/5"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "BOSTON"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA assessed the open-label BOSTON trial against one accepted regimen.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "comparator": "Bortezomib plus dexamethasone"
+      },
+      "decision_basis": "Added benefit of selinexor with bortezomib and dexamethasone was not proven. BOSTON showed more serious and severe adverse events without a clear survival gain. Switching and unequal questionnaire schedules limited interpretation. The G-BA judged that the harms did not warrant a finding of lesser benefit.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_OS"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant overall difference. Frequent early switching compromised interpretation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PFS",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_PFS"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA reported longer PFS as supplementary because progression was measured with laboratory tests and scans, without evidence of improvements in symptoms or daily functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SYM_C30",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_SYM_C30"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Different schedules gave controls more chances to report deterioration. No analysis aligned the number of assessments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "CIPN20",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_CIPN20"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Different schedules gave controls more chances to report deterioration. No analysis aligned the number of assessments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_EQ_5D_VAS"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Different schedules gave controls more chances to report deterioration. No analysis aligned the number of assessments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_HRQOL"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Different schedules gave controls more chances to report deterioration. No analysis aligned the number of assessments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_AE"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA included adverse events for descriptive context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_SAE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_SEVERE_AE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_AE_STOP"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in treatment discontinuation due to adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "G_GI",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_G_GI"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe gastrointestinal disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "G_CATARACT",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_G_CATARACT"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe cataract.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "CARDIAC",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_CARDIAC"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for cardiac disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "S_RESP",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_S_RESP"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for serious respiratory, thoracic and mediastinal disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "G_BLOOD",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_G_BLOOD"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe blood and lymphatic disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "G_INFECTION",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_G_INFECTION"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The table reports excess severe infections, but the G-BA did not single out this row in its written list of specific disadvantages.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "G_GENERAL",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_G_GENERAL"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe general disorders and administration site conditions.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "G_METABOLIC",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_G_METABOLIC"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe metabolic and nutritional disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "G_NEURO",
+          "evidence_id": "BOSTON",
+          "analysis_ids": [
+            "GBA_G_NEURO"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Unexplained differences in event coding between the clinical study report and the dossier.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "Early switching to selinexor affected survival comparisons.",
+          "The questionnaire schedules differed substantially by arm."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall survival (OS)",
+            "text": "There was no significant survival difference overall. The G-BA considered the estimate substantially biased because many controls switched early to a selinexor regimen. Effects differed by age, but that pattern did not recur in other patient-relevant outcomes.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "OS"
+            ]
+          },
+          {
+            "topic": "Progression-free survival (PFS)",
+            "text": "Median progression-free survival increased by 3.78 months. Laboratory tests, blood counts and imaging detected progression without measuring how patients felt. Death was also counted in overall survival. With no interpretable symptom or quality-of-life results to clarify the practical benefit, the G-BA gave the PFS difference no weight.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "PFS"
+            ]
+          },
+          {
+            "topic": "Patient-reported outcomes",
+            "text": "By week 21 the selinexor group had four scheduled assessments and controls had seven. The G-BA could not interpret changes in symptoms, neuropathy, health status or quality of life because patients had unequal opportunities to report problems. The sponsor did not supply analyses with matched assessment schedules.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "SYM_C30",
+              "CIPN20",
+              "EQ_5D_VAS",
+              "HRQOL"
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "Serious adverse events affected 55.9% versus 38.7% and grade 3 or higher events affected 86.7% versus 62.7%. The G-BA considered both disadvantages clinically important. Discontinuation rates did not differ significantly. Almost everyone reported an adverse event.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ]
+          },
+          {
+            "topic": "Specific safety concerns",
+            "text": "The G-BA identified more cardiac events, serious respiratory disorders and severe gastrointestinal disorders, cataracts, blood disorders, general disorders and metabolic disorders. The table also records more severe infections. Different coding methods for peripheral neuropathy in the dossier and trial report prevented interpretation of that outcome.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "G_GI",
+              "G_CATARACT",
+              "CARDIAC",
+              "S_RESP",
+              "G_BLOOD",
+              "G_INFECTION",
+              "G_GENERAL",
+              "G_METABOLIC",
+              "G_NEURO"
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "- Bortezomib in Kombination mit pegyliertem liposomalen Doxorubicin oder - Bortezomib in Kombination mit Dexamethason oder - Lenalidomid in Kombination mit Dexamethason oder - Elotuzumab in Kombination mit Lenalidomid und Dexamethason oder - Carfilzomib in Kombination mit Lenalidomid und Dexamethason oder - Carfilzomib in Kombination mit Dexamethason oder - Daratumumab in Kombination mit Lenalidomid und Dexamethason oder - Daratumumab in Kombination mit Bortezomib und Dexamethason",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "BOSTON",
+      "role": "Direct randomised comparison",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "Adults with multiple myeloma after at least one prior therapy and up to three prior therapies",
+        "eligibility": "Prior bortezomib had to end at least six months earlier and could not have been discontinued for grade ≥3 toxicity.",
+        "interventions": [
+          "Selinexor plus bortezomib and dexamethasone"
+        ],
+        "trial_control_arms": [
+          "Bortezomib plus dexamethasone"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "multicentre": true,
+        "timing": "Five-week cycles in the selinexor arm. Control cycles initially lasted three weeks and changed to five weeks after cycle eight. Switching was permitted.",
+        "randomised_n": 402,
+        "randomised_by_arm": [
+          {
+            "arm": "Selinexor plus bortezomib and dexamethasone",
+            "n": 195
+          },
+          {
+            "arm": "Bortezomib plus dexamethasone",
+            "n": 207
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/33189178/",
+        "doi": "10.1016/s0140-6736(20)32292-3",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "33189178",
+        "registry": "https://clinicaltrials.gov/study/NCT03110562"
+      },
+      "primary_endpoints": [
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "OS",
+        "HRQOL",
+        "AE"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "source_term": "Gesamtüberleben (Datenschnitt vom 22. März 2022)",
+          "definition": "Time from randomisation to death from any cause",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Deaths on study",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib and dexamethasone",
+              "population": "Randomized patients",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "events": 47,
+                  "percent": 24
+                },
+                "comparator": {
+                  "n": 207,
+                  "events": 62,
+                  "percent": 30
+                }
+              },
+              "id": "PUB-94-94-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33189178/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            },
+            {
+              "id": "GBA_OS",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4], Gesamtüberleben (Datenschnitt vom 22. März 2022)",
+              "population": "Adults with multiple myeloma after at least one prior therapy in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Time from randomisation to death from any cause",
+              "data_cutoff": "2022-03-22",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    10
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "text": "36,7 [31,7; n. b.] 74 (38,0)",
+                  "events": 74,
+                  "percent": 38.0,
+                  "median": 36.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    31.7,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "n": 207,
+                  "text": "n. e. [26,9; n. b.] 83 (40,1)",
+                  "events": 83,
+                  "percent": 40.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    26.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,93 [0,67; 1,27] 0,633",
+                  "estimate": 0.93,
+                  "ci95": [
+                    0.67,
+                    1.27
+                  ],
+                  "p_value": 0.633,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "source_term": "Progressionsfreies Überleben (PFS) (Datenschnitt vom 15. Februar 2021)b",
+          "definition": "Time to centrally assessed IMWG progression or death",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Median progression-free survival",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib and dexamethasone",
+              "population": "Randomized patients",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "unit": "months",
+                  "median": 13.93,
+                  "median_ci95_note": "Unreported bound was not estimable or not reached.",
+                  "median_ci95": [
+                    11.73,
+                    null
+                  ]
+                },
+                "comparator": {
+                  "n": 207,
+                  "unit": "months",
+                  "median": 9.46,
+                  "median_ci95": [
+                    8.11,
+                    10.78
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.7,
+                  "ci95": [
+                    0.53,
+                    0.93
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0075
+                }
+              },
+              "id": "PUB-94-94-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33189178/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            },
+            {
+              "id": "GBA_PFS",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 6], Progressionsfreies Überleben (PFS) (Datenschnitt vom 15. Februar 2021)b",
+              "population": "Adults with multiple myeloma after at least one prior therapy in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Time to centrally assessed IMWG progression or death",
+              "data_cutoff": "2021-02-15",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    11
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "text": "13,24 [11,73; 23,43] 92 (47,2)",
+                  "events": 92,
+                  "percent": 47.2,
+                  "median": 13.24,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.73,
+                    23.43
+                  ]
+                },
+                "comparator": {
+                  "n": 207,
+                  "text": "9,46 [8,11; 10,78] 137 (66,2)",
+                  "events": 137,
+                  "percent": 66.2,
+                  "median": 9.46,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.11,
+                    10.78
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,71 [0,54; 0,93] 0,0124 AD: + 3,78 Monate",
+                  "estimate": 0.71,
+                  "ci95": [
+                    0.54,
+                    0.93
+                  ],
+                  "p_value": 0.0124,
+                  "p_operator": "=",
+                  "absolute_difference": 3.78,
+                  "absolute_difference_unit": "months"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "SYM_C30",
+          "label": "Disease symptoms (EORTC QLQ-C30)",
+          "section": "pro",
+          "source_term": "EORTC QLQ-C30 (Symptomskalen)",
+          "definition": "Time to first deterioration of ≥15% of the scale range and weekly rate of change.",
+          "analyses": [
+            {
+              "id": "GBA_SYM_C30",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 4, EORTC QLQ-C30 (Symptomskalen)",
+              "population": "Adults with multiple myeloma after at least one prior therapy in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Time to first deterioration of ≥15% of the scale range and weekly rate of change.",
+              "data_cutoff": "2021-02-15",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Different schedules gave controls more chances to report deterioration. No analysis aligned the number of assessments.",
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "CIPN20",
+          "label": "Peripheral neuropathy symptoms (EORTC QLQ-CIPN20)",
+          "section": "pro",
+          "source_term": "EORTC QLQ-CIPN20",
+          "definition": "Time to first deterioration of ≥15% of the scale range and weekly rate of change.",
+          "analyses": [
+            {
+              "id": "GBA_CIPN20",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 4, EORTC QLQ-CIPN20",
+              "population": "Adults with multiple myeloma after at least one prior therapy in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Time to first deterioration of ≥15% of the scale range and weekly rate of change.",
+              "data_cutoff": "2021-02-15",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Different schedules gave controls more chances to report deterioration. No analysis aligned the number of assessments.",
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "source_term": "EQ-5D VAS",
+          "definition": "Time to first deterioration of ≥15% of the scale range and weekly rate of change.",
+          "analyses": [
+            {
+              "id": "GBA_EQ_5D_VAS",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 4, EQ-5D VAS",
+              "population": "Adults with multiple myeloma after at least one prior therapy in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Time to first deterioration of ≥15% of the scale range and weekly rate of change.",
+              "data_cutoff": "2021-02-15",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Different schedules gave controls more chances to report deterioration. No analysis aligned the number of assessments.",
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "HRQOL",
+          "label": "Global health status and quality of life",
+          "section": "pro",
+          "source_term": "EORTC QLQ-C30 (Funktionsskalen)",
+          "definition": "Time to first deterioration of ≥15% of the scale range and weekly rate of change.",
+          "analyses": [
+            {
+              "id": "GBA_HRQOL",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 4, EORTC QLQ-C30 (Funktionsskalen)",
+              "population": "Adults with multiple myeloma after at least one prior therapy in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Time to first deterioration of ≥15% of the scale range and weekly rate of change.",
+              "data_cutoff": "2021-02-15",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Different schedules gave controls more chances to report deterioration. No analysis aligned the number of assessments.",
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "source_term": "Unerwünschte Ereignisse (UE) gesamt",
+          "definition": "Patients with at least one event. Adverse events.",
+          "analyses": [
+            {
+              "id": "GBA_AE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 3, 6], Unerwünschte Ereignisse (UE) gesamt",
+              "population": "Treated patients in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Patients with at least one event. Adverse events.",
+              "data_cutoff": "2022-06-05",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "text": "– 194 (99,5)",
+                  "events": 194,
+                  "percent": 99.5
+                },
+                "comparator": {
+                  "n": 204,
+                  "text": "– 198 (97,1)",
+                  "events": 198,
+                  "percent": 97.1
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "source_term": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+          "definition": "Patients with at least one event. Serious adverse events.",
+          "analyses": [
+            {
+              "id": "GBA_SAE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 3, 6], Schwerwiegende unerwünschte Ereignisse (SUE)",
+              "population": "Treated patients in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Patients with at least one event. Serious adverse events.",
+              "data_cutoff": "2022-06-05",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG calculation of relative risk, 95% CI and p-value",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "text": "– 109 (55,9)",
+                  "events": 109,
+                  "percent": 55.9
+                },
+                "comparator": {
+                  "n": 204,
+                  "text": "– 79 (38,7)",
+                  "events": 79,
+                  "percent": 38.7
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "1,44 [1,17; 1,79] < 0,001",
+                  "estimate": 1.44,
+                  "ci95": [
+                    1.17,
+                    1.79
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "source_term": "Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)",
+          "definition": "Patients with at least one event. Severe adverse events of CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "id": "GBA_SEVERE_AE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 3, 6], Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)",
+              "population": "Treated patients in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Patients with at least one event. Severe adverse events of CTCAE grade ≥3.",
+              "data_cutoff": "2022-06-05",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG calculation of relative risk, 95% CI and p-value",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "text": "– 169 (86,7)",
+                  "events": 169,
+                  "percent": 86.7
+                },
+                "comparator": {
+                  "n": 204,
+                  "text": "– 128 (62,7)",
+                  "events": 128,
+                  "percent": 62.7
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "1,38 [1,23; 1,56] < 0,001",
+                  "estimate": 1.38,
+                  "ci95": [
+                    1.23,
+                    1.56
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "source_term": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+          "definition": "Patients with at least one event. Treatment discontinuation due to adverse events.",
+          "analyses": [
+            {
+              "id": "GBA_AE_STOP",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 3, 6], Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "population": "Treated patients in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Patients with at least one event. Treatment discontinuation due to adverse events.",
+              "data_cutoff": "2022-06-05",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG calculation of relative risk, 95% CI and p-value",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "text": "– 42 (21,5)",
+                  "events": 42,
+                  "percent": 21.5
+                },
+                "comparator": {
+                  "n": 204,
+                  "text": "– 35 (17,2)",
+                  "events": 35,
+                  "percent": 17.2
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "1,26 [0,84; 1,88] 0,275",
+                  "estimate": 1.26,
+                  "ci95": [
+                    0.84,
+                    1.88
+                  ],
+                  "p_value": 0.275,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "G_GI",
+          "label": "Severe gastrointestinal disorders",
+          "section": "safety",
+          "source_term": "Erkrankungen des Gastrointestinaltrakts (SOC, schwere UEs (CTCAE-Grad ≥ 3))",
+          "definition": "Patients with at least one event. Severe gastrointestinal disorders of CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "id": "GBA_G_GI",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 3, 6], Erkrankungen des Gastrointestinaltrakts (SOC, schwere UEs (CTCAE-Grad ≥ 3))",
+              "population": "Treated patients in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Patients with at least one event. Severe gastrointestinal disorders of CTCAE grade ≥3.",
+              "data_cutoff": "2022-06-05",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG calculation of relative risk, 95% CI and p-value",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "text": "– 35 (17,9)",
+                  "events": 35,
+                  "percent": 17.9
+                },
+                "comparator": {
+                  "n": 204,
+                  "text": "– 7 (3,4)",
+                  "events": 7,
+                  "percent": 3.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "5,23 [2,38; 11,50] < 0,001",
+                  "estimate": 5.23,
+                  "ci95": [
+                    2.38,
+                    11.5
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "G_CATARACT",
+          "label": "Severe cataract",
+          "section": "safety",
+          "source_term": "Katarakt (PT, schwere UEs (CTCAE-Grad ≥ 3))",
+          "definition": "Patients with at least one event. Severe cataract of CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "id": "GBA_G_CATARACT",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 3, 6], Katarakt (PT, schwere UEs (CTCAE-Grad ≥ 3))",
+              "population": "Treated patients in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Patients with at least one event. Severe cataract of CTCAE grade ≥3.",
+              "data_cutoff": "2022-06-05",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG calculation of relative risk, 95% CI and p-value",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "text": "– 22 (11,3)",
+                  "events": 22,
+                  "percent": 11.3
+                },
+                "comparator": {
+                  "n": 204,
+                  "text": "– 4 (2,0)",
+                  "events": 4,
+                  "percent": 2.0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "5,75 [2,02; 16,40] < 0,001",
+                  "estimate": 5.75,
+                  "ci95": [
+                    2.02,
+                    16.4
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "CARDIAC",
+          "label": "Cardiac disorders",
+          "section": "safety",
+          "source_term": "Herzerkrankungen (SOC, UEs)",
+          "definition": "Patients with at least one event. Cardiac disorders.",
+          "analyses": [
+            {
+              "id": "GBA_CARDIAC",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 3, 6], Herzerkrankungen (SOC, UEs)",
+              "population": "Treated patients in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Patients with at least one event. Cardiac disorders.",
+              "data_cutoff": "2022-06-05",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG calculation of relative risk, 95% CI and p-value",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "text": "– 35 (17,9)",
+                  "events": 35,
+                  "percent": 17.9
+                },
+                "comparator": {
+                  "n": 204,
+                  "text": "– 16 (7,8)",
+                  "events": 16,
+                  "percent": 7.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "2,29 [1,31; 4,00] 0,003",
+                  "estimate": 2.29,
+                  "ci95": [
+                    1.31,
+                    4.0
+                  ],
+                  "p_value": 0.003,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "S_RESP",
+          "label": "Serious respiratory, thoracic and mediastinal disorders",
+          "section": "safety",
+          "source_term": "Erkrankungen der Atemwege, des Brustraums und Mediastinums (SOC, SUEs)",
+          "definition": "Patients with at least one event. Serious respiratory, thoracic and mediastinal disorders.",
+          "analyses": [
+            {
+              "id": "GBA_S_RESP",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 3, 6], Erkrankungen der Atemwege, des Brustraums und Mediastinums (SOC, SUEs)",
+              "population": "Treated patients in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Patients with at least one event. Serious respiratory, thoracic and mediastinal disorders.",
+              "data_cutoff": "2022-06-05",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG calculation of relative risk, 95% CI and p-value",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "text": "– 14 (7,2)",
+                  "events": 14,
+                  "percent": 7.2
+                },
+                "comparator": {
+                  "n": 204,
+                  "text": "– 5 (2,5)",
+                  "events": 5,
+                  "percent": 2.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "2,93 [1,08; 7,98] 0,027",
+                  "estimate": 2.93,
+                  "ci95": [
+                    1.08,
+                    7.98
+                  ],
+                  "p_value": 0.027,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "G_BLOOD",
+          "label": "Severe blood and lymphatic disorders",
+          "section": "safety",
+          "source_term": "Erkrankungen des Blutes und des Lymphsystems (SOC, schwere UEs (CTCAE-Grad ≥ 3))",
+          "definition": "Patients with at least one event. Severe blood and lymphatic disorders of CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "id": "GBA_G_BLOOD",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 3, 6], Erkrankungen des Blutes und des Lymphsystems (SOC, schwere UEs (CTCAE-Grad ≥ 3))",
+              "population": "Treated patients in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Patients with at least one event. Severe blood and lymphatic disorders of CTCAE grade ≥3.",
+              "data_cutoff": "2022-06-05",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG calculation of relative risk, 95% CI and p-value",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "text": "– 96 (49,2)",
+                  "events": 96,
+                  "percent": 49.2
+                },
+                "comparator": {
+                  "n": 204,
+                  "text": "– 48 (23,5)",
+                  "events": 48,
+                  "percent": 23.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "2,09 [1,57; 2,78] < 0,001",
+                  "estimate": 2.09,
+                  "ci95": [
+                    1.57,
+                    2.78
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "G_INFECTION",
+          "label": "Severe infections and infestations",
+          "section": "safety",
+          "source_term": "Infektionen und parasitäre Erkrankungen (SOC, schwere UEs (CTCAE-Grad ≥ 3))",
+          "definition": "Patients with at least one event. Severe infections and infestations of CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "id": "GBA_G_INFECTION",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 3, 6], Infektionen und parasitäre Erkrankungen (SOC, schwere UEs (CTCAE-Grad ≥ 3))",
+              "population": "Treated patients in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Patients with at least one event. Severe infections and infestations of CTCAE grade ≥3.",
+              "data_cutoff": "2022-06-05",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG calculation of relative risk, 95% CI and p-value",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "text": "– 65 (33,3)",
+                  "events": 65,
+                  "percent": 33.3
+                },
+                "comparator": {
+                  "n": 204,
+                  "text": "– 36 (17,6)",
+                  "events": 36,
+                  "percent": 17.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "1,89 [1,32; 2,70] < 0,001",
+                  "estimate": 1.89,
+                  "ci95": [
+                    1.32,
+                    2.7
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "G_GENERAL",
+          "label": "Severe general disorders and administration site conditions",
+          "section": "safety",
+          "source_term": "Allgemeine Erkrankungen und Beschwerden am Verabreichungsort (SOC, schwere UEs (CTCAE-Grad ≥ 3))",
+          "definition": "Patients with at least one event. Severe general disorders and administration site conditions of CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "id": "GBA_G_GENERAL",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 3, 6], Allgemeine Erkrankungen und Beschwerden am Verabreichungsort (SOC, schwere UEs (CTCAE-Grad ≥ 3))",
+              "population": "Treated patients in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Patients with at least one event. Severe general disorders and administration site conditions of CTCAE grade ≥3.",
+              "data_cutoff": "2022-06-05",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG calculation of relative risk, 95% CI and p-value",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "text": "– 50 (25,6)",
+                  "events": 50,
+                  "percent": 25.6
+                },
+                "comparator": {
+                  "n": 204,
+                  "text": "– 16 (7,8)",
+                  "events": 16,
+                  "percent": 7.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "3,27 [1,93; 5,54] < 0,001",
+                  "estimate": 3.27,
+                  "ci95": [
+                    1.93,
+                    5.54
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "G_METABOLIC",
+          "label": "Severe metabolic and nutritional disorders",
+          "section": "safety",
+          "source_term": "Stoffwechsel- und Ernährungsstörungen (SOC, schwere UEs (CTCAE-Grad ≥ 3))",
+          "definition": "Patients with at least one event. Severe metabolic and nutritional disorders of CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "id": "GBA_G_METABOLIC",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [6, 3, 6], Stoffwechsel- und Ernährungsstörungen (SOC, schwere UEs (CTCAE-Grad ≥ 3))",
+              "population": "Treated patients in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "Patients with at least one event. Severe metabolic and nutritional disorders of CTCAE grade ≥3.",
+              "data_cutoff": "2022-06-05",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG calculation of relative risk, 95% CI and p-value",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "text": "– 43 (22,1)",
+                  "events": 43,
+                  "percent": 22.1
+                },
+                "comparator": {
+                  "n": 204,
+                  "text": "– 17 (8,3)",
+                  "events": 17,
+                  "percent": 8.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "2,65 [1,56; 4,48] < 0,001",
+                  "estimate": 2.65,
+                  "ci95": [
+                    1.56,
+                    4.48
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "G_NEURO",
+          "label": "Severe peripheral neuropathy",
+          "section": "safety",
+          "source_term": "Periphere Neuropathie",
+          "definition": "CTCAE grade ≥3 peripheral neuropathy",
+          "analyses": [
+            {
+              "id": "GBA_G_NEURO",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 5, Periphere Neuropathie",
+              "population": "Treated patients in BOSTON",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib plus dexamethasone",
+              "measurement": "CTCAE grade ≥3 peripheral neuropathy",
+              "data_cutoff": "2022-06-05",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    13
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Unexplained differences in event coding between the clinical study report and the dossier.",
+              "group_ids": [
+                "DE-GBA-2022-10-01-D-863-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "TCP",
+          "label": "Thrombocytopenia",
+          "section": "safety",
+          "code_status": "provisional",
+          "source_term": "Thrombocytopenia",
+          "definition": "Grade 3 or 4",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade 3 or 4",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib and dexamethasone",
+              "population": "Safety population",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "events": 77,
+                  "percent": 39
+                },
+                "comparator": {
+                  "n": 204,
+                  "events": 35,
+                  "percent": 17
+                }
+              },
+              "id": "PUB-94-94-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33189178/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "FATIGUE",
+          "label": "Fatigue",
+          "section": "safety",
+          "code_status": "provisional",
+          "source_term": "Fatigue",
+          "definition": "Grade 3 or 4",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade 3 or 4",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib and dexamethasone",
+              "population": "Safety population",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "events": 26,
+                  "percent": 13
+                },
+                "comparator": {
+                  "n": 204,
+                  "events": 2,
+                  "percent": 1
+                }
+              },
+              "id": "PUB-94-94-04",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33189178/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "ANEMIA",
+          "label": "Anemia",
+          "section": "safety",
+          "code_status": "provisional",
+          "source_term": "Anemia",
+          "definition": "Grade 3 or 4",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade 3 or 4",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib and dexamethasone",
+              "population": "Safety population",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "events": 31,
+                  "percent": 16
+                },
+                "comparator": {
+                  "n": 204,
+                  "events": 20,
+                  "percent": 10
+                }
+              },
+              "id": "PUB-94-94-05",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33189178/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "PNEUMONIA",
+          "label": "Pneumonia",
+          "section": "safety",
+          "code_status": "provisional",
+          "source_term": "Pneumonia",
+          "definition": "Grade 3 or 4",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade 3 or 4",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib and dexamethasone",
+              "population": "Safety population",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "events": 22,
+                  "percent": 11
+                },
+                "comparator": {
+                  "n": 204,
+                  "events": 22,
+                  "percent": 11
+                }
+              },
+              "id": "PUB-94-94-06",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33189178/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "PN",
+          "label": "Peripheral neuropathy",
+          "section": "safety",
+          "code_status": "provisional",
+          "source_term": "Peripheral neuropathy",
+          "definition": "Grade ≥2 peripheral neuropathy",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade ≥2 peripheral neuropathy",
+              "intervention": "Selinexor plus bortezomib and dexamethasone",
+              "comparator": "Bortezomib and dexamethasone",
+              "population": "Safety population",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 195,
+                  "events": 41,
+                  "percent": 21
+                },
+                "comparator": {
+                  "n": 204,
+                  "events": 70,
+                  "percent": 34
+                },
+                "effect": {
+                  "measure": "OR",
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.32,
+                    0.79
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0013
+                }
+              },
+              "id": "PUB-94-94-07",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/33189178/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03110562",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2022-10-01-D-863-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2023-03-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Selinexor + Dexamethason + Bortezomib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Selinexor in Kombination mit Bortezomib und Dexamethason",
+            "components": [
+              {
+                "name": "Selinexor",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 128508.77,
+                "context_de": "Selinexor in Kombination mit Bortezomib und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 243.05,
+                "context_de": "Selinexor in Kombination mit Bortezomib und Dexamethason"
+              },
+              {
+                "name": "Bortezomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 7282.91,
+                "context_de": "Selinexor in Kombination mit Bortezomib und Dexamethason"
+              }
+            ],
+            "amount": 136034.73
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Bortezomib + Doxorubicin (pegyliert, liposomal)",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Bortezomib in Kombination mit pegyliertem liposomalen Doxorubicin",
+            "components": [
+              {
+                "name": "Bortezomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 5602.24,
+                "context_de": "Bortezomib in Kombination mit pegyliertem liposomalen Doxorubicin"
+              },
+              {
+                "name": "Doxorubicin (pegyliert, liposomal)",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 17454.0,
+                "context_de": "Bortezomib in Kombination mit pegyliertem liposomalen Doxorubicin",
+                "note": "The regimen heading specifies liposomal doxorubicin. The component row reads lysosomal."
+              }
+            ],
+            "amount": 23056.24
+          },
+          {
+            "name": "Bortezomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Bortezomib in Kombination mit Dexamethason",
+            "components": [
+              {
+                "name": "Bortezomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 2801.12,
+                "high": 5602.24,
+                "context_de": "Bortezomib in Kombination mit Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "low": 104.1,
+                "high": 168.9,
+                "context_de": "Bortezomib in Kombination mit Dexamethason"
+              }
+            ],
+            "low": 2905.22,
+            "high": 5771.14
+          },
+          {
+            "name": "Carfilzomib + Lenalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ],
+            "context_de": "Carfilzomib in Kombination mit Lenalidomid und Dexamethason",
+            "components": [
+              {
+                "name": "Carfilzomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "amount": 76695.24,
+                "context_de": "Carfilzomib in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Lenalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 774.93,
+                "context_de": "Carfilzomib in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 193.44,
+                "context_de": "Carfilzomib in Kombination mit Lenalidomid und Dexamethason"
+              }
+            ],
+            "amount": 77663.61
+          },
+          {
+            "name": "Carfilzomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Carfilzomib in Kombination mit Dexamethason",
+            "components": [
+              {
+                "name": "Carfilzomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 144716.22,
+                "context_de": "Carfilzomib in Kombination mit Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 243.05,
+                "context_de": "Carfilzomib in Kombination mit Dexamethason"
+              }
+            ],
+            "amount": 144959.27
+          },
+          {
+            "name": "Daratumumab + Lenalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason",
+            "components": [
+              {
+                "name": "Daratumumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 128183.14,
+                "context_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Lenalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 774.93,
+                "context_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 107.88,
+                "context_de": "Daratumumab in Kombination mit Lenalidomid und Dexamethason"
+              }
+            ],
+            "amount": 129065.95
+          },
+          {
+            "name": "Daratumumab + Bortezomib + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason",
+            "components": [
+              {
+                "name": "Daratumumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 117036.78,
+                "context_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason"
+              },
+              {
+                "name": "Bortezomib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 5602.24,
+                "context_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 147.23,
+                "context_de": "Daratumumab in Kombination mit Bortezomib und Dexamethason"
+              }
+            ],
+            "amount": 122786.25
+          },
+          {
+            "name": "Elotuzumab + Lenalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason",
+            "components": [
+              {
+                "name": "Elotuzumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 84540.0,
+                "context_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Lenalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 774.93,
+                "context_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 185.7,
+                "context_de": "Elotuzumab in Kombination mit Lenalidomid und Dexamethason"
+              }
+            ],
+            "amount": 85500.63
+          },
+          {
+            "name": "Lenalidomid + Dexamethason",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Lenalidomid in Kombination mit Dexamethason",
+            "components": [
+              {
+                "name": "Lenalidomid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 774.93,
+                "context_de": "Lenalidomid in Kombination mit Dexamethason"
+              },
+              {
+                "name": "Dexamethason",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 312.48,
+                "context_de": "Lenalidomid in Kombination mit Dexamethason"
+              }
+            ],
+            "amount": 1087.41
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2022-10-01-D-863-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2022-10-01-D-863-CL1",
+      "action": "warning",
+      "issue": "Safety data cutoff",
+      "note": "The decision and the list of data cuts on page 8 of the reasons date the safety cut to 5 June 2022. The narrative on page 9 says 5 July 2022.",
+      "handling": "Used 5 June 2022 for the safety analyses, consistent with the formal decision and the list of data cuts.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/endpoints"
+      ],
+      "category": "source_variation"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2022-10-01-D-863-CL1"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2022-10-01-D-863-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2022-10-01-D-863-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/886/",
+      "sha256": "264bb692c3040817462c6ae77dc50ac1c1345d45e84d1e8fabadf43681c8c205"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5903/2023-03-16_AM-RL-XII_Selinexor_D-863_BAnz.pdf",
+      "sha256": "8f95673266a5a2b59fb2be7fca9b1af61ed78a7f5739fd492f436a823c1b7230",
+      "pages": 11
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9331/2023-03-16_AM-RL-XII_Selinexor_D-863_TrG.pdf",
+      "sha256": "ee55339f50bcb0a316875a2878cfe012d78a8b0656d24fa9a043bb488285822e",
+      "pages": 27
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33189178/",
+      "sha256": "8730ad6b52897d3b7b9f7d116fa2f51440b4c25c7f491bfe9c0f02e944d76279",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

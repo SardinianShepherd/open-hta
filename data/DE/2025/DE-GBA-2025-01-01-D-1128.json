@@ -1,0 +1,3364 @@
+{
+  "record_id": "DE-GBA-2025-01-01-D-1128",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Tevimbra",
+    "indication": "Adults with locally advanced or metastatic NSCLC after platinum-based chemotherapy. Patients with EGFR-mutated or ALK-positive tumours should also have received targeted therapy.",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Tislelizumab",
+    "metadata_source": "procedure",
+    "brand": "Tevimbra",
+    "active_substance_de": "Tislelizumab",
+    "company": "BeiGene Germany GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Tevimbra als Monotherapie wird angewendet zur Behandlung des lokal fortgeschrittenen oder metastasierten NSCLC nach vorheriger platinbasierter Therapie bei erwachsenen Patienten. Patienten mit EGFR-mutiertem oder ALK-positivem NSCLC sollen vor der Behandlung mit Tislelizumab ebenfalls zielgerichtete Therapien erhalten haben.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2024-07-08",
+    "indication_extension_date": "2024-07-08",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Non-small cell lung cancer",
+    "regimen": "Tislelizumab monotherapy",
+    "biomarker": null,
+    "stage": "Locally advanced or metastatic",
+    "prior_therapy_condition": "Prior platinum-based treatment and targeted treatment if EGFR-mutated or ALK-positive",
+    "population": "Adults with locally advanced or metastatic NSCLC after platinum-based chemotherapy. Patients with EGFR-mutated or ALK-positive tumours should also have received targeted therapy."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-01-01-D-1128",
+    "procedure_start": "2025-01-01",
+    "decision_date": "2025-06-18",
+    "decision_url": "https://www.g-ba.de/beschluesse/7262/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "PD-L1 expression"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to pD-L1 expression.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults with locally advanced or metastatic NSCLC after platinum-based chemotherapy. Patients with EGFR-mutated or ALK-positive tumours should also have received targeted therapy.",
+    "group_ids": [
+      "DE-GBA-2025-01-01-D-1128-01",
+      "DE-GBA-2025-01-01-D-1128-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2025-01-01-D-1128-01",
+      "label": "a1",
+      "population": "Adults with locally advanced or metastatic NSCLC after platinum-based chemotherapy and tumour-cell PD-L1 ≥1%.",
+      "population_de": "Patientinnen und Patienten mit einer PD-L1-Expression ≥ 1 %",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 440,
+        "high": 970,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Nivolumab",
+          "name_de": "Nivolumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Pembrolizumab (nur für Patientinnen und Patienten mit PD-L1 exprimierenden Tumoren (TPS ≥ 1 %))",
+          "name_de": "Pembrolizumab (nur für Patientinnen und Patienten mit PD-L1 exprimierenden Tumoren (TPS ≥ 1 %))",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Atezolizumab",
+          "name_de": "Atezolizumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The only population submitted from RATIONALE 303 had PD-L1 below 1%.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Docetaxel"
+      },
+      "decision_basis": "Added benefit of tislelizumab was unproven for PD-L1 ≥1%. The dossier provided no evidence against a suitable comparator for this group.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The trial control was suitable only for PD-L1-negative disease."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "PD-L1 status and the trial control",
+            "text": "The formal heading names docetaxel, but the G-BA restricted this option to PD-L1-negative tumours. Patients with PD-L1 ≥1% could receive nivolumab, pembrolizumab or atezolizumab. The company supplied no comparative outcomes in this group.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Docetaxel (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren) oder − Pemetrexed (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und außer bei überwiegend plattenepithelialer Histologie) oder − Nivolumab oder − Pembrolizumab (nur für Patientinnen und Patienten mit PD-L1 exprimierenden Tumoren (TPS ≥ 1 %)) oder − Atezolizumab oder − Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD- L1 negativen Tumoren und Adenokarzinom-Histologie)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The only population submitted from RATIONALE 303 had PD-L1 below 1%.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2025-01-01-D-1128-02",
+      "label": "a2",
+      "population": "Adults with locally advanced or metastatic NSCLC after platinum-based chemotherapy and tumour-cell PD-L1 <1%.",
+      "population_de": "Patientinnen und Patienten mit einer PD-L1-Expression < 1 %",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 250,
+        "high": 650,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Docetaxel (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren)",
+          "name_de": "Docetaxel (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Pemetrexed (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und außer bei überwiegend plattenepithelialer Histologie)",
+          "name_de": "Pemetrexed (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und außer bei überwiegend plattenepithelialer Histologie)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Nivolumab",
+          "name_de": "Nivolumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Atezolizumab",
+          "name_de": "Atezolizumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD- L1 negativen Tumoren und Adenokarzinom-Histologie)",
+          "name_de": "Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD- L1 negativen Tumoren und Adenokarzinom-Histologie)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/4"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "RATIONALE-303"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA used only the PD-L1-negative population of RATIONALE 303, comparing tislelizumab with docetaxel.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Docetaxel"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of tislelizumab over docetaxel. It recognised less hair loss and fewer severe adverse events. Survival did not differ significantly, and most symptoms, quality of life and immune-mediated toxicities could not be assessed. These gaps carried particular weight in palliative care, and prior treatment differed from current practice.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_OS_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant survival difference in the eligible population.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PFS",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_PFS_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference. Members disagreed about the patient relevance of progression assessed solely by imaging, and this disagreement did not affect the overall judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "ALOPECIA_PRO",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_ALOPECIA_PRO_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA accepted the clear early separation in patient-reported hair loss favouring tislelizumab. This was the only interpretable symptom advantage and did not establish an overall morbidity advantage.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "QLQ_C30_SYM",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_QLQ_C30_SYM_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Markedly different follow-up undermined confirmed deterioration analyses. More than half the observations were missing in continuous analyses, and early censoring preceded most differences in the later first-deterioration analyses.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "LC13_SYM",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_LC13_SYM_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Markedly different follow-up undermined confirmed deterioration analyses. More than half the observations were missing in continuous analyses, and early censoring preceded most differences in the later first-deterioration analyses.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_EQ_5D_VAS_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Markedly different follow-up undermined confirmed deterioration analyses. More than half the observations were missing in continuous analyses, and early censoring preceded most differences in the later first-deterioration analyses.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_HRQOL_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Markedly different follow-up undermined confirmed deterioration analyses. More than half the observations were missing in continuous analyses, and early censoring preceded most differences in the later first-deterioration analyses.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA reported total adverse events for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_SAE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in serious events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_SEVERE_AE_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA recognised a clear reduction in severe adverse events relative to docetaxel.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_AE_STOP_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in adverse-event discontinuations.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_IMMUNE",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_AE_IMMUNE_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Additional selection criteria excluded some potentially immune-mediated events. The company did not provide a complete analysis.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE_GI",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_AE_GI_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA counted the significant reduction in gastrointestinal disorders among the specific safety advantages over docetaxel.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "AE_ASTHENIA",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_AE_ASTHENIA_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA counted the significant reduction in asthenia among the specific safety advantages over docetaxel.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "AE_INSOMNIA",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_AE_INSOMNIA_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA counted the significant reduction in insomnia among the specific safety advantages over docetaxel.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "AE_ALOPECIA",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_AE_ALOPECIA_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA counted the significant reduction in alopecia among the specific safety advantages over docetaxel.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SAE_RESP",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_SAE_RESP_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a significant disadvantage in serious respiratory, thoracic and mediastinal disorders with tislelizumab.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SEV_BLOOD",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_SEV_BLOOD_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA counted the significant reduction in severe blood and lymphatic disorders among the specific safety advantages over docetaxel.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SEV_NEUTROPENIA",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_SEV_NEUTROPENIA_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA counted the significant reduction in severe neutropenia among the specific safety advantages over docetaxel.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SEV_LEUKOPENIA",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_SEV_LEUKOPENIA_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA counted the significant reduction in severe leukopenia among the specific safety advantages over docetaxel.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SEV_FEB_NEUT",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_SEV_FEB_NEUT_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA counted the significant reduction in severe febrile neutropenia among the specific safety advantages over docetaxel.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SEV_INV",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_SEV_INV_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA counted the significant reduction in severe investigation abnormalities among the specific safety advantages over docetaxel.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SEV_NEUT_LOW",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_SEV_NEUT_LOW_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA counted the significant reduction in severely decreased neutrophil count among the specific safety advantages over docetaxel.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SEV_WBC_LOW",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_SEV_WBC_LOW_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA counted the significant reduction in severely decreased leukocyte count among the specific safety advantages over docetaxel.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SEV_INFECTION",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_SEV_INFECTION_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA counted the significant reduction in severe infections and infestations among the specific safety advantages over docetaxel.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SEV_METAB",
+          "evidence_id": "RATIONALE-303",
+          "analysis_ids": [
+            "GBA_RATIONALE_303_SEV_METAB_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA counted the significant reduction in severe metabolic and nutritional disorders among the specific safety advantages over docetaxel.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "ALOPECIA_PRO",
+          "SEVERE_AE",
+          "AE_GI",
+          "AE_ASTHENIA",
+          "AE_INSOMNIA",
+          "AE_ALOPECIA",
+          "SEV_BLOOD",
+          "SEV_NEUTROPENIA",
+          "SEV_LEUKOPENIA",
+          "SEV_FEB_NEUT",
+          "SEV_INV",
+          "SEV_NEUT_LOW",
+          "SEV_WBC_LOW",
+          "SEV_INFECTION",
+          "SEV_METAB"
+        ],
+        "limitations": [
+          "Extensive early censoring and imbalanced missing data undermined most patient-reported outcomes.",
+          "Immune-mediated events were incompletely captured.",
+          "First-line checkpoint inhibition alongside platinum chemotherapy had become standard."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall survival (OS)",
+            "text": "Median survival was 15.4 months with tislelizumab and 11.7 months with docetaxel. The difference was not statistically significant (HR 0.79, 95% CI 0.61–1.03).",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Progression-free survival (PFS)",
+            "text": "PFS did not differ significantly. Imaging could show progression before symptoms changed, and deaths were captured separately in overall survival. G-BA members differed about the patient relevance of this composite without changing the conclusion.",
+            "endpoint_codes": [
+              "PFS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Patient-reported symptoms and quality of life",
+            "text": "Hair loss worsened in 15.9% versus 65.0%. Curves separated before substantial censoring, which supported this finding. For most other measures, censoring preceded any separation and at most ten controls remained under observation at six months. The G-BA lacked interpretable results for other symptoms, general health and quality of life, particularly important in palliative care.",
+            "endpoint_codes": [
+              "ALOPECIA_PRO",
+              "QLQ_C30_SYM",
+              "LC13_SYM",
+              "EQ_5D_VAS",
+              "HRQOL"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "Severe adverse events occurred in 42.7% versus 72.4% (HR 0.25, 95% CI 0.18–0.35). Serious events and treatment discontinuation due to toxicity did not differ significantly. Nearly everyone experienced an event of some kind.",
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Specific safety concerns",
+            "text": "Serious respiratory, thoracic and mediastinal disorders were more frequent with tislelizumab (14.1% versus 4.1%). The G-BA identified advantages in gastrointestinal disorders, asthenia, insomnia, hair loss, severe blood disorders, laboratory abnormalities, infections and metabolic disorders. Restrictive case selection prevented a full assessment of immune-mediated toxicity.",
+            "endpoint_codes": [
+              "AE_IMMUNE",
+              "AE_GI",
+              "AE_ASTHENIA",
+              "AE_INSOMNIA",
+              "AE_ALOPECIA",
+              "SAE_RESP",
+              "SEV_BLOOD",
+              "SEV_NEUTROPENIA",
+              "SEV_LEUKOPENIA",
+              "SEV_FEB_NEUT",
+              "SEV_INV",
+              "SEV_NEUT_LOW",
+              "SEV_WBC_LOW",
+              "SEV_INFECTION",
+              "SEV_METAB"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Applicability to current practice",
+            "text": "Checkpoint inhibition alongside earlier platinum therapy had become standard. The G-BA judged that the study population had limited relevance to current practice, adding uncertainty to the safety gains and missing patient-reported evidence.",
+            "endpoint_codes": [
+              "OS",
+              "ALOPECIA_PRO",
+              "HRQOL",
+              "SEVERE_AE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Docetaxel (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren) oder − Pemetrexed (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und außer bei überwiegend plattenepithelialer Histologie) oder − Nivolumab oder − Pembrolizumab (nur für Patientinnen und Patienten mit PD-L1 exprimierenden Tumoren (TPS ≥ 1 %)) oder − Atezolizumab oder − Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD- L1 negativen Tumoren und Adenokarzinom-Histologie)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "RATIONALE-303",
+      "role": "The G-BA used only the PD-L1-negative population of RATIONALE 303, comparing tislelizumab with docetaxel.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "Locally advanced or metastatic NSCLC progressing after platinum therapy, with at most two prior systemic chemotherapy lines. Known EGFR mutations or ALK translocations excluded.",
+        "eligibility": "Locally advanced or metastatic NSCLC progressing after platinum therapy, with at most two prior systemic chemotherapy lines. Known EGFR mutations or ALK translocations excluded.",
+        "interventions": [
+          "Tislelizumab"
+        ],
+        "trial_control_arms": [
+          "Docetaxel"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9
+            ]
+          }
+        ],
+        "allocation": "2:1",
+        "stratification": [
+          "Squamous versus non-squamous histology",
+          "Second versus third line",
+          "PD-L1 ≥25% versus <25%"
+        ],
+        "regimen": "Three-week cycles until progression, unacceptable toxicity or withdrawal. Tislelizumab could continue beyond radiographic progression with clinical benefit, stable symptoms and acceptable toxicity.",
+        "timing": "109 sites, November 2017 to January 2024. Third cutoff at study end on 18 January 2024.",
+        "analysis_sets": "PD-L1 tumour proportion score <1%. Randomised 214 versus 103, safety 213 versus 98. Cox models and log-rank tests stratified by histology and treatment line.",
+        "randomised_n": 805,
+        "randomised_by_arm": [
+          {
+            "arm": "Tislelizumab",
+            "n": 535
+          },
+          {
+            "arm": "Docetaxel",
+            "n": 270
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/36184068/",
+        "doi": "10.1016/j.jtho.2022.09.217",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "36184068",
+        "registry": "https://clinicaltrials.gov/study/NCT03358875"
+      },
+      "primary_endpoints": [
+        "Overall survival"
+      ],
+      "secondary_endpoints": [
+        "Progression-free survival",
+        "Symptoms",
+        "Health status",
+        "Health-related quality of life",
+        "Adverse events"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Prespecified interim overall survival",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "population": "Intention-to-treat population of 805 patients with previously treated advanced NSCLC",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "unit": "months",
+                  "median": 17.2
+                },
+                "comparator": {
+                  "unit": "months",
+                  "median": 11.9
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.64,
+                  "p_operator": "<",
+                  "p_value": 0.0001
+                }
+              },
+              "id": "PUB-79-79-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36184068/",
+              "status": "reported",
+              "data_cutoff": "2020-08-10",
+              "cutoff_note": null
+            },
+            {
+              "role": "primary",
+              "measurement": "Final overall survival",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "population": "Co-primary population with PD-L1 expression in ≥25% of tumor cells",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "unit": "months",
+                  "median": 19.3
+                },
+                "comparator": {
+                  "unit": "months",
+                  "median": 11.5
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.53,
+                  "p_operator": "<",
+                  "p_value": 0.0001
+                }
+              },
+              "id": "PUB-79-79-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36184068/",
+              "status": "reported",
+              "data_cutoff": "2021-07-15",
+              "cutoff_note": null
+            },
+            {
+              "role": "primary",
+              "measurement": "Updated overall survival at final analysis",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "population": "Intention-to-treat population of 805 patients with previously treated advanced NSCLC",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "unit": "months",
+                  "median": 16.9
+                },
+                "comparator": {
+                  "unit": "months",
+                  "median": 11.9
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.66
+                }
+              },
+              "id": "PUB-79-79-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36184068/",
+              "status": "reported",
+              "data_cutoff": "2021-07-15",
+              "cutoff_note": null
+            },
+            {
+              "id": "GBA_RATIONALE_303_OS_1",
+              "source": "decision",
+              "locator": "Overall survival, decision p. 4 (table row 4.1.13)",
+              "population": "Randomised patients with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Randomisation to death from any cause",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "15,4 [13,2; 18,2] 166 (77,6)",
+                  "n": 214,
+                  "events": 166,
+                  "percent": 77.6,
+                  "median": 15.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    13.2,
+                    18.2
+                  ]
+                },
+                "comparator": {
+                  "text": "11,7 [8,8; 14,9] 82 (79,6)",
+                  "n": 103,
+                  "events": 82,
+                  "percent": 79.6,
+                  "median": 11.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.8,
+                    14.9
+                  ]
+                },
+                "effect": {
+                  "text": "0,79 [0,61; 1,03] 0,084",
+                  "measure": "HR",
+                  "estimate": 0.79,
+                  "p_operator": "=",
+                  "p_value": 0.084,
+                  "ci95": [
+                    0.61,
+                    1.03
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_PFS_1",
+              "source": "decision",
+              "locator": "Progression-free survival, decision p. 4 (table row 4.3.2)",
+              "population": "Randomised patients with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Randomisation to investigator-assessed progression by RECIST 1.1 or death",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 214,
+                  "text": "2,3 [2,14; 4,04] 192 (89,7)",
+                  "events": 192,
+                  "percent": 89.7,
+                  "median": 2.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.14,
+                    4.04
+                  ]
+                },
+                "comparator": {
+                  "n": 103,
+                  "text": "2,9 [2,14; 4,17] 81 (78,6)",
+                  "events": 81,
+                  "percent": 78.6,
+                  "median": 2.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.14,
+                    4.17
+                  ]
+                },
+                "effect": {
+                  "text": "0,85 [0,65; 1,11] 0,232",
+                  "measure": "HR",
+                  "estimate": 0.85,
+                  "ci95": [
+                    0.65,
+                    1.11
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.232
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "ALOPECIA_PRO",
+          "label": "Patient-reported hair loss",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_ALOPECIA_PRO_1",
+              "source": "decision",
+              "locator": "Patient-reported hair loss, decision p. 4 (table row 4.3.7)",
+              "population": "Randomised patients with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Time to first increase of ≥10 points on the QLQ-LC13 hair loss item (0–100)",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 214,
+                  "text": "n. e. [33,1; n. b.] 34 (15,9)",
+                  "events": 34,
+                  "percent": 15.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    33.1,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "n": 103,
+                  "text": "0,8 [0,8; 1,4] 67 (65,0)",
+                  "events": 67,
+                  "percent": 65.0,
+                  "median": 0.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.8,
+                    1.4
+                  ]
+                },
+                "effect": {
+                  "text": "0,09 [0,06; 0,14] < 0,001",
+                  "measure": "HR",
+                  "estimate": 0.09,
+                  "ci95": [
+                    0.06,
+                    0.14
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=4"
+            }
+          ],
+          "instrument": "EORTC QLQ-LC13",
+          "code_status": "provisional",
+          "source_term": "Alopezie",
+          "definition": "Time to first increase of ≥10 points on the QLQ-LC13 hair loss item (0–100)"
+        },
+        {
+          "code": "QLQ_C30_SYM",
+          "label": "Core cancer symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_QLQ_C30_SYM_1",
+              "source": "decision",
+              "locator": "Core cancer symptoms, decision p. 4",
+              "population": "Randomised patients with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Time to first or confirmed deterioration on EORTC QLQ-C30 and repeated-measures change from baseline. Confirmed deterioration threshold 10 points.",
+              "data_cutoff": "2024-01-18",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "analysis_type": "Assessment of available evidence",
+              "data": null,
+              "gap_reason": "Markedly different follow-up undermined confirmed deterioration analyses. More than half the observations were missing in continuous analyses, and early censoring preceded most differences in the later first-deterioration analyses.",
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=4"
+            }
+          ],
+          "instrument": "EORTC QLQ-C30",
+          "code_status": "provisional",
+          "source_term": "Core cancer symptoms",
+          "definition": "Time to first or confirmed deterioration on EORTC QLQ-C30 and repeated-measures change from baseline. Confirmed deterioration threshold 10 points."
+        },
+        {
+          "code": "LC13_SYM",
+          "label": "Cough, dysphagia, dyspnoea, haemoptysis, pain, neuropathy and sore mouth",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_LC13_SYM_1",
+              "source": "decision",
+              "locator": "Cough, dysphagia, dyspnoea, haemoptysis, pain, neuropathy and sore mouth, decision p. 4",
+              "population": "Randomised patients with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Time to first or confirmed deterioration on EORTC QLQ-LC13 and repeated-measures change from baseline. Confirmed deterioration threshold 10 points.",
+              "data_cutoff": "2024-01-18",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Assessment of available evidence",
+              "data": null,
+              "gap_reason": "Markedly different follow-up undermined confirmed deterioration analyses. More than half the observations were missing in continuous analyses, and early censoring preceded most differences in the later first-deterioration analyses.",
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=4"
+            }
+          ],
+          "instrument": "EORTC QLQ-LC13",
+          "code_status": "provisional",
+          "source_term": "Cough, dysphagia, dyspnoea, haemoptysis, pain, neuropathy and sore mouth",
+          "definition": "Time to first or confirmed deterioration on EORTC QLQ-LC13 and repeated-measures change from baseline. Confirmed deterioration threshold 10 points."
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_EQ_5D_VAS_1",
+              "source": "decision",
+              "locator": "Health status (EQ-5D VAS), decision p. 5",
+              "population": "Randomised patients with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Time to first or confirmed deterioration on EQ-5D VAS and repeated-measures change from baseline. Confirmed deterioration threshold 15 points.",
+              "data_cutoff": "2024-01-18",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Assessment of available evidence",
+              "data": null,
+              "gap_reason": "Markedly different follow-up undermined confirmed deterioration analyses. More than half the observations were missing in continuous analyses, and early censoring preceded most differences in the later first-deterioration analyses.",
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=5"
+            }
+          ],
+          "instrument": "EQ-5D VAS"
+        },
+        {
+          "code": "HRQOL",
+          "label": "Health-related quality of life",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_HRQOL_1",
+              "source": "decision",
+              "locator": "Health-related quality of life, decision p. 5",
+              "population": "Randomised patients with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Time to first or confirmed deterioration on EORTC QLQ-C30 and repeated-measures change from baseline. Confirmed deterioration threshold 10 points.",
+              "data_cutoff": "2024-01-18",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Assessment of available evidence",
+              "data": null,
+              "gap_reason": "Markedly different follow-up undermined confirmed deterioration analyses. More than half the observations were missing in continuous analyses, and early censoring preceded most differences in the later first-deterioration analyses.",
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=5"
+            }
+          ],
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_AE_1",
+              "source": "decision",
+              "locator": "Any adverse event, decision p. 5 (table row 5.3.14)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Time to first event, with event counts and percentages",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 213,
+                  "text": "0,5 [0,4; 0,7] 209 (98,1)",
+                  "events": 209,
+                  "percent": 98.1,
+                  "median": 0.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.4,
+                    0.7
+                  ]
+                },
+                "comparator": {
+                  "n": 98,
+                  "text": "0,2 [0,1; 0,3] 95 (96,9)",
+                  "events": 95,
+                  "percent": 96.9,
+                  "median": 0.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.1,
+                    0.3
+                  ]
+                },
+                "effect": {
+                  "text": "-",
+                  "measure": "HR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_SAE_1",
+              "source": "decision",
+              "locator": "Serious adverse events, decision p. 5 (table row 5.3.16)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Time to first event, with event counts and percentages",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "22,4 [16,6; 48,2] 72 (33,8)",
+                  "n": 213,
+                  "events": 72,
+                  "percent": 33.8,
+                  "median": 22.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    16.6,
+                    48.2
+                  ]
+                },
+                "comparator": {
+                  "text": "n. e. 26 (26,5)",
+                  "n": 98,
+                  "events": 26,
+                  "percent": 26.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,87 [0,55; 1,37] 0,549",
+                  "measure": "HR",
+                  "estimate": 0.87,
+                  "p_operator": "=",
+                  "p_value": 0.549,
+                  "ci95": [
+                    0.55,
+                    1.37
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_SEVERE_AE_1",
+              "source": "decision",
+              "locator": "Severe adverse events, decision p. 5 (table row 5.3.18)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Time to severe adverse event. Decision row specifies CTCAE grade 3 or 4, while the reasons describe grade ≥3.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "16,4 [10,7; 21,7] 91 (42,7)",
+                  "n": 213,
+                  "events": 91,
+                  "percent": 42.7,
+                  "median": 16.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    10.7,
+                    21.7
+                  ]
+                },
+                "comparator": {
+                  "text": "0,3 [0,3; 1,0] 71 (72,4)",
+                  "n": 98,
+                  "events": 71,
+                  "percent": 72.4,
+                  "median": 0.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.3,
+                    1.0
+                  ]
+                },
+                "effect": {
+                  "text": "0,25 [0,18; 0,35] < 0,001",
+                  "measure": "HR",
+                  "estimate": 0.25,
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "ci95": [
+                    0.18,
+                    0.35
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_AE_STOP_1",
+              "source": "decision",
+              "locator": "Treatment discontinuation due to adverse events, decision p. 5 (table row 5.3.20)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Time to first event, with event counts and percentages",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "n. e. 23 (10,8)",
+                  "n": 213,
+                  "events": 23,
+                  "percent": 10.8,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "n. e. 13 (13,3)",
+                  "n": 98,
+                  "events": 13,
+                  "percent": 13.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,59 [0,29; 1,19] 0,134",
+                  "measure": "HR",
+                  "estimate": 0.59,
+                  "p_operator": "=",
+                  "p_value": 0.134,
+                  "ci95": [
+                    0.29,
+                    1.19
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE_IMMUNE",
+          "label": "Immune-mediated adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_AE_IMMUNE_1",
+              "source": "decision",
+              "locator": "Immune-mediated adverse events, decision p. 5",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Potentially immune-mediated adverse events",
+              "data_cutoff": "2024-01-18",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Assessment of available evidence",
+              "data": null,
+              "gap_reason": "Additional selection criteria excluded some potentially immune-mediated events. The company did not provide a complete analysis.",
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Immune-mediated adverse events",
+          "definition": "Potentially immune-mediated adverse events"
+        },
+        {
+          "code": "AE_GI",
+          "label": "Gastrointestinal disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_AE_GI_1",
+              "source": "decision",
+              "locator": "Gastrointestinal disorders, decision p. 5 (table row 5.3.23)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Gastrointestinal disorders. Time to first event.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "14,5 [7,4; 20,4] 86 (40,4)",
+                  "n": 213,
+                  "events": 86,
+                  "percent": 40.4,
+                  "median": 14.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.4,
+                    20.4
+                  ]
+                },
+                "comparator": {
+                  "text": "2,1 [1,0; 10,6] 53 (54,1)",
+                  "n": 98,
+                  "events": 53,
+                  "percent": 54.1,
+                  "median": 2.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.0,
+                    10.6
+                  ]
+                },
+                "effect": {
+                  "text": "0,46 [0,32; 0,66] < 0,001",
+                  "measure": "HR",
+                  "estimate": 0.46,
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "ci95": [
+                    0.32,
+                    0.66
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Erkrankungen des Gastrointestinal- trakts (SOC, UE)",
+          "definition": "Gastrointestinal disorders. Time to first event."
+        },
+        {
+          "code": "AE_ASTHENIA",
+          "label": "Asthenia",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_AE_ASTHENIA_1",
+              "source": "decision",
+              "locator": "Asthenia, decision p. 5 (table row 5.3.24)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Asthenia. Time to first event.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "data": {
+                "intervention": {
+                  "text": "n. e. 33 (15,5)",
+                  "n": 213,
+                  "events": 33,
+                  "percent": 15.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "n. e. 22 (22,4)",
+                  "n": 98,
+                  "events": 22,
+                  "percent": 22.4,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,5 [0,28; 0,87] 0,012",
+                  "measure": "HR",
+                  "estimate": 0.5,
+                  "p_operator": "=",
+                  "p_value": 0.012,
+                  "ci95": [
+                    0.28,
+                    0.87
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Asthenie (PT, UE)",
+          "definition": "Asthenia. Time to first event."
+        },
+        {
+          "code": "AE_INSOMNIA",
+          "label": "Insomnia",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_AE_INSOMNIA_1",
+              "source": "decision",
+              "locator": "Insomnia, decision p. 6 (table row 6.1.1)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Insomnia. Time to first event.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 213,
+                  "text": "n. e. 12 (5,6)",
+                  "events": 12,
+                  "percent": 5.6,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 98,
+                  "text": "n. e. 11 (11,2)",
+                  "events": 11,
+                  "percent": 11.2,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,36 [0,15; 0,83] 0,013",
+                  "measure": "HR",
+                  "estimate": 0.36,
+                  "ci95": [
+                    0.15,
+                    0.83
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.013
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Schlaflosigkeit (PT, UE)",
+          "definition": "Insomnia. Time to first event."
+        },
+        {
+          "code": "AE_ALOPECIA",
+          "label": "Alopecia",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_AE_ALOPECIA_1",
+              "source": "decision",
+              "locator": "Alopecia, decision p. 6 (table row 6.1.2)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Alopecia. Time to first event.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 213,
+                  "text": "n. e. 2 (0,9)",
+                  "events": 2,
+                  "percent": 0.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 98,
+                  "text": "1,6 [0,7; 5,1] 52 (53,1)",
+                  "events": 52,
+                  "percent": 53.1,
+                  "median": 1.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.7,
+                    5.1
+                  ]
+                },
+                "effect": {
+                  "text": "0,01 [0,003; 0,05] < 0,001",
+                  "measure": "HR",
+                  "estimate": 0.01,
+                  "ci95": [
+                    0.003,
+                    0.05
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Alopezie (PT, UE)",
+          "definition": "Alopecia. Time to first event."
+        },
+        {
+          "code": "SAE_RESP",
+          "label": "Serious respiratory, thoracic and mediastinal disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_SAE_RESP_1",
+              "source": "decision",
+              "locator": "Serious respiratory, thoracic and mediastinal disorders, decision p. 6 (table row 6.1.3)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Serious respiratory, thoracic and mediastinal disorders. Time to first event.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 213,
+                  "text": "n. e. [48,2; n. b.] 30 (14,1)",
+                  "events": 30,
+                  "percent": 14.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    48.2,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "n": 98,
+                  "text": "n. e. 4 (4,1)",
+                  "events": 4,
+                  "percent": 4.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "2,87 [1,00; 8,21] 0,040",
+                  "measure": "HR",
+                  "estimate": 2.87,
+                  "ci95": [
+                    1.0,
+                    8.21
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.04
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Erkrankungen der Atemwege, des Brustraums und Mediastinums (SOC, SUE)",
+          "definition": "Serious respiratory, thoracic and mediastinal disorders. Time to first event."
+        },
+        {
+          "code": "SEV_BLOOD",
+          "label": "Severe blood and lymphatic disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_SEV_BLOOD_1",
+              "source": "decision",
+              "locator": "Severe blood and lymphatic disorders, decision p. 6 (table row 6.1.4)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Severe blood and lymphatic disorders (CTCAE grade ≥3). Time to first event.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 213,
+                  "text": "n. e. 14 (6,6)",
+                  "events": 14,
+                  "percent": 6.6,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 98,
+                  "text": "4,6 [1,6; n. b.] 45 (45,9)",
+                  "events": 45,
+                  "percent": 45.9,
+                  "median": 4.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.6,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,09 [0,05; 0,17] < 0,001",
+                  "measure": "HR",
+                  "estimate": 0.09,
+                  "ci95": [
+                    0.05,
+                    0.17
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Erkrankungen des Blutes und des Lymphsystems (SOC, schweres UEf)",
+          "definition": "Severe blood and lymphatic disorders (CTCAE grade ≥3). Time to first event."
+        },
+        {
+          "code": "SEV_NEUTROPENIA",
+          "label": "Severe neutropenia",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_SEV_NEUTROPENIA_1",
+              "source": "decision",
+              "locator": "Severe neutropenia, decision p. 6 (table row 6.1.6)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Severe neutropenia (CTCAE grade ≥3). Time to first event.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 213,
+                  "text": "n. e. 2 (0,9)",
+                  "events": 2,
+                  "percent": 0.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 98,
+                  "text": "n. e. [7,2; n. b.] 26 (26,5)",
+                  "events": 26,
+                  "percent": 26.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.2,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,03 [0,01; 0,12] < 0,001",
+                  "measure": "HR",
+                  "estimate": 0.03,
+                  "ci95": [
+                    0.01,
+                    0.12
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Neutropenie (PT, schweres UEf)",
+          "definition": "Severe neutropenia (CTCAE grade ≥3). Time to first event."
+        },
+        {
+          "code": "SEV_LEUKOPENIA",
+          "label": "Severe leukopenia",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_SEV_LEUKOPENIA_1",
+              "source": "decision",
+              "locator": "Severe leukopenia, decision p. 6 (table row 6.1.7)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Severe leukopenia (CTCAE grade ≥3). Relative risk and median time to event.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 213,
+                  "text": "n. e. 1 (0,5)",
+                  "events": 1,
+                  "percent": 0.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 98,
+                  "text": "n. e. 17 (17,3)",
+                  "events": 17,
+                  "percent": 17.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "RR: 0,03 [0,004; 0,20] < 0,001",
+                  "measure": "RR",
+                  "estimate": 0.03,
+                  "ci95": [
+                    0.004,
+                    0.2
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Leukopenie (PT, schweres UEf)",
+          "definition": "Severe leukopenia (CTCAE grade ≥3). Relative risk and median time to event."
+        },
+        {
+          "code": "SEV_FEB_NEUT",
+          "label": "Severe febrile neutropenia",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_SEV_FEB_NEUT_1",
+              "source": "decision",
+              "locator": "Severe febrile neutropenia, decision p. 6 (table row 6.1.8)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Severe febrile neutropenia (CTCAE grade ≥3). Relative risk and median time to event.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 213,
+                  "text": "n. e. 0 (0)",
+                  "events": 0,
+                  "percent": 0.0,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 98,
+                  "text": "n. e. 16 (16,3)",
+                  "events": 16,
+                  "percent": 16.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "RR: 0,01 [0,001; 0,23] < 0,001",
+                  "measure": "RR",
+                  "estimate": 0.01,
+                  "ci95": [
+                    0.001,
+                    0.23
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "febrile Neutropenie (PT, schweres UEf)",
+          "definition": "Severe febrile neutropenia (CTCAE grade ≥3). Relative risk and median time to event."
+        },
+        {
+          "code": "SEV_INV",
+          "label": "Severe investigation abnormalities",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_SEV_INV_1",
+              "source": "decision",
+              "locator": "Severe investigation abnormalities, decision p. 6 (table row 6.1.9)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Severe investigation abnormalities (CTCAE grade ≥3). Time to first event.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 213,
+                  "text": "n. e. 15 (7,0)",
+                  "events": 15,
+                  "percent": 7.0,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 98,
+                  "text": "n. e. [5,4; n. b.] 36 (36,7)",
+                  "events": 36,
+                  "percent": 36.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.4,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,13 [0,07; 0,24] < 0,001",
+                  "measure": "HR",
+                  "estimate": 0.13,
+                  "ci95": [
+                    0.07,
+                    0.24
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Untersuchungen (SOC, schweres UEf)",
+          "definition": "Severe investigation abnormalities (CTCAE grade ≥3). Time to first event."
+        },
+        {
+          "code": "SEV_NEUT_LOW",
+          "label": "Severely decreased neutrophil count",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_SEV_NEUT_LOW_1",
+              "source": "decision",
+              "locator": "Severely decreased neutrophil count, decision p. 6 (table row 6.1.11)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Severely decreased neutrophil count (CTCAE grade ≥3). Time to first event.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 213,
+                  "text": "n. e. 2 (0,9)",
+                  "events": 2,
+                  "percent": 0.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 98,
+                  "text": "n. e. 28 (28,6)",
+                  "events": 28,
+                  "percent": 28.6,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,01 [0,002; 0,10] < 0,001",
+                  "measure": "HR",
+                  "estimate": 0.01,
+                  "ci95": [
+                    0.002,
+                    0.1
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Neutrophilenzahl erniedrigt (PT, schweres UEf)",
+          "definition": "Severely decreased neutrophil count (CTCAE grade ≥3). Time to first event."
+        },
+        {
+          "code": "SEV_WBC_LOW",
+          "label": "Severely decreased leukocyte count",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_SEV_WBC_LOW_1",
+              "source": "decision",
+              "locator": "Severely decreased leukocyte count, decision p. 6 (table row 6.1.12)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Severely decreased leukocyte count (CTCAE grade ≥3). Time to first event.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 213,
+                  "text": "n. e. 1 (0,5)",
+                  "events": 1,
+                  "percent": 0.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 98,
+                  "text": "n. e. 25 (25,5)",
+                  "events": 25,
+                  "percent": 25.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,02 [0,002; 0,11] < 0,001",
+                  "measure": "HR",
+                  "estimate": 0.02,
+                  "ci95": [
+                    0.002,
+                    0.11
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Leukozytenzahl erniedrigt (PT, schweres UEf)",
+          "definition": "Severely decreased leukocyte count (CTCAE grade ≥3). Time to first event."
+        },
+        {
+          "code": "SEV_INFECTION",
+          "label": "Severe infections and infestations",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_SEV_INFECTION_1",
+              "source": "decision",
+              "locator": "Severe infections and infestations, decision p. 6 (table row 6.1.13)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Severe infections and infestations (CTCAE grade ≥3). Time to first event.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 213,
+                  "text": "n. e. [48,5; n. b.] 19 (8,9)",
+                  "events": 19,
+                  "percent": 8.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    48.5,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "n": 98,
+                  "text": "n. e. 16 (16,3)",
+                  "events": 16,
+                  "percent": 16.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,37 [0,19; 0,74] 0,004",
+                  "measure": "HR",
+                  "estimate": 0.37,
+                  "ci95": [
+                    0.19,
+                    0.74
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.004
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Infektionen und parasitäre Erkrankungen (SOC, schweres UEf)",
+          "definition": "Severe infections and infestations (CTCAE grade ≥3). Time to first event."
+        },
+        {
+          "code": "SEV_METAB",
+          "label": "Severe metabolic and nutritional disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_RATIONALE_303_SEV_METAB_1",
+              "source": "decision",
+              "locator": "Severe metabolic and nutritional disorders, decision p. 6 (table row 6.1.14)",
+              "population": "Safety population with PD-L1 <1%",
+              "intervention": "Tislelizumab",
+              "comparator": "Docetaxel",
+              "measurement": "Severe metabolic and nutritional disorders (CTCAE grade ≥3). Time to first event.",
+              "data_cutoff": "2024-01-18",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 213,
+                  "text": "n. e. 14 (6,6)",
+                  "events": 14,
+                  "percent": 6.6,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 98,
+                  "text": "n. e. 13 (13,3)",
+                  "events": 13,
+                  "percent": 13.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,45 [0,21; 0,96] 0,034",
+                  "measure": "HR",
+                  "estimate": 0.45,
+                  "ci95": [
+                    0.21,
+                    0.96
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.034
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-01-01-D-1128-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Stoffwechsel- und Ernährungsstör- ungen (SOC, schweres UEf)",
+          "definition": "Severe metabolic and nutritional disorders (CTCAE grade ≥3). Time to first event."
+        }
+      ],
+      "registry_id": "NCT03358875",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2025-01-01-D-1128-02"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-06-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Tislelizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "amount": 75142.25
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Nivolumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "amount": 75862.26
+          },
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab (nur für Patientinnen und Patienten mit PD-L1 exprimierenden Tumoren (TPS ≥ 1 %))",
+            "eligibility_de": "Pembrolizumab (nur für Patientinnen und Patienten mit PD-L1 exprimierenden Tumoren (TPS ≥ 1 %))",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ],
+            "amount": 81438.79
+          },
+          {
+            "name": "Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "amount": 67771.78
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded. The cost table is shared. The listed comparators follow the options applicable to this ruling.",
+      "group_id": "DE-GBA-2025-01-01-D-1128-01"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-06-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Tislelizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "amount": 75142.25
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Docetaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Docetaxel (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren)",
+            "eligibility_de": "Docetaxel (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ],
+            "amount": 8527.22
+          },
+          {
+            "name": "Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Pemetrexed (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und außer bei überwiegend plattenepithelialer Histologie)",
+            "eligibility_de": "Pemetrexed (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und außer bei überwiegend plattenepithelialer Histologie)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ],
+            "amount": 18621.48
+          },
+          {
+            "name": "Nivolumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "amount": 75862.26
+          },
+          {
+            "name": "Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "amount": 67771.78
+          },
+          {
+            "name": "Docetaxel in Kombination mit Nintedanib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und Adenokarzinom-Histologie)",
+            "components": [
+              {
+                "name": "Docetaxel",
+                "amount": 8527.22,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Tumoren und Adenokarzinom-Histologie)"
+              },
+              {
+                "name": "Nintedanib",
+                "amount": 32010.55,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Tumoren und Adenokarzinom-Histologie)"
+              }
+            ],
+            "eligibility_de": "Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD- L1 negativen Tumoren und Adenokarzinom-Histologie)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ],
+            "amount": 40537.77
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded. The cost table is shared. The listed comparators follow the options applicable to this ruling.",
+      "group_id": "DE-GBA-2025-01-01-D-1128-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2025-01-01-D-1128-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2025-01-01-D-1128-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1118/",
+      "sha256": "8ccb3a8b22b494649f6dc77ef1d7c734bb3d475fff74e1f4eaa4e801106368cb"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf",
+      "sha256": "aac7d2b33c5ede8570d7208bfaf478d0394f94065af1cf11d0d0de8e903b96d9",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11575/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_TrG.pdf",
+      "sha256": "eaf967b51e088923887cb7dc7b24036d99222d5533a156c9c47229e9b791f941",
+      "pages": 24
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36184068/",
+      "sha256": "4ac3bbf1504278e5c170b3011ae1f186d0f307ac434631c50f80c9c59435ee52",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

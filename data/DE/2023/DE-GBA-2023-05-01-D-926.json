@@ -1,0 +1,772 @@
+{
+  "record_id": "DE-GBA-2023-05-01-D-926",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Rinvoq",
+    "indication": "Adults with moderately to severely active Crohn’s disease and inadequate response, loss of response or intolerance to conventional therapy or a biologic.",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 1
+  },
+  "product": {
+    "active_substance": "Upadacitinib",
+    "metadata_source": "procedure",
+    "brand": "Rinvoq",
+    "active_substance_de": "Upadacitinib",
+    "company": "AbbVie Deutschland GmbH & Co. KG"
+  },
+  "indication": {
+    "approved_wording_de": "Morbus Crohn RINVOQ wird angewendet zur Behandlung des mittelschweren bis schweren aktiven Morbus Crohn bei erwachsenen Patienten, die auf eine konventionelle Therapie oder ein Biologikum unzureichend angesprochen haben, nicht mehr darauf ansprechen oder diese nicht vertragen haben.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2023-04-12",
+    "indication_extension_date": "2023-04-12",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Crohn’s disease",
+    "regimen": "Upadacitinib",
+    "biomarker": null,
+    "stage": "Moderately to severely active",
+    "prior_therapy_condition": "Inadequate response, loss of response or intolerance to conventional therapy or a biologic",
+    "population": "Adults with moderately to severely active Crohn’s disease and inadequate response, loss of response or intolerance to conventional therapy or a biologic."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-05-01-D-926",
+    "procedure_start": "2023-05-01",
+    "decision_date": "2023-10-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/6231/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Prior biologic treatment"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to prior biologic treatment.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      }
+    ],
+    "target_population": "Adults with moderately to severely active Crohn’s disease and inadequate response, loss of response or intolerance to conventional therapy or a biologic.",
+    "group_ids": [
+      "DE-GBA-2023-05-01-D-926-01",
+      "DE-GBA-2023-05-01-D-926-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2023-05-01-D-926-01",
+      "label": "a",
+      "population": "Adults with moderately to severely active Crohn’s disease and inadequate response, loss of response or intolerance to conventional therapy.",
+      "population_de": "Erwachsene mit mittelschwerem bis schwerem aktivem Morbus Crohn, die auf eine konventionelle Therapie unzureichend angesprochen, das Ansprechen verloren oder diese nicht vertragen haben",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 11400,
+        "high": 21350,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Adalimumab",
+          "name_de": "Adalimumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Infliximab",
+          "name_de": "Infliximab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Vedolizumab",
+          "name_de": "Vedolizumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Ustekinumab",
+          "name_de": "Ustekinumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No trial supplied evidence for the required comparison.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Adalimumab, infliximab, vedolizumab or ustekinumab"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of upadacitinib after conventional therapy. No comparison with the designated biologic treatments was available.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No direct or indirect comparison was available."
+        ],
+        "limitations": [
+          "No direct or indirect comparison was available."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence after conventional therapy",
+            "text": "No study directly compared upadacitinib with any of the four eligible biologic treatments. The manufacturer also submitted no indirect comparison. This left mortality, morbidity, quality of life and harms unevaluable.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Ein TNF-α-Antagonist 1 (Adalimumab oder Infliximab) oder Integrin-Inhibitor (Vedolizumab) oder Interleukin-Inhibitor (Ustekinumab)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "No trial supplied evidence for the required comparison.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2023-05-01-D-926-02",
+      "label": "b",
+      "population": "Adults with moderately to severely active Crohn’s disease and inadequate response, loss of response or intolerance to a biologic targeting TNF-α, integrins or interleukins.",
+      "population_de": "Erwachsene mit mittelschwerem bis schwerem aktivem Morbus Crohn, die auf ein Biologikum (TNF-α-Antagonist oder Integrin-Inhibitor oder Interleukin-Inhibitor) unzureichend angesprochen, das Ansprechen verloren oder dieses nicht vertragen haben",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 7500,
+        "high": 14000,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Adalimumab",
+          "name_de": "Adalimumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Infliximab",
+          "name_de": "Infliximab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Vedolizumab",
+          "name_de": "Vedolizumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Ustekinumab",
+          "name_de": "Ustekinumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/2"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No trial supplied evidence for the required comparison.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "comparator": "A switch to adalimumab, infliximab, vedolizumab or ustekinumab"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of upadacitinib after a biologic targeting TNF-α, integrins or interleukins. No comparison with the designated biologic treatments was available.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No direct or indirect comparison was available."
+        ],
+        "limitations": [
+          "No direct or indirect comparison was available."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence after a biologic",
+            "text": "No study directly compared upadacitinib with switching to another eligible biologic. The manufacturer also submitted no indirect comparison. This left mortality, morbidity, quality of life and harms unevaluable.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Ein Wechsel der Therapie auf einen TNF-α-Antagonisten1 (Adalimumab oder Infliximab) oder Integrin-Inhibitoren (Vedolizumab) oder Interleukin-Inhibitoren (Ustekinumab) 1 Die Anwendungsgebiete der TNF-α-Inhibitoren setzen voraus, dass die Patienten auf eine vollständige und adäquate Therapie mit einem Kortikosteroid und/oder einem Immunsuppressivum (konventionelle Therapie) nicht ausreichend angesprochen oder eine Unverträglichkeit oder eine Kontraindikation für solche Therapien haben (Fachinformation Humira® Stand Januar 2017).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "No trial supplied evidence for the required comparison.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-10-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Upadacitinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "low": 13882.33,
+            "high": 17716.33
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Adalimumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "amount": 11540.94,
+            "components": [
+              {
+                "name": "Adalimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 11434.54
+              }
+            ],
+            "note": "The printed total includes additional statutory insurance costs."
+          },
+          {
+            "name": "Infliximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "amount": 16790.55,
+            "components": [
+              {
+                "name": "Infliximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 16684.15
+              }
+            ],
+            "note": "The printed total includes additional statutory insurance costs."
+          },
+          {
+            "name": "Ustekinumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "amount": 22586.09
+          },
+          {
+            "name": "Vedolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "amount": 14364.35
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2023-05-01-D-926-01"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-10-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Upadacitinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "low": 13882.33,
+            "high": 17716.33
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Adalimumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "amount": 11540.94,
+            "components": [
+              {
+                "name": "Adalimumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 11434.54
+              }
+            ],
+            "note": "The printed total includes additional statutory insurance costs."
+          },
+          {
+            "name": "Infliximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "amount": 16790.55,
+            "components": [
+              {
+                "name": "Infliximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      6
+                    ]
+                  }
+                ],
+                "amount": 16684.15
+              }
+            ],
+            "note": "The printed total includes additional statutory insurance costs."
+          },
+          {
+            "name": "Ustekinumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "amount": 22586.09
+          },
+          {
+            "name": "Vedolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ],
+            "amount": 14364.35
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2023-05-01-D-926-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2023-05-01-D-926-R01"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/954/",
+      "sha256": "60e94d304e3f9d395884386b957e5ea1ffeb8550e93eb0277550a08956c11667"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6231/2023-10-19_AM-RL-XII_Upadacitinib_D-926_BAnz.pdf",
+      "sha256": "a08affb46d8382ac15c7c8e99dc99cd0ef5200cca212a46073ab7e73a19b4239",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9884/2023-10-19_AM-RL-XII_Upadacitinib_D-926_TrG.pdf",
+      "sha256": "3e52427c9f316e5abe44be57f69fc5eb497dfce9c639011780b1333bf31c769a",
+      "pages": 19
+    }
+  }
+}

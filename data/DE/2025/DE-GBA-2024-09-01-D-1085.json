@@ -1,0 +1,2430 @@
+{
+  "record_id": "DE-GBA-2024-09-01-D-1085",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Awiqli",
+    "indication": "Adults with type 1 diabetes mellitus",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Insulin icodec",
+    "metadata_source": "procedure",
+    "brand": "Awiqli",
+    "active_substance_de": "Insulin icodec",
+    "company": "Novo Nordisk Pharma GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Behandlung des Diabetes mellitus bei Erwachsenen.",
+    "decision_scope_de": "Behandlung des Diabetes mellitus Typ 1 bei Erwachsenen.",
+    "authorisation_date": "2024-05-17",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Type 1 diabetes mellitus",
+    "regimen": "Insulin icodec as once-weekly basal insulin",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "population": "Adults with type 1 diabetes mellitus"
+  },
+  "assessment": {
+    "scope": "initial_assessment",
+    "scope_label": "Initial assessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [
+      {
+        "date": "2025-04-23",
+        "effective_date": "2025-04-25",
+        "change": "Updated treatment costs for type 1 diabetes.",
+        "references": [
+          {
+            "source": "amendment",
+            "pdf_pages": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-09-01-D-1085",
+    "procedure_start": "2024-09-01",
+    "decision_date": "2025-02-20",
+    "decision_url": "https://www.g-ba.de/beschluesse/7071/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit ruling for the population in scope.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults with type 1 diabetes mellitus",
+    "group_ids": [
+      "DE-GBA-2024-09-01-D-1085-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2024-09-01-D-1085-01",
+      "label": "a",
+      "population": "Adults with type 1 diabetes mellitus",
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "amount": 161750,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Humaninsulin oder Insulinanaloga (Insulin detemir, Insulin glargin, Insulin degludec, Insulin aspart, Insulin glulisin, Insulin lispro)",
+          "name_de": "Humaninsulin oder Insulinanaloga (Insulin detemir, Insulin glargin, Insulin degludec, Insulin aspart, Insulin glulisin, Insulin lispro)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0",
+            "/economic_evidence/0/comparator_cost/options/1",
+            "/economic_evidence/0/comparator_cost/options/2",
+            "/economic_evidence/0/comparator_cost/options/3",
+            "/economic_evidence/0/comparator_cost/options/4",
+            "/economic_evidence/0/comparator_cost/options/5",
+            "/economic_evidence/0/comparator_cost/options/6"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ONWARDS 6"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA accepted 52-week results from ONWARDS 6 and its intensive insulin comparator.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Insulin degludec plus insulin aspart"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of insulin icodec over insulin degludec, each with insulin aspart. ONWARDS 6 showed no relevant mortality or morbidity advantage. The higher risk of potentially fatal serious hypoglycaemia counted against icodec, but the overall evidence did not justify a finding of lesser benefit.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "DEATH",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_DEATH_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in all-cause mortality.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "ACS",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_ACS_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in acute coronary syndrome.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "CEREBRO",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_CEREBRO_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in cerebrovascular events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "HF",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_HF_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in heart failure.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The decision presented overall events for context.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_SAE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_AE_STOP_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in treatment discontinuation due to adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_HYPO",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_SEVERE_HYPO_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in severe hypoglycaemia.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SERIOUS_HYPO",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_SERIOUS_HYPO_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "More serious hypoglycaemia counted against icodec because episodes can be fatal. The G-BA did not conclude lesser benefit overall.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "detracts"
+        },
+        {
+          "endpoint_code": "DKA",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_DKA_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in diabetic ketoacidosis.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "ESKD",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_ESKD_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The trial had no dedicated assessment of end-stage kidney disease.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "RETINO",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_RETINO_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The trial had no dedicated assessment of diabetic retinopathy.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HBA1C",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_HBA1C_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "A statistically smaller fall with icodec did not establish a relevant disadvantage because the lower confidence bound approached zero.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "WEIGHT",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_WEIGHT_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA reported body weight as supplementary information.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_HRQOL_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "ONWARDS 6 did not measure health-related quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HYPO54",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_HYPO54_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Symptoms may have been incompletely recorded, preventing reliable identification of symptomatic episodes.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HYPO70",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_HYPO70_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Symptoms may have been incompletely recorded, preventing reliable identification of symptomatic episodes.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HYPO_PTS",
+          "evidence_id": "ONWARDS 6",
+          "analysis_ids": [
+            "GBA_ONWARDS 6_HYPO_PTS_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The G-BA rejected the pooled preferred terms because results could have influenced their selection.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "SERIOUS_HYPO"
+        ],
+        "limitations": [
+          "Fixed titration rules limited the applicability of the results to individualised care in Germany."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Serious and severe hypoglycaemia",
+            "text": "Serious hypoglycaemia affected eight patients on icodec and one on degludec (2.8% versus 0.3%). Despite the small numbers, the G-BA judged the potential for death particularly important. The separate post hoc definition of severe hypoglycaemia showed no significant difference. Incomplete symptom recording prevented assessment of non-severe confirmed episodes.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "SERIOUS_HYPO",
+              "SEVERE_HYPO",
+              "HYPO54",
+              "HYPO70",
+              "HYPO_PTS"
+            ]
+          },
+          {
+            "topic": "Glycated haemoglobin (HbA1c)",
+            "text": "The G-BA accepted HbA1c as a surrogate for microvascular complications. At week 52 it fell less with icodec, by a difference of 0.17 percentage points. The lower confidence limit of 0.02 was close to zero, leaving clinical relevance uncertain. Non-inferiority at the EMA margin of 0.3 percentage points was demonstrated at week 26 only.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  9
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "HBA1C"
+            ]
+          },
+          {
+            "topic": "Mortality and diabetes complications",
+            "text": "There was one death on icodec and none on degludec. The G-BA found no significant differences in mortality, acute coronary syndrome, cerebrovascular events or heart failure. End-stage kidney disease and retinopathy lacked suitable assessments. The trial did not measure health-related quality of life.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "DEATH",
+              "ACS",
+              "CEREBRO",
+              "HF",
+              "ESKD",
+              "RETINO",
+              "HRQOL"
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "The G-BA found no significant difference in serious adverse events overall, discontinuations because of adverse events or diabetic ketoacidosis.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "AE_STOP",
+              "DKA"
+            ]
+          },
+          {
+            "topic": "Individual insulin titration",
+            "text": "The study targeted a fasting glucose of 80 to 130 mg/dL. Bolus dosing remained fixed for eight weeks except when safety required a change. The G-BA accepted the intensive regimen while questioning how closely these rules reflected individualised German care.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "HBA1C",
+              "SERIOUS_HYPO"
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "– Humaninsulin oder Insulinanaloga (Insulin detemir, Insulin glargin, Insulin degludec, Insulin aspart, Insulin glulisin, Insulin lispro)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "ONWARDS 6",
+      "role": "Multicentre active-controlled trial",
+      "design": {
+        "phase": null,
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "Adults with type 1 diabetes mellitus",
+        "eligibility": "Type 1 diabetes and multiple daily basal and bolus analogue injections for at least one year, HbA1c below 10%. Insulin-naive patients were not studied.",
+        "interventions": [
+          "Weekly insulin icodec plus insulin aspart"
+        ],
+        "trial_control_arms": [
+          "Daily insulin degludec plus insulin aspart"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "randomised_n": 582,
+        "phase_note": "The reasons describe the 26-week main and extension periods without specifying the development phase.",
+        "hierarchy_note": "The decision and written reasons do not assign endpoint hierarchy.",
+        "analysis": "Randomised 1:1, April 2021 to December 2022. IQWiG used the unconditional exact CSZ test for binary outcomes. ANCOVA for week 52 changes adjusted for treatment, screening HbA1c, prior basal insulin regimen, region and baseline with multiple imputation."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/37863084/",
+        "doi": "10.1016/s0140-6736(23)02179-7",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "37863084",
+        "registry": "https://clinicaltrials.gov/study/NCT04848480"
+      },
+      "primary_endpoints": [
+        "HBA1C"
+      ],
+      "secondary_endpoints": [],
+      "endpoints": [
+        {
+          "code": "DEATH",
+          "label": "All-cause mortality",
+          "section": "clinical",
+          "source_term": "Gesamtmortalität",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_DEATH_1",
+              "source": "decision",
+              "locator": "Gesamtmortalität, p. 3",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Deaths recorded through fatal adverse events",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 290,
+                  "events": 1,
+                  "percent": 0.3
+                },
+                "comparator": {
+                  "n": 292,
+                  "events": 0,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 3.02,
+                  "ci95": [
+                    0.12,
+                    73.84
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.37
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Deaths recorded through fatal adverse events"
+        },
+        {
+          "code": "ACS",
+          "label": "Acute coronary syndrome",
+          "section": "clinical",
+          "source_term": "akutes Koronarsyndrom",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_ACS_1",
+              "source": "decision",
+              "locator": "akutes Koronarsyndrom, p. 4",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Adjudicated acute myocardial infarction or unstable angina requiring hospital admission",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 290,
+                  "events": 1,
+                  "percent": 0.3
+                },
+                "comparator": {
+                  "n": 292,
+                  "events": 2,
+                  "percent": 0.7
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.05,
+                    5.52
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.683
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Adjudicated acute myocardial infarction or unstable angina requiring hospital admission"
+        },
+        {
+          "code": "CEREBRO",
+          "label": "Cerebrovascular events",
+          "section": "clinical",
+          "source_term": "Zerebrovaskuläre Ereignisse",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_CEREBRO_1",
+              "source": "decision",
+              "locator": "Zerebrovaskuläre Ereignisse, p. 4",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Cerebrovascular events",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 290,
+                  "events": 2,
+                  "percent": 0.7
+                },
+                "comparator": {
+                  "n": 292,
+                  "events": 1,
+                  "percent": 0.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.01,
+                  "ci95": [
+                    0.18,
+                    22.09
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.602
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Cerebrovascular events"
+        },
+        {
+          "code": "HF",
+          "label": "Heart failure",
+          "section": "clinical",
+          "source_term": "Herzversagen",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_HF_1",
+              "source": "decision",
+              "locator": "Herzversagen, p. 4",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "New or worsening heart failure requiring urgent unscheduled medical care",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 290,
+                  "events": 1,
+                  "percent": 0.3
+                },
+                "comparator": {
+                  "n": 292,
+                  "events": 0,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 3.02,
+                  "ci95": [
+                    0.12,
+                    73.94
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.37
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "New or worsening heart failure requiring urgent unscheduled medical care"
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "source_term": "Unerwünschte Ereignisse gesamt",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_AE_1",
+              "source": "decision",
+              "locator": "Unerwünschte Ereignisse gesamt, p. 5",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Any adverse event",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 290,
+                  "events": 240,
+                  "percent": 82.8
+                },
+                "comparator": {
+                  "n": 292,
+                  "events": 236,
+                  "percent": 80.8
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "source_term": "Schwerwiegende unerwünschte Ereignisse",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Serious adverse events, participants and total episodes",
+              "intervention": "Weekly insulin icodec",
+              "comparator": "Daily insulin degludec",
+              "population": "Safety evaluation",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "events": 24,
+                  "percent": 8,
+                  "total_events": 39
+                },
+                "comparator": {
+                  "events": 20,
+                  "percent": 7,
+                  "total_events": 25
+                }
+              },
+              "id": "PUB-123-123-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/37863084/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Week 26 primary assessment. Total trial duration including follow-up was 57 weeks."
+            },
+            {
+              "id": "GBA_ONWARDS 6_SAE_1",
+              "source": "decision",
+              "locator": "Schwerwiegende unerwünschte Ereignisse, p. 5",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Serious adverse events",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 290,
+                  "events": 24,
+                  "percent": 8.3
+                },
+                "comparator": {
+                  "n": 292,
+                  "events": 21,
+                  "percent": 7.2
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.15,
+                  "ci95": [
+                    0.66,
+                    2.02
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.683
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "source_term": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_AE_STOP_1",
+              "source": "decision",
+              "locator": "Therapieabbrüche aufgrund von unerwünschten Ereignissen, p. 5",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Treatment discontinuation due to adverse events",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 290,
+                  "events": 2,
+                  "percent": 0.7
+                },
+                "comparator": {
+                  "n": 292,
+                  "events": 1,
+                  "percent": 0.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.01,
+                  "ci95": [
+                    0.18,
+                    22.09
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.602
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_HYPO",
+          "label": "Severe hypoglycaemia",
+          "section": "safety",
+          "source_term": "schwere Hypoglykämien",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_SEVERE_HYPO_1",
+              "source": "decision",
+              "locator": "schwere Hypoglykämien, p. 5",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Post hoc definition including professional help with glucagon or intravenous glucose, life-threatening episodes, admission or severe neuroglycopenia",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 290,
+                  "events": 11,
+                  "percent": 3.8
+                },
+                "comparator": {
+                  "n": 292,
+                  "events": 6,
+                  "percent": 2.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.85,
+                  "ci95": [
+                    0.69,
+                    4.93
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.248
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Post hoc definition including professional help with glucagon or intravenous glucose, life-threatening episodes, admission or severe neuroglycopenia"
+        },
+        {
+          "code": "SERIOUS_HYPO",
+          "label": "Serious hypoglycaemia",
+          "section": "safety",
+          "source_term": "schwerwiegende Hypoglykämien",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_SERIOUS_HYPO_1",
+              "source": "decision",
+              "locator": "schwerwiegende Hypoglykämien, p. 5",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "MedDRA preferred term hypoglycaemia reported as a serious adverse event",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 290,
+                  "events": 8,
+                  "percent": 2.8
+                },
+                "comparator": {
+                  "n": 292,
+                  "events": 1,
+                  "percent": 0.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 8.06,
+                  "ci95": [
+                    1.01,
+                    64
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.018
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "MedDRA preferred term hypoglycaemia reported as a serious adverse event"
+        },
+        {
+          "code": "DKA",
+          "label": "Diabetic ketoacidosis",
+          "section": "safety",
+          "source_term": "diabetische Ketoacidosen",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_DKA_1",
+              "source": "decision",
+              "locator": "diabetische Ketoacidosen, p. 5",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Diabetic ketoacidosis",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 290,
+                  "events": 1,
+                  "percent": 0.3
+                },
+                "comparator": {
+                  "n": 292,
+                  "events": 0,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 3.02,
+                  "ci95": [
+                    0.12,
+                    73.84
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.37
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Diabetic ketoacidosis"
+        },
+        {
+          "code": "ESKD",
+          "label": "End-stage kidney disease",
+          "section": "clinical",
+          "source_term": "Nierenerkrankung im Endstadium",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_ESKD_1",
+              "source": "decision",
+              "locator": "Nierenerkrankung im Endstadium, p. 4,6",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "End-stage kidney disease",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "unusable",
+              "gap_reason": "The trial had no dedicated assessment of end-stage kidney disease.",
+              "data": null,
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "End-stage kidney disease"
+        },
+        {
+          "code": "RETINO",
+          "label": "Diabetic retinopathy",
+          "section": "clinical",
+          "source_term": "diabetische Retinopathien",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_RETINO_1",
+              "source": "decision",
+              "locator": "diabetische Retinopathien, p. 4,6",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Diabetic retinopathy",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "unusable",
+              "gap_reason": "The trial had no dedicated assessment of diabetic retinopathy.",
+              "data": null,
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Diabetic retinopathy"
+        },
+        {
+          "code": "HBA1C",
+          "label": "Glycated haemoglobin (HbA1c)",
+          "section": "clinical",
+          "source_term": "HbA1c",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Mean change from baseline to week 26, noninferiority margin 0.3 percentage points",
+              "intervention": "Weekly insulin icodec",
+              "comparator": "Daily insulin degludec",
+              "population": "Randomized participants with type 1 diabetes on basal-bolus insulin",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 290,
+                  "baseline": 7.59,
+                  "change": -0.47,
+                  "unit": "percentage points"
+                },
+                "comparator": {
+                  "n": 292,
+                  "baseline": 7.63,
+                  "change": -0.51,
+                  "unit": "percentage points"
+                },
+                "effect": {
+                  "measure": "Difference pp",
+                  "estimate": 0.05,
+                  "ci95": [
+                    -0.13,
+                    0.23
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0065
+                }
+              },
+              "id": "PUB-123-123-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/37863084/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Week 26 primary assessment. Total trial duration including follow-up was 57 weeks."
+            },
+            {
+              "id": "GBA_ONWARDS 6_HBA1C_1",
+              "source": "decision",
+              "locator": "HbA1c, p. 4,6",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Change from baseline to week 52 in HbA1c (%) by ANCOVA",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 270,
+                  "baseline_mean": 7.59,
+                  "baseline_sd": 0.96,
+                  "mean_change": -0.37,
+                  "standard_error": 0.05,
+                  "unit": "%"
+                },
+                "comparator": {
+                  "n": 278,
+                  "baseline_mean": 7.63,
+                  "baseline_sd": 0.93,
+                  "mean_change": -0.54,
+                  "standard_error": 0.05,
+                  "unit": "%"
+                },
+                "effect": {
+                  "measure": "MD",
+                  "estimate": 0.17,
+                  "unit": "percentage points",
+                  "ci95": [
+                    0.02,
+                    0.31
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.021
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Change from baseline to week 52 in HbA1c (%) by ANCOVA"
+        },
+        {
+          "code": "WEIGHT",
+          "label": "Body weight",
+          "section": "clinical",
+          "source_term": "Körpergewicht",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_WEIGHT_1",
+              "source": "decision",
+              "locator": "Körpergewicht, p. 4,6",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Change from baseline to week 52 in kg by ANCOVA",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 273,
+                  "baseline_mean": 78.65,
+                  "baseline_sd": 17.62,
+                  "mean_change": 1.25,
+                  "standard_error": 0.27,
+                  "unit": "kg"
+                },
+                "comparator": {
+                  "n": 279,
+                  "baseline_mean": 77.1,
+                  "baseline_sd": 16.78,
+                  "mean_change": 1.67,
+                  "standard_error": 0.29,
+                  "unit": "kg"
+                },
+                "effect": {
+                  "measure": "MD",
+                  "estimate": -0.42,
+                  "unit": "kg",
+                  "ci95": [
+                    -1.2,
+                    0.37
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.296
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Change from baseline to week 52 in kg by ANCOVA"
+        },
+        {
+          "code": "HRQOL",
+          "label": "Health-related quality of life",
+          "section": "pro",
+          "source_term": "Gesundheitsbezogene Lebensqualität",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_HRQOL_1",
+              "source": "decision",
+              "locator": "Gesundheitsbezogene Lebensqualität, p. 4",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Health-related quality of life",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "unavailable",
+              "gap_reason": "ONWARDS 6 did not measure health-related quality of life.",
+              "data": null,
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "HYPO54",
+          "label": "Non-severe symptomatic hypoglycaemia below 54 mg/dL",
+          "section": "safety",
+          "source_term": "PG < 54 mg/dl",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_HYPO54_1",
+              "source": "decision",
+              "locator": "PG < 54 mg/dl, p. 5-6",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Post hoc confirmed symptomatic non-severe hypoglycaemia with plasma glucose below 54 mg/dL",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "unusable",
+              "gap_reason": "Symptoms may have been incompletely recorded, preventing reliable identification of symptomatic episodes.",
+              "data": null,
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Post hoc confirmed symptomatic non-severe hypoglycaemia with plasma glucose below 54 mg/dL"
+        },
+        {
+          "code": "HYPO70",
+          "label": "Non-severe symptomatic hypoglycaemia below 70 mg/dL",
+          "section": "safety",
+          "source_term": "PG < 70 mg/dl",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_HYPO70_1",
+              "source": "decision",
+              "locator": "PG < 70 mg/dl, p. 5-6",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Post hoc confirmed symptomatic non-severe hypoglycaemia with plasma glucose below 70 mg/dL",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "unusable",
+              "gap_reason": "Symptoms may have been incompletely recorded, preventing reliable identification of symptomatic episodes.",
+              "data": null,
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Post hoc confirmed symptomatic non-severe hypoglycaemia with plasma glucose below 70 mg/dL"
+        },
+        {
+          "code": "HYPO_PTS",
+          "label": "Post hoc grouped serious hypoglycaemia terms",
+          "section": "safety",
+          "source_term": "Hypoglykämien",
+          "analyses": [
+            {
+              "id": "GBA_ONWARDS 6_HYPO_PTS_1",
+              "source": "decision",
+              "locator": "Hypoglykämien, p. 5",
+              "population": "ONWARDS 6, 52 weeks",
+              "analysis_type": "direct_comparison",
+              "measurement": "Post hoc collection of preferred terms for serious adverse events",
+              "intervention": "Weekly insulin icodec plus insulin aspart",
+              "comparator": "Daily insulin degludec plus insulin aspart",
+              "data_cutoff": null,
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "cutoff_note": "The treatment period covered 52 weeks. The study ended in December 2022 and the decision gives no exact data cut.",
+              "status": "rejected",
+              "gap_reason": "The G-BA rejected the pooled preferred terms because results could have influenced their selection.",
+              "data": null,
+              "group_ids": [
+                "DE-GBA-2024-09-01-D-1085-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Post hoc collection of preferred terms for serious adverse events"
+        },
+        {
+          "code": "HYPO",
+          "label": "Clinically significant or severe hypoglycemia",
+          "section": "safety",
+          "code_status": "provisional",
+          "source_term": "Clinically significant or severe hypoglycemia",
+          "definition": "Clinically significant or severe hypoglycemia through week 26",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Clinically significant or severe hypoglycemia through week 26",
+              "intervention": "Weekly insulin icodec",
+              "comparator": "Daily insulin degludec",
+              "population": "Safety evaluation",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "rate": 19.9,
+                  "unit": "events per patient-year"
+                },
+                "comparator": {
+                  "rate": 10.4,
+                  "unit": "events per patient-year"
+                },
+                "effect": {
+                  "measure": "Rate ratio",
+                  "estimate": 1.9,
+                  "ci95": [
+                    1.5,
+                    2.3
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.0001
+                }
+              },
+              "id": "PUB-123-123-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/37863084/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Week 26 primary assessment. Total trial duration including follow-up was 57 weeks."
+            }
+          ]
+        },
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Death judged unlikely to be due to trial product",
+              "intervention": "Weekly insulin icodec",
+              "comparator": null,
+              "population": "Participants receiving icodec",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "events": 1
+                }
+              },
+              "id": "PUB-123-123-04",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/37863084/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Week 26 primary assessment. Total trial duration including follow-up was 57 weeks."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT04848480",
+      "primary_endpoint_source": "publication",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-02-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Insulin icodec",
+            "low": 343.77,
+            "high": 992.69,
+            "references": [
+              {
+                "source": "amendment",
+                "pdf_pages": [
+                  1
+                ]
+              }
+            ],
+            "role": "component"
+          },
+          {
+            "name": "Insulin icodec + Humaninsulin (Bolusinsulin)",
+            "low": 576.3,
+            "high": 1302.73,
+            "references": [
+              {
+                "source": "amendment",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Insulin icodec",
+                "low": 343.77,
+                "high": 992.69,
+                "references": [
+                  {
+                    "source": "amendment",
+                    "pdf_pages": [
+                      2
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Humaninsulin (Bolusinsulin)",
+                "low": 155.02,
+                "high": 465.06,
+                "references": [
+                  {
+                    "source": "amendment",
+                    "pdf_pages": [
+                      2
+                    ]
+                  }
+                ]
+              }
+            ],
+            "context_de": "Kombinationspartner des zu bewertenden Arzneimittels:",
+            "role": "regimen_total"
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Humaninsulin (NPH-Insulin) + Humaninsulin (Bolusinsulin)",
+            "low": 387.55,
+            "high": 775.1,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Humaninsulin (NPH-Insulin)",
+                "low": 155.02,
+                "high": 465.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Humaninsulin (Bolusinsulin)",
+                "low": 155.02,
+                "high": 465.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ]
+              }
+            ],
+            "role": "regimen_total"
+          },
+          {
+            "name": "Insulin degludec + Humaninsulin (Bolusinsulin)",
+            "low": 415.91,
+            "high": 860.18,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Insulin degludec",
+                "low": 183.38,
+                "high": 550.14,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Humaninsulin (Bolusinsulin)",
+                "low": 155.02,
+                "high": 465.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ]
+              }
+            ],
+            "context_de": "Langwirksame Insulinanaloga",
+            "role": "regimen_total"
+          },
+          {
+            "name": "Insulin detemir + Humaninsulin (Bolusinsulin)",
+            "low": 544.31,
+            "high": 1245.37,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Insulin detemir",
+                "low": 311.78,
+                "high": 935.33,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Humaninsulin (Bolusinsulin)",
+                "low": 155.02,
+                "high": 465.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ]
+              }
+            ],
+            "role": "regimen_total"
+          },
+          {
+            "name": "Insulin glargin + Humaninsulin (Bolusinsulin)",
+            "low": 391.08,
+            "high": 785.7,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Insulin glargin",
+                "low": 158.55,
+                "high": 475.66,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Humaninsulin (Bolusinsulin)",
+                "low": 155.02,
+                "high": 465.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ]
+              }
+            ],
+            "context_de": "Intensivierte Insulintherapie (ICT) + Insulin glargin Patient",
+            "role": "regimen_total"
+          },
+          {
+            "name": "Humaninsulin (NPH-Insulin) + Insulin aspart",
+            "low": 391.08,
+            "high": 785.7,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Humaninsulin (NPH-Insulin)",
+                "low": 155.02,
+                "high": 465.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Insulin aspart",
+                "low": 158.55,
+                "high": 475.66,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ]
+              }
+            ],
+            "context_de": "Kurzwirksame Insulinanaloga",
+            "role": "regimen_total"
+          },
+          {
+            "name": "Humaninsulin (NPH-Insulin) + Insulin glulisin",
+            "low": 452.44,
+            "high": 969.76,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Humaninsulin (NPH-Insulin)",
+                "low": 155.02,
+                "high": 465.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Insulin glulisin",
+                "low": 219.91,
+                "high": 659.72,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ]
+              }
+            ],
+            "role": "regimen_total"
+          },
+          {
+            "name": "Humaninsulin (NPH-Insulin) + Insulin lispro",
+            "low": 422.13,
+            "high": 878.84,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Humaninsulin (NPH-Insulin)",
+                "low": 155.02,
+                "high": 465.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Insulin lispro",
+                "low": 189.6,
+                "high": 568.8,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ]
+              }
+            ],
+            "role": "regimen_total"
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "source": "amendment",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2024-09-01-D-1085-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2024-09-01-D-1085-S01",
+      "references": [
+        {
+          "source": "amendment",
+          "pdf_pages": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "field_paths": [
+        "/economic_evidence/0/intervention/options/0/low",
+        "/economic_evidence/0/intervention/options/0/high",
+        "/economic_evidence/0/intervention/options/1/low",
+        "/economic_evidence/0/intervention/options/1/high"
+      ],
+      "category": "resolution_history",
+      "action": "applied_amendment",
+      "issue": "Subsequent amendment",
+      "note": "Updated treatment costs for type 1 diabetes.",
+      "handling": "Applied the replacement within its stated scope. The original benefit conclusions remain in force.",
+      "applied_values": {
+        "/economic_evidence/0/intervention/options/0/low": 343.77,
+        "/economic_evidence/0/intervention/options/0/high": 992.69,
+        "/economic_evidence/0/intervention/options/1/low": 576.3,
+        "/economic_evidence/0/intervention/options/1/high": 1302.73
+      }
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2024-09-01-D-1085-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2024-09-01-D-1085-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1122/",
+      "sha256": "0210f3a53563d0ef04ad475243139e23b12eee0b6bb0fdf7e70d3ad83c03541c"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf",
+      "sha256": "8e2346840ece0b352886c0be900e11298c0c9ef0f084391e80875b7efa99398f",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11215/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_TrG.pdf",
+      "sha256": "8b540e9ca4a9a209ab540286625f9c1dd8eb4c34e6d3ec1648dbdd57c9e98416",
+      "pages": 22
+    },
+    "amendment": {
+      "url": "https://www.g-ba.de/downloads/39-261-7184/2025-04-23_AM-RL-XII_Insulin-icodec_D-1085_Therapiekosten_BAnz.pdf",
+      "sha256": "3a73b6f7e782f74e00b946be0f42ceeb93a2441a72e86f47cbf4a86f2f47ecb9",
+      "pages": 3
+    },
+    "amendment_reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11445/2025-04-23_AM-RL-XII_Insulin-icodec_D-1085_Therapiekosten_TrG.pdf",
+      "sha256": "4b41fcd56736803960eec36efee9c001c70cbedc7439c40e9a3be27f8e480293",
+      "pages": 5
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37863084/",
+      "sha256": "f1d39d02a6ae6ba276217609a1a4b826a195e9dab4e847e8132a73ef5840d271",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

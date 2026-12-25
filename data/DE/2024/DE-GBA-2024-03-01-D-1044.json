@@ -1,0 +1,3235 @@
+{
+  "record_id": "DE-GBA-2024-03-01-D-1044",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Beyfortus",
+    "indication": "Children requiring secondary prophylaxis of respiratory syncytial virus (RSV) lower respiratory tract infection during their first RSV season.",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 2,
+    "review_flags": 3
+  },
+  "product": {
+    "active_substance": "Nirsevimab",
+    "metadata_source": "procedure",
+    "brand": "Beyfortus",
+    "active_substance_de": "Nirsevimab",
+    "company": "Sanofi-Aventis Deutschland GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Beyfortus ist indiziert zur Prävention von Respiratorischen Synzytial-Virus (RSV)-Erkrankungen der unteren Atemwege bei Neugeborenen, Säuglingen und Kleinkindern während ihrer ersten RSV-Saison. Beyfortus sollte gemäß den offiziellen Empfehlungen angewendet werden.",
+    "decision_scope_de": "Prävention von Respiratorischen Synzytial-Virus (RSV)-Erkrankungen der unteren Atemwege bei Neugeborenen, Säuglingen und Kleinkindern mit Indikation zur Sekundärprophylaxe während ihrer ersten RSV-Saison.",
+    "authorisation_date": "2022-10-31",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Respiratory syncytial virus lower respiratory tract disease",
+    "regimen": "Nirsevimab for secondary prophylaxis in the first RSV season",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "population": "Children requiring secondary prophylaxis of respiratory syncytial virus (RSV) lower respiratory tract infection during their first RSV season."
+  },
+  "assessment": {
+    "scope": "initial_assessment",
+    "scope_label": "Initial assessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-03-01-D-1044",
+    "procedure_start": "2024-03-01",
+    "decision_date": "2024-08-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/6773/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Indication for palivizumab"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to indication for palivizumab.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Children requiring secondary prophylaxis of respiratory syncytial virus (RSV) lower respiratory tract infection during their first RSV season.",
+    "group_ids": [
+      "DE-GBA-2024-03-01-D-1044-01",
+      "DE-GBA-2024-03-01-D-1044-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2024-03-01-D-1044-01",
+      "label": "a",
+      "population": "Children requiring secondary prophylaxis of respiratory syncytial virus (RSV) lower respiratory tract infection during their first RSV season for whom palivizumab is indicated.",
+      "population_de": "Kinder mit Indikation zur Sekundärprophylaxe von Infektionen der unteren Atemwege, verursacht durch das Respiratorische Synzytial-Virus (RSV), bei denen Palivizumab angezeigt ist",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 52000,
+        "high": 66000,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Palivizumab",
+          "name_de": "Palivizumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "MEDLEY"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The full MEDLEY population better reflected current eligibility than the narrower submitted subset.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Palivizumab"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of nirsevimab over palivizumab. MEDLEY showed no significant differences in mortality, RSV-related care or assessed harms. Quality of life was not measured.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_MORTALITY_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RSV_LRTI",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_LRTI_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RSV_HOSP",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_HOSP_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RSV_PRIMARY",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_PRIMARY_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RSV_NOSOCOMIAL",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_NOSOCOMIAL_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No cases occurred in either arm.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RSV_OUTPATIENT",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_OUTPATIENT_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RSV_EMERGENCY",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_EMERGENCY_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RSV_ACUTE",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_ACUTE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RSV_CLINIC",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_CLINIC_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RSV_LRTI",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_LRTI_2"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RSV_HOSP",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_HOSP_2"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RSV_PRIMARY",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_PRIMARY_2"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "No separate counts were reported at day 361.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "RSV_NOSOCOMIAL",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_NOSOCOMIAL_2"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "No separate counts were reported at day 361.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "RSV_OUTPATIENT",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_OUTPATIENT_2"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RSV_EMERGENCY",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_EMERGENCY_2"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RSV_ACUTE",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_ACUTE_2"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RSV_CLINIC",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_RSV_CLINIC_2"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_HRQOL_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The study collected no health-related quality-of-life data.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA reported this result for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_SAE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_SEVERE_AE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "MEDLEY",
+          "analysis_ids": [
+            "GBA_MEDLEY_AE_STOP_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference between treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "No relevant differences in the evaluated outcomes."
+        ],
+        "limitations": [
+          "Up to 15% may not have met palivizumab criteria and the pandemic may have affected RSV circulation."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "RSV-related lower respiratory tract infection",
+            "text": "Hospitalisation or outpatient care occurred in four versus three children by day 151 and 12 versus seven by day 361. Neither the composite nor its assessed components differed significantly. Pandemic precautions and shifts in RSV seasonality complicated interpretation.",
+            "endpoint_codes": [
+              "RSV_LRTI",
+              "RSV_HOSP",
+              "RSV_PRIMARY",
+              "RSV_NOSOCOMIAL",
+              "RSV_OUTPATIENT",
+              "RSV_EMERGENCY",
+              "RSV_ACUTE",
+              "RSV_CLINIC"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Mortality, quality of life and safety",
+            "text": "Five nirsevimab recipients and one palivizumab recipient died. Mortality, serious events, grade 3 or 4 events and discontinuations showed no significant differences by day 361. Quality of life was not measured.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "HRQOL",
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Eligibility for palivizumab",
+            "text": "The manufacturer restricted the preterm cohort to children born before week 29 and aged at most six months. The G-BA used the wider trial population because guidance also covers older gestational ages. At most 15% fell outside the target population.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Palivizumab",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2024-03-01-D-1044-02",
+      "label": "b",
+      "population": "Children requiring secondary prophylaxis of respiratory syncytial virus (RSV) lower respiratory tract infection during their first RSV season for whom palivizumab is not indicated.",
+      "population_de": "Kinder mit Indikation zur Sekundärprophylaxe von Infektionen der unteren Atemwege, verursacht durch das Respiratorische Synzytial-Virus (RSV), bei denen Palivizumab nicht angezeigt ist",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "amount": 450,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Beobachtendes Abwarten",
+          "name_de": "Beobachtendes Abwarten",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "D5290C00003",
+        "HARMONIE"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The manufacturer submitted D5290C00003 and HARMONIE.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Watchful waiting"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of nirsevimab over watchful waiting. Neither submitted study represented children who needed secondary prophylaxis but were ineligible for palivizumab.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "The submitted populations did not meet both eligibility conditions."
+        ],
+        "limitations": [
+          "The submitted populations did not meet both eligibility conditions."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Eligibility for secondary prophylaxis",
+            "text": "In the submitted preterm populations, infants aged up to six months qualified for palivizumab. Older infants did not qualify for secondary prophylaxis. Restricting the placebo trial to infants below 5 kg who received label-concordant doses did not resolve the mismatch.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Beobachtendes Abwarten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The manufacturer submitted D5290C00003 and HARMONIE.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "MEDLEY",
+      "role": "Pivotal study",
+      "design": {
+        "phase": null,
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "925 infants in their first RSV season",
+        "eligibility": "615 preterm infants and 310 infants with bronchopulmonary dysplasia or haemodynamically significant congenital heart disease",
+        "interventions": [
+          "Nirsevimab"
+        ],
+        "trial_control_arms": [
+          "Palivizumab"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "allocation": "616 versus 309 randomised by region and age",
+        "duration": "Through day 361"
+      },
+      "links": {
+        "publication": "https://research.dial.uclouvain.be/bitstreams/4d330f25-a5c4-4da1-9dba-5062cb636de7/download",
+        "doi": "10.1056/nejmc2112186",
+        "extraction_basis": "Primary paper, full text and abstract",
+        "pmid": "35235733"
+      },
+      "primary_endpoints": [
+        "AE"
+      ],
+      "secondary_endpoints": [
+        "RSV_LRTI"
+      ],
+      "endpoints": [
+        {
+          "code": "MORTALITY",
+          "label": "All-cause mortality",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "Safety population at day 361",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_MORTALITY_1",
+              "source": "decision",
+              "source_endpoint": "All-cause mortality",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "locator": "Decision p. 3, All-cause mortality",
+              "measurement": "Deaths through day 361.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 614,
+                  "events": 5,
+                  "percent": 0.8
+                },
+                "comparator": {
+                  "n": 304,
+                  "events": 1,
+                  "percent": 0.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.48,
+                  "ci95": [
+                    0.29,
+                    21.1
+                  ],
+                  "p_value": 0.449,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "All-cause mortality",
+          "definition": "Deaths through day 361."
+        },
+        {
+          "code": "RSV_LRTI",
+          "label": "RSV-related lower respiratory tract infection requiring hospitalisation or outpatient care",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_LRTI_1",
+              "source": "decision",
+              "source_endpoint": "RSV-related lower respiratory tract infection requiring hospitalisation or outpatient care",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related lower respiratory tract infection requiring hospitalisation or outpatient care",
+              "measurement": "Lower respiratory tract infection requiring hospitalisation or outpatient care related to RSV through day 151.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 4,
+                  "percent": 0.6
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 3,
+                  "percent": 1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.67,
+                  "ci95": [
+                    0.15,
+                    2.97
+                  ],
+                  "p_value": 0.625,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            },
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_LRTI_2",
+              "source": "decision",
+              "source_endpoint": "RSV-related lower respiratory tract infection requiring hospitalisation or outpatient care",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related lower respiratory tract infection requiring hospitalisation or outpatient care",
+              "measurement": "Lower respiratory tract infection requiring hospitalisation or outpatient care related to RSV through day 361.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 12,
+                  "percent": 1.9
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 7,
+                  "percent": 2.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.86,
+                  "ci95": [
+                    0.34,
+                    2.16
+                  ],
+                  "p_value": 0.791,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "RSV-related lower respiratory tract infection requiring hospitalisation or outpatient care",
+          "definition": "Lower respiratory tract infection requiring hospitalisation or outpatient care related to RSV through day 151."
+        },
+        {
+          "code": "RSV_HOSP",
+          "label": "RSV-related hospitalisation",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_HOSP_1",
+              "source": "decision",
+              "source_endpoint": "RSV-related hospitalisation",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related hospitalisation",
+              "measurement": "Hospitalisation related to RSV through day 151.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 2,
+                  "percent": 0.3
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 2,
+                  "percent": 0.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.07,
+                    3.54
+                  ],
+                  "p_value": 0.599,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            },
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_HOSP_2",
+              "source": "decision",
+              "source_endpoint": "RSV-related hospitalisation",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related hospitalisation",
+              "measurement": "Hospitalisation related to RSV through day 361.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 5,
+                  "percent": 0.8
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 3,
+                  "percent": 1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.84,
+                  "ci95": [
+                    0.2,
+                    3.48
+                  ],
+                  "p_value": 0.866,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "RSV-related hospitalisation",
+          "definition": "Hospitalisation related to RSV through day 151."
+        },
+        {
+          "code": "RSV_PRIMARY",
+          "label": "RSV-related primary hospitalisation",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_PRIMARY_1",
+              "source": "decision",
+              "source_endpoint": "RSV-related primary hospitalisation",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related primary hospitalisation",
+              "measurement": "Primary hospitalisation related to RSV through day 151.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 2,
+                  "percent": 0.3
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 2,
+                  "percent": 0.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.07,
+                    3.54
+                  ],
+                  "p_value": 0.599,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            },
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_PRIMARY_2",
+              "source": "decision",
+              "source_endpoint": "RSV-related primary hospitalisation",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related primary hospitalisation",
+              "measurement": "Primary hospitalisation related to RSV through day 361.",
+              "status": "unavailable",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": null,
+              "gap_reason": "No separate counts were reported at day 361.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "RSV-related primary hospitalisation",
+          "definition": "Primary hospitalisation related to RSV through day 151."
+        },
+        {
+          "code": "RSV_NOSOCOMIAL",
+          "label": "RSV-related nosocomial hospitalisation",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_NOSOCOMIAL_1",
+              "source": "decision",
+              "source_endpoint": "RSV-related nosocomial hospitalisation",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related nosocomial hospitalisation",
+              "measurement": "Nosocomial hospitalisation related to RSV through day 151.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 0,
+                  "percent": 0
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 0,
+                  "percent": 0
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            },
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_NOSOCOMIAL_2",
+              "source": "decision",
+              "source_endpoint": "RSV-related nosocomial hospitalisation",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related nosocomial hospitalisation",
+              "measurement": "Nosocomial hospitalisation related to RSV through day 361.",
+              "status": "unavailable",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": null,
+              "gap_reason": "No separate counts were reported at day 361.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "RSV-related nosocomial hospitalisation",
+          "definition": "Nosocomial hospitalisation related to RSV through day 151."
+        },
+        {
+          "code": "RSV_OUTPATIENT",
+          "label": "RSV-related outpatient care",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_OUTPATIENT_1",
+              "source": "decision",
+              "source_endpoint": "RSV-related outpatient care",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related outpatient care",
+              "measurement": "Outpatient care related to RSV through day 151.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 4,
+                  "percent": 0.6
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 1,
+                  "percent": 0.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.01,
+                  "ci95": [
+                    0.23,
+                    17.88
+                  ],
+                  "p_value": 0.617,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            },
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_OUTPATIENT_2",
+              "source": "decision",
+              "source_endpoint": "RSV-related outpatient care",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related outpatient care",
+              "measurement": "Outpatient care related to RSV through day 361.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 11,
+                  "percent": 1.8
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 4,
+                  "percent": 1.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.38,
+                  "ci95": [
+                    0.44,
+                    4.3
+                  ],
+                  "p_value": 0.617,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "RSV-related outpatient care",
+          "definition": "Outpatient care related to RSV through day 151."
+        },
+        {
+          "code": "RSV_EMERGENCY",
+          "label": "RSV-related emergency department visit",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_EMERGENCY_1",
+              "source": "decision",
+              "source_endpoint": "RSV-related emergency department visit",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related emergency department visit",
+              "measurement": "Emergency department visit related to RSV through day 151.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 1,
+                  "percent": 0.2
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 0,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.51,
+                  "ci95": [
+                    0.06,
+                    36.89
+                  ],
+                  "p_value": 0.573,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            },
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_EMERGENCY_2",
+              "source": "decision",
+              "source_endpoint": "RSV-related emergency department visit",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related emergency department visit",
+              "measurement": "Emergency department visit related to RSV through day 361.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 6,
+                  "percent": 0.1
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 0,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 6.53,
+                  "ci95": [
+                    0.37,
+                    115.57
+                  ],
+                  "p_value": 0.089,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "RSV-related emergency department visit",
+          "definition": "Emergency department visit related to RSV through day 151."
+        },
+        {
+          "code": "RSV_ACUTE",
+          "label": "RSV-related acute care",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_ACUTE_1",
+              "source": "decision",
+              "source_endpoint": "RSV-related acute care",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related acute care",
+              "measurement": "Acute care related to RSV through day 151.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 2,
+                  "percent": 0.3
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 1,
+                  "percent": 0.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1,
+                  "ci95": [
+                    0.09,
+                    11.02
+                  ],
+                  "p_value": 0.999,
+                  "p_operator": ">"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            },
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_ACUTE_2",
+              "source": "decision",
+              "source_endpoint": "RSV-related acute care",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related acute care",
+              "measurement": "Acute care related to RSV through day 361.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 3,
+                  "percent": 0.5
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 1,
+                  "percent": 0.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.5,
+                  "ci95": [
+                    0.16,
+                    14.41
+                  ],
+                  "p_value": 0.791,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "RSV-related acute care",
+          "definition": "Acute care related to RSV through day 151."
+        },
+        {
+          "code": "RSV_CLINIC",
+          "label": "RSV-related hospital outpatient clinic",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_CLINIC_1",
+              "source": "decision",
+              "source_endpoint": "RSV-related hospital outpatient clinic",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related hospital outpatient clinic",
+              "measurement": "Hospital outpatient clinic related to RSV through day 151.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 1,
+                  "percent": 0.2
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 0,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.51,
+                  "ci95": [
+                    0.06,
+                    36.89
+                  ],
+                  "p_value": 0.573,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            },
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_RSV_CLINIC_2",
+              "source": "decision",
+              "source_endpoint": "RSV-related hospital outpatient clinic",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, RSV-related hospital outpatient clinic",
+              "measurement": "Hospital outpatient clinic related to RSV through day 361.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 5,
+                  "percent": 0.8
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 3,
+                  "percent": 0.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.84,
+                  "ci95": [
+                    0.2,
+                    3.48
+                  ],
+                  "p_value": 0.866,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "RSV-related hospital outpatient clinic",
+          "definition": "Hospital outpatient clinic related to RSV through day 151."
+        },
+        {
+          "code": "HRQOL",
+          "label": "Health-related quality of life",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "All 925 randomised children",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_HRQOL_1",
+              "source": "decision",
+              "source_endpoint": "Health-related quality of life",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Health-related quality of life",
+              "measurement": "Health-related quality of life",
+              "status": "unavailable",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": null,
+              "gap_reason": "The study collected no health-related quality-of-life data.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB29B_AE_1",
+              "source": "publication2",
+              "source_url": "https://research.dial.uclouvain.be/bitstreams/4d330f25-a5c4-4da1-9dba-5062cb636de7/download",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Page 893, Table 1",
+              "population": "Preterm infants, as treated",
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "measurement": "Adverse events through 360 days after first dose",
+              "status": "reported",
+              "data_cutoff": "2021-05-03",
+              "data": {
+                "intervention": {
+                  "n": 406,
+                  "events": 268,
+                  "percent": 66
+                },
+                "comparator": {
+                  "n": 206,
+                  "events": 134,
+                  "percent": 65
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Page 893, Table 1"
+                }
+              ]
+            },
+            {
+              "id": "PUB29B_AE_2",
+              "source": "publication2",
+              "source_url": "https://research.dial.uclouvain.be/bitstreams/4d330f25-a5c4-4da1-9dba-5062cb636de7/download",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Page 893, Table 1",
+              "population": "Infants with congenital heart or chronic lung disease, as treated",
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "measurement": "Adverse events through 360 days after first dose",
+              "status": "reported",
+              "data_cutoff": "2021-05-03",
+              "data": {
+                "intervention": {
+                  "n": 208,
+                  "events": 148,
+                  "percent": 71.2
+                },
+                "comparator": {
+                  "n": 98,
+                  "events": 72,
+                  "percent": 73.5
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Page 893, Table 1"
+                }
+              ]
+            },
+            {
+              "population": "Safety population at day 361",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_AE_1",
+              "source": "decision",
+              "source_endpoint": "Any adverse event",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Any adverse event",
+              "measurement": "Any adverse event through day 361.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 614,
+                  "events": 444,
+                  "percent": 72.3
+                },
+                "comparator": {
+                  "n": 304,
+                  "events": 215,
+                  "percent": 70.7
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB29B_SAE_1",
+              "source": "publication2",
+              "source_url": "https://research.dial.uclouvain.be/bitstreams/4d330f25-a5c4-4da1-9dba-5062cb636de7/download",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Page 893, Table 1",
+              "population": "Preterm infants, as treated",
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "measurement": "Serious adverse events through 360 days after first dose",
+              "status": "reported",
+              "data_cutoff": "2021-05-03",
+              "data": {
+                "intervention": {
+                  "n": 406,
+                  "events": 28,
+                  "percent": 6.9
+                },
+                "comparator": {
+                  "n": 206,
+                  "events": 11,
+                  "percent": 5.3
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Page 893, Table 1"
+                }
+              ]
+            },
+            {
+              "id": "PUB29B_SAE_2",
+              "source": "publication2",
+              "source_url": "https://research.dial.uclouvain.be/bitstreams/4d330f25-a5c4-4da1-9dba-5062cb636de7/download",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Page 893, Table 1",
+              "population": "Infants with congenital heart or chronic lung disease, as treated",
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "measurement": "Serious adverse events through 360 days after first dose",
+              "status": "reported",
+              "data_cutoff": "2021-05-03",
+              "data": {
+                "intervention": {
+                  "n": 208,
+                  "events": 40,
+                  "percent": 19.2
+                },
+                "comparator": {
+                  "n": 98,
+                  "events": 20,
+                  "percent": 20.4
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Page 893, Table 1"
+                }
+              ]
+            },
+            {
+              "population": "Safety population at day 361",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_SAE_1",
+              "source": "decision",
+              "source_endpoint": "Serious adverse events",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Serious adverse events",
+              "measurement": "Serious adverse events through day 361.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 614,
+                  "events": 80,
+                  "percent": 13
+                },
+                "comparator": {
+                  "n": 304,
+                  "events": 38,
+                  "percent": 12.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.04,
+                  "ci95": [
+                    0.73,
+                    1.5
+                  ],
+                  "p_value": 0.87,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Grade 3 or 4 adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB29B_SEVERE_AE_1",
+              "source": "publication2",
+              "source_url": "https://research.dial.uclouvain.be/bitstreams/4d330f25-a5c4-4da1-9dba-5062cb636de7/download",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Page 893, Table 1",
+              "population": "Preterm infants, as treated",
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "measurement": "Severe adverse events (grade ≥3) through 360 days after first dose",
+              "status": "reported",
+              "data_cutoff": "2021-05-03",
+              "data": {
+                "intervention": {
+                  "n": 406,
+                  "events": 14,
+                  "percent": 3.4
+                },
+                "comparator": {
+                  "n": 206,
+                  "events": 7,
+                  "percent": 3.4
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Page 893, Table 1"
+                }
+              ]
+            },
+            {
+              "id": "PUB29B_SEVERE_AE_2",
+              "source": "publication2",
+              "source_url": "https://research.dial.uclouvain.be/bitstreams/4d330f25-a5c4-4da1-9dba-5062cb636de7/download",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Page 893, Table 1",
+              "population": "Infants with congenital heart or chronic lung disease, as treated",
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "measurement": "Severe adverse events (grade ≥3) through 360 days after first dose",
+              "status": "reported",
+              "data_cutoff": "2021-05-03",
+              "data": {
+                "intervention": {
+                  "n": 208,
+                  "events": 30,
+                  "percent": 14.4
+                },
+                "comparator": {
+                  "n": 98,
+                  "events": 13,
+                  "percent": 13.3
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Page 893, Table 1"
+                }
+              ]
+            },
+            {
+              "population": "Safety population at day 361",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_SEVERE_AE_1",
+              "source": "decision",
+              "source_endpoint": "Grade 3 or 4 adverse events",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Grade 3 or 4 adverse events",
+              "measurement": "Grade 3 or 4 adverse events through day 361.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 614,
+                  "events": 50,
+                  "percent": 8.1
+                },
+                "comparator": {
+                  "n": 304,
+                  "events": 25,
+                  "percent": 8.2
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.99,
+                  "ci95": [
+                    0.63,
+                    1.57
+                  ],
+                  "p_value": 0.979,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Safety population at day 361",
+              "data_cutoff": null,
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA does not specify a calendar cutoff for this analysis.",
+              "id": "GBA_MEDLEY_AE_STOP_1",
+              "source": "decision",
+              "source_endpoint": "Discontinuation due to adverse events",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Discontinuation due to adverse events",
+              "measurement": "Discontinuation due to adverse events through day 361.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2024-03-01-D-1044-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 614,
+                  "events": 1,
+                  "percent": 0.2
+                },
+                "comparator": {
+                  "n": 304,
+                  "events": 0,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.49,
+                  "ci95": [
+                    0.06,
+                    36.41
+                  ],
+                  "p_value": 0.599,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "RSV_MA",
+          "label": "Medically attended RSV lower respiratory tract infection",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB29B_RSV_MA_1",
+              "source": "publication2",
+              "source_url": "https://research.dial.uclouvain.be/bitstreams/4d330f25-a5c4-4da1-9dba-5062cb636de7/download",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Page 893, text below Table 1",
+              "population": "Infants eligible for palivizumab, first RSV season",
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "measurement": "Medically attended RSV lower respiratory tract infection, first season",
+              "status": "reported",
+              "data_cutoff": "2021-05-03",
+              "data": {
+                "intervention": {
+                  "n": 616,
+                  "events": 4,
+                  "percent": 0.6
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 3,
+                  "percent": 1
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Page 893, text below Table 1"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Medically attended RSV lower respiratory tract infection",
+          "definition": "Medically attended RSV lower respiratory tract infection, first season"
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB29B_AE_FATAL_1",
+              "source": "publication2",
+              "source_url": "https://research.dial.uclouvain.be/bitstreams/4d330f25-a5c4-4da1-9dba-5062cb636de7/download",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Page 893, Table 1",
+              "population": "Preterm infants, as treated",
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "measurement": "Fatal adverse events through 360 days after first dose",
+              "status": "reported",
+              "data_cutoff": "2021-05-03",
+              "data": {
+                "intervention": {
+                  "n": 406,
+                  "events": 2,
+                  "percent": 0.5
+                },
+                "comparator": {
+                  "n": 206,
+                  "events": 0
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Page 893, Table 1"
+                }
+              ]
+            },
+            {
+              "id": "PUB29B_AE_FATAL_2",
+              "source": "publication2",
+              "source_url": "https://research.dial.uclouvain.be/bitstreams/4d330f25-a5c4-4da1-9dba-5062cb636de7/download",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Page 893, Table 1",
+              "population": "Infants with congenital heart or chronic lung disease, as treated",
+              "intervention": "Nirsevimab",
+              "comparator": "Palivizumab",
+              "measurement": "Fatal adverse events through 360 days after first dose",
+              "status": "reported",
+              "data_cutoff": "2021-05-03",
+              "data": {
+                "intervention": {
+                  "n": 208,
+                  "events": 3,
+                  "percent": 1.4
+                },
+                "comparator": {
+                  "n": 98,
+                  "events": 1,
+                  "percent": 1
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Page 893, Table 1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2024-03-01-D-1044-01"
+      ],
+      "registry_id": "NCT03959488"
+    },
+    {
+      "trial_id": "D5290C00003",
+      "role": "Submitted study excluded from the benefit assessment",
+      "design": {
+        "phase": null,
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "1,453 healthy preterm infants",
+        "eligibility": "Gestational age 29 weeks to 34 weeks and six days",
+        "interventions": [
+          "Nirsevimab (969)"
+        ],
+        "trial_control_arms": [
+          "Placebo (484)"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ],
+        "analysis_set": "Day 361 analysis. The label-dosed subset below 5 kg included 570 versus 290 infants.",
+        "hierarchy_note": "The G-BA does not specify the primary endpoint in its description of the study."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/32726528/",
+        "doi": "10.1056/nejmoa1913556",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "32726528"
+      },
+      "primary_endpoints": [
+        "RSV_MA"
+      ],
+      "secondary_endpoints": [
+        "RSV_HOSP"
+      ],
+      "endpoints": [
+        {
+          "code": "RSV_MA",
+          "label": "Medically attended RSV lower respiratory tract infection",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB29_RSV_MA_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/32726528/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Preterm infants during the first RSV season",
+              "intervention": "Nirsevimab",
+              "comparator": "Placebo",
+              "measurement": "Medically attended RSV lower respiratory tract infection through day 150",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 969,
+                  "events": 25,
+                  "percent": 2.6
+                },
+                "comparator": {
+                  "n": 484,
+                  "events": 46,
+                  "percent": 9.5
+                },
+                "effect": {
+                  "measure": "Relative reduction (%)",
+                  "ci95": [
+                    52.3,
+                    81.2
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 70.1
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Medically attended RSV lower respiratory tract infection",
+          "definition": "Medically attended RSV lower respiratory tract infection through day 150"
+        },
+        {
+          "code": "RSV_HOSP",
+          "label": "Hospitalisation for RSV lower respiratory tract infection",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB29_RSV_HOSP_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/32726528/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Preterm infants during the first RSV season",
+              "intervention": "Nirsevimab",
+              "comparator": "Placebo",
+              "measurement": "Hospitalisations for RSV lower respiratory tract infection through day 150",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 969,
+                  "events": 8,
+                  "percent": 0.8
+                },
+                "comparator": {
+                  "n": 484,
+                  "events": 20,
+                  "percent": 4.1
+                },
+                "effect": {
+                  "measure": "Relative reduction (%)",
+                  "ci95": [
+                    51.9,
+                    90.3
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 78.4
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Hospitalisation for RSV lower respiratory tract infection",
+          "definition": "Hospitalisations for RSV lower respiratory tract infection through day 150"
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2024-03-01-D-1044-02"
+      ],
+      "registry_id": "NCT02878330",
+      "primary_endpoint_source": "publication",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    },
+    {
+      "trial_id": "HARMONIE",
+      "role": "Submitted study excluded from the benefit assessment",
+      "design": {
+        "phase": null,
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "8,058 infants",
+        "eligibility": "Age ≤12 months and gestational age ≥29 weeks",
+        "interventions": [
+          "Nirsevimab (4,037)"
+        ],
+        "trial_control_arms": [
+          "No intervention (4,021)"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ],
+        "analysis_set": "Submitted subset born at 29–35 weeks."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38157500/",
+        "doi": "10.1056/nejmoa2309189",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "38157500"
+      },
+      "primary_endpoints": [
+        "RSV_HOSP"
+      ],
+      "secondary_endpoints": [
+        "RSV_SEVERE",
+        "TRAE"
+      ],
+      "endpoints": [
+        {
+          "code": "RSV_HOSP",
+          "label": "Hospitalisation for RSV lower respiratory tract infection",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB29C_RSV_HOSP_1",
+              "source": "publication3",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38157500/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Randomised infants entering their first RSV season",
+              "intervention": "Nirsevimab",
+              "comparator": "Standard care without intervention",
+              "measurement": "Hospital admission and a positive RSV test",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 4037,
+                  "events": 11,
+                  "percent": 0.3
+                },
+                "comparator": {
+                  "n": 4021,
+                  "events": 60,
+                  "percent": 1.5
+                },
+                "effect": {
+                  "measure": "Efficacy (%)",
+                  "ci95": [
+                    67.8,
+                    92
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 83.2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication3",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Hospitalisation for RSV lower respiratory tract infection",
+          "definition": "Hospital admission and a positive RSV test"
+        },
+        {
+          "code": "RSV_SEVERE",
+          "label": "Very severe RSV lower respiratory tract infection",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB29C_RSV_SEVERE_1",
+              "source": "publication3",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38157500/",
+              "role": "key_secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Randomised infants entering their first RSV season",
+              "intervention": "Nirsevimab",
+              "comparator": "Standard care without intervention",
+              "measurement": "RSV hospitalisation with oxygen saturation <90% and supplemental oxygen requirement",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 4037,
+                  "events": 5,
+                  "percent": 0.1
+                },
+                "comparator": {
+                  "n": 4021,
+                  "events": 19,
+                  "percent": 0.5
+                },
+                "effect": {
+                  "measure": "Efficacy (%)",
+                  "ci95": [
+                    32.8,
+                    92.9
+                  ],
+                  "p_value": 0.004,
+                  "p_operator": "=",
+                  "estimate": 75.7
+                }
+              },
+              "references": [
+                {
+                  "source": "publication3",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Very severe RSV lower respiratory tract infection",
+          "definition": "RSV hospitalisation with oxygen saturation <90% and supplemental oxygen requirement"
+        },
+        {
+          "code": "TRAE",
+          "label": "Treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB29C_TRAE_1",
+              "source": "publication3",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38157500/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Infants receiving nirsevimab",
+              "intervention": "Nirsevimab",
+              "comparator": null,
+              "measurement": "Treatment-related events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "events": 86,
+                  "percent": 2.1
+                }
+              },
+              "references": [
+                {
+                  "source": "publication3",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Treatment-related adverse events",
+          "definition": "Treatment-related events"
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2024-03-01-D-1044-02"
+      ],
+      "registry_id": "NCT05437510",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2024-07-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Nirsevimab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "amount": 427.33
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Palivizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "low": 5560.14,
+            "high": 13335.2
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2024-03-01-D-1044-01"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2024-07-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Nirsevimab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "amount": 427.33
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Beobachtendes Abwarten",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "note": "The G-BA could not quantify this cost."
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2024-03-01-D-1044-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2024-03-01-D-1044-CL01",
+      "level": 2,
+      "category": "source_discrepancy",
+      "action": "warning",
+      "issue": "Day 361 outpatient percentages",
+      "note": "The emergency department row prints 6/616 (0.1%) and the clinic row prints 3/309 (0.1%). Neither percentage agrees with the fraction.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials"
+      ],
+      "handling": "Retained the printed numbers and risk ratios."
+    },
+    {
+      "id": "DE-GBA-2024-03-01-D-1044-S02",
+      "references": [
+        {
+          "source": "amendment",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "field_paths": [
+        "/assessment"
+      ],
+      "category": "resolution_history",
+      "action": "audit",
+      "issue": "Earlier resolution",
+      "note": "2023-07-20. Request to adjust the date on which the assessment procedure would begin.",
+      "handling": "Retained as procedural history. The 2024 resolution controls the benefit conclusion."
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2024-03-01-D-1044-CL01"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2024-03-01-D-1044-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/1/paper_gap"
+        ],
+        "id": "DE-GBA-2024-03-01-D-1044-R02"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/2/paper_gap"
+        ],
+        "id": "DE-GBA-2024-03-01-D-1044-R03"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/998/",
+      "sha256": "888fafbdfdf056869514ff623bad84c5bd8e69cb184c10dc9a490db1dd86dddb"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6773/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_BAnz.pdf",
+      "sha256": "a4021afa369c3e276cd5589a6d9020d82693886189b72e29082851fb40304153",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10741/2024-08-15_AM-RL-XII_Nirsevimab_D-1044_TrG.pdf",
+      "sha256": "a10e3249fa2f0f90e80ebc14859dc2e790092d2a8c3345cc0b47e1c92a9579e5",
+      "pages": 23
+    },
+    "amendment": {
+      "url": "https://www.g-ba.de/downloads/39-261-6165/2023-07-20_AM-RL-XII_Nirsevimab_G-006_Zusammenlegung-Verfahren.pdf",
+      "sha256": "5d9705581a48a3faabf9209bcfbd725630a69644fe825e5f7b1fab5f3657cd9f",
+      "pages": 2
+    },
+    "amendment_reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9770/2023-07-20_AM-RL-XII_Nirsevimab_G-006_Zusammenlegung-Verfahren_TrG.pdf",
+      "sha256": "d8b39c22e97c6fea2181bbbf40a52715a860e7eb8fd571bcce0cbe53c4786ef3",
+      "pages": 3
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32726528/",
+      "sha256": "bdf4970448e365b33a1c7dbabc91dc8ce013fc223324ad4f6c7c1b4b8383bbc5",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    },
+    "publication2": {
+      "url": "https://research.dial.uclouvain.be/bitstreams/4d330f25-a5c4-4da1-9dba-5062cb636de7/download",
+      "sha256": "75418aba71585a990f585044cf4dadeccf6bbdf1b5a12262136804865c69471c",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    },
+    "publication3": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38157500/",
+      "sha256": "e29c27e6fd6ee2be22d96e6116d4e501276dff7b43c1fc88032b16f613332245",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

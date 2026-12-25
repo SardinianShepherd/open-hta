@@ -1,0 +1,3608 @@
+{
+  "record_id": "DE-GBA-2023-04-01-D-925",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Dupixent",
+    "indication": "Children aged 6 months to 5 years with severe atopic dermatitis who are candidates for systemic therapy",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 2,
+    "review_flags": 3
+  },
+  "product": {
+    "active_substance": "Dupilumab",
+    "metadata_source": "procedure",
+    "brand": "Dupixent",
+    "active_substance_de": "Dupilumab",
+    "company": "Sanofi-Aventis Deutschland GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Behandlung von schwerer atopischer Dermatitis bei Kindern von 6 Monaten bis 5 Jahre, die für eine systemische Therapie in Betracht kommen.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2023-03-15",
+    "indication_extension_date": "2023-03-15",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Atopic dermatitis",
+    "regimen": "Dupilumab",
+    "biomarker": null,
+    "stage": "Severe disease in children aged 6 months to 5 years eligible for systemic therapy",
+    "prior_therapy_condition": null,
+    "population": "Children aged 6 months to 5 years with severe atopic dermatitis who are candidates for systemic therapy"
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-04-01-D-925",
+    "procedure_start": "2023-04-01",
+    "decision_date": "2023-09-21",
+    "decision_url": "https://www.g-ba.de/beschluesse/6171/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Similarity of the clinical presentation to adult atopic dermatitis"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to similarity of the clinical presentation to adult atopic dermatitis.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      }
+    ],
+    "target_population": "Children aged 6 months to 5 years with severe atopic dermatitis who are candidates for systemic therapy",
+    "group_ids": [
+      "DE-GBA-2023-04-01-D-925-01",
+      "DE-GBA-2023-04-01-D-925-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2023-04-01-D-925-01",
+      "label": "a",
+      "population": "Children aged 6 months to 5 years with severe atopic dermatitis who are candidates for systemic therapy and whose disease sufficiently resembles adult disease",
+      "population_de": "Kinder von 6 Monaten bis 5 Jahre mit schwerer atopischer Dermatitis, die für eine systemische Therapie in Betracht kommen und deren Krankheitsbild dem von Erwachsenen hinreichend ähnelt",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "amount": null,
+        "approximate": true,
+        "shared_estimate": {
+          "low": 2700,
+          "high": 3900,
+          "group_ids": [
+            "DE-GBA-2023-04-01-D-925-01",
+            "DE-GBA-2023-04-01-D-925-02"
+          ]
+        },
+        "note": "The G-BA reports a combined statutory health insurance (GKV) estimate for these groups. Count the total once. The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "topische Glukokortikoide der Klassen 1 bis 3",
+          "name_de": "topische Glukokortikoide der Klassen 1 bis 3",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0",
+            "/economic_evidence/0/comparator_cost/options/1",
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Tacrolimus (topisch)",
+          "name_de": "Tacrolimus (topisch)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/3"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "CHRONOS",
+        "LIBERTY AD PRESCHOOL"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA extrapolated the CHRONOS subgroup aged 18 to under 40, with supportive short-term results from PRESCHOOL.",
+      "hta_conclusion": {
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Individually optimised therapy with class 1–3 topical glucocorticoids or topical tacrolimus, based on severity and prior treatment"
+      },
+      "decision_basis": "A hint of non-quantifiable added benefit followed from better disease control and quality of life despite more eye disorders in the adult evidence.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "DEATH",
+          "evidence_id": "CHRONOS",
+          "analysis_ids": [
+            "GBA1_CHRONOS_DEATH_1"
+          ],
+          "agency_reason": "No deaths occurred in the relevant arms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "ITCH",
+          "evidence_id": "CHRONOS",
+          "analysis_ids": [
+            "GBA1_CHRONOS_ITCH_1"
+          ],
+          "agency_reason": "The G-BA credited a higher response rate.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "EASI75",
+          "evidence_id": "CHRONOS",
+          "analysis_ids": [
+            "GBA1_CHRONOS_EASI75_1"
+          ],
+          "agency_reason": "The G-BA credited a higher response rate.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "EASI90",
+          "evidence_id": "CHRONOS",
+          "analysis_ids": [
+            "GBA1_CHRONOS_EASI90_1"
+          ],
+          "agency_reason": "The G-BA credited a higher response rate.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SCORAD75",
+          "evidence_id": "CHRONOS",
+          "analysis_ids": [
+            "GBA1_CHRONOS_SCORAD75_1"
+          ],
+          "agency_reason": "The G-BA credited a higher response rate.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SCORAD90",
+          "evidence_id": "CHRONOS",
+          "analysis_ids": [
+            "GBA1_CHRONOS_SCORAD90_1"
+          ],
+          "agency_reason": "The higher SCORAD threshold did not distinguish treatments.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "POEM",
+          "evidence_id": "CHRONOS",
+          "analysis_ids": [
+            "GBA1_CHRONOS_POEM_1"
+          ],
+          "agency_reason": "The change was statistically significant and clinically relevant.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SLEEP",
+          "evidence_id": "CHRONOS",
+          "analysis_ids": [
+            "GBA1_CHRONOS_SLEEP_1"
+          ],
+          "agency_reason": "The change was statistically significant and clinically relevant.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "CHRONOS",
+          "analysis_ids": [
+            "GBA1_CHRONOS_EQ_5D_VAS_1"
+          ],
+          "agency_reason": "The G-BA found no relevant difference in general health.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DLQI",
+          "evidence_id": "CHRONOS",
+          "analysis_ids": [
+            "GBA1_CHRONOS_DLQI_1"
+          ],
+          "agency_reason": "More patients reported little or no impairment.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "EYE",
+          "evidence_id": "CHRONOS",
+          "analysis_ids": [
+            "GBA1_CHRONOS_EYE_1"
+          ],
+          "agency_reason": "Eye disorders occurred significantly more often with dupilumab.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "tag": "Negative",
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "CONJ",
+          "evidence_id": "CHRONOS",
+          "analysis_ids": [
+            "GBA1_CHRONOS_CONJ_1"
+          ],
+          "agency_reason": "The full adult sample provided supportive safety evidence.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "ITCH",
+          "evidence_id": "LIBERTY AD PRESCHOOL",
+          "analysis_ids": [
+            "GBA1_LIBERTYADPRESCHOOL_ITCH_1"
+          ],
+          "agency_reason": "Short follow-up and initial uniform background treatment limited these paediatric results to supportive evidence.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EASI75",
+          "evidence_id": "LIBERTY AD PRESCHOOL",
+          "analysis_ids": [
+            "GBA1_LIBERTYADPRESCHOOL_EASI75_1"
+          ],
+          "agency_reason": "Short follow-up and initial uniform background treatment limited these paediatric results to supportive evidence.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EASI90",
+          "evidence_id": "LIBERTY AD PRESCHOOL",
+          "analysis_ids": [
+            "GBA1_LIBERTYADPRESCHOOL_EASI90_1"
+          ],
+          "agency_reason": "Short follow-up and initial uniform background treatment limited these paediatric results to supportive evidence.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SCORAD75",
+          "evidence_id": "LIBERTY AD PRESCHOOL",
+          "analysis_ids": [
+            "GBA1_LIBERTYADPRESCHOOL_SCORAD75_1"
+          ],
+          "agency_reason": "Short follow-up and initial uniform background treatment limited these paediatric results to supportive evidence.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SCORAD90",
+          "evidence_id": "LIBERTY AD PRESCHOOL",
+          "analysis_ids": [
+            "GBA1_LIBERTYADPRESCHOOL_SCORAD90_1"
+          ],
+          "agency_reason": "Short follow-up and initial uniform background treatment limited these paediatric results to supportive evidence.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "POEM",
+          "evidence_id": "LIBERTY AD PRESCHOOL",
+          "analysis_ids": [
+            "GBA1_LIBERTYADPRESCHOOL_POEM_1"
+          ],
+          "agency_reason": "Short follow-up and initial uniform background treatment limited these paediatric results to supportive evidence.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SLEEP",
+          "evidence_id": "LIBERTY AD PRESCHOOL",
+          "analysis_ids": [
+            "GBA1_LIBERTYADPRESCHOOL_SLEEP_1"
+          ],
+          "agency_reason": "Short follow-up and initial uniform background treatment limited these paediatric results to supportive evidence.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "LIBERTY AD PRESCHOOL",
+          "analysis_ids": [
+            "GBA1_LIBERTYADPRESCHOOL_EQ_5D_VAS_1"
+          ],
+          "agency_reason": "The paediatric trial did not assess EQ-5D VAS.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "tag": "Not usable",
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "CDLQI",
+          "evidence_id": "LIBERTY AD PRESCHOOL",
+          "analysis_ids": [
+            "GBA1_LIBERTYADPRESCHOOL_CDLQI_1"
+          ],
+          "agency_reason": "Short follow-up and initial uniform background treatment limited these paediatric results to supportive evidence.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "IDQOL",
+          "evidence_id": "LIBERTY AD PRESCHOOL",
+          "analysis_ids": [
+            "GBA1_LIBERTYADPRESCHOOL_IDQOL_1"
+          ],
+          "agency_reason": "Short follow-up and initial uniform background treatment limited these paediatric results to supportive evidence.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EYE",
+          "evidence_id": "LIBERTY AD PRESCHOOL",
+          "analysis_ids": [
+            "GBA1_LIBERTYADPRESCHOOL_EYE_1"
+          ],
+          "agency_reason": "Short follow-up and initial uniform background treatment limited these paediatric results to supportive evidence.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "CONJ",
+          "evidence_id": "LIBERTY AD PRESCHOOL",
+          "analysis_ids": [
+            "GBA1_LIBERTYADPRESCHOOL_CONJ_1"
+          ],
+          "agency_reason": "Short follow-up and initial uniform background treatment limited these paediatric results to supportive evidence.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "ITCH",
+          "EASI75",
+          "EASI90",
+          "SCORAD75",
+          "POEM",
+          "SLEEP",
+          "DLQI"
+        ],
+        "limitations": [
+          "Adult results included moderate disease. Transfer was limited by differences in lesion chronicity, location and spontaneous remission.",
+          "PRESCHOOL lacked individualised background therapy at entry and lasted only 16 weeks."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Transfer from younger adults",
+            "text": "Only children whose disease resembled adult eczema could be assessed using CHRONOS. The G-BA drew on adults aged 18 to under 40, including some with moderate disease. Neither relevant adult arm had deaths to week 52. Uncertainty about transfer limited the conclusion to a hint of non-quantifiable benefit.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  12,
+                  13
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "DEATH"
+            ]
+          },
+          {
+            "topic": "Itch and dermatitis severity",
+            "text": "More younger adults on dupilumab achieved substantial itch relief and EASI 75, EASI 90 and SCORAD 75 responses. SCORAD 90 showed no significant difference. The short paediatric comparison supported the symptom pattern, with 53% achieving itch relief and 64% an EASI 75 response on dupilumab.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "ITCH",
+              "EASI75",
+              "EASI90",
+              "SCORAD75",
+              "SCORAD90"
+            ]
+          },
+          {
+            "topic": "Sleep, symptoms and general health",
+            "text": "Sleep disturbance and eczema symptoms improved by clinically meaningful amounts in CHRONOS, with supportive short-term changes in PRESCHOOL. General health on EQ-5D VAS did not differ in adults and was unmeasured in children.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "SLEEP",
+              "POEM",
+              "EQ_5D_VAS"
+            ]
+          },
+          {
+            "topic": "Dermatology-specific quality of life",
+            "text": "At week 52 more younger adults had little or no impairment on the DLQI. The corresponding paediatric measures were supplementary. All children initially received weak topical steroids without individualised selection and the 16 weeks of observation could not show lasting control.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  11,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "DLQI",
+              "CDLQI",
+              "IDQOL"
+            ]
+          },
+          {
+            "topic": "Eye disorders and conjunctivitis",
+            "text": "The excess of eye disorders in younger adults counted against dupilumab. A broad conjunctivitis analysis in the full adult sample supported that concern. The shorter paediatric trial did not demonstrate a significant difference in either eye outcome.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "EYE",
+              "CONJ"
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Ein patientenindividuell optimiertes Therapieregime in Abhängigkeit der Ausprägung der Erkrankung und unter Berücksichtigung der Vortherapie, unter Auswahl folgender Therapien: – topische Glukokortikoide der Klassen 1 bis 3 – Tacrolimus (topisch)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2023-04-01-D-925-02",
+      "label": "b",
+      "population": "Children aged 6 months to 5 years with severe atopic dermatitis who are candidates for systemic therapy and whose disease does not sufficiently resemble adult disease",
+      "population_de": "Kinder von 6 Monaten bis 5 Jahre mit schwerer atopischer Dermatitis, die für eine systemische Therapie in Betracht kommen und deren Krankheitsbild dem von Erwachsenen nicht hinreichend ähnelt",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "amount": null,
+        "approximate": true,
+        "shared_estimate": {
+          "low": 2700,
+          "high": 3900,
+          "group_ids": [
+            "DE-GBA-2023-04-01-D-925-01",
+            "DE-GBA-2023-04-01-D-925-02"
+          ]
+        },
+        "note": "The G-BA reports a combined statutory health insurance (GKV) estimate for these groups. Count the total once. The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "topische Glukokortikoide der Klassen 1 bis 3",
+          "name_de": "topische Glukokortikoide der Klassen 1 bis 3",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/1",
+            "/economic_evidence/1/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Tacrolimus (topisch)",
+          "name_de": "Tacrolimus (topisch)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/3"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "CHRONOS",
+        "LIBERTY AD PRESCHOOL"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "Neither CHRONOS nor PRESCHOOL provided suitable evidence for this distinct presentation.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "comparator": "Individually optimised therapy with class 1–3 topical glucocorticoids or topical tacrolimus, based on severity and prior treatment"
+      },
+      "decision_basis": "Added benefit was unproven because adult results could not be transferred and the paediatric study was insufficient.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "Different chronicity, lesion sites and remission rates limit transfer. PRESCHOOL lasted only 16 weeks."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              13,
+              14
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Differences in disease course",
+            "text": "Early childhood eczema can remit more often and differ in lesion location and chronicity. CHRONOS enrolled adults with chronic disease. PRESCHOOL included only about 7% under age two and 65% with at least three years of disease. It was unclear how many had new-onset disease.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  13
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          },
+          {
+            "topic": "Duration and background treatment",
+            "text": "The G-BA could not transfer adult results to this group. The 16-week paediatric trial also lacked individual treatment choice at entry. No suitable evidence therefore established comparative effects on mortality, symptoms, quality of life or harms.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  13,
+                  14
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Ein patientenindividuell optimiertes Therapieregime in Abhängigkeit der Ausprägung der Erkrankung und unter Berücksichtigung der Vortherapie, unter Auswahl folgender Therapien: – topische Glukokortikoide der Klassen 1 bis 3 – Tacrolimus (topisch)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "Neither CHRONOS nor PRESCHOOL provided suitable evidence for this distinct presentation.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              13,
+              14
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "CHRONOS",
+      "role": "Transferred adult evidence",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "Adults with moderate to severe chronic atopic dermatitis",
+        "eligibility": "The G-BA used the age 18 to under 40 subgroup for the 52-week comparison.",
+        "interventions": [
+          "Dupilumab 300 mg every two weeks plus topical corticosteroids",
+          "Dupilumab 300 mg weekly plus topical corticosteroids"
+        ],
+        "trial_control_arms": [
+          "Placebo plus topical corticosteroids"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9
+            ]
+          },
+          {
+            "source": "publication2",
+            "locator": "Abstract, Methods and Results"
+          }
+        ],
+        "analysis_sets": "Written reasons list 319 weekly, 106 every two weeks and 315 placebo. The decision uses endpoint-specific analysis populations.",
+        "randomised_n": 740,
+        "randomised_by_arm": [
+          {
+            "name": "Dupilumab weekly with topical corticosteroids",
+            "n": 319
+          },
+          {
+            "name": "Dupilumab every two weeks with topical corticosteroids",
+            "n": 106
+          },
+          {
+            "name": "Placebo with topical corticosteroids",
+            "n": 315
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/28478972/",
+        "doi": "10.1016/s0140-6736(17)31191-1",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "28478972"
+      },
+      "primary_endpoints": [
+        "Investigator Global Assessment 0 or 1 with ≥2-point improvement at week 16",
+        "EASI 75 at week 16"
+      ],
+      "secondary_endpoints": [
+        "Itch",
+        "Disease severity",
+        "Sleep",
+        "Patient-reported symptoms",
+        "Health status",
+        "Dermatology-specific quality of life",
+        "Eye disorders"
+      ],
+      "endpoints": [
+        {
+          "code": "DEATH",
+          "label": "All-cause mortality",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA1_CHRONOS_DEATH_1",
+              "source": "decision",
+              "locator": "CHRONOS, All-cause mortality, p. 3",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "CHRONOS, two relevant arms",
+              "measurement": "Deaths to week 52 in the two relevant arms. No arm denominators given for deaths.",
+              "intervention": "Dupilumab 300 mg every two weeks plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": null,
+                  "events": 0
+                },
+                "comparator": {
+                  "n": null,
+                  "events": 0
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "All-cause mortality",
+          "definition": "Deaths to week 52 in the two relevant arms. No arm denominators given for deaths."
+        },
+        {
+          "code": "ITCH",
+          "label": "Itch improvement ≥4 points",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_CHRONOS_ITCH_1",
+              "source": "decision",
+              "locator": "CHRONOS, Itch improvement ≥4 points, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "CHRONOS participants aged 18 to under 40 with moderate to severe chronic atopic dermatitis",
+              "measurement": "Week 52, Peak Pruritus NRS decrease ≥4",
+              "intervention": "Dupilumab 300 mg every two weeks plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 50,
+                  "events": 31,
+                  "percent": 62
+                },
+                "comparator": {
+                  "n": 182,
+                  "events": 59,
+                  "percent": 32.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.86,
+                  "ci95": [
+                    1.37,
+                    2.53
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Itch improvement ≥4 points",
+          "definition": "Week 52, Peak Pruritus NRS decrease ≥4"
+        },
+        {
+          "code": "EASI75",
+          "label": "EASI 75 response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB39B_EASI75_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/28478972/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "CHRONOS randomised adults with atopic dermatitis",
+              "intervention": "Dupilumab weekly with topical corticosteroids",
+              "comparator": "Placebo and topical corticosteroids",
+              "measurement": "≥75% improvement at week 16",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 319,
+                  "events": 204,
+                  "percent": 64
+                },
+                "comparator": {
+                  "n": 315,
+                  "events": 73,
+                  "percent": 23
+                },
+                "effect": {
+                  "measure": "P value",
+                  "p_value": 0.0001,
+                  "p_operator": "<"
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB39B_EASI75_2",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/28478972/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "CHRONOS randomised adults with atopic dermatitis",
+              "intervention": "Dupilumab every two weeks with topical corticosteroids",
+              "comparator": "Placebo and topical corticosteroids",
+              "measurement": "≥75% improvement at week 16",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 106,
+                  "events": 73,
+                  "percent": 69
+                },
+                "comparator": {
+                  "n": 315,
+                  "events": 73,
+                  "percent": 23
+                },
+                "effect": {
+                  "measure": "P value",
+                  "p_value": 0.0001,
+                  "p_operator": "<"
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "GBA1_CHRONOS_EASI75_1",
+              "source": "decision",
+              "locator": "CHRONOS, EASI 75 response, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "CHRONOS participants aged 18 to under 40 with moderate to severe chronic atopic dermatitis",
+              "measurement": "Week 52, EASI 75 response",
+              "intervention": "Dupilumab 300 mg every two weeks plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 52,
+                  "events": 35,
+                  "percent": 67.3
+                },
+                "comparator": {
+                  "n": 189,
+                  "events": 89,
+                  "percent": 47.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.37,
+                  "ci95": [
+                    1.07,
+                    1.76
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.014
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "EASI 75 response",
+          "definition": "Week 52, EASI 75 response"
+        },
+        {
+          "code": "EASI90",
+          "label": "EASI 90 response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA1_CHRONOS_EASI90_1",
+              "source": "decision",
+              "locator": "CHRONOS, EASI 90 response, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "CHRONOS participants aged 18 to under 40 with moderate to severe chronic atopic dermatitis",
+              "measurement": "Week 52, EASI 90 response",
+              "intervention": "Dupilumab 300 mg every two weeks plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 52,
+                  "events": 26,
+                  "percent": 50
+                },
+                "comparator": {
+                  "n": 189,
+                  "events": 54,
+                  "percent": 28.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.58,
+                  "ci95": [
+                    1.12,
+                    2.24
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.01
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "EASI 90 response",
+          "definition": "Week 52, EASI 90 response"
+        },
+        {
+          "code": "SCORAD75",
+          "label": "SCORAD 75 response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA1_CHRONOS_SCORAD75_1",
+              "source": "decision",
+              "locator": "CHRONOS, SCORAD 75 response, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "CHRONOS participants aged 18 to under 40 with moderate to severe chronic atopic dermatitis",
+              "measurement": "Week 52, SCORAD 75 response",
+              "intervention": "Dupilumab 300 mg every two weeks plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 52,
+                  "events": 19,
+                  "percent": 36.5
+                },
+                "comparator": {
+                  "n": 189,
+                  "events": 33,
+                  "percent": 17.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.85,
+                  "ci95": [
+                    1.16,
+                    2.96
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.01
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "SCORAD 75 response",
+          "definition": "Week 52, SCORAD 75 response"
+        },
+        {
+          "code": "SCORAD90",
+          "label": "SCORAD 90 response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA1_CHRONOS_SCORAD90_1",
+              "source": "decision",
+              "locator": "CHRONOS, SCORAD 90 response, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "CHRONOS participants aged 18 to under 40 with moderate to severe chronic atopic dermatitis",
+              "measurement": "Week 52, SCORAD 90 response",
+              "intervention": "Dupilumab 300 mg every two weeks plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 52,
+                  "events": 7,
+                  "percent": 13.5
+                },
+                "comparator": {
+                  "n": 189,
+                  "events": 14,
+                  "percent": 7.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.56,
+                  "ci95": [
+                    0.68,
+                    3.59
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.291
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "SCORAD 90 response",
+          "definition": "Week 52, SCORAD 90 response"
+        },
+        {
+          "code": "POEM",
+          "label": "Patient-Oriented Eczema Measure",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_CHRONOS_POEM_1",
+              "source": "decision",
+              "locator": "CHRONOS, Patient-Oriented Eczema Measure, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "CHRONOS participants aged 18 to under 40 with moderate to severe chronic atopic dermatitis",
+              "measurement": "Week 52, adjusted change after multiple imputation, lower is better.",
+              "intervention": "Dupilumab 300 mg every two weeks plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 52,
+                  "baseline_mean": 20.5,
+                  "baseline_sd": 5.15,
+                  "ls_mean_change": -12.5,
+                  "se": 0.94
+                },
+                "comparator": {
+                  "n": 189,
+                  "baseline_mean": 20.4,
+                  "baseline_sd": 6,
+                  "ls_mean_change": -7.1,
+                  "se": 0.52
+                },
+                "effect": {
+                  "measure": "LS mean difference",
+                  "estimate": -5.5,
+                  "ci95": [
+                    -7.54,
+                    -3.41
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                },
+                "standardised_effect": {
+                  "measure": "Hedges g",
+                  "estimate": -0.85,
+                  "ci95": [
+                    -1.16,
+                    -0.53
+                  ]
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Patient-Oriented Eczema Measure",
+          "definition": "Week 52, adjusted change after multiple imputation, lower is better."
+        },
+        {
+          "code": "SLEEP",
+          "label": "SCORAD sleep disturbance VAS",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_CHRONOS_SLEEP_1",
+              "source": "decision",
+              "locator": "CHRONOS, SCORAD sleep disturbance VAS, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "CHRONOS participants aged 18 to under 40 with moderate to severe chronic atopic dermatitis",
+              "measurement": "Week 52, adjusted change after multiple imputation, lower is better.",
+              "intervention": "Dupilumab 300 mg every two weeks plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 52,
+                  "baseline_mean": 5.4,
+                  "baseline_sd": 3.31,
+                  "ls_mean_change": -4.1,
+                  "se": 0.27
+                },
+                "comparator": {
+                  "n": 189,
+                  "baseline_mean": 4.9,
+                  "baseline_sd": 3.22,
+                  "ls_mean_change": -2.9,
+                  "se": 0.14
+                },
+                "effect": {
+                  "measure": "LS mean difference",
+                  "estimate": -1.2,
+                  "ci95": [
+                    -1.75,
+                    -0.59
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                },
+                "standardised_effect": {
+                  "measure": "Hedges g",
+                  "estimate": -0.65,
+                  "ci95": [
+                    -0.97,
+                    -0.33
+                  ]
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "SCORAD sleep disturbance VAS",
+          "definition": "Week 52, adjusted change after multiple imputation, lower is better."
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "General health",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_CHRONOS_EQ_5D_VAS_1",
+              "source": "decision",
+              "locator": "CHRONOS, General health, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "CHRONOS participants aged 18 to under 40 with moderate to severe chronic atopic dermatitis",
+              "measurement": "EQ-5D VAS adjusted change at week 52, multiple imputation",
+              "intervention": "Dupilumab 300 mg every two weeks plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 52,
+                  "baseline_mean": 58.4,
+                  "baseline_sd": 22.1,
+                  "ls_mean_change": 20.1,
+                  "se": 2.26
+                },
+                "comparator": {
+                  "n": 189,
+                  "baseline_mean": 55.2,
+                  "baseline_sd": 22.87,
+                  "ls_mean_change": 15.4,
+                  "se": 1.25
+                },
+                "effect": {
+                  "measure": "LS mean difference",
+                  "estimate": 4.7,
+                  "ci95": [
+                    -0.28,
+                    9.64
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.064
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "DLQI",
+          "label": "Dermatology Life Quality Index",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_CHRONOS_DLQI_1",
+              "source": "decision",
+              "locator": "CHRONOS, Dermatology Life Quality Index, p. 5",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "CHRONOS participants aged 18 to under 40 with moderate to severe chronic atopic dermatitis",
+              "measurement": "DLQI of 0 or 1 at week 52",
+              "intervention": "Dupilumab 300 mg every two weeks plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 52,
+                  "events": 23,
+                  "percent": 44.2
+                },
+                "comparator": {
+                  "n": 189,
+                  "events": 30,
+                  "percent": 15.9
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.64,
+                  "ci95": [
+                    1.69,
+                    4.12
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Dermatology Life Quality Index",
+          "definition": "DLQI of 0 or 1 at week 52"
+        },
+        {
+          "code": "EYE",
+          "label": "Eye disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA1_CHRONOS_EYE_1",
+              "source": "decision",
+              "locator": "CHRONOS, Eye disorders, p. 5",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "CHRONOS participants aged 18 to under 40 with moderate to severe chronic atopic dermatitis",
+              "measurement": "Week 52, eye disorders by system organ class",
+              "intervention": "Dupilumab 300 mg every two weeks plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 55,
+                  "events": 17,
+                  "percent": 30.9
+                },
+                "comparator": {
+                  "n": 189,
+                  "events": 22,
+                  "percent": 11.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.66,
+                  "ci95": [
+                    1.52,
+                    4.65
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Eye disorders",
+          "definition": "Week 52, eye disorders by system organ class"
+        },
+        {
+          "code": "CONJ",
+          "label": "Conjunctivitis",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA1_CHRONOS_CONJ_1",
+              "source": "decision",
+              "locator": "CHRONOS, Conjunctivitis, p. 5",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "CHRONOS overall adult safety analysis",
+              "measurement": "Week 52, broad query covering 16 preferred terms",
+              "intervention": "Dupilumab 300 mg every two weeks plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 110,
+                  "events": 27,
+                  "percent": 24.5
+                },
+                "comparator": {
+                  "n": 315,
+                  "events": 35,
+                  "percent": 11.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.21,
+                  "ci95": [
+                    1.4,
+                    3.47
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Conjunctivitis",
+          "definition": "Week 52, broad query covering 16 preferred terms"
+        },
+        {
+          "code": "IGA",
+          "label": "Investigator Global Assessment 0 or 1",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB39B_IGA_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/28478972/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "CHRONOS randomised adults with atopic dermatitis",
+              "intervention": "Dupilumab weekly with topical corticosteroids",
+              "comparator": "Placebo and topical corticosteroids",
+              "measurement": "Clear or almost clear at week 16",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 319,
+                  "events": 125,
+                  "percent": 39
+                },
+                "comparator": {
+                  "n": 315,
+                  "events": 39,
+                  "percent": 12
+                },
+                "effect": {
+                  "measure": "P value",
+                  "p_value": 0.0001,
+                  "p_operator": "<"
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB39B_IGA_2",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/28478972/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "CHRONOS randomised adults with atopic dermatitis",
+              "intervention": "Dupilumab every two weeks with topical corticosteroids",
+              "comparator": "Placebo and topical corticosteroids",
+              "measurement": "Clear or almost clear at week 16",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 106,
+                  "events": 41,
+                  "percent": 39
+                },
+                "comparator": {
+                  "n": 315,
+                  "events": 39,
+                  "percent": 12
+                },
+                "effect": {
+                  "measure": "P value",
+                  "p_value": 0.0001,
+                  "p_operator": "<"
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Investigator Global Assessment 0 or 1",
+          "definition": "Clear or almost clear at week 16"
+        },
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB39B_AE_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/28478972/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Safety population",
+              "intervention": "Dupilumab weekly with topical corticosteroids",
+              "comparator": "Placebo and topical corticosteroids",
+              "measurement": "Adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "events": 261,
+                  "percent": 83
+                },
+                "comparator": {
+                  "events": 266,
+                  "percent": 84
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB39B_AE_2",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/28478972/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Safety population",
+              "intervention": "Dupilumab every two weeks with topical corticosteroids",
+              "comparator": "Placebo and topical corticosteroids",
+              "measurement": "Adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "events": 97,
+                  "percent": 88
+                },
+                "comparator": {
+                  "events": 266,
+                  "percent": 84
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB39B_SAE_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/28478972/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Safety population",
+              "intervention": "Dupilumab weekly with topical corticosteroids",
+              "comparator": "Placebo and topical corticosteroids",
+              "measurement": "Serious adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "events": 9,
+                  "percent": 3
+                },
+                "comparator": {
+                  "events": 16,
+                  "percent": 5
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "PUB39B_SAE_2",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/28478972/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Safety population",
+              "intervention": "Dupilumab every two weeks with topical corticosteroids",
+              "comparator": "Placebo and topical corticosteroids",
+              "measurement": "Serious adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "events": 4,
+                  "percent": 4
+                },
+                "comparator": {
+                  "events": 16,
+                  "percent": 5
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT02260986",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+      "group_ids": [
+        "DE-GBA-2023-04-01-D-925-01",
+        "DE-GBA-2023-04-01-D-925-02"
+      ]
+    },
+    {
+      "trial_id": "LIBERTY AD PRESCHOOL",
+      "role": "Part B, supplementary paediatric data",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "Children aged 6 months to 5 years with moderate to severe atopic dermatitis",
+        "eligibility": "Inadequate response to topical treatment in the previous six months. All received low-potency background steroids at entry. Part A was open-label and excluded.",
+        "interventions": [
+          "Dupilumab plus topical corticosteroids"
+        ],
+        "trial_control_arms": [
+          "Placebo plus topical corticosteroids"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              11,
+              12
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods and Results"
+          },
+          {
+            "source": "publication",
+            "locator": "Title and abstract, trial design"
+          }
+        ],
+        "randomised_n": 162,
+        "randomised_by_arm": [
+          {
+            "name": "Dupilumab plus topical corticosteroids",
+            "n": 83
+          },
+          {
+            "name": "Placebo plus topical corticosteroids",
+            "n": 79
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/36116481/",
+        "doi": "10.1016/s0140-6736(22)01539-2",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "36116481"
+      },
+      "primary_endpoints": [
+        "Investigator Global Assessment 0 or 1 at week 16",
+        "EASI 75 at week 16 (EU co-primary)"
+      ],
+      "secondary_endpoints": [
+        "Itch",
+        "Disease severity",
+        "Symptoms",
+        "Quality of life",
+        "Safety"
+      ],
+      "endpoints": [
+        {
+          "code": "ITCH",
+          "label": "Itch improvement ≥4 points",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_LIBERTYADPRESCHOOL_ITCH_1",
+              "source": "decision",
+              "locator": "LIBERTY AD PRESCHOOL, Itch improvement ≥4 points, p. 6",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Children aged 6 months to 5 years with moderate to severe atopic dermatitis",
+              "measurement": "Week 16, caregiver-rated Worst Scratch/Itch Score decrease ≥4",
+              "intervention": "Dupilumab plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 83,
+                  "events": 44,
+                  "percent": 53
+                },
+                "comparator": {
+                  "n": 79,
+                  "events": 11,
+                  "percent": 14.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 3.82,
+                  "ci95": [
+                    2.13,
+                    6.85
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Itch improvement ≥4 points",
+          "definition": "Week 16, caregiver-rated Worst Scratch/Itch Score decrease ≥4"
+        },
+        {
+          "code": "EASI75",
+          "label": "EASI 75 response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB39_EASI75_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36116481/",
+              "role": "key_secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Randomised children aged 6 months to <6 years with uncontrolled atopic dermatitis",
+              "intervention": "Dupilumab with topical corticosteroids",
+              "comparator": "Placebo with topical corticosteroids",
+              "measurement": "At least 75% improvement at week 16, proportions as reported",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 83,
+                  "events": 44,
+                  "percent": 53
+                },
+                "comparator": {
+                  "n": 79,
+                  "events": 8,
+                  "percent": 11
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    29,
+                    55
+                  ],
+                  "p_value": 0.0001,
+                  "p_operator": "<",
+                  "estimate": 42
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "GBA1_LIBERTYADPRESCHOOL_EASI75_1",
+              "source": "decision",
+              "locator": "LIBERTY AD PRESCHOOL, EASI 75 response, p. 6",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Children aged 6 months to 5 years with moderate to severe atopic dermatitis",
+              "measurement": "Week 16, EASI 75 response",
+              "intervention": "Dupilumab plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 83,
+                  "events": 53,
+                  "percent": 63.9
+                },
+                "comparator": {
+                  "n": 79,
+                  "events": 13,
+                  "percent": 16.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 3.44,
+                  "ci95": [
+                    2.03,
+                    5.85
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "EASI 75 response",
+          "definition": "Week 16, EASI 75 response"
+        },
+        {
+          "code": "EASI90",
+          "label": "EASI 90 response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA1_LIBERTYADPRESCHOOL_EASI90_1",
+              "source": "decision",
+              "locator": "LIBERTY AD PRESCHOOL, EASI 90 response, p. 6",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Children aged 6 months to 5 years with moderate to severe atopic dermatitis",
+              "measurement": "Week 16, EASI 90 response",
+              "intervention": "Dupilumab plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 83,
+                  "events": 23,
+                  "percent": 27.7
+                },
+                "comparator": {
+                  "n": 79,
+                  "events": 2,
+                  "percent": 2.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 7.45,
+                  "ci95": [
+                    1.8,
+                    30.77
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.006
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "EASI 90 response",
+          "definition": "Week 16, EASI 90 response"
+        },
+        {
+          "code": "SCORAD75",
+          "label": "SCORAD 75 response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA1_LIBERTYADPRESCHOOL_SCORAD75_1",
+              "source": "decision",
+              "locator": "LIBERTY AD PRESCHOOL, SCORAD 75 response, p. 6",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Children aged 6 months to 5 years with moderate to severe atopic dermatitis",
+              "measurement": "Week 16, SCORAD 75 response",
+              "intervention": "Dupilumab plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 83,
+                  "events": 22,
+                  "percent": 26.5
+                },
+                "comparator": {
+                  "n": 79,
+                  "events": 1,
+                  "percent": 1.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 21.02,
+                  "ci95": [
+                    2.91,
+                    151.99
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.003
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "SCORAD 75 response",
+          "definition": "Week 16, SCORAD 75 response"
+        },
+        {
+          "code": "SCORAD90",
+          "label": "SCORAD 90 response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA1_LIBERTYADPRESCHOOL_SCORAD90_1",
+              "source": "decision",
+              "locator": "LIBERTY AD PRESCHOOL, SCORAD 90 response, p. 6",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Children aged 6 months to 5 years with moderate to severe atopic dermatitis",
+              "measurement": "Week 16, SCORAD 90 response with zero-cell correction",
+              "intervention": "Dupilumab plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 83,
+                  "events": 3,
+                  "percent": 3.6
+                },
+                "comparator": {
+                  "n": 79,
+                  "events": 0,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 6.67,
+                  "ci95": [
+                    0.35,
+                    127
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.207
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "SCORAD 90 response",
+          "definition": "Week 16, SCORAD 90 response with zero-cell correction"
+        },
+        {
+          "code": "POEM",
+          "label": "Patient-Oriented Eczema Measure",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_LIBERTYADPRESCHOOL_POEM_1",
+              "source": "decision",
+              "locator": "LIBERTY AD PRESCHOOL, Patient-Oriented Eczema Measure, p. 7",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Children aged 6 months to 5 years with moderate to severe atopic dermatitis",
+              "measurement": "Week 16, adjusted change after multiple imputation, lower is better. Caregiver POEM and child or caregiver sleep ratings.",
+              "intervention": "Dupilumab plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 83,
+                  "baseline_mean": 23.1,
+                  "baseline_sd": 4.49,
+                  "ls_mean_change": -13.32,
+                  "se": 0.85
+                },
+                "comparator": {
+                  "n": 79,
+                  "baseline_mean": 23.29,
+                  "baseline_sd": 4.04,
+                  "ls_mean_change": -5.95,
+                  "se": 0.89
+                },
+                "effect": {
+                  "measure": "LS mean difference",
+                  "estimate": -7.37,
+                  "ci95": [
+                    -9.59,
+                    -5.16
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                },
+                "standardised_effect": {
+                  "measure": "SMD",
+                  "estimate": -1.03,
+                  "ci95": [
+                    -1.34,
+                    -0.72
+                  ]
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Patient-Oriented Eczema Measure",
+          "definition": "Week 16, adjusted change after multiple imputation, lower is better. Caregiver POEM and child or caregiver sleep ratings."
+        },
+        {
+          "code": "SLEEP",
+          "label": "SCORAD sleep disturbance VAS",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_LIBERTYADPRESCHOOL_SLEEP_1",
+              "source": "decision",
+              "locator": "LIBERTY AD PRESCHOOL, SCORAD sleep disturbance VAS, p. 7",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Children aged 6 months to 5 years with moderate to severe atopic dermatitis",
+              "measurement": "Week 16, adjusted change after multiple imputation, lower is better. Caregiver POEM and child or caregiver sleep ratings.",
+              "intervention": "Dupilumab plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 83,
+                  "baseline_mean": 7.14,
+                  "baseline_sd": 2.32,
+                  "ls_mean_change": -4.77,
+                  "se": 0.34
+                },
+                "comparator": {
+                  "n": 79,
+                  "baseline_mean": 7.02,
+                  "baseline_sd": 2.11,
+                  "ls_mean_change": -2.49,
+                  "se": 0.36
+                },
+                "effect": {
+                  "measure": "LS mean difference",
+                  "estimate": -2.29,
+                  "ci95": [
+                    -3.19,
+                    -1.39
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                },
+                "standardised_effect": {
+                  "measure": "SMD",
+                  "estimate": -0.79,
+                  "ci95": [
+                    -1.1,
+                    -0.48
+                  ]
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "SCORAD sleep disturbance VAS",
+          "definition": "Week 16, adjusted change after multiple imputation, lower is better. Caregiver POEM and child or caregiver sleep ratings."
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "General health",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_LIBERTYADPRESCHOOL_EQ_5D_VAS_1",
+              "source": "decision",
+              "locator": "LIBERTY AD PRESCHOOL, General health, p. 7",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Children aged 6 months to 5 years with moderate to severe atopic dermatitis",
+              "measurement": "General health",
+              "intervention": "Dupilumab plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "unavailable",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": null,
+              "gap_reason": "The paediatric trial did not assess EQ-5D VAS.",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "CDLQI",
+          "label": "CDLQI 0 or 1",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_LIBERTYADPRESCHOOL_CDLQI_1",
+              "source": "decision",
+              "locator": "LIBERTY AD PRESCHOOL, CDLQI 0 or 1, p. 7",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Children aged 6 months to 5 years with moderate to severe atopic dermatitis, children aged at least 4",
+              "measurement": "Week 16, CDLQI of 0 or 1, children aged at least 4",
+              "intervention": "Dupilumab plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 47,
+                  "events": 4,
+                  "percent": 8.5
+                },
+                "comparator": {
+                  "n": 38,
+                  "events": 2,
+                  "percent": 5.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.2,
+                  "ci95": [
+                    0.22,
+                    6.46
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.832
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "CDLQI 0 or 1",
+          "definition": "Week 16, CDLQI of 0 or 1, children aged at least 4"
+        },
+        {
+          "code": "IDQOL",
+          "label": "IDQOL 0 or 1",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_LIBERTYADPRESCHOOL_IDQOL_1",
+              "source": "decision",
+              "locator": "LIBERTY AD PRESCHOOL, IDQOL 0 or 1, p. 7",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Children aged 6 months to 5 years with moderate to severe atopic dermatitis, children under 4, caregiver report",
+              "measurement": "Week 16, IDQOL of 0 or 1, children under 4, caregiver report",
+              "intervention": "Dupilumab plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 36,
+                  "events": 7,
+                  "percent": 19.4
+                },
+                "comparator": {
+                  "n": 41,
+                  "events": 1,
+                  "percent": 2.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 7.98,
+                  "ci95": [
+                    1.02,
+                    62.36
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.048
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "IDQOL 0 or 1",
+          "definition": "Week 16, IDQOL of 0 or 1, children under 4, caregiver report"
+        },
+        {
+          "code": "EYE",
+          "label": "Eye disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA1_LIBERTYADPRESCHOOL_EYE_1",
+              "source": "decision",
+              "locator": "LIBERTY AD PRESCHOOL, Eye disorders, p. 8",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Children aged 6 months to 5 years with moderate to severe atopic dermatitis",
+              "measurement": "Week 16, eye disorders by system organ class",
+              "intervention": "Dupilumab plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 83,
+                  "events": 3,
+                  "percent": 3.6
+                },
+                "comparator": {
+                  "n": 78,
+                  "events": 3,
+                  "percent": 3.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.94,
+                  "ci95": [
+                    0.2,
+                    4.52
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.999
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Eye disorders",
+          "definition": "Week 16, eye disorders by system organ class"
+        },
+        {
+          "code": "CONJ",
+          "label": "Conjunctivitis or blepharitis",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA1_LIBERTYADPRESCHOOL_CONJ_1",
+              "source": "decision",
+              "locator": "LIBERTY AD PRESCHOOL, Conjunctivitis or blepharitis, p. 8",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Children aged 6 months to 5 years with moderate to severe atopic dermatitis",
+              "measurement": "Week 16, broad query covering 16 preferred terms",
+              "intervention": "Dupilumab plus topical corticosteroids",
+              "comparator": "Placebo plus topical corticosteroids",
+              "data_cutoff": null,
+              "status": "reported",
+              "cutoff_note": "No calendar cutoff specified for this analysis in the decision table.",
+              "data": {
+                "intervention": {
+                  "n": 83,
+                  "events": 6,
+                  "percent": 7.2
+                },
+                "comparator": {
+                  "n": 78,
+                  "events": 1,
+                  "percent": 1.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 5.64,
+                  "ci95": [
+                    0.68,
+                    46.53
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.108
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-925-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Conjunctivitis or blepharitis",
+          "definition": "Week 16, broad query covering 16 preferred terms"
+        },
+        {
+          "code": "IGA",
+          "label": "Investigator Global Assessment 0 or 1",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB39_IGA_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36116481/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Randomised children aged 6 months to <6 years with uncontrolled atopic dermatitis",
+              "intervention": "Dupilumab with topical corticosteroids",
+              "comparator": "Placebo with topical corticosteroids",
+              "measurement": "Clear or almost clear at week 16",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 83,
+                  "events": 23,
+                  "percent": 28
+                },
+                "comparator": {
+                  "n": 79,
+                  "events": 3,
+                  "percent": 4
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    13,
+                    34
+                  ],
+                  "p_value": 0.0001,
+                  "p_operator": "<",
+                  "estimate": 24
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Investigator Global Assessment 0 or 1",
+          "definition": "Clear or almost clear at week 16"
+        },
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB39_AE_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36116481/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Safety population",
+              "intervention": "Dupilumab with topical corticosteroids",
+              "comparator": "Placebo with topical corticosteroids",
+              "measurement": "Adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 83,
+                  "events": 53,
+                  "percent": 64
+                },
+                "comparator": {
+                  "n": 78,
+                  "events": 58,
+                  "percent": 74
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        },
+        {
+          "code": "CONJUNCTIVITIS",
+          "label": "Conjunctivitis",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB39_CONJUNCTIVITIS_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36116481/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "Safety population",
+              "intervention": "Dupilumab with topical corticosteroids",
+              "comparator": "Placebo with topical corticosteroids",
+              "measurement": "Reported conjunctivitis",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 83,
+                  "events": 4,
+                  "percent": 5
+                },
+                "comparator": {
+                  "n": 78,
+                  "events": 0
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Conjunctivitis",
+          "definition": "Reported conjunctivitis"
+        }
+      ],
+      "registry_id": "NCT03346434",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+      "group_ids": [
+        "DE-GBA-2023-04-01-D-925-01",
+        "DE-GBA-2023-04-01-D-925-02"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-09-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Dupilumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "amount": 7807.8
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Prednisolon",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "condition": "Illustrative topical glucocorticoid, class I."
+          },
+          {
+            "name": "Hydrocortisonbutyrat",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "condition": "Illustrative topical glucocorticoid, class II."
+          },
+          {
+            "name": "Methylprednisolon",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "condition": "Illustrative topical glucocorticoid, class III."
+          },
+          {
+            "name": "Tacrolimus",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "note": "Costs vary by patient."
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2023-04-01-D-925-01"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-09-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Dupilumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "amount": 7807.8
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Prednisolon",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "condition": "Illustrative topical glucocorticoid, class I."
+          },
+          {
+            "name": "Hydrocortisonbutyrat",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "condition": "Illustrative topical glucocorticoid, class II."
+          },
+          {
+            "name": "Methylprednisolon",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "condition": "Illustrative topical glucocorticoid, class III."
+          },
+          {
+            "name": "Tacrolimus",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "note": "Costs vary by patient."
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2023-04-01-D-925-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "issue": "Source discrepancy",
+      "handling": "Retained each reported analysis denominator and distinguished the adult safety population from the younger adult stratum.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "id": "DE-GBA-2023-04-01-D-925-CL01",
+      "action": "warning",
+      "category": "source_discrepancy",
+      "field_paths": [
+        "/pivotal_trials",
+        "/patient_groups"
+      ],
+      "note": "CHRONOS arm counts in the written reasons include 106 on fortnightly dupilumab. The decision reports 110 in that arm for broad conjunctivitis and notes differences from earlier dossiers."
+    },
+    {
+      "issue": "Source discrepancy",
+      "handling": "Used week 16 for PRESCHOOL and retained the printed counts and percentages.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "id": "DE-GBA-2023-04-01-D-925-CL02",
+      "action": "warning",
+      "category": "source_discrepancy",
+      "field_paths": [
+        "/pivotal_trials",
+        "/patient_groups"
+      ],
+      "note": "PRESCHOOL p. 7 labels changes as week 52 in the header despite its week 16 row and 16-week trial duration. Its itch placebo row reports 11/79 as 14.1%. CHRONOS SCORAD 75 reports 33/189 as 17.6%."
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2023-04-01-D-925-CL01",
+      "DE-GBA-2023-04-01-D-925-CL02"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2023-04-01-D-925-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2023-04-01-D-925-R02"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/1/paper_gap"
+        ],
+        "id": "DE-GBA-2023-04-01-D-925-R03"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/932/",
+      "sha256": "879ce06e94baf77c343c27eb545db251a21e7e7c03ac79432c708f7333e95fae"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6171/2023-09-21_AM-RL-XII_Dupilumab_D-925_BAnz.pdf",
+      "sha256": "26c11db044c11c232d0f0ab639a14b9af498562b65dba72f4d7474b4fa6c7667",
+      "pages": 11
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9780/2023-09-21_AM-RL-XII_Dupilumab_D-925_TrG.pdf",
+      "sha256": "a80d637e4cc8799ca262a997fdfa3bfe275776d0c1599ff0d5f371f112c769e0",
+      "pages": 20
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36116481/",
+      "sha256": "f549858e7dada76a393d9364bb381ee6feb26f7c52185bdc3094d045a266efc8",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    },
+    "publication2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28478972/",
+      "sha256": "96c9f5fc9ec377f20de8ff83221eb27f296e58dd64bbec88c3262aac28327e84",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

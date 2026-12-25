@@ -1,0 +1,832 @@
+{
+  "record_id": "DE-GBA-2025-10-01-D-1249",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Tevimbra",
+    "indication": "Adults receiving first-line therapy for extensive-stage small cell lung cancer",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Tislelizumab",
+    "metadata_source": "procedure",
+    "brand": "Tevimbra",
+    "active_substance_de": "Tislelizumab",
+    "company": "BeOne Medicines Germany GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Tevimbra in Kombination mit Etoposid und Platin-Chemotherapie wird angewendet zur Erstlinienbehandlung des SCLC im fortgeschrittenen Stadium (Extensive-Stage Small Cell Lung Cancer, ES-SCLC) bei erwachsenen Patienten.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2025-05-02",
+    "indication_extension_date": "2025-05-02",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Small cell lung cancer",
+    "regimen": "Tislelizumab with etoposide and platinum chemotherapy",
+    "biomarker": null,
+    "stage": "Extensive stage, first line",
+    "prior_therapy_condition": null,
+    "population": "Adults receiving first-line therapy for extensive-stage small cell lung cancer"
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-10-01-D-1249",
+    "procedure_start": "2025-10-01",
+    "decision_date": "2026-03-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/7731/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit ruling for the population in scope.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults receiving first-line therapy for extensive-stage small cell lung cancer",
+    "group_ids": [
+      "DE-GBA-2025-10-01-D-1249-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2025-10-01-D-1249-01",
+      "label": "a",
+      "population": "Adults receiving first-line therapy for extensive-stage small cell lung cancer",
+      "population_de": "Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 3820,
+        "high": 8124,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Atezolizumab in Kombination mit Carboplatin und Etoposid",
+          "name_de": "Atezolizumab in Kombination mit Carboplatin und Etoposid",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Durvalumab in Kombination mit Carboplatin und Etoposid",
+          "name_de": "Durvalumab in Kombination mit Carboplatin und Etoposid",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Durvalumab in Kombination mit Cisplatin und Etoposid",
+          "name_de": "Durvalumab in Kombination mit Cisplatin und Etoposid",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "RATIONALE-312"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "Only the supplementary registration study was available.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Atezolizumab plus carboplatin and etoposide, or durvalumab plus etoposide and either carboplatin or cisplatin"
+      },
+      "decision_basis": "The G-BA found no proven added benefit. The placebo plus chemotherapy arm omitted the checkpoint inhibitor required for first-line comparison.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The placebo plus chemotherapy arm omitted the checkpoint inhibitor required for first-line comparison."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Choice of comparator",
+            "text": "RATIONALE-312 randomised 457 previously untreated adults in China to tislelizumab or placebo with platinum and etoposide. The G-BA required a control including atezolizumab or durvalumab, so this comparison could not establish added benefit.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Atezolizumab in Kombination mit Carboplatin und Etoposid oder − Durvalumab in Kombination mit Carboplatin und Etoposid oder − Durvalumab in Kombination mit Cisplatin und Etoposid",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "Only the supplementary registration study was available.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "RATIONALE-312",
+      "role": "Supplementary registration study excluded because of the control.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "Adults receiving first-line therapy for extensive-stage small cell lung cancer",
+        "eligibility": "No previous systemic treatment of extensive-stage disease and ECOG performance status 0 or 1.",
+        "interventions": [
+          "Tislelizumab with etoposide and cisplatin or carboplatin"
+        ],
+        "trial_control_arms": [
+          "Placebo with etoposide and cisplatin or carboplatin"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract"
+          }
+        ],
+        "allocation": "1:1 stratified by ECOG performance status and choice of platinum.",
+        "timing": "July 2019 to December 2023 in 51 centres in China. Four three-week cycles followed by tislelizumab or placebo maintenance.",
+        "randomised_n": 457,
+        "randomised_by_arm": [
+          {
+            "arm": "Tislelizumab with etoposide and cisplatin or carboplatin",
+            "n": 227
+          },
+          {
+            "arm": "Placebo with etoposide and cisplatin or carboplatin",
+            "n": 230
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38460751/",
+        "doi": "10.1016/j.jtho.2024.03.008",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "38460751",
+        "registry": "https://clinicaltrials.gov/study/NCT04005716"
+      },
+      "primary_endpoints": [
+        "OS"
+      ],
+      "secondary_endpoints": [
+        "PFS",
+        "Safety"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Median survival and stratified hazard of death",
+              "intervention": "Tislelizumab plus platinum and etoposide",
+              "comparator": "Placebo plus platinum and etoposide",
+              "population": "Randomized patients with previously untreated extensive-stage small cell lung cancer",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 227,
+                  "unit": "months",
+                  "median": 15.5,
+                  "median_ci95": [
+                    13.5,
+                    17.1
+                  ]
+                },
+                "comparator": {
+                  "n": 230,
+                  "unit": "months",
+                  "median": 13.5,
+                  "median_ci95": [
+                    12.1,
+                    14.9
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.75,
+                  "ci95": [
+                    0.61,
+                    0.93
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.004,
+                  "p_sidedness": "one-sided"
+                }
+              },
+              "id": "PUB-103-103-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38460751/",
+              "status": "reported",
+              "data_cutoff": "2023-04-19",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "key secondary",
+              "measurement": "Median progression-free survival and stratified hazard of progression or death",
+              "intervention": "Tislelizumab plus platinum and etoposide",
+              "comparator": "Placebo plus platinum and etoposide",
+              "population": "Randomized patients with previously untreated extensive-stage small cell lung cancer",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 227,
+                  "unit": "months",
+                  "median": 4.7,
+                  "median_ci95": [
+                    4.3,
+                    5.5
+                  ]
+                },
+                "comparator": {
+                  "n": 230,
+                  "unit": "months",
+                  "median": 4.3,
+                  "median_ci95": [
+                    4.2,
+                    4.4
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.64,
+                  "ci95": [
+                    0.52,
+                    0.78
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.0001
+                }
+              },
+              "id": "PUB-103-103-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38460751/",
+              "status": "reported",
+              "data_cutoff": "2023-04-19",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade ≥3 treatment-related adverse events",
+              "intervention": "Tislelizumab plus platinum and etoposide",
+              "comparator": "Placebo plus platinum and etoposide",
+              "population": "Treated population",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 86
+                },
+                "comparator": {
+                  "percent": 86
+                }
+              },
+              "id": "PUB-103-103-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38460751/",
+              "status": "reported",
+              "data_cutoff": "2023-04-19",
+              "cutoff_note": null
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT04005716",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2026-01-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Tislelizumab + Cisplatin + Etoposid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "context_de": "Tislelizumab in Kombination mit Cisplatin und Etoposid",
+            "components": [
+              {
+                "name": "Tislelizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "amount": 59975.02,
+                "context_de": "Tislelizumab in Kombination mit Cisplatin und Etoposid"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "low": 1708.07,
+                "high": 2286.18,
+                "context_de": "Tislelizumab in Kombination mit Cisplatin und Etoposid"
+              },
+              {
+                "name": "Etoposid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "low": 2994.42,
+                "high": 6258.26,
+                "context_de": "Tislelizumab in Kombination mit Cisplatin und Etoposid"
+              }
+            ],
+            "low": 64677.51,
+            "high": 68519.46
+          },
+          {
+            "name": "Tislelizumab + Carboplatin + Etoposid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "context_de": "Tislelizumab in Kombination mit Carboplatin und Etoposid",
+            "components": [
+              {
+                "name": "Tislelizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "amount": 59975.02,
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und Etoposid"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "amount": 5134.22,
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und Etoposid"
+              },
+              {
+                "name": "Etoposid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "low": 2994.42,
+                "high": 6258.26,
+                "context_de": "Tislelizumab in Kombination mit Carboplatin und Etoposid"
+              }
+            ],
+            "low": 68103.66,
+            "high": 71367.5
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Atezolizumab + Carboplatin + Etoposid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "context_de": "Atezolizumab in Kombination mit Carboplatin und Etoposid",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "amount": 67771.78,
+                "context_de": "Atezolizumab in Kombination mit Carboplatin und Etoposid"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "amount": 1579.76,
+                "context_de": "Atezolizumab in Kombination mit Carboplatin und Etoposid"
+              },
+              {
+                "name": "Etoposid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "amount": 1438.68,
+                "context_de": "Atezolizumab in Kombination mit Carboplatin und Etoposid"
+              }
+            ],
+            "amount": 70790.22
+          },
+          {
+            "name": "Durvalumab + Carboplatin + Etoposid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ],
+            "context_de": "Durvalumab in Kombination mit Carboplatin und Etoposid",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "amount": 82586.28,
+                "context_de": "Durvalumab in Kombination mit Carboplatin und Etoposid"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "amount": 1579.76,
+                "context_de": "Durvalumab in Kombination mit Carboplatin und Etoposid"
+              },
+              {
+                "name": "Etoposid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "amount": 1438.68,
+                "context_de": "Durvalumab in Kombination mit Carboplatin und Etoposid"
+              }
+            ],
+            "amount": 85604.72
+          },
+          {
+            "name": "Durvalumab + Cisplatin + Etoposid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ],
+            "context_de": "Durvalumab in Kombination mit Cisplatin und Etoposid",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "amount": 82586.28,
+                "context_de": "Durvalumab in Kombination mit Cisplatin und Etoposid"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "amount": 525.56,
+                "context_de": "Durvalumab in Kombination mit Cisplatin und Etoposid"
+              },
+              {
+                "name": "Etoposid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      5
+                    ]
+                  }
+                ],
+                "amount": 1438.68,
+                "context_de": "Durvalumab in Kombination mit Cisplatin und Etoposid"
+              }
+            ],
+            "amount": 84550.52
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2025-10-01-D-1249-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2025-10-01-D-1249-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2025-10-01-D-1249-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1233/",
+      "sha256": "817ec0137e33c431e56883ff7052958e15ca5d4a9ce29036d43dbf430814ab3d"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7731/2026-03-19_AM-RL-XII_Tislelizumab_D-1249_BAnz.pdf",
+      "sha256": "ac84739be76765feab2e6278420c6115281bfa9f7642d0b90665032ac145fd87",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12450/2026-03-19_AM-RL-XII_Tislelizumab_D-1249_TrG.pdf",
+      "sha256": "840bfda8e8ade27cd2e59f546dd4f885d5aee38cd40611e9df8059903399ce5b",
+      "pages": 20
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38460751/",
+      "sha256": "55e8f826af6b1f8e0f275423faf48c771760751f6be98e4db566562049f596c1",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

@@ -1,0 +1,799 @@
+{
+  "record_id": "DE-GBA-2025-01-15-D-1142",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Tagrisso",
+    "indication": "Adults with locally advanced inoperable non-small cell lung cancer with an EGFR exon 19 deletion or exon 21 L858R substitution and no progression during or after platinum-based chemoradiotherapy.",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Osimertinib",
+    "metadata_source": "procedure",
+    "brand": "Tagrisso",
+    "active_substance_de": "Osimertinib",
+    "company": "AstraZeneca GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Tagrisso ist als Monotherapie angezeigt zur Behandlung von erwachsenen Patienten mit lokal fortgeschrittenem, inoperablem NSCLC, deren Tumoren EGFR-Mutationen als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen und deren Erkrankung während oder nach einer platinhaltigen Radiochemotherapie nicht fortgeschritten ist.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2024-12-19",
+    "indication_extension_date": "2024-12-19",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Non-small cell lung cancer",
+    "regimen": "Osimertinib monotherapy",
+    "biomarker": "EGFR exon 19 deletion or exon 21 L858R substitution",
+    "stage": "Locally advanced, unresectable",
+    "prior_therapy_condition": "Without progression during or after platinum-based chemoradiotherapy",
+    "population": "Adults with locally advanced inoperable non-small cell lung cancer with an EGFR exon 19 deletion or exon 21 L858R substitution and no progression during or after platinum-based chemoradiotherapy."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-01-15-D-1142",
+    "procedure_start": "2025-01-15",
+    "decision_date": "2025-07-03",
+    "decision_url": "https://www.g-ba.de/beschluesse/7303/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "PD-L1 expression"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to pD-L1 expression.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults with locally advanced inoperable non-small cell lung cancer with an EGFR exon 19 deletion or exon 21 L858R substitution and no progression during or after platinum-based chemoradiotherapy.",
+    "group_ids": [
+      "DE-GBA-2025-01-15-D-1142-01",
+      "DE-GBA-2025-01-15-D-1142-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2025-01-15-D-1142-01",
+      "label": "a",
+      "population": "Adults with locally advanced inoperable non-small cell lung cancer with an EGFR exon 19 deletion or exon 21 L858R substitution and no progression during or after platinum-based chemoradiotherapy. Tumour-cell PD-L1 expression at least 1%.",
+      "population_de": "Erwachsene mit lokal fortgeschrittenem, inoperablem NSCLC, deren Tumoren EGFR- Mutationen als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen, deren Erkrankung während oder nach einer platinhaltigen Radiochemotherapie nicht fortgeschritten ist und deren Tumoren PD-L1 in ≥ 1 % der Tumorzellen exprimieren",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 80,
+        "high": 150,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Durvalumab",
+          "name_de": "Durvalumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "LAURA"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The company reported the 216-patient placebo-controlled LAURA study but did not use it to derive added benefit. The G-BA agreed that the evidence could not be assigned by PD-L1 status.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Durvalumab"
+      },
+      "decision_basis": "The G-BA found no proven added benefit for osimertinib monotherapy versus durvalumab. LAURA did not measure PD-L1 expression, so the G-BA could not identify patients with tumour-cell expression at least 1%.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "LAURA did not measure PD-L1 expression, so the G-BA could not identify patients with tumour-cell expression at least 1%."
+        ],
+        "limitations": [
+          "No retrospective PD-L1 assessment was possible."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Treatment after chemoradiotherapy",
+            "text": "Before osimertinib was available, PD-L1 expression guided treatment and EGFR testing was uncommon. The G-BA retained durvalumab for PD-L1 expression of at least 1% despite a suggestion during consultation to accept observation or placebo.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Missing PD-L1 status",
+            "text": "LAURA did not measure PD-L1 expression, so the G-BA could not identify patients with tumour-cell expression at least 1%. At the hearing the company explained that retrospective testing was impossible. The overall placebo comparison therefore could not answer this group’s question.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "• Durvalumab",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The company reported the 216-patient placebo-controlled LAURA study but did not use it to derive added benefit. The G-BA agreed that the evidence could not be assigned by PD-L1 status.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2025-01-15-D-1142-02",
+      "label": "b",
+      "population": "Adults with locally advanced inoperable non-small cell lung cancer with an EGFR exon 19 deletion or exon 21 L858R substitution and no progression during or after platinum-based chemoradiotherapy. Tumour-cell PD-L1 expression below 1%.",
+      "population_de": "Erwachsene mit lokal fortgeschrittenem, inoperablem NSCLC, deren Tumoren EGFR- Mutationen als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen, deren Erkrankung während oder nach einer platinhaltigen Radiochemotherapie nicht fortgeschritten ist und deren Tumoren PD-L1 in < 1 % der Tumorzellen exprimieren",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 80,
+        "high": 140,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Best Supportive Care",
+          "name_de": "Best Supportive Care",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "LAURA"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The company reported the 216-patient placebo-controlled LAURA study but did not use it to derive added benefit. The G-BA agreed that the evidence could not be assigned by PD-L1 status.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Best supportive care"
+      },
+      "decision_basis": "The G-BA found no proven added benefit for osimertinib monotherapy versus best supportive care. LAURA did not measure PD-L1 expression, so the G-BA could not identify patients with tumour-cell expression below 1%.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "LAURA did not measure PD-L1 expression, so the G-BA could not identify patients with tumour-cell expression below 1%."
+        ],
+        "limitations": [
+          "No retrospective PD-L1 assessment was possible."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Treatment after chemoradiotherapy",
+            "text": "With PD-L1 expression below 1%, guidelines identified no established antineoplastic treatment after chemoradiotherapy. Because symptoms may persist, the G-BA selected individually optimised supportive care for symptom relief and quality of life.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Missing PD-L1 status",
+            "text": "LAURA did not measure PD-L1 expression, so the G-BA could not identify patients with tumour-cell expression below 1%. At the hearing the company explained that retrospective testing was impossible. The overall placebo comparison therefore could not answer this group’s question.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "• Best Supportive Care",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The company reported the 216-patient placebo-controlled LAURA study but did not use it to derive added benefit. The G-BA agreed that the evidence could not be assigned by PD-L1 status.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "LAURA",
+      "group_ids": [
+        "DE-GBA-2025-01-15-D-1142-01",
+        "DE-GBA-2025-01-15-D-1142-02"
+      ],
+      "role": "Ongoing registration trial presented in the dossier. Neither the company nor the G-BA used it to establish added benefit.",
+      "design": {
+        "phase": null,
+        "randomised": true,
+        "masking": "double-blind",
+        "population": "Adults with inoperable, locally advanced stage III NSCLC, predominantly non-squamous.",
+        "eligibility": "EGFR exon 19 deletion or exon 21 L858R substitution, alone or with other EGFR mutations. No progression during or after definitive concurrent or sequential platinum-based chemoradiotherapy.",
+        "interventions": [
+          "Osimertinib"
+        ],
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ],
+        "allocation": "2:1",
+        "stratification": "Chemoradiotherapy sequence, prior stage and China cohort.",
+        "hierarchy": "Primary PFS. Also mortality, morbidity, health-related quality of life and adverse events. Phase unspecified in the G-BA trial description.",
+        "randomised_n": 216,
+        "randomised_by_arm": [
+          {
+            "arm": "Osimertinib",
+            "n": 143
+          },
+          {
+            "arm": "Placebo",
+            "n": 73
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38828946/",
+        "doi": "10.1056/nejmoa2402614",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "38828946",
+        "registry": "https://clinicaltrials.gov/study/NCT03521154"
+      },
+      "primary_endpoints": [
+        "PFS"
+      ],
+      "secondary_endpoints": [],
+      "endpoints": [
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Progression or death by blinded independent central review, median and 12-month rate",
+              "intervention": "Osimertinib",
+              "comparator": "Placebo",
+              "population": "Randomized patients with stage III EGFR-mutated NSCLC after chemoradiotherapy",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 143,
+                  "unit": "months",
+                  "median": 39.1,
+                  "percent": 74,
+                  "ci95": [
+                    65,
+                    80
+                  ]
+                },
+                "comparator": {
+                  "n": 73,
+                  "unit": "months",
+                  "median": 5.6,
+                  "percent": 22,
+                  "ci95": [
+                    13,
+                    32
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.16,
+                  "ci95": [
+                    0.1,
+                    0.24
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "id": "PUB-73-73-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38828946/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Primary progression-free survival analysis with interim overall survival at 20% maturity."
+            }
+          ]
+        },
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Interim overall survival at 36 months",
+              "intervention": "Osimertinib",
+              "comparator": "Placebo",
+              "population": "Randomized patients with stage III EGFR-mutated NSCLC after chemoradiotherapy",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 143,
+                  "percent": 84,
+                  "ci95": [
+                    75,
+                    89
+                  ]
+                },
+                "comparator": {
+                  "n": 73,
+                  "percent": 74,
+                  "ci95": [
+                    57,
+                    85
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.81,
+                  "ci95": [
+                    0.42,
+                    1.56
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.53
+                }
+              },
+              "id": "PUB-73-73-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38828946/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Primary progression-free survival analysis with interim overall survival at 20% maturity."
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade ≥3 adverse events",
+              "intervention": "Osimertinib",
+              "comparator": "Placebo",
+              "population": "Patients in the safety analysis",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 35
+                },
+                "comparator": {
+                  "percent": 12
+                }
+              },
+              "id": "PUB-73-73-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38828946/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Primary progression-free survival analysis with interim overall survival at 20% maturity."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03521154",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review."
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2025-06-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Osimertinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ],
+            "amount": 66097.97
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Durvalumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ],
+            "low": 77472.72,
+            "high": 89742.12
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2025-01-15-D-1142-01"
+    },
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2025-06-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Osimertinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ],
+            "amount": 66097.97
+          },
+          {
+            "name": "Best Supportive Care",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ],
+            "note": "Costs vary by patient."
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Best Supportive Care",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ],
+            "note": "Costs vary by patient."
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2025-01-15-D-1142-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2025-01-15-D-1142-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2025-01-15-D-1142-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1165/",
+      "sha256": "7df8fdb909c64c09c477a3de17a9dc0389b6d55eeb404a0a329ec746a273bd5d"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7303/2025-07-03_AM-RL-XII_Osimertinib_D-1142_BAnz.pdf",
+      "sha256": "d24ff006cf8b29e227a4880eba4ca73aaacb765183e9f6af806326c2265696e8",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11640/2025-07-03_AM-RL-XII_Osimertinib_D-1142_TrG.pdf",
+      "sha256": "194026ad695de98143b8563e8c857eebfc0836d1c2babce0cc5ecbacbbd5c6da",
+      "pages": 18
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38828946/",
+      "sha256": "5eca7c2997dbd7e0e91132ce6cb86eba0306510fe39c98a8253392c44ab1fc8f",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

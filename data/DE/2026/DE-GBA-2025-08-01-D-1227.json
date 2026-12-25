@@ -1,0 +1,5070 @@
+{
+  "record_id": "DE-GBA-2025-08-01-D-1227",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Imfinzi",
+    "indication": "Adults with resectable muscle-invasive bladder cancer eligible for platinum chemotherapy, receiving perioperative treatment",
+    "patient_groups": 1,
+    "added_benefit": "minor",
+    "certainty": "indication",
+    "source_inconsistencies": 1,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Durvalumab",
+    "metadata_source": "procedure",
+    "brand": "Imfinzi",
+    "active_substance_de": "Durvalumab",
+    "company": "AstraZeneca GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Imfinzi in Kombination mit Gemcitabin und Cisplatin zur neoadjuvanten Behandlung gefolgt von Imfinzi als Monotherapie zur adjuvanten Behandlung nach radikaler Zystektomie ist angezeigt zur Behandlung von Erwachsenen mit resezierbarem muskelinvasivem Blasenkarzinom (MIBC).",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2025-07-02",
+    "indication_extension_date": "2025-07-02",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Muscle-invasive bladder cancer",
+    "regimen": "Durvalumab with gemcitabine and cisplatin before cystectomy, followed by adjuvant monotherapy",
+    "biomarker": null,
+    "stage": "Resectable",
+    "prior_therapy_condition": null,
+    "population": "Adults with resectable muscle-invasive bladder cancer eligible for platinum chemotherapy, receiving perioperative treatment"
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-08-01-D-1227",
+    "procedure_start": "2025-08-01",
+    "decision_date": "2026-01-22",
+    "decision_url": "https://www.g-ba.de/beschluesse/7656/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit ruling for the population in scope.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults with resectable muscle-invasive bladder cancer eligible for platinum chemotherapy, receiving perioperative treatment",
+    "group_ids": [
+      "DE-GBA-2025-08-01-D-1227-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2025-08-01-D-1227-01",
+      "label": "a",
+      "population": "Adults with resectable muscle-invasive bladder cancer eligible for platinum chemotherapy, receiving perioperative treatment",
+      "population_de": "Erwachsene mit resezierbarem muskelinvasiven Blasenkrebs (MIBC), die für eine Platin- basierte Chemotherapie geeignet sind; neoadjuvante und adjuvante Therapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 4310,
+        "high": 5730,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Cisplatin in Kombination mit Gemcitabin gefolgt von radikaler Zystektomie und beobachtendem Abwarten",
+          "name_de": "Cisplatin in Kombination mit Gemcitabin gefolgt von radikaler Zystektomie und beobachtendem Abwarten",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0",
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Cisplatin in Kombination mit Gemcitabin gefolgt von radikaler Zystektomie und Nivolumab (kommt nur für Patientinnen und Patienten mit Tumorzell-PD-L1- Expression ≥ 1 % und hohem Rezidivrisiko nach radikaler Resektion infrage)",
+          "name_de": "Cisplatin in Kombination mit Gemcitabin gefolgt von radikaler Zystektomie und Nivolumab (kommt nur für Patientinnen und Patienten mit Tumorzell-PD-L1- Expression ≥ 1 % und hohem Rezidivrisiko nach radikaler Resektion infrage)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0",
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "NIAGARA"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "NIAGARA compared the full perioperative regimen with chemotherapy followed by observation. The G-BA used the 29 April 2024 cut.",
+      "hta_conclusion": {
+        "extent": "minor",
+        "certainty_grade": "indication",
+        "rating_de": "Hinweis auf einen geringen Zusatznutzen.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation"
+      },
+      "decision_basis": "The G-BA found an indication of minor added benefit over chemotherapy followed by observation. Survival, failure of curative treatment and patient-rated health change favoured durvalumab. Specific safety differences went in both directions. Survival evidence had low risk of bias despite greater uncertainty in patient reports and harms.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_OS_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited a relevant survival advantage.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "CURE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_CURE_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA accepted an 11.3 percentage point reduction in failure of curative treatment.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "RELAPSE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_RELAPSE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The table details components and nested reasons. The agency assessed the composite rather than assigning a separate weight to this component.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "MEDICAL",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_MEDICAL_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The table details components and nested reasons. The agency assessed the composite rather than assigning a separate weight to this component.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "UNFIT",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_UNFIT_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The table details components and nested reasons. The agency assessed the composite rather than assigning a separate weight to this component.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PROGRESSION",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_PROGRESSION_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The table details components and nested reasons. The agency assessed the composite rather than assigning a separate weight to this component.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "TOX",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_TOX_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The table details components and nested reasons. The agency assessed the composite rather than assigning a separate weight to this component.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PHYSICIAN",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_PHYSICIAN_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The table details components and nested reasons. The agency assessed the composite rather than assigning a separate weight to this component.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "REFUSAL_OR_FAILURE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_REFUSAL_OR_FAILURE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The table details components and nested reasons. The agency assessed the composite rather than assigning a separate weight to this component.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "REFUSAL",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_REFUSAL_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The table details components and nested reasons. The agency assessed the composite rather than assigning a separate weight to this component.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FAILURE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_FAILURE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The table details components and nested reasons. The agency assessed the composite rather than assigning a separate weight to this component.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "WITHDRAWAL",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_WITHDRAWAL_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The table details components and nested reasons. The agency assessed the composite rather than assigning a separate weight to this component.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DEATH_AT_SURGERY",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_DEATH_AT_SURGERY_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The table details components and nested reasons. The agency assessed the composite rather than assigning a separate weight to this component.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DEATH_COMPONENT",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_DEATH_COMPONENT_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The table details components and nested reasons. The agency assessed the composite rather than assigning a separate weight to this component.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EFS",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_EFS_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited later failure together with the lower failure rate.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "FATIGUE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_FATIGUE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in fatigue.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "NAUSEA_VOMIT",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_NAUSEA_VOMIT_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in nausea and vomiting.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PAIN",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_PAIN_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in pain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DYSPNOEA",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_DYSPNOEA_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in dyspnoea.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "INSOMNIA",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_INSOMNIA_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in insomnia.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "APPETITE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_APPETITE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in appetite loss.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "CONSTIPATION",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_CONSTIPATION_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in constipation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DIARRHOEA",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_DIARRHOEA_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in diarrhoea.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PGIS",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_PGIS_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in patient global impression of severity.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_EQ_5D_VAS_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in health status (eq-5d vas).",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PGIC",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_PGIC_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA identified an advantage for patient global impression of change.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_HRQOL_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in global health status and quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PHYSICAL",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_PHYSICAL_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in physical functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "ROLE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_ROLE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in role functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EMOTIONAL",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_EMOTIONAL_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in emotional functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "COGNITIVE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_COGNITIVE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in cognitive functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SOCIAL",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_SOCIAL_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in social functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA presented any adverse event for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_SAE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_SEVERE_AE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in severe adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "IM_AE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_IM_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA presented immune-mediated events for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "IM_SAE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_IM_SAE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for serious immune-mediated events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "IM_SEVERE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_IM_SEVERE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe immune-mediated events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SKIN",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_SKIN_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for skin and subcutaneous tissue disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "PE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_PE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for serious pulmonary embolism.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "S_ANAEMIA",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_S_ANAEMIA_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Fewer serious anaemia events did not translate into an overall safety advantage.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "G_CARD",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_G_CARD_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe cardiac disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_AE_STOP_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The observation group could only stop treatment before surgery.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "PRO_CTCAE",
+          "evidence_id": "NIAGARA",
+          "analysis_ids": [
+            "GBA_NIAGARA_PRO_CTCAE_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The G-BA considered the effect estimate uninterpretable.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "OS",
+          "CURE",
+          "EFS",
+          "PGIC"
+        ],
+        "limitations": [
+          "Open treatment and missing questionnaires affected subjective outcomes. Missing reasons for discontinuing postoperative therapy limited safety certainty."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall survival (OS)",
+            "text": "There were 136 versus 169 deaths and neither arm reached median survival. The G-BA credited a survival benefit. Few patients subsequently received enfortumab vedotin plus pembrolizumab, which became available after the cut.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "OS"
+            ]
+          },
+          {
+            "topic": "Event-free survival (EFS) and failure of curative treatment",
+            "text": "Recurrence, inability to undergo or complete cystectomy, refusal and death can prevent cure. The G-BA accepted the composite. Failure occurred in 35.1% versus 46.4%, and time to the first event also favoured durvalumab. Together these supported a minor benefit.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "EFS",
+              "CURE",
+              "RELAPSE",
+              "MEDICAL",
+              "UNFIT",
+              "PROGRESSION",
+              "TOX",
+              "PHYSICIAN",
+              "REFUSAL_OR_FAILURE",
+              "REFUSAL",
+              "FAILURE",
+              "WITHDRAWAL",
+              "DEATH_AT_SURGERY",
+              "DEATH_COMPONENT"
+            ]
+          },
+          {
+            "topic": "Symptoms and health status",
+            "text": "EORTC QLQ-C30 symptoms and PGIS did not differ significantly. The G-BA credited later deterioration on PGIC. EQ-5D VAS showed no overall difference despite a signal above stage T2N0.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "FATIGUE",
+              "NAUSEA_VOMIT",
+              "PAIN",
+              "DYSPNOEA",
+              "INSOMNIA",
+              "APPETITE",
+              "CONSTIPATION",
+              "DIARRHOEA",
+              "PGIS",
+              "PGIC",
+              "EQ_5D_VAS"
+            ]
+          },
+          {
+            "topic": "Health-related quality of life",
+            "text": "None of the global or functional QLQ-C30 scores showed a relevant advantage. Open treatment and day-one censoring of around a fifth of participants made patient reports prone to bias.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "HRQOL",
+              "PHYSICAL",
+              "ROLE",
+              "EMOTIONAL",
+              "COGNITIVE",
+              "SOCIAL"
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "Serious and grade ≥3 events did not differ significantly overall. Only the durvalumab group continued active therapy after surgery, so adverse-event discontinuations could not be compared. The PRO-CTCAE estimates were uninterpretable.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP",
+              "PRO_CTCAE"
+            ]
+          },
+          {
+            "topic": "Immune-mediated and other specific toxicities",
+            "text": "Serious and severe immune-mediated events, skin disorders, serious pulmonary embolism and severe cardiac disorders were more frequent with durvalumab. Serious anaemia was less frequent. The G-BA found no relevant overall safety difference.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "IM_AE",
+              "IM_SAE",
+              "IM_SEVERE",
+              "SKIN",
+              "PE",
+              "S_ANAEMIA",
+              "G_CARD"
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Ein Therapieschema bestehend aus • neoadjuvanter Behandlung mit Cisplatin in Kombination mit Gemcitabin gefolgt von radikaler Zystektomie und: o beobachtendem Abwarten oder o Nivolumab (kommt nur für Patientinnen und Patienten mit Tumorzell-PD-L1- Expression ≥ 1 % und hohem Rezidivrisiko nach radikaler Resektion infrage)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "NIAGARA",
+      "role": "Ongoing perioperative trial",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "Adults with resectable muscle-invasive bladder cancer eligible for platinum chemotherapy, receiving perioperative treatment",
+        "eligibility": "Stage T2–T4a N0/1 M0 and suitable for radical cystectomy.",
+        "interventions": [
+          "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab"
+        ],
+        "trial_control_arms": [
+          "Gemcitabine and cisplatin before radical cystectomy, then observation"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ],
+        "randomised_n": 1063,
+        "allocation": "1:1, 533 versus 530.",
+        "timing": "The protocol added the second interim analysis on 1 June 2021, before the first interim pathological complete response analysis on 14 January 2022. Final EFS analysis at second interim cut, 29 April 2024.",
+        "analysis": "Stratified Cox models and log-rank tests accounted for clinical tumour stage, renal function and PD-L1 status."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/39282910/",
+        "doi": "10.1056/nejmoa2408154",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "39282910",
+        "registry": "https://clinicaltrials.gov/study/NCT03732677"
+      },
+      "primary_endpoints": [
+        "PCR",
+        "EFS"
+      ],
+      "secondary_endpoints": [
+        "OS",
+        "HRQOL",
+        "EQ_5D_VAS",
+        "SAE"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "source_term": "Gesamtüberleben",
+          "analyses": [
+            {
+              "role": "key secondary",
+              "measurement": "24-month overall survival",
+              "intervention": "Perioperative durvalumab plus neoadjuvant gemcitabine and cisplatin",
+              "comparator": "Neoadjuvant gemcitabine and cisplatin",
+              "population": "Randomized patients with muscle-invasive bladder cancer",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "survival_percent": 82.2,
+                  "ci95": [
+                    78.7,
+                    85.2
+                  ]
+                },
+                "comparator": {
+                  "n": 530,
+                  "survival_percent": 75.2,
+                  "ci95": [
+                    71.3,
+                    78.8
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.75,
+                  "ci95": [
+                    0.59,
+                    0.93
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.01
+                }
+              },
+              "id": "PUB-123-123-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/39282910/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            },
+            {
+              "id": "GBA_NIAGARA_OS_1",
+              "source": "decision",
+              "locator": "Gesamtüberleben, p. 3,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to death from any cause",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "n. e. [n.e.; n.e.] 136 (25,5)",
+                  "events": 136,
+                  "percent": 25.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    null,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_lower_status": "not_reached",
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "n.e. [n.e.; n.e.] 169 (31,9)",
+                  "events": 169,
+                  "percent": 31.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    null,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_lower_status": "not_reached",
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,75 [0,59; 0,93] 0,0106",
+                  "measure": "HR",
+                  "estimate": 0.75,
+                  "ci95": [
+                    0.59,
+                    0.93
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0106
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "CURE",
+          "label": "Failure of curative treatment",
+          "section": "clinical",
+          "source_term": "Ereignisrate",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_CURE_1",
+              "source": "decision",
+              "locator": "Ereignisrate, p. 4,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Patients with recurrence, omitted or unsuccessful cystectomy, or death",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "187 (35,1)",
+                  "events": 187,
+                  "percent": 35.1
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "246 (46,4)",
+                  "events": 246,
+                  "percent": 46.4
+                },
+                "effect": {
+                  "text": "0,76 [0,65; 0,87] < 0,001 AD - 11,3 %",
+                  "measure": "RR",
+                  "estimate": 0.76,
+                  "ci95": [
+                    0.65,
+                    0.87
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "absolute_difference": -11.3,
+                  "absolute_difference_unit": "percentage_points"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Patients with recurrence, omitted or unsuccessful cystectomy, or death"
+        },
+        {
+          "code": "RELAPSE",
+          "label": "Recurrence after radical cystectomy",
+          "section": "clinical",
+          "source_term": "Rezidiv nach radikaler Zystektomie",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_RELAPSE_1",
+              "source": "decision",
+              "locator": "Rezidiv nach radikaler Zystektomie, p. 4,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Recurrence after radical cystectomy as a component or nested reason for failure of curative treatment.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "69 (12,9)",
+                  "events": 69,
+                  "percent": 12.9
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "87 (16,4)",
+                  "events": 87,
+                  "percent": 16.4
+                },
+                "effect": {
+                  "text": "–",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Recurrence after radical cystectomy as a component or nested reason for failure of curative treatment."
+        },
+        {
+          "code": "MEDICAL",
+          "label": "No cystectomy for medical reasons",
+          "section": "clinical",
+          "source_term": "keine Zystektomie (medizinische Gründe)",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_MEDICAL_1",
+              "source": "decision",
+              "locator": "keine Zystektomie (medizinische Gründe), p. 4,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "No cystectomy for medical reasons as a component or nested reason for failure of curative treatment.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "20 (3,8)",
+                  "events": 20,
+                  "percent": 3.8
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "27 (5,1)",
+                  "events": 27,
+                  "percent": 5.1
+                },
+                "effect": {
+                  "text": "–",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "No cystectomy for medical reasons as a component or nested reason for failure of curative treatment."
+        },
+        {
+          "code": "UNFIT",
+          "label": "Unfit for surgery",
+          "section": "clinical",
+          "source_term": "nicht operations- fähig",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_UNFIT_1",
+              "source": "decision",
+              "locator": "nicht operations- fähig, p. 4,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Unfit for surgery as a component or nested reason for failure of curative treatment.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "2 (0,4)",
+                  "events": 2,
+                  "percent": 0.4
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "6 (1,1)",
+                  "events": 6,
+                  "percent": 1.1
+                },
+                "effect": {
+                  "text": "–",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Unfit for surgery as a component or nested reason for failure of curative treatment."
+        },
+        {
+          "code": "PROGRESSION",
+          "label": "Progression precluding surgery",
+          "section": "clinical",
+          "source_term": "Fortschrei- ten der Erkrankung",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_PROGRESSION_1",
+              "source": "decision",
+              "locator": "Fortschrei- ten der Erkrankung, p. 4,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Progression precluding surgery as a component or nested reason for failure of curative treatment.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "8 (1,5)",
+                  "events": 8,
+                  "percent": 1.5
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "9 (1,7)",
+                  "events": 9,
+                  "percent": 1.7
+                },
+                "effect": {
+                  "text": "–",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Progression precluding surgery as a component or nested reason for failure of curative treatment."
+        },
+        {
+          "code": "TOX",
+          "label": "Adverse event precluding surgery",
+          "section": "clinical",
+          "source_term": "UE",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_TOX_1",
+              "source": "decision",
+              "locator": "UE, p. 4,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Adverse event precluding surgery as a component or nested reason for failure of curative treatment.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "6 (1,1)",
+                  "events": 6,
+                  "percent": 1.1
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "7 (1,3)",
+                  "events": 7,
+                  "percent": 1.3
+                },
+                "effect": {
+                  "text": "–",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Adverse event precluding surgery as a component or nested reason for failure of curative treatment."
+        },
+        {
+          "code": "PHYSICIAN",
+          "label": "Medical decision against surgery",
+          "section": "clinical",
+          "source_term": "Arztent- scheid",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_PHYSICIAN_1",
+              "source": "decision",
+              "locator": "Arztent- scheid, p. 4,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Medical decision against surgery as a component or nested reason for failure of curative treatment.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "4 (0,8)",
+                  "events": 4,
+                  "percent": 0.8
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "5 (0,9)",
+                  "events": 5,
+                  "percent": 0.9
+                },
+                "effect": {
+                  "text": "–",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Medical decision against surgery as a component or nested reason for failure of curative treatment."
+        },
+        {
+          "code": "REFUSAL_OR_FAILURE",
+          "label": "Refusal or failure of cystectomy",
+          "section": "clinical",
+          "source_term": "Ablehnung Zystektomie oder intra- operatives Scheiterne",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_REFUSAL_OR_FAILURE_1",
+              "source": "decision",
+              "locator": "Ablehnung Zystektomie oder intra- operatives Scheiterne, p. 4,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Refusal or failure of cystectomy as a component or nested reason for failure of curative treatment.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "28 (5,3)",
+                  "events": 28,
+                  "percent": 5.3
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "42 (7,9)",
+                  "events": 42,
+                  "percent": 7.9
+                },
+                "effect": {
+                  "text": "–",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Refusal or failure of cystectomy as a component or nested reason for failure of curative treatment."
+        },
+        {
+          "code": "REFUSAL",
+          "label": "Patient refusal",
+          "section": "clinical",
+          "source_term": "Ablehnung",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_REFUSAL_1",
+              "source": "decision",
+              "locator": "Ablehnung, p. 4,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Patient refusal as a component or nested reason for failure of curative treatment.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "1 (0,2)",
+                  "events": 1,
+                  "percent": 0.2
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "5 (0,9)",
+                  "events": 5,
+                  "percent": 0.9
+                },
+                "effect": {
+                  "text": "–",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Patient refusal as a component or nested reason for failure of curative treatment."
+        },
+        {
+          "code": "FAILURE",
+          "label": "Unsuccessful surgery",
+          "section": "clinical",
+          "source_term": "nicht erfolgreich",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_FAILURE_1",
+              "source": "decision",
+              "locator": "nicht erfolgreich, p. 4,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Unsuccessful surgery as a component or nested reason for failure of curative treatment.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "1 (0,2)",
+                  "events": 1,
+                  "percent": 0.2
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "0 (0)",
+                  "events": 0,
+                  "percent": 0.0
+                },
+                "effect": {
+                  "text": "–",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Unsuccessful surgery as a component or nested reason for failure of curative treatment."
+        },
+        {
+          "code": "WITHDRAWAL",
+          "label": "Study withdrawal after expected surgery date",
+          "section": "clinical",
+          "source_term": "Abbruch der Studienteil- nahme",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_WITHDRAWAL_1",
+              "source": "decision",
+              "locator": "Abbruch der Studienteil- nahme, p. 4,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Study withdrawal after expected surgery date as a component or nested reason for failure of curative treatment.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "25 (4,7)",
+                  "events": 25,
+                  "percent": 4.7
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "35 (6,6)",
+                  "events": 35,
+                  "percent": 6.6
+                },
+                "effect": {
+                  "text": "–",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Study withdrawal after expected surgery date as a component or nested reason for failure of curative treatment."
+        },
+        {
+          "code": "DEATH_AT_SURGERY",
+          "label": "Death in the refusal or failure category",
+          "section": "clinical",
+          "source_term": "Tod",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_DEATH_AT_SURGERY_1",
+              "source": "decision",
+              "locator": "Tod, p. 4,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Death in the refusal or failure category as a component or nested reason for failure of curative treatment.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "1 (0,2)",
+                  "events": 1,
+                  "percent": 0.2
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "2 (0,4)",
+                  "events": 2,
+                  "percent": 0.4
+                },
+                "effect": {
+                  "text": "–",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Death in the refusal or failure category as a component or nested reason for failure of curative treatment."
+        },
+        {
+          "code": "DEATH_COMPONENT",
+          "label": "Death as primary event",
+          "section": "clinical",
+          "source_term": "Tod",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_DEATH_COMPONENT_1",
+              "source": "decision",
+              "locator": "Tod, p. 4,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Death as primary event as a component or nested reason for failure of curative treatment.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "68 (12,8)",
+                  "events": 68,
+                  "percent": 12.8
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "85 (16,0)",
+                  "events": 85,
+                  "percent": 16.0
+                },
+                "effect": {
+                  "text": "–",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Death as primary event as a component or nested reason for failure of curative treatment."
+        },
+        {
+          "code": "EFS",
+          "label": "Event-free survival",
+          "section": "clinical",
+          "source_term": "Ereignisfreies Überleben",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "24-month freedom from progression, recurrence, omission of radical cystectomy or death",
+              "intervention": "Perioperative durvalumab plus neoadjuvant gemcitabine and cisplatin",
+              "comparator": "Neoadjuvant gemcitabine and cisplatin",
+              "population": "Randomized patients with muscle-invasive bladder cancer",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "survival_percent": 67.8,
+                  "ci95": [
+                    63.6,
+                    71.7
+                  ]
+                },
+                "comparator": {
+                  "n": 530,
+                  "survival_percent": 59.8,
+                  "ci95": [
+                    55.4,
+                    64
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.68,
+                  "ci95": [
+                    0.56,
+                    0.82
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "id": "PUB-123-123-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/39282910/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            },
+            {
+              "id": "GBA_NIAGARA_EFS_1",
+              "source": "decision",
+              "locator": "Ereignisfreies Überleben, p. 4-5,8",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time from randomisation to first failure of curative treatment",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "text": "n. e.",
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 530,
+                  "text": "46,1 [32,2; n. b.]",
+                  "median": 46.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    32.2,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,68 [0,56; 0,82] < 0,001",
+                  "measure": "HR",
+                  "estimate": 0.68,
+                  "ci95": [
+                    0.56,
+                    0.82
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time from randomisation to first failure of curative treatment"
+        },
+        {
+          "code": "FATIGUE",
+          "label": "Fatigue",
+          "section": "pro",
+          "source_term": "Fatigue",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_FATIGUE_1",
+              "source": "decision",
+              "locator": "Fatigue, p. [5, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, fatigue",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "1,0 [1,0; 1,0] 385 (72,2)",
+                  "events": 385,
+                  "percent": 72.2,
+                  "median": 1.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.0,
+                    1.0
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "1,0 [1,0; 1,1] 360 (67,9)",
+                  "events": 360,
+                  "percent": 67.9,
+                  "median": 1.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.0,
+                    1.1
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "1,12 [0,97; 1,30] 0,140",
+                  "measure": "HR",
+                  "estimate": 1.12,
+                  "ci95": [
+                    0.97,
+                    1.3
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.14
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, fatigue"
+        },
+        {
+          "code": "NAUSEA_VOMIT",
+          "label": "Nausea and vomiting",
+          "section": "pro",
+          "source_term": "Übelkeit und Erbrechen",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_NAUSEA_VOMIT_1",
+              "source": "decision",
+              "locator": "Übelkeit und Erbrechen, p. [5, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, nausea and vomiting",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "1,8 [1,1; 1,8] 322 (60,4)",
+                  "events": 322,
+                  "percent": 60.4,
+                  "median": 1.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.1,
+                    1.8
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "1,8 [1,1; 1,8] 296 (55,8)",
+                  "events": 296,
+                  "percent": 55.8,
+                  "median": 1.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.1,
+                    1.8
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "1,09 [0,93; 1,28] 0,304",
+                  "measure": "HR",
+                  "estimate": 1.09,
+                  "ci95": [
+                    0.93,
+                    1.28
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.304
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, nausea and vomiting"
+        },
+        {
+          "code": "PAIN",
+          "label": "Pain",
+          "section": "pro",
+          "source_term": "Schmerzen",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_PAIN_1",
+              "source": "decision",
+              "locator": "Schmerzen, p. [5, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, pain",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "2,9 [2,7; 3,6] 309 (58,0)",
+                  "events": 309,
+                  "percent": 58.0,
+                  "median": 2.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.7,
+                    3.6
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "2,7 [1,9; 3,6] 310 (58,5)",
+                  "events": 310,
+                  "percent": 58.5,
+                  "median": 2.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.9,
+                    3.6
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "0,94 [0,81; 1,11] 0,469",
+                  "measure": "HR",
+                  "estimate": 0.94,
+                  "ci95": [
+                    0.81,
+                    1.11
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.469
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, pain"
+        },
+        {
+          "code": "DYSPNOEA",
+          "label": "Dyspnoea",
+          "section": "pro",
+          "source_term": "Dyspnoe",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_DYSPNOEA_1",
+              "source": "decision",
+              "locator": "Dyspnoe, p. [5, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, dyspnoea",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "2,8 [2,7; 2,9] 290 (54,4)",
+                  "events": 290,
+                  "percent": 54.4,
+                  "median": 2.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.7,
+                    2.9
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "2,8 [2,7; 3,2] 252 (47,5)",
+                  "events": 252,
+                  "percent": 47.5,
+                  "median": 2.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.7,
+                    3.2
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "1,04 [0,87; 1,23] 0,688",
+                  "measure": "HR",
+                  "estimate": 1.04,
+                  "ci95": [
+                    0.87,
+                    1.23
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.688
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, dyspnoea"
+        },
+        {
+          "code": "INSOMNIA",
+          "label": "Insomnia",
+          "section": "pro",
+          "source_term": "Schlaflosigkeit",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_INSOMNIA_1",
+              "source": "decision",
+              "locator": "Schlaflosigkeit, p. [5, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, insomnia",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "3,7 [2,9; 3,8] 259 (48,6)",
+                  "events": 259,
+                  "percent": 48.6,
+                  "median": 3.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.9,
+                    3.8
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "3,8 [3,6; 4,6] 239 (45,1)",
+                  "events": 239,
+                  "percent": 45.1,
+                  "median": 3.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.6,
+                    4.6
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "1,07 [0,90; 1,28] 0,455",
+                  "measure": "HR",
+                  "estimate": 1.07,
+                  "ci95": [
+                    0.9,
+                    1.28
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.455
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, insomnia"
+        },
+        {
+          "code": "APPETITE",
+          "label": "Appetite loss",
+          "section": "pro",
+          "source_term": "Appetitverlust",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_APPETITE_1",
+              "source": "decision",
+              "locator": "Appetitverlust, p. [5, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, appetite loss",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "1,8 [1,8; 1,9] 319 (59,8)",
+                  "events": 319,
+                  "percent": 59.8,
+                  "median": 1.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.8,
+                    1.9
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "1,8 [1,6; 1,8] 309 (58,3)",
+                  "events": 309,
+                  "percent": 58.3,
+                  "median": 1.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.6,
+                    1.8
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "0,97 [0,83; 1,14] 0,678",
+                  "measure": "HR",
+                  "estimate": 0.97,
+                  "ci95": [
+                    0.83,
+                    1.14
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.678
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, appetite loss"
+        },
+        {
+          "code": "CONSTIPATION",
+          "label": "Constipation",
+          "section": "pro",
+          "source_term": "Verstopfung",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_CONSTIPATION_1",
+              "source": "decision",
+              "locator": "Verstopfung, p. [5, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, constipation",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "1,9 [1,8; 2,7] 287 (53,8)",
+                  "events": 287,
+                  "percent": 53.8,
+                  "median": 1.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.8,
+                    2.7
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "1,8 [1,8; 2,4] 290 (54,7)",
+                  "events": 290,
+                  "percent": 54.7,
+                  "median": 1.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.8,
+                    2.4
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "0,90 [0,76; 1,06] 0,222",
+                  "measure": "HR",
+                  "estimate": 0.9,
+                  "ci95": [
+                    0.76,
+                    1.06
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.222
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, constipation"
+        },
+        {
+          "code": "DIARRHOEA",
+          "label": "Diarrhoea",
+          "section": "pro",
+          "source_term": "Diarrhö",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_DIARRHOEA_1",
+              "source": "decision",
+              "locator": "Diarrhö, p. [5, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, diarrhoea",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "4,7 [4,5; 5,7] 220 (41,3)",
+                  "events": 220,
+                  "percent": 41.3,
+                  "median": 4.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.5,
+                    5.7
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "5,5 [4,6; 6,0] 198 (37,4)",
+                  "events": 198,
+                  "percent": 37.4,
+                  "median": 5.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.6,
+                    6.0
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "1,13 [0,93; 1,37] 0,239",
+                  "measure": "HR",
+                  "estimate": 1.13,
+                  "ci95": [
+                    0.93,
+                    1.37
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.239
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by ≥10-point rise on EORTC QLQ-C30, diarrhoea"
+        },
+        {
+          "code": "PGIS",
+          "label": "Patient global impression of severity",
+          "section": "pro",
+          "source_term": "PGISi, l",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_PGIS_1",
+              "source": "decision",
+              "locator": "PGISi, l, p. [5, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥1-point increase on the six-point PGIS, patient global impression of severity",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "4,8 [3,7; 5,7] 182 (34,1)",
+                  "events": 182,
+                  "percent": 34.1,
+                  "median": 4.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.7,
+                    5.7
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "4,9 [3,6; 5,7] 185 (34,9)",
+                  "events": 185,
+                  "percent": 34.9,
+                  "median": 4.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.6,
+                    5.7
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "0,96 [0,78; 1,18] 0,689",
+                  "measure": "HR",
+                  "estimate": 0.96,
+                  "ci95": [
+                    0.78,
+                    1.18
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.689
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by ≥1-point increase on the six-point PGIS, patient global impression of severity"
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "source_term": "EQ-5D VASi, m",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_EQ_5D_VAS_1",
+              "source": "decision",
+              "locator": "EQ-5D VASi, m, p. [6, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥15-point fall on EQ-5D VAS, health status (eq-5d vas)",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "3,7 [2,9; 4,3] 256 (48,0)",
+                  "events": 256,
+                  "percent": 48.0,
+                  "median": 3.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.9,
+                    4.3
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "2,9 [2,7; 3,7] 239 (45,1)",
+                  "events": 239,
+                  "percent": 45.1,
+                  "median": 2.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.7,
+                    3.7
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "0,97 [0,81; 1,16] 0,707",
+                  "measure": "HR",
+                  "estimate": 0.97,
+                  "ci95": [
+                    0.81,
+                    1.16
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.707
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "PGIC",
+          "label": "Patient global impression of change",
+          "section": "pro",
+          "source_term": "PGICn",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_PGIC_1",
+              "source": "decision",
+              "locator": "PGICn, p. [6, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by PGIC category −1, −2 or −3 relative to cycle one day one, patient global impression of change",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "5,3 [4,6; 7,3] 227 (42,6)",
+                  "events": 227,
+                  "percent": 42.6,
+                  "median": 5.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.6,
+                    7.3
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "4,2 [2,9; 5,0] 246 (46,4)",
+                  "events": 246,
+                  "percent": 46.4,
+                  "median": 4.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.9,
+                    5.0
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "0,82 [0,69; 0,99] 0,037",
+                  "measure": "HR",
+                  "estimate": 0.82,
+                  "ci95": [
+                    0.69,
+                    0.99
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.037
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by PGIC category −1, −2 or −3 relative to cycle one day one, patient global impression of change"
+        },
+        {
+          "code": "HRQOL",
+          "label": "Global health status and quality of life",
+          "section": "pro",
+          "source_term": "globaler Gesundheitssta- tus",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_HRQOL_1",
+              "source": "decision",
+              "locator": "globaler Gesundheitssta- tus, p. [6, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥10-point fall on EORTC QLQ-C30, global health status and quality of life",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "1,8 [1,8; 1,9] 326 (61,2)",
+                  "events": 326,
+                  "percent": 61.2,
+                  "median": 1.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.8,
+                    1.9
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "1,8 [1,8; 1,9] 312 (58,9)",
+                  "events": 312,
+                  "percent": 58.9,
+                  "median": 1.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.8,
+                    1.9
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "1,01 [0,86; 1,18] 0,943",
+                  "measure": "HR",
+                  "estimate": 1.01,
+                  "ci95": [
+                    0.86,
+                    1.18
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.943
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "PHYSICAL",
+          "label": "Physical functioning",
+          "section": "pro",
+          "source_term": "körperliche Funktion",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_PHYSICAL_1",
+              "source": "decision",
+              "locator": "körperliche Funktion, p. [6, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥10-point fall on EORTC QLQ-C30, physical functioning",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "2,7 [1,9; 2,7] 346 (64,9)",
+                  "events": 346,
+                  "percent": 64.9,
+                  "median": 2.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.9,
+                    2.7
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "1,9 [1,8; 2,7] 339 (64,0)",
+                  "events": 339,
+                  "percent": 64.0,
+                  "median": 1.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.8,
+                    2.7
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "0,96 [0,82; 1,12] 0,598",
+                  "measure": "HR",
+                  "estimate": 0.96,
+                  "ci95": [
+                    0.82,
+                    1.12
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.598
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by ≥10-point fall on EORTC QLQ-C30, physical functioning"
+        },
+        {
+          "code": "ROLE",
+          "label": "Role functioning",
+          "section": "pro",
+          "source_term": "Rollenfunktion",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_ROLE_1",
+              "source": "decision",
+              "locator": "Rollenfunktion, p. [6, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥10-point fall on EORTC QLQ-C30, role functioning",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "1,8 [1,1; 1,8] 356 (66,8)",
+                  "events": 356,
+                  "percent": 66.8,
+                  "median": 1.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.1,
+                    1.8
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "1,8 [1,8; 1,8] 337 (63,6)",
+                  "events": 337,
+                  "percent": 63.6,
+                  "median": 1.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.8,
+                    1.8
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "1,05 [0,90; 1,22] 0,543",
+                  "measure": "HR",
+                  "estimate": 1.05,
+                  "ci95": [
+                    0.9,
+                    1.22
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.543
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by ≥10-point fall on EORTC QLQ-C30, role functioning"
+        },
+        {
+          "code": "EMOTIONAL",
+          "label": "Emotional functioning",
+          "section": "pro",
+          "source_term": "emotionale Funktion",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_EMOTIONAL_1",
+              "source": "decision",
+              "locator": "emotionale Funktion, p. [6, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥10-point fall on EORTC QLQ-C30, emotional functioning",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "3,8 [3,6; 4,7] 251 (47,1)",
+                  "events": 251,
+                  "percent": 47.1,
+                  "median": 3.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.6,
+                    4.7
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "4,0 [3,6; 4,6] 243 (45,8)",
+                  "events": 243,
+                  "percent": 45.8,
+                  "median": 4.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.6,
+                    4.6
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "1,00 [0,83; 1,19] 0,965",
+                  "measure": "HR",
+                  "estimate": 1.0,
+                  "ci95": [
+                    0.83,
+                    1.19
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.965
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by ≥10-point fall on EORTC QLQ-C30, emotional functioning"
+        },
+        {
+          "code": "COGNITIVE",
+          "label": "Cognitive functioning",
+          "section": "pro",
+          "source_term": "kognitive Funktion",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_COGNITIVE_1",
+              "source": "decision",
+              "locator": "kognitive Funktion, p. [6, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥10-point fall on EORTC QLQ-C30, cognitive functioning",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "2,3 [1,8; 2,8] 320 (60,0)",
+                  "events": 320,
+                  "percent": 60.0,
+                  "median": 2.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.8,
+                    2.8
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "2,7 [2,0; 2,9] 280 (52,8)",
+                  "events": 280,
+                  "percent": 52.8,
+                  "median": 2.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.0,
+                    2.9
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "1,16 [0,99; 1,36] 0,079",
+                  "measure": "HR",
+                  "estimate": 1.16,
+                  "ci95": [
+                    0.99,
+                    1.36
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.079
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by ≥10-point fall on EORTC QLQ-C30, cognitive functioning"
+        },
+        {
+          "code": "SOCIAL",
+          "label": "Social functioning",
+          "section": "pro",
+          "source_term": "soziale Funktion",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_SOCIAL_1",
+              "source": "decision",
+              "locator": "soziale Funktion, p. [6, 8]",
+              "population": "NIAGARA randomised population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first worsening defined by ≥10-point fall on EORTC QLQ-C30, social functioning",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "1,9 [1,8; 2,7] 322 (60,4)",
+                  "events": 322,
+                  "percent": 60.4,
+                  "median": 1.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.8,
+                    2.7
+                  ],
+                  "n": null,
+                  "randomised_n": 533,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "comparator": {
+                  "text": "1,9 [1,8; 2,8] 313 (59,1)",
+                  "events": 313,
+                  "percent": 59.1,
+                  "median": 1.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.8,
+                    2.8
+                  ],
+                  "n": null,
+                  "randomised_n": 530,
+                  "n_note": "Percentages use randomised denominators. Effective sample size unknown due to day-one censoring when baseline or subsequent values were missing."
+                },
+                "effect": {
+                  "text": "1,00 [0,86; 1,17] 0,991",
+                  "measure": "HR",
+                  "estimate": 1.0,
+                  "ci95": [
+                    0.86,
+                    1.17
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.991
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first worsening defined by ≥10-point fall on EORTC QLQ-C30, social functioning"
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "source_term": "Unerwünschte Ereignisse gesamt",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_AE_1",
+              "source": "decision",
+              "locator": "Unerwünschte Ereignisse gesamt, p. [6, 8]",
+              "population": "NIAGARA treated population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first any adverse event. Severe events are CTCAE grade ≥3.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 530,
+                  "text": "0,1 [0,1; 0,1] 527 (99,4)",
+                  "events": 527,
+                  "percent": 99.4,
+                  "median": 0.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.1,
+                    0.1
+                  ]
+                },
+                "comparator": {
+                  "n": 526,
+                  "text": "0,1 [0,1; 0,2] 525 (99,8)",
+                  "events": 525,
+                  "percent": 99.8,
+                  "median": 0.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.1,
+                    0.2
+                  ]
+                },
+                "effect": {
+                  "text": "–",
+                  "measure": "HR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "source_term": "Schwerwiegende unerwünschte Ereignisse",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_SAE_1",
+              "source": "decision",
+              "locator": "Schwerwiegende unerwünschte Ereignisse, p. [6, 8]",
+              "population": "NIAGARA treated population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first serious adverse events. Severe events are CTCAE grade ≥3.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 530,
+                  "text": "5,3 [4,7; 6,1] 326 (61,5)",
+                  "events": 326,
+                  "percent": 61.5,
+                  "median": 5.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.7,
+                    6.1
+                  ]
+                },
+                "comparator": {
+                  "n": 526,
+                  "text": "6,0 [5,1; 8,2] 287 (54,6)",
+                  "events": 287,
+                  "percent": 54.6,
+                  "median": 6.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.1,
+                    8.2
+                  ]
+                },
+                "effect": {
+                  "text": "1,10 [0,93; 1,29] 0,263",
+                  "measure": "HR",
+                  "estimate": 1.1,
+                  "ci95": [
+                    0.93,
+                    1.29
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.263
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "source_term": "Schwere unerwünschte Ereignisse",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade 3 or 4 treatment-related events",
+              "intervention": "Perioperative durvalumab plus neoadjuvant gemcitabine and cisplatin",
+              "comparator": "Neoadjuvant gemcitabine and cisplatin",
+              "population": "Safety population",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 40.6
+                },
+                "comparator": {
+                  "percent": 40.9
+                }
+              },
+              "id": "PUB-123-123-04",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/39282910/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            },
+            {
+              "id": "GBA_NIAGARA_SEVERE_AE_1",
+              "source": "decision",
+              "locator": "Schwere unerwünschte Ereignisse, p. [7, 8]",
+              "population": "NIAGARA treated population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first severe adverse events. Severe events are CTCAE grade ≥3.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 530,
+                  "text": "3,3 [2,7; 3,8] 380 (71,7)",
+                  "events": 380,
+                  "percent": 71.7,
+                  "median": 3.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.7,
+                    3.8
+                  ]
+                },
+                "comparator": {
+                  "n": 526,
+                  "text": "2,7 [2,3; 3,5] 365 (69,4)",
+                  "events": 365,
+                  "percent": 69.4,
+                  "median": 2.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.3,
+                    3.5
+                  ]
+                },
+                "effect": {
+                  "text": "0,95 [0,82; 1,10] 0,500",
+                  "measure": "HR",
+                  "estimate": 0.95,
+                  "ci95": [
+                    0.82,
+                    1.1
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.5
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "IM_AE",
+          "label": "Immune-mediated events",
+          "section": "safety",
+          "source_term": "Immunvermit- telte UEs (ergänzend dargestellt)",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_IM_AE_1",
+              "source": "decision",
+              "locator": "Immunvermit- telte UEs (ergänzend dargestellt), p. [7, 8]",
+              "population": "NIAGARA treated population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first immune-mediated events. Severe events are CTCAE grade ≥3.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 530,
+                  "text": "9,9 [8,0; 13,9] 262 (49,4)",
+                  "events": 262,
+                  "percent": 49.4,
+                  "median": 9.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.0,
+                    13.9
+                  ]
+                },
+                "comparator": {
+                  "n": 526,
+                  "text": "n. e. 139 (26,4)",
+                  "events": 139,
+                  "percent": 26.4,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "–",
+                  "measure": "HR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first immune-mediated events. Severe events are CTCAE grade ≥3."
+        },
+        {
+          "code": "IM_SAE",
+          "label": "Serious immune-mediated events",
+          "section": "safety",
+          "source_term": "Immunvermit- telte SUEs",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_IM_SAE_1",
+              "source": "decision",
+              "locator": "Immunvermit- telte SUEs, p. [7, 8]",
+              "population": "NIAGARA treated population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first serious immune-mediated events. Severe events are CTCAE grade ≥3.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 530,
+                  "text": "n. e. 24 (4,5)",
+                  "events": 24,
+                  "percent": 4.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 526,
+                  "text": "n. e. 5 (1,0)",
+                  "events": 5,
+                  "percent": 1.0,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "4,48 [1,85; 13,31] < 0,001",
+                  "measure": "HR",
+                  "estimate": 4.48,
+                  "ci95": [
+                    1.85,
+                    13.31
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first serious immune-mediated events. Severe events are CTCAE grade ≥3."
+        },
+        {
+          "code": "IM_SEVERE",
+          "label": "Severe immune-mediated events",
+          "section": "safety",
+          "source_term": "Immunvermit- telte schwere UEsr",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_IM_SEVERE_1",
+              "source": "decision",
+              "locator": "Immunvermit- telte schwere UEsr, p. [7, 8]",
+              "population": "NIAGARA treated population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first severe immune-mediated events. Severe events are CTCAE grade ≥3.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 530,
+                  "text": "n. e. 23 (4,3)",
+                  "events": 23,
+                  "percent": 4.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 526,
+                  "text": "n. e. 7 (1,3)",
+                  "events": 7,
+                  "percent": 1.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "3,11 [1,40; 7,85] 0,006",
+                  "measure": "HR",
+                  "estimate": 3.11,
+                  "ci95": [
+                    1.4,
+                    7.85
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.006
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first severe immune-mediated events. Severe events are CTCAE grade ≥3."
+        },
+        {
+          "code": "SKIN",
+          "label": "Skin and subcutaneous tissue disorders",
+          "section": "safety",
+          "source_term": "Erkrankungen der Haut und des Unterhautgewe- bes (SOC, UEs)",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_SKIN_1",
+              "source": "decision",
+              "locator": "Erkrankungen der Haut und des Unterhautgewe- bes (SOC, UEs), p. [7, 8]",
+              "population": "NIAGARA treated population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first skin and subcutaneous tissue disorders. Severe events are CTCAE grade ≥3.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 530,
+                  "text": "14,5 [10,6; n. b.] 237 (44,7)",
+                  "events": 237,
+                  "percent": 44.7,
+                  "median": 14.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    10.6,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "n": 526,
+                  "text": "n. e. 157 (29,8)",
+                  "events": 157,
+                  "percent": 29.8,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "1,55 [1,27; 1,91] < 0,001",
+                  "measure": "HR",
+                  "estimate": 1.55,
+                  "ci95": [
+                    1.27,
+                    1.91
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first skin and subcutaneous tissue disorders. Severe events are CTCAE grade ≥3."
+        },
+        {
+          "code": "PE",
+          "label": "Serious pulmonary embolism",
+          "section": "safety",
+          "source_term": "Lungenembolie (PT, SUEs)",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_PE_1",
+              "source": "decision",
+              "locator": "Lungenembolie (PT, SUEs), p. [7, 8]",
+              "population": "NIAGARA treated population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first serious pulmonary embolism. Severe events are CTCAE grade ≥3.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 530,
+                  "text": "n. e. 18 (3,4)",
+                  "events": 18,
+                  "percent": 3.4,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 526,
+                  "text": "n. e. 5 (1,0)",
+                  "events": 5,
+                  "percent": 1.0,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "3,50 [1,40; 10,59] 0,008",
+                  "measure": "HR",
+                  "estimate": 3.5,
+                  "ci95": [
+                    1.4,
+                    10.59
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.008
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first serious pulmonary embolism. Severe events are CTCAE grade ≥3."
+        },
+        {
+          "code": "S_ANAEMIA",
+          "label": "Serious anaemia",
+          "section": "safety",
+          "source_term": "Anämie (PT, SUEs)",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_S_ANAEMIA_1",
+              "source": "decision",
+              "locator": "Anämie (PT, SUEs), p. [7, 8]",
+              "population": "NIAGARA treated population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first serious anaemia. Severe events are CTCAE grade ≥3.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 530,
+                  "text": "n. e. 5 (0,9)",
+                  "events": 5,
+                  "percent": 0.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 526,
+                  "text": "n. e. 17 (3,2)",
+                  "events": 17,
+                  "percent": 3.2,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,28 [0,09; 0,72] 0,008",
+                  "measure": "HR",
+                  "estimate": 0.28,
+                  "ci95": [
+                    0.09,
+                    0.72
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.008
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first serious anaemia. Severe events are CTCAE grade ≥3."
+        },
+        {
+          "code": "G_CARD",
+          "label": "Severe cardiac disorders",
+          "section": "safety",
+          "source_term": "Herzerkran- kungen (SOC, schwere UEsr)",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_G_CARD_1",
+              "source": "decision",
+              "locator": "Herzerkran- kungen (SOC, schwere UEsr), p. [7, 8]",
+              "population": "NIAGARA treated population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first severe cardiac disorders. Severe events are CTCAE grade ≥3.",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 530,
+                  "text": "n. e. 23 (4,3)",
+                  "events": 23,
+                  "percent": 4.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 526,
+                  "text": "n. e. 10 (1,9)",
+                  "events": 10,
+                  "percent": 1.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "2,16 [1,06; 4,76] 0,038",
+                  "measure": "HR",
+                  "estimate": 2.16,
+                  "ci95": [
+                    1.06,
+                    4.76
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.038
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first severe cardiac disorders. Severe events are CTCAE grade ≥3."
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "source_term": "Therapieabbrüche aufgrund von UE",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_AE_STOP_1",
+              "source": "decision",
+              "locator": "Therapieabbrüche aufgrund von UE, p. 7-8",
+              "population": "NIAGARA treated population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Treatment discontinuation due to adverse events",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "rejected",
+              "gap_reason": "The observation group could only stop treatment before surgery.",
+              "data": null,
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "PRO_CTCAE",
+          "label": "Patient-reported symptomatic adverse events",
+          "section": "safety",
+          "source_term": "PRO-CTCAE",
+          "analyses": [
+            {
+              "id": "GBA_NIAGARA_PRO_CTCAE_1",
+              "source": "decision",
+              "locator": "PRO-CTCAE, p. 7-8",
+              "population": "NIAGARA treated population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Patient-reported symptomatic adverse events",
+              "intervention": "Durvalumab with gemcitabine and cisplatin before radical cystectomy, then durvalumab",
+              "comparator": "Gemcitabine and cisplatin before radical cystectomy, then observation",
+              "data_cutoff": "2024-04-29",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "unusable",
+              "gap_reason": "The G-BA considered the effect estimate uninterpretable.",
+              "data": null,
+              "group_ids": [
+                "DE-GBA-2025-08-01-D-1227-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Patient-reported symptomatic adverse events"
+        },
+        {
+          "code": "RC",
+          "label": "Radical cystectomy",
+          "section": "clinical",
+          "code_status": "provisional",
+          "source_term": "Radical cystectomy",
+          "definition": "Radical cystectomy performed",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Radical cystectomy performed",
+              "intervention": "Perioperative durvalumab plus neoadjuvant gemcitabine and cisplatin",
+              "comparator": "Neoadjuvant gemcitabine and cisplatin",
+              "population": "Randomized patients with muscle-invasive bladder cancer",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 533,
+                  "percent": 88
+                },
+                "comparator": {
+                  "n": 530,
+                  "percent": 83.2
+                }
+              },
+              "id": "PUB-123-123-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/39282910/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Treatment-related deaths",
+              "intervention": "Perioperative durvalumab plus neoadjuvant gemcitabine and cisplatin",
+              "comparator": "Neoadjuvant gemcitabine and cisplatin",
+              "population": "Safety population",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 0.6
+                },
+                "comparator": {
+                  "percent": 0.6
+                }
+              },
+              "id": "PUB-123-123-05",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/39282910/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03732677",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2025-08-01-D-1227-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-11-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Durvalumab + Cisplatin + Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "context_de": "Neoadjuvante Behandlung: Durvalumab in Kombination mit Cisplatin und Gemcitabin",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 23596.08,
+                "context_de": "Neoadjuvante Behandlung: Durvalumab in Kombination mit Cisplatin und Gemcitabin"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 463.72,
+                "context_de": "Neoadjuvante Behandlung: Durvalumab in Kombination mit Cisplatin und Gemcitabin"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 2159.04,
+                "context_de": "Neoadjuvante Behandlung: Durvalumab in Kombination mit Cisplatin und Gemcitabin"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "amount": 26218.84
+          },
+          {
+            "name": "Durvalumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "context_de": "Adjuvante Behandlung: Durvalumab (Monotherapie)",
+            "period": "Adjuvant",
+            "amount": 47192.16
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Cisplatin + Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "context_de": "Neoadjuvante Behandlung: Cisplatin in Kombination mit Gemcitabin",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 347.79,
+                "high": 463.72,
+                "context_de": "Neoadjuvante Behandlung: Cisplatin in Kombination mit Gemcitabin"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 1619.28,
+                "high": 2159.04,
+                "context_de": "Neoadjuvante Behandlung: Cisplatin in Kombination mit Gemcitabin"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "low": 1967.07,
+            "high": 2622.76
+          },
+          {
+            "name": "Beobachtendes Abwarten",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "note": "The G-BA could not quantify this cost.",
+            "context_de": "Adjuvante Behandlung: Beobachtendes Abwarten oder Nivolumab",
+            "period": "Adjuvant"
+          },
+          {
+            "name": "Nivolumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "period": "Adjuvant",
+            "amount": 75571.6
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2025-08-01-D-1227-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "issue": "Reported values or definitions",
+      "note": "Footnote f describes conflicting death component counts between Module 4 and the clinical study report.",
+      "handling": "Keep the table value 68 (12.8%) separately from the overall survival death count.",
+      "action": "warning",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "id": "DE-GBA-2025-08-01-D-1227-CL01",
+      "category": "source_discrepancy",
+      "field_paths": [
+        "/pivotal_trials",
+        "/patient_groups"
+      ]
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2025-08-01-D-1227-CL01"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2025-08-01-D-1227-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2025-08-01-D-1227-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1247/",
+      "sha256": "ed383a8b75afb5fc648040a22444d83fd480eb00b30f26ca7df26358ec5acdeb"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf",
+      "sha256": "d4fa61cfb7d8ae2f571778d643a0e674c06305895d75d8da421cfa611e817f8b",
+      "pages": 12
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12280/2026-01-22_AM-RL-XII_Durvalumab_D-1227_TrG.pdf",
+      "sha256": "87c5a1b5ea947db3da168d5af487366367a2fd57ff65479aa855561d533df700",
+      "pages": 24
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39282910/",
+      "sha256": "89f5a9a981d02394f17616e40cb0b8b3f099cee5bdc17e7a4f351e32ad7e85dd",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

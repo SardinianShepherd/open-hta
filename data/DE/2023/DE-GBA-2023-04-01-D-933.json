@@ -1,0 +1,2877 @@
+{
+  "record_id": "DE-GBA-2023-04-01-D-933",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Reblozyl",
+    "indication": "Adults with anaemia associated with non-transfusion-dependent β-thalassaemia.",
+    "patient_groups": 1,
+    "added_benefit": "minor",
+    "certainty": "indication",
+    "source_inconsistencies": 1,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Luspatercept",
+    "metadata_source": "procedure",
+    "brand": "Reblozyl",
+    "active_substance_de": "Luspatercept",
+    "company": "Bristol-Myers Squibb GmbH & Co. KGaA"
+  },
+  "indication": {
+    "approved_wording_de": "Reblozyl wird bei Erwachsenen angewendet für die Behandlung von Anämie, die mit transfusionsabhängiger und nicht-transfusionsabhängiger Beta-Thalassämie verbunden ist.",
+    "decision_scope_de": "Reblozyl wird bei Erwachsenen angewendet für die Behandlung von Anämie, die mit nicht- transfusionsabhängiger Beta-Thalassämie verbunden ist.",
+    "authorisation_date": "2023-02-27",
+    "indication_extension_date": "2023-02-27",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Non-transfusion-dependent anaemia in beta-thalassaemia",
+    "regimen": "Luspatercept",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "population": "Adults with anaemia associated with non-transfusion-dependent β-thalassaemia."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-04-01-D-933",
+    "procedure_start": "2023-04-01",
+    "decision_date": "2023-09-21",
+    "decision_url": "https://www.g-ba.de/beschluesse/6175/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit conclusion for this population.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults with anaemia associated with non-transfusion-dependent β-thalassaemia.",
+    "group_ids": [
+      "DE-GBA-2023-04-01-D-933-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2023-04-01-D-933-01",
+      "label": "a",
+      "population": "Adults with anaemia associated with non-transfusion-dependent β-thalassaemia.",
+      "population_de": "Erwachsene mit nicht-transfusionsabhängiger Anämie aufgrund von β-Thalassämie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 470,
+        "high": 560,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              16
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Eine bedarfsgerechte Transfusionstherapie mit Erythrozytenkonzentraten in Kombination mit einer Chelattherapie gemäß der Zulassung, vorzugsweise als Monotherapie",
+          "name_de": "Eine bedarfsgerechte Transfusionstherapie mit Erythrozytenkonzentraten in Kombination mit einer Chelattherapie gemäß der Zulassung, vorzugsweise als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "BEYOND"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "BEYOND compared luspatercept with placebo on the same supportive care, including red cell transfusions and iron chelation as needed.",
+      "hta_conclusion": {
+        "extent": "minor",
+        "certainty_grade": "indication",
+        "rating_de": "Hinweis auf einen geringen Zusatznutzen",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Red blood cell transfusions as needed plus licensed iron chelation, preferably with one chelator"
+      },
+      "decision_basis": "The G-BA found an indication of minor added benefit for luspatercept over transfusion and chelation as needed. Improvements in fatigue, weakness, shortness of breath and overall symptoms drove the rating. Fewer serious events were observed mainly after prior splenectomy, while bone pain increased. One low-bias trial supported the judgement, with uncertainty from missing patient reports and differences in prior splenectomy.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_MORTALITY_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "Neither group had a death through cutoff.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "NTDT_PRO",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_NTDT_PRO_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited improvement in fatigue or weakness.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "NTDT_PRO",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_NTDT_PRO_2"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited improvement in shortness of breath.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "PGIS",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_PGIS_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited improvement in global symptom severity.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "PGIC",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_PGIC_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited improvement in global change in symptoms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "NTDT_PRO",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_NTDT_PRO_3"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Questionnaire returns were well below 70% at week 48, so the G-BA used week 24 instead.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "PGIS",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_PGIS_2"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Questionnaire returns were well below 70% at week 48, so the G-BA used week 24 instead.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "NO_TX",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_NO_TX_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "An advantage was reported as supplementary. Most patients had needed no prior transfusions and avoidance of long-term complications was uncertain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "NO_TX",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_NO_TX_2"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Follow-up stopped 20 days after discontinuation. The G-BA required observation through week 48.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HOSP",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_HOSP_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in hospitalisation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FACIT_F",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_FACIT_F_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in FACIT-F total or subscale scores.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FACIT_F",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_FACIT_F_2"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in FACIT-F total or subscale scores.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FACIT_F",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_FACIT_F_3"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in FACIT-F total or subscale scores.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FACIT_F",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_FACIT_F_4"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in FACIT-F total or subscale scores.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FACIT_F",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_FACIT_F_5"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in FACIT-F total or subscale scores.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FACIT_F",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_FACIT_F_6"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in FACIT-F total or subscale scores.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FACIT_F",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_FACIT_F_7"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in FACIT-F total or subscale scores.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SF_36",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_SF_36_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in physical health.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SF_36",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_SF_36_2"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in mental health.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA presented total adverse events for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_SAE_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited fewer serious events, driven by patients with prior splenectomy. Applicability remained uncertain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_SAE_2"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "This subgroup drove the overall advantage. The G-BA did not make separate rulings.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_SAE_3"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in serious events without prior splenectomy.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_SEVERE_AE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in grade ≥3 events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_AE_STOP_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in discontinuations.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BONE_PAIN",
+          "evidence_id": "BEYOND",
+          "analysis_ids": [
+            "GBA_BEYOND_BONE_PAIN_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified an increased risk of bone pain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "Symptom improvements were meaningful despite no demonstrated quality-of-life advantage."
+        ],
+        "limitations": [
+          "Questionnaire completion declined during follow-up.",
+          "The prevalence of prior splenectomy was high for German practice and differed by treatment arm."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Mortality and hospital admissions",
+            "text": "No deaths occurred in either arm, and hospital admissions showed no significant difference.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "HOSP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  6,
+                  4,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Fatigue, weakness and shortness of breath",
+            "text": "More patients reported improvements on the NTDT-PRO symptom domains and global symptom severity scale at week 24 and global change scale at week 48. Low response rates prevented later assessment of the first two instruments. The consistent symptom advantages drove the rating.",
+            "endpoint_codes": [
+              "NTDT_PRO",
+              "PGIS",
+              "PGIC"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Transfusion avoidance",
+            "text": "At week 48 more patients remained transfusion-free with luspatercept. The G-BA reported the revised analysis for context only. Around 86% had needed no transfusions in the preceding 24 weeks, and protection from complications of chronic iron overload remained unproven.",
+            "endpoint_codes": [
+              "NO_TX"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Health-related quality of life",
+            "text": "Neither the FACIT-F total and subscales nor the SF-36 physical and mental scores showed a statistically significant difference. Declining questionnaire returns increased uncertainty.",
+            "endpoint_codes": [
+              "FACIT_F",
+              "SF_36"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall safety and prior splenectomy",
+            "text": "Serious events were less frequent with luspatercept, driven by patients with prior splenectomy. The prevalence of splenectomy differed between arms (35% versus 53%) and exceeded current German practice. Without a clear medical explanation or support from other outcomes the G-BA kept one population. Grade ≥3 events and discontinuations showed no significant difference.",
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Bone pain",
+            "text": "The G-BA identified a disadvantage for bone pain, reported in 36.5% with luspatercept versus 6.1% with placebo.",
+            "endpoint_codes": [
+              "BONE_PAIN"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          2,
+          5,
+          6
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Eine bedarfsgerechte Transfusionstherapie mit Erythrozytenkonzentraten in Kombination mit einer Chelattherapie gemäß der Zulassung, vorzugsweise als Monotherapie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "BEYOND",
+      "role": "Pivotal study",
+      "design": {
+        "phase": "II",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "145 adults with β-thalassaemia or haemoglobin E/β-thalassaemia.",
+        "eligibility": "Mean haemoglobin <10 g/dL over four weeks, ≤5 red cell units over 24 weeks and none over eight weeks. ECOG 0–1.",
+        "interventions": [
+          "Luspatercept plus best supportive care"
+        ],
+        "trial_control_arms": [
+          "Placebo plus best supportive care"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Title and abstract"
+          }
+        ],
+        "allocation": "2:1. Four weeks of screening, 48 weeks of double-blind treatment and 24 months open label. Earlier enrollees could stay blinded beyond week 48.",
+        "primary_measure": "Mean haemoglobin increase ≥1 g/dL over weeks 13–24 without transfusions.",
+        "methods": "Mantel–Haenszel RRs with normal approximation, Cox models and log-rank tests accounted for baseline haemoglobin and fatigue or weakness.",
+        "safety_follow_up": "From first dose through nine weeks after last dose, potentially beyond week 48.",
+        "agency_phase": "III"
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/36007538/",
+        "doi": "10.1016/s2352-3026(22)00208-3",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "36007538"
+      },
+      "primary_endpoints": [
+        "HB"
+      ],
+      "secondary_endpoints": [
+        "NTDT_PRO",
+        "HRQOL",
+        "AE"
+      ],
+      "endpoints": [
+        {
+          "code": "MORTALITY",
+          "label": "All-cause mortality",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_MORTALITY_1",
+              "source": "decision",
+              "source_endpoint": "Gesamtmortalität",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 3, Gesamtmortalität",
+              "measurement": "Deaths recorded through adverse event monitoring to cutoff. Relative risk not calculable.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 96,
+                  "events": 0,
+                  "percent": 0
+                },
+                "comparator": {
+                  "n": 49,
+                  "events": 0,
+                  "percent": 0
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Gesamtmortalität",
+          "definition": "Deaths recorded through adverse event monitoring to cutoff. Relative risk not calculable."
+        },
+        {
+          "code": "NTDT_PRO",
+          "label": "Thalassaemia symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_NTDT_PRO_1",
+              "source": "decision",
+              "source_endpoint": "NTDT-PRO Müdigkeit/Schwäche",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    13
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, NTDT-PRO Müdigkeit/Schwäche",
+              "measurement": "Fatigue or weakness. Decrease ≥1.5 points on a 0–10 scale at week 24.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 76,
+                  "events": 27,
+                  "percent": 35.5
+                },
+                "comparator": {
+                  "n": 39,
+                  "events": 7,
+                  "percent": 17.9
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.06,
+                  "ci95": [
+                    1.02,
+                    4.17
+                  ],
+                  "p_value": 0.043,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=4"
+            },
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_NTDT_PRO_2",
+              "source": "decision",
+              "source_endpoint": "NTDT-PRO Kurzatmigkeit",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    13
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, NTDT-PRO Kurzatmigkeit",
+              "measurement": "Shortness of breath. Decrease ≥1.5 points on a 0–10 scale at week 24.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 76,
+                  "events": 21,
+                  "percent": 27.6
+                },
+                "comparator": {
+                  "n": 39,
+                  "events": 4,
+                  "percent": 10.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.87,
+                  "ci95": [
+                    1.09,
+                    7.59
+                  ],
+                  "p_value": 0.033,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=4"
+            },
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_NTDT_PRO_3",
+              "source": "decision",
+              "source_endpoint": "NTDT_PRO",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, NTDT_PRO",
+              "measurement": "Improvement at week 48.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": null,
+              "gap_reason": "Questionnaire returns were well below 70% at week 48, so the G-BA used week 24 instead.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "NTDT-PRO Müdigkeit/Schwäche",
+          "definition": "Fatigue or weakness. Decrease ≥1.5 points on a 0–10 scale at week 24."
+        },
+        {
+          "code": "PGIS",
+          "label": "Global symptom severity",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_PGIS_1",
+              "source": "decision",
+              "source_endpoint": "PGIS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    13
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, PGIS",
+              "measurement": "Global symptom severity. Decrease ≥1.5 points on a 0–10 scale at week 24.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 76,
+                  "events": 23,
+                  "percent": 30.3
+                },
+                "comparator": {
+                  "n": 39,
+                  "events": 4,
+                  "percent": 10.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 3.08,
+                  "ci95": [
+                    1.19,
+                    7.95
+                  ],
+                  "p_value": 0.02,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=4"
+            },
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_PGIS_2",
+              "source": "decision",
+              "source_endpoint": "PGIS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, PGIS",
+              "measurement": "Improvement at week 48.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": null,
+              "gap_reason": "Questionnaire returns were well below 70% at week 48, so the G-BA used week 24 instead.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "PGIS",
+          "definition": "Global symptom severity. Decrease ≥1.5 points on a 0–10 scale at week 24."
+        },
+        {
+          "code": "PGIC",
+          "label": "Global change in symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_PGIC_1",
+              "source": "decision",
+              "source_endpoint": "PGIC",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    13
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, PGIC",
+              "measurement": "Global change in symptoms. Much or very much better by week 48.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 73,
+                  "events": 38,
+                  "percent": 52.1
+                },
+                "comparator": {
+                  "n": 40,
+                  "events": 3,
+                  "percent": 7.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 7.08,
+                  "ci95": [
+                    2.29,
+                    21.87
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "PGIC",
+          "definition": "Global change in symptoms. Much or very much better by week 48."
+        },
+        {
+          "code": "NO_TX",
+          "label": "Transfusion avoidance",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_NO_TX_1",
+              "source": "decision",
+              "source_endpoint": "Transfusionsvermeidung",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Transfusionsvermeidung",
+              "measurement": "No red cell transfusion by week 48. Three patients per arm without complete observation counted as failures.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 96,
+                  "events": 81,
+                  "percent": 84.4
+                },
+                "comparator": {
+                  "n": 49,
+                  "events": 30,
+                  "percent": 61.2
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.36,
+                  "ci95": [
+                    1.08,
+                    1.72
+                  ],
+                  "p_value": 0.009,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=4"
+            },
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_NO_TX_2",
+              "source": "decision",
+              "source_endpoint": "Transfusionsvermeidung",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Transfusionsvermeidung",
+              "measurement": "Original dossier analysis of transfusion avoidance.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": null,
+              "gap_reason": "Follow-up stopped 20 days after discontinuation. The G-BA required observation through week 48.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Transfusionsvermeidung",
+          "definition": "No red cell transfusion by week 48. Three patients per arm without complete observation counted as failures."
+        },
+        {
+          "code": "HOSP",
+          "label": "All-cause hospitalisation",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_HOSP_1",
+              "source": "decision",
+              "source_endpoint": "Gesamthospitalisierung",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Gesamthospitalisierung",
+              "measurement": "Time to first inpatient admission for any cause. The table gives no time unit for these intervals.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 96,
+                  "events": 16,
+                  "percent": 16.7,
+                  "median": null,
+                  "unit": null,
+                  "median_status": "Not reached",
+                  "median_ci95": [
+                    125.29,
+                    null
+                  ]
+                },
+                "comparator": {
+                  "n": 49,
+                  "events": 12,
+                  "percent": 24.5,
+                  "median": null,
+                  "unit": null,
+                  "median_status": "Not reached",
+                  "median_ci95": [
+                    84.71,
+                    null
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.23,
+                    1.08
+                  ],
+                  "p_value": 0.07,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Gesamthospitalisierung",
+          "definition": "Time to first inpatient admission for any cause. The table gives no time unit for these intervals."
+        },
+        {
+          "code": "FACIT_F",
+          "label": "Functional Assessment of Chronic Illness Therapy – Fatigue",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_FACIT_F_1",
+              "source": "decision",
+              "source_endpoint": "FACIT-F",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, FACIT-F",
+              "measurement": "Total. Improvement at week 48. Increase of ≥24 points on the 0–160 scale.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 74,
+                  "events": 9,
+                  "percent": 12.2
+                },
+                "comparator": {
+                  "n": 40,
+                  "events": 1,
+                  "percent": 2.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 4.99,
+                  "ci95": [
+                    0.67,
+                    36.94
+                  ],
+                  "p_value": 0.116,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=5"
+            },
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_FACIT_F_2",
+              "source": "decision",
+              "source_endpoint": "FACIT-F",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, FACIT-F",
+              "measurement": "Physical well-being. Improvement at week 48. Supplementary scale, no individual threshold specified.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 74,
+                  "events": 8,
+                  "percent": 10.8
+                },
+                "comparator": {
+                  "n": 40,
+                  "events": 1,
+                  "percent": 2.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 4.43,
+                  "ci95": [
+                    0.59,
+                    33.41
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=5"
+            },
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_FACIT_F_3",
+              "source": "decision",
+              "source_endpoint": "FACIT-F",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, FACIT-F",
+              "measurement": "Social and family well-being. Improvement at week 48. Supplementary scale, no individual threshold specified.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 74,
+                  "events": 8,
+                  "percent": 10.8
+                },
+                "comparator": {
+                  "n": 40,
+                  "events": 4,
+                  "percent": 10
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.1,
+                  "ci95": [
+                    0.36,
+                    3.31
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=5"
+            },
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_FACIT_F_4",
+              "source": "decision",
+              "source_endpoint": "FACIT-F",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, FACIT-F",
+              "measurement": "Emotional well-being. Improvement at week 48. Supplementary scale, no individual threshold specified.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 74,
+                  "events": 9,
+                  "percent": 12.2
+                },
+                "comparator": {
+                  "n": 40,
+                  "events": 3,
+                  "percent": 7.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.66,
+                  "ci95": [
+                    0.51,
+                    5.43
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=5"
+            },
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_FACIT_F_5",
+              "source": "decision",
+              "source_endpoint": "FACIT-F",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, FACIT-F",
+              "measurement": "Functional well-being. Improvement at week 48. Supplementary scale, no individual threshold specified.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 74,
+                  "events": 5,
+                  "percent": 6.8
+                },
+                "comparator": {
+                  "n": 40,
+                  "events": 1,
+                  "percent": 2.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.77,
+                  "ci95": [
+                    0.33,
+                    23.02
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=5"
+            },
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_FACIT_F_6",
+              "source": "decision",
+              "source_endpoint": "FACIT-F",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, FACIT-F",
+              "measurement": "FACT-G total. Improvement at week 48. Supplementary scale, no individual threshold specified.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 74,
+                  "events": 5,
+                  "percent": 6.8
+                },
+                "comparator": {
+                  "n": 40,
+                  "events": 1,
+                  "percent": 2.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.77,
+                  "ci95": [
+                    0.35,
+                    22.04
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=5"
+            },
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_FACIT_F_7",
+              "source": "decision",
+              "source_endpoint": "FACIT-F",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, FACIT-F",
+              "measurement": "Fatigue. Improvement at week 48. Supplementary scale, no individual threshold specified.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 74,
+                  "events": 17,
+                  "percent": 23
+                },
+                "comparator": {
+                  "n": 40,
+                  "events": 4,
+                  "percent": 10
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.35,
+                  "ci95": [
+                    0.88,
+                    6.28
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "FACIT-F",
+          "definition": "Total. Improvement at week 48. Increase of ≥24 points on the 0–160 scale."
+        },
+        {
+          "code": "SF_36",
+          "label": "SF-36v2 health-related quality of life",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_SF_36_1",
+              "source": "decision",
+              "source_endpoint": "SF-36v2",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, SF-36v2",
+              "measurement": "Physical summary score increase ≥9.4 points at week 48.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 73,
+                  "events": 5,
+                  "percent": 6.8
+                },
+                "comparator": {
+                  "n": 39,
+                  "events": 2,
+                  "percent": 5.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.31,
+                  "ci95": [
+                    0.27,
+                    6.26
+                  ],
+                  "p_value": 0.736,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=5"
+            },
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_SF_36_2",
+              "source": "decision",
+              "source_endpoint": "SF-36v2",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, SF-36v2",
+              "measurement": "Mental summary score increase ≥9.6 points at week 48.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 73,
+                  "events": 11,
+                  "percent": 15.1
+                },
+                "comparator": {
+                  "n": 39,
+                  "events": 1,
+                  "percent": 2.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 5.93,
+                  "ci95": [
+                    0.79,
+                    44.22
+                  ],
+                  "p_value": 0.083,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "SF-36v2",
+          "definition": "Physical summary score increase ≥9.4 points at week 48."
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_AE_1",
+              "source": "decision",
+              "source_endpoint": "Unerwünschte Ereignisse gesamt",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Unerwünschte Ereignisse gesamt",
+              "measurement": "Time to first adverse event.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 96,
+                  "events": 96,
+                  "percent": 100,
+                  "median": 0.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.07,
+                    0.13
+                  ]
+                },
+                "comparator": {
+                  "n": 49,
+                  "events": 48,
+                  "percent": 98,
+                  "median": 0.76,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.46,
+                    0.89
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB35_SAE_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36007538/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "BEYOND intention-to-treat population with non-transfusion-dependent β-thalassaemia",
+              "intervention": "Luspatercept",
+              "comparator": "Placebo",
+              "measurement": "Serious adverse events. The published percentages differ from conventional rounding using the intention-to-treat denominators.",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 96,
+                  "events": 11,
+                  "percent": 12
+                },
+                "comparator": {
+                  "n": 49,
+                  "events": 12,
+                  "percent": 25
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_SAE_1",
+              "source": "decision",
+              "source_endpoint": "Schwerwiegende unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Schwerwiegende unerwünschte Ereignisse",
+              "measurement": "Time to first serious event.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 96,
+                  "events": 11,
+                  "percent": 11.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "comparator": {
+                  "n": 49,
+                  "events": 12,
+                  "percent": 24.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached",
+                  "median_ci95": [
+                    18,
+                    null
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.29,
+                  "ci95": [
+                    0.12,
+                    0.69
+                  ],
+                  "p_value": 0.003,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=6"
+            },
+            {
+              "population": "Patients with prior splenectomy",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_SAE_2",
+              "source": "reasons",
+              "source_endpoint": "Schwerwiegende unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Written reasons p. 12, serious adverse events",
+              "measurement": "Effect modification analysis of time to first serious event.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.08,
+                  "ci95": [
+                    0.02,
+                    0.37
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/40-268-9784/2023-09-21_AM-RL-XII_Luspatercept_D-933_TrG.pdf#page=12"
+            },
+            {
+              "population": "Patients without prior splenectomy",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_SAE_3",
+              "source": "reasons",
+              "source_endpoint": "Schwerwiegende unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "locator": "Written reasons p. 12, serious adverse events",
+              "measurement": "Effect modification analysis of time to first serious event.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.18,
+                  "ci95": [
+                    0.25,
+                    5.62
+                  ],
+                  "p_value": 0.832,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/40-268-9784/2023-09-21_AM-RL-XII_Luspatercept_D-933_TrG.pdf#page=12"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_SEVERE_AE_1",
+              "source": "decision",
+              "source_endpoint": "Schwere unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Schwere unerwünschte Ereignisse",
+              "measurement": "Time to first CTCAE grade ≥3 event.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 96,
+                  "events": 27,
+                  "percent": 28.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "comparator": {
+                  "n": 49,
+                  "events": 12,
+                  "percent": 24.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached",
+                  "median_ci95": [
+                    16.62,
+                    null
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.07,
+                  "ci95": [
+                    0.54,
+                    2.14
+                  ],
+                  "p_value": 0.842,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_AE_STOP_1",
+              "source": "decision",
+              "source_endpoint": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "measurement": "Time to discontinuation due to toxicity.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 96,
+                  "events": 3,
+                  "percent": 3.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "comparator": {
+                  "n": 49,
+                  "events": 4,
+                  "percent": 8.2,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.29,
+                  "ci95": [
+                    0.06,
+                    1.34
+                  ],
+                  "p_value": 0.092,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "BONE_PAIN",
+          "label": "Bone pain",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "BEYOND participants evaluable for each endpoint",
+              "data_cutoff": "2020-09-14",
+              "intervention": "Luspatercept plus best supportive care",
+              "comparator": "Placebo plus best supportive care",
+              "analysis_type": "direct",
+              "id": "GBA_BEYOND_BONE_PAIN_1",
+              "source": "decision",
+              "source_endpoint": "Knochenschmerzen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Knochenschmerzen",
+              "measurement": "Time to first bone pain event.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-933-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 96,
+                  "events": 35,
+                  "percent": 36.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "comparator": {
+                  "n": 49,
+                  "events": 3,
+                  "percent": 6.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "Not reached"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 7.11,
+                  "ci95": [
+                    2.18,
+                    23.15
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Knochenschmerzen",
+          "definition": "Time to first bone pain event."
+        },
+        {
+          "code": "HB",
+          "label": "Haemoglobin increase",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB35_HB_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36007538/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "BEYOND intention-to-treat population with non-transfusion-dependent β-thalassaemia",
+              "intervention": "Luspatercept",
+              "comparator": "Placebo",
+              "measurement": "Mean haemoglobin increase ≥1 g/dL over weeks 13–24 without transfusions",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 96,
+                  "events": 74,
+                  "percent": 77
+                },
+                "comparator": {
+                  "n": 49,
+                  "events": 0
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    68.7,
+                    85.5
+                  ],
+                  "p_value": 0.0001,
+                  "p_operator": "<",
+                  "estimate": 77.1
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Haemoglobin increase",
+          "definition": "Mean haemoglobin increase ≥1 g/dL over weeks 13–24 without transfusions"
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2023-04-01-D-933-01"
+      ],
+      "registry_id": "NCT03342404",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-09-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Luspatercept",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "low": 42740.66,
+            "high": 83816.84
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Bedarfsgerechte Transfusionstherapie mit Erythrozytenkonzentraten in Kombination mit einer Chelattherapie gemäß der Zulassung",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "note": "Costs vary by patient."
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2023-04-01-D-933-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2023-04-01-D-933-CL01",
+      "level": 2,
+      "category": "source_discrepancy",
+      "action": "warning",
+      "issue": "Trial phase",
+      "note": "The decision and reasons call BEYOND phase III, while the main publication identifies it as phase II.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            14
+          ]
+        },
+        {
+          "source": "publication",
+          "locator": "Title and abstract"
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/design"
+      ],
+      "handling": "The design uses the article phase and records the agency designation separately."
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2023-04-01-D-933-CL01"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2023-04-01-D-933-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2023-04-01-D-933-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/940/",
+      "sha256": "cf73f4fcb47250e84e488350608db7c4fddd1a136fffb2231b019c032c20c682"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6175/2023-09-21_AM-RL-XII_Luspatercept_D-933_BAnz.pdf",
+      "sha256": "e8755ab79de0673556d1f38b4ac5632e61e4700feebe70b42d789f7a0a33f9bf",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9784/2023-09-21_AM-RL-XII_Luspatercept_D-933_TrG.pdf",
+      "sha256": "e525a80422eb12227c4b04ebb90e962f022ec9980d67fe4afc6cc4f447c93b0c",
+      "pages": 22
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36007538/",
+      "sha256": "2c3a7f510117069d0ed8afb13d9b883aeaef7ba1947f8302694c01410bf8d617",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

@@ -1,0 +1,2260 @@
+{
+  "record_id": "DE-GBA-2024-10-01-D-1112",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Tecentriq",
+    "indication": "Adults with advanced non-small cell lung cancer ineligible for platinum-based therapy in the first line",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Atezolizumab",
+    "metadata_source": "procedure",
+    "brand": "Tecentriq",
+    "active_substance_de": "Atezolizumab",
+    "company": "Roche Pharma AG"
+  },
+  "indication": {
+    "approved_wording_de": "Tecentriq als Monotherapie wird angewendet bei erwachsenen Patienten zur Erstlinienbehandlung des fortgeschrittenen NSCLC, die für eine platinbasierte Therapie ungeeignet sind.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2024-08-26",
+    "indication_extension_date": "2024-08-26",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Non-small cell lung cancer",
+    "regimen": "Atezolizumab monotherapy",
+    "biomarker": null,
+    "stage": "Advanced",
+    "prior_therapy_condition": "First line, unsuitable for platinum therapy",
+    "population": "Adults with advanced non-small cell lung cancer ineligible for platinum-based therapy in the first line"
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-10-01-D-1112",
+    "procedure_start": "2024-10-01",
+    "decision_date": "2025-03-20",
+    "decision_url": "https://www.g-ba.de/beschluesse/7117/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "PD-L1 expression"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to pD-L1 expression.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults with advanced non-small cell lung cancer ineligible for platinum-based therapy in the first line",
+    "group_ids": [
+      "DE-GBA-2024-10-01-D-1112-01",
+      "DE-GBA-2024-10-01-D-1112-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2024-10-01-D-1112-01",
+      "label": "a",
+      "population": "Adults with advanced non-small cell lung cancer ineligible for platinum-based therapy in the first line with tumour cell PD-L1 expression ≥50%",
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression ≥ 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 550,
+        "high": 2190,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab als Monotherapie",
+          "name_de": "Pembrolizumab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Cemiplimab als Monotherapie",
+          "name_de": "Cemiplimab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The company supplied no comparative evidence for this group.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Pembrolizumab or cemiplimab monotherapy"
+      },
+      "decision_basis": "The G-BA found no proof of added benefit for atezolizumab monotherapy over pembrolizumab or cemiplimab because the dossier omitted this population.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "No results against either checkpoint inhibitor."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Coverage of the high PD-L1 population",
+            "text": "The company addressed only the lower PD-L1 population. The G-BA could assess no differences in survival, morbidity, quality of life or harms against the specified checkpoint inhibitors.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Pembrolizumab als Monotherapie oder − Cemiplimab als Monotherapie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The company supplied no comparative evidence for this group.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2024-10-01-D-1112-02",
+      "label": "b",
+      "population": "Adults with advanced non-small cell lung cancer ineligible for platinum-based therapy in the first line with tumour cell PD-L1 expression <50%",
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression < 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1350,
+        "high": 5380,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Gemcitabin als Monotherapie",
+          "name_de": "Gemcitabin als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Vinorelbin als Monotherapie",
+          "name_de": "Vinorelbin als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "IPSOS"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA accepted the prespecified final IPSOS analysis in the relevant population, including patients with unknown PD-L1 status. It excluded the unplanned October 2023 update, which mainly concerned 15 continuing atezolizumab recipients.",
+      "hta_conclusion": {
+        "extent": "minor",
+        "certainty_grade": "indication",
+        "rating_de": "Hinweis auf einen geringen Zusatznutzen",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Gemcitabine or vinorelbine monotherapy"
+      },
+      "decision_basis": "The G-BA found an indication of minor added benefit for atezolizumab over gemcitabine or vinorelbine. A modest survival gain and fewer severe events supported the rating. The single trial had low risk of bias for these outcomes despite limitations in patient-reported data.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_OS"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited a small but relevant survival gain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "PFS",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_PFS"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in investigator-assessed progression-free survival.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "C30_SYM",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_C30_SYM"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Questionnaire completion fell sharply and unevenly and the timing differed within treatment cycles.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "LC13_SYM",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_LC13_SYM"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Questionnaire completion fell sharply and unevenly and the timing differed within treatment cycles.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_EQ_5D_VAS"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Questionnaire completion fell sharply and unevenly and the timing differed within treatment cycles.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_HRQOL"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Questionnaire completion fell sharply and unevenly and the timing differed within treatment cycles.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_AE"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA included adverse events for descriptive context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_SAE"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_SEVERE_AE"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA identified a benefit for severe adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_AE_STOP"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in treatment discontinuation due to adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "IM_AE",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_IM_AE"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA included immune-mediated adverse events for descriptive context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "NEUT",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_NEUT"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA identified a benefit for severe neutropenia.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SKIN",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_SKIN"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in skin and subcutaneous tissue disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "GI_AE",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_GI_AE"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA identified a benefit for gastrointestinal disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "IM_SAE",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_IM_SAE"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Individual categories did not provide a comprehensive analysis of immune-mediated events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "IM_SEVERE",
+          "evidence_id": "IPSOS",
+          "analysis_ids": [
+            "GBA_IM_SEVERE"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Individual categories did not provide a comprehensive analysis of immune-mediated events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "OS",
+          "SEVERE_AE",
+          "NEUT",
+          "GI_AE"
+        ],
+        "limitations": [
+          "Patient-reported outcomes were unreliable.",
+          "Dosing often departed from the label and treatment was open."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall survival (OS)",
+            "text": "Median survival was 10.2 versus 8.0 months (HR 0.76). The G-BA judged this a relevant but minor improvement. It accepted control dosing despite frequent departures from the label because uninterrupted weekly dosing was generally unsuitable for these patients.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "OS"
+            ]
+          },
+          {
+            "topic": "Progression-free survival (PFS)",
+            "text": "Investigator-assessed progression-free survival was 4.2 months in both arms with no significant difference. Imaging can show progression before symptoms appear and survival already captures mortality. Members disagreed on patient relevance and this outcome did not alter the rating.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "PFS"
+            ]
+          },
+          {
+            "topic": "Patient-reported outcomes",
+            "text": "Strong and unequal declines in questionnaire returns and assessments at different points in treatment cycles prevented interpretation of symptoms, health status and quality of life.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "C30_SYM",
+              "LC13_SYM",
+              "EQ_5D_VAS",
+              "HRQOL"
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "Grade ≥3 events occurred later with atezolizumab. Serious events and discontinuations did not differ significantly. The G-BA used the overall discontinuation result because the interaction by sex was isolated. Survival and serious and severe events had low risk of bias. Open treatment allocation could influence discontinuation and less severe events.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ]
+          },
+          {
+            "topic": "Specific safety concerns",
+            "text": "Severe neutropenia and gastrointestinal disorders favoured atezolizumab. Skin reactions did not differ significantly. The reported categories captured only parts of the spectrum of serious and severe immune-mediated events.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "IM_AE",
+              "IM_SAE",
+              "IM_SEVERE",
+              "NEUT",
+              "SKIN",
+              "GI_AE"
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Gemcitabin als Monotherapie oder − Vinorelbin als Monotherapie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "IPSOS",
+      "role": "Completed multicentre trial informing the lower PD-L1 group only.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "Advanced, relapsed or metastatic NSCLC stage IIIB–IV",
+        "eligibility": "No previous systemic treatment, EGFR mutation or ALK translocation. Platinum chemotherapy inappropriate.",
+        "interventions": [
+          "Atezolizumab"
+        ],
+        "trial_control_arms": [
+          "Gemcitabine or vinorelbine monotherapy"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ],
+        "timing": "September 2017 to October 2023 at 83 centres. Final prespecified survival analysis on 30 April 2022 after 379 deaths overall.",
+        "analysis_sets": "Post hoc authorisation population restricted to PD-L1 <50% or unknown. Efficacy 229 versus 115 and safety 228 versus 113."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/37423228/",
+        "doi": "10.1016/s0140-6736(23)00774-2",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "37423228",
+        "registry": "https://clinicaltrials.gov/study/NCT03191786"
+      },
+      "primary_endpoints": [
+        "Overall survival"
+      ],
+      "secondary_endpoints": [
+        "Progression-free survival",
+        "Symptoms",
+        "Quality of life",
+        "Adverse events"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "source_term": "Gesamt- überleben",
+          "definition": "Time from randomisation to death.",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Median and two-year overall survival, stratified hazard ratio",
+              "intervention": "Atezolizumab",
+              "comparator": "Single-agent chemotherapy",
+              "population": "Randomized patients with advanced NSCLC ineligible for platinum-based treatment",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 302,
+                  "unit": "months",
+                  "median": 10.3,
+                  "median_ci95": [
+                    9.4,
+                    11.9
+                  ],
+                  "percent": 24,
+                  "ci95": [
+                    19.3,
+                    29.4
+                  ]
+                },
+                "comparator": {
+                  "n": 151,
+                  "unit": "months",
+                  "median": 9.2,
+                  "median_ci95": [
+                    5.9,
+                    11.2
+                  ],
+                  "percent": 12,
+                  "ci95": [
+                    6.7,
+                    18
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.78,
+                  "ci95": [
+                    0.63,
+                    0.97
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.028
+                }
+              },
+              "id": "PUB-107-107-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/37423228/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            },
+            {
+              "id": "GBA_OS",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 6], Gesamt- überleben",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "Time from randomisation to death.",
+              "data_cutoff": "2022-04-30",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "statistical_test": "Cox model stratified by histology and brain metastases, with log-rank test.",
+              "data": {
+                "intervention": {
+                  "n": 229,
+                  "text": "10,2 [8,5; 12,0] 197 (86,0)",
+                  "events": 197,
+                  "percent": 86.0,
+                  "median": 10.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.5,
+                    12.0
+                  ]
+                },
+                "comparator": {
+                  "n": 115,
+                  "text": "8,0 [5,8; 10,9] 102 (88,7)",
+                  "events": 102,
+                  "percent": 88.7,
+                  "median": 8.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.8,
+                    10.9
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,76 [0,59; 0,97] 0,025 2,2",
+                  "estimate": 0.76,
+                  "ci95": [
+                    0.59,
+                    0.97
+                  ],
+                  "p_value": 0.025,
+                  "p_operator": "=",
+                  "absolute_difference": 2.2,
+                  "absolute_difference_unit": "months"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "source_term": "PFS Prüfarzt-basiert",
+          "definition": "Time from randomisation to investigator-assessed progression by RECIST 1.1 or death.",
+          "analyses": [
+            {
+              "id": "GBA_PFS",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 6], PFS Prüfarzt-basiert",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "Time from randomisation to investigator-assessed progression by RECIST 1.1 or death.",
+              "data_cutoff": "2022-04-30",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "statistical_test": "Cox model stratified by histology and brain metastases, with log-rank test.",
+              "data": {
+                "intervention": {
+                  "n": 229,
+                  "text": "4,2 [3,3; 5,5] 216 (94,3)",
+                  "events": 216,
+                  "percent": 94.3,
+                  "median": 4.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.3,
+                    5.5
+                  ]
+                },
+                "comparator": {
+                  "n": 115,
+                  "text": "4,2 [3,0; 5,7] 104 (90,4)",
+                  "events": 104,
+                  "percent": 90.4,
+                  "median": 4.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.0,
+                    5.7
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,86 [0,68; 1,10] 0,2223",
+                  "estimate": 0.86,
+                  "ci95": [
+                    0.68,
+                    1.1
+                  ],
+                  "p_value": 0.2223,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "C30_SYM",
+          "label": "EORTC QLQ-C30 symptoms",
+          "section": "pro",
+          "source_term": "EORTC QLQ-C30 symptoms",
+          "definition": "EORTC QLQ-C30 symptoms",
+          "analyses": [
+            {
+              "id": "GBA_C30_SYM",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 4, EORTC QLQ-C30 symptoms",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "EORTC QLQ-C30 symptoms",
+              "data_cutoff": "2022-04-30",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Questionnaire completion fell sharply and unevenly and the timing differed within treatment cycles.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "LC13_SYM",
+          "label": "EORTC QLQ-LC13 symptoms",
+          "section": "pro",
+          "source_term": "EORTC QLQ-LC13 symptoms",
+          "definition": "EORTC QLQ-LC13 symptoms",
+          "analyses": [
+            {
+              "id": "GBA_LC13_SYM",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 4, EORTC QLQ-LC13 symptoms",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "EORTC QLQ-LC13 symptoms",
+              "data_cutoff": "2022-04-30",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Questionnaire completion fell sharply and unevenly and the timing differed within treatment cycles.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "source_term": "Health status (EQ-5D VAS)",
+          "definition": "Health status (EQ-5D VAS)",
+          "analyses": [
+            {
+              "id": "GBA_EQ_5D_VAS",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 5, Health status (EQ-5D VAS)",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "Health status (EQ-5D VAS)",
+              "data_cutoff": "2022-04-30",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Questionnaire completion fell sharply and unevenly and the timing differed within treatment cycles.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "HRQOL",
+          "label": "EORTC QLQ-C30 quality of life",
+          "section": "pro",
+          "source_term": "EORTC QLQ-C30 quality of life",
+          "definition": "EORTC QLQ-C30 quality of life",
+          "analyses": [
+            {
+              "id": "GBA_HRQOL",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 5, EORTC QLQ-C30 quality of life",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "EORTC QLQ-C30 quality of life",
+              "data_cutoff": "2022-04-30",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Questionnaire completion fell sharply and unevenly and the timing differed within treatment cycles.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "source_term": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+          "definition": "Time to first event for adverse events.",
+          "analyses": [
+            {
+              "id": "GBA_AE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 6], Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown (safety population)",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "Time to first event for adverse events.",
+              "data_cutoff": "2022-04-30",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 228,
+                  "text": "k. A. 212 (93,0)",
+                  "events": 212,
+                  "percent": 93.0
+                },
+                "comparator": {
+                  "n": 113,
+                  "text": "k. A. 111 (98,2)",
+                  "events": 111,
+                  "percent": 98.2
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "source_term": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+          "definition": "Time to first event for serious adverse events.",
+          "analyses": [
+            {
+              "id": "GBA_SAE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 6], Schwerwiegende unerwünschte Ereignisse (SUE)",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown (safety population)",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "Time to first event for serious adverse events.",
+              "data_cutoff": "2022-04-30",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "statistical_test": "Unstratified Cox model and log-rank test.",
+              "data": {
+                "intervention": {
+                  "n": 228,
+                  "text": "k. A. 119 (52,2)",
+                  "events": 119,
+                  "percent": 52.2
+                },
+                "comparator": {
+                  "n": 113,
+                  "text": "k. A. 44 (38,9)",
+                  "events": 44,
+                  "percent": 38.9
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "1,11 [0,78; 1,58] 0,560",
+                  "estimate": 1.11,
+                  "ci95": [
+                    0.78,
+                    1.58
+                  ],
+                  "p_value": 0.56,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "source_term": "Schwere unerwünschte Ereignissee",
+          "definition": "Time to first event for severe adverse events. Severe events are CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade 3 or 4 treatment-related adverse events",
+              "intervention": "Atezolizumab",
+              "comparator": "Single-agent chemotherapy",
+              "population": "Treated patients",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 300,
+                  "events": 49,
+                  "percent": 16
+                },
+                "comparator": {
+                  "n": 147,
+                  "events": 49,
+                  "percent": 33
+                }
+              },
+              "id": "PUB-107-107-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/37423228/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            },
+            {
+              "id": "GBA_SEVERE_AE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 6], Schwere unerwünschte Ereignissee",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown (safety population)",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "Time to first event for severe adverse events. Severe events are CTCAE grade ≥3.",
+              "data_cutoff": "2022-04-30",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "statistical_test": "Unstratified Cox model and log-rank test.",
+              "data": {
+                "intervention": {
+                  "n": 228,
+                  "text": "k. A. 135 (59,2)",
+                  "events": 135,
+                  "percent": 59.2
+                },
+                "comparator": {
+                  "n": 113,
+                  "text": "k. A. 70 (61,9)",
+                  "events": 70,
+                  "percent": 61.9
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,66 [0,49; 0,89] 0,006",
+                  "estimate": 0.66,
+                  "ci95": [
+                    0.49,
+                    0.89
+                  ],
+                  "p_value": 0.006,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "source_term": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+          "definition": "Time to first event for treatment discontinuation due to adverse events.",
+          "analyses": [
+            {
+              "id": "GBA_AE_STOP",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 6], Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown (safety population)",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "Time to first event for treatment discontinuation due to adverse events.",
+              "data_cutoff": "2022-04-30",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "statistical_test": "Unstratified Cox model and log-rank test.",
+              "data": {
+                "intervention": {
+                  "n": 228,
+                  "text": "k. A. 34 (14,9)",
+                  "events": 34,
+                  "percent": 14.9
+                },
+                "comparator": {
+                  "n": 113,
+                  "text": "k. A. 17 (15,0)",
+                  "events": 17,
+                  "percent": 15.0
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,59 [0,32; 1,09] 0,089",
+                  "estimate": 0.59,
+                  "ci95": [
+                    0.32,
+                    1.09
+                  ],
+                  "p_value": 0.089,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "IM_AE",
+          "label": "Immune-mediated adverse events",
+          "section": "safety",
+          "source_term": "immunvermittelte UEs (ergänzend dargestellt)",
+          "definition": "Time to first event for immune-mediated adverse events.",
+          "analyses": [
+            {
+              "id": "GBA_IM_AE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 6], immunvermittelte UEs (ergänzend dargestellt)",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown (safety population)",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "Time to first event for immune-mediated adverse events.",
+              "data_cutoff": "2022-04-30",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 228,
+                  "text": "k. A. 128 (55,7)",
+                  "events": 128,
+                  "percent": 55.7
+                },
+                "comparator": {
+                  "n": 113,
+                  "text": "k. A. 26 (23,0)",
+                  "events": 26,
+                  "percent": 23.0
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "NEUT",
+          "label": "Severe neutropenia",
+          "section": "safety",
+          "source_term": "Neutropenie (PT, schwere UEse)",
+          "definition": "Time to first event for severe neutropenia. Severe events are CTCAE grade ≥3.",
+          "analyses": [
+            {
+              "id": "GBA_NEUT",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 6], Neutropenie (PT, schwere UEse)",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown (safety population)",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "Time to first event for severe neutropenia. Severe events are CTCAE grade ≥3.",
+              "data_cutoff": "2022-04-30",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "statistical_test": "Unstratified Cox model and log-rank test.",
+              "data": {
+                "intervention": {
+                  "n": 228,
+                  "text": "k. A. 2 (0,9)",
+                  "events": 2,
+                  "percent": 0.9
+                },
+                "comparator": {
+                  "n": 113,
+                  "text": "k. A. 12 (10,6)",
+                  "events": 12,
+                  "percent": 10.6
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,05 [0,01; 0,23] < 0,001",
+                  "estimate": 0.05,
+                  "ci95": [
+                    0.01,
+                    0.23
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "SKIN",
+          "label": "Skin and subcutaneous tissue disorders",
+          "section": "safety",
+          "source_term": "Hautreaktionenf",
+          "definition": "Time to first event for skin and subcutaneous tissue disorders.",
+          "analyses": [
+            {
+              "id": "GBA_SKIN",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 6], Hautreaktionenf",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown (safety population)",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "Time to first event for skin and subcutaneous tissue disorders.",
+              "data_cutoff": "2022-04-30",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "statistical_test": "Unstratified Cox model and log-rank test.",
+              "data": {
+                "intervention": {
+                  "n": 228,
+                  "text": "k. A. 45 (19,7)",
+                  "events": 45,
+                  "percent": 19.7
+                },
+                "comparator": {
+                  "n": 113,
+                  "text": "k. A. 16 (14,2)",
+                  "events": 16,
+                  "percent": 14.2
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "1,21 [0,68; 2,15] 0,522",
+                  "estimate": 1.21,
+                  "ci95": [
+                    0.68,
+                    2.15
+                  ],
+                  "p_value": 0.522,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "GI_AE",
+          "label": "Gastrointestinal disorders",
+          "section": "safety",
+          "source_term": "Gastrointestinale Erkrankungen (SOC, UEs)",
+          "definition": "Time to first event for gastrointestinal disorders.",
+          "analyses": [
+            {
+              "id": "GBA_GI_AE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 6], Gastrointestinale Erkrankungen (SOC, UEs)",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown (safety population)",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "Time to first event for gastrointestinal disorders.",
+              "data_cutoff": "2022-04-30",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "statistical_test": "Unstratified Cox model and log-rank test.",
+              "data": {
+                "intervention": {
+                  "n": 228,
+                  "text": "k. A. 99 (43,4)",
+                  "events": 99,
+                  "percent": 43.4
+                },
+                "comparator": {
+                  "n": 113,
+                  "text": "k. A. 61 (54,0)",
+                  "events": 61,
+                  "percent": 54.0
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,51 [0,37; 0,71] < 0,001",
+                  "estimate": 0.51,
+                  "ci95": [
+                    0.37,
+                    0.71
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "IM_SAE",
+          "label": "Serious immune-mediated events",
+          "section": "safety",
+          "source_term": "Immunvermittelte UE",
+          "definition": "Serious immune-mediated events",
+          "analyses": [
+            {
+              "id": "GBA_IM_SAE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 5, Immunvermittelte UE",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "Serious immune-mediated events",
+              "data_cutoff": "2022-04-30",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Individual categories did not provide a comprehensive analysis of immune-mediated events.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "IM_SEVERE",
+          "label": "Severe immune-mediated events",
+          "section": "safety",
+          "source_term": "Immunvermittelte UE",
+          "definition": "Severe immune-mediated events",
+          "analyses": [
+            {
+              "id": "GBA_IM_SEVERE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. 5, Immunvermittelte UE",
+              "population": "IPSOS patients with tumour PD-L1 <50% or unknown",
+              "intervention": "Atezolizumab",
+              "comparator": "Gemcitabine or vinorelbine monotherapy",
+              "measurement": "Severe immune-mediated events",
+              "data_cutoff": "2022-04-30",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Individual categories did not provide a comprehensive analysis of immune-mediated events.",
+              "group_ids": [
+                "DE-GBA-2024-10-01-D-1112-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Treatment-related deaths",
+              "intervention": "Atezolizumab",
+              "comparator": "Single-agent chemotherapy",
+              "population": "Treated patients",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 300,
+                  "events": 3,
+                  "percent": 1
+                },
+                "comparator": {
+                  "n": 147,
+                  "events": 4,
+                  "percent": 3
+                }
+              },
+              "id": "PUB-107-107-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/37423228/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03191786",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2024-10-01-D-1112-02"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-03-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "amount": 67771.78
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab als Monotherapie",
+            "amount": 90059.96
+          },
+          {
+            "name": "Cemiplimab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Cemiplimab als Monotherapie",
+            "amount": 71009.05
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2024-10-01-D-1112-01"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-03-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "amount": 67771.78
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Monotherapie mit Gemcitabin",
+            "amount": 7016.88
+          },
+          {
+            "name": "Vinorelbin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Monotherapie mit Vinorelbin",
+            "low": 7510.74,
+            "high": 9376.96
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2024-10-01-D-1112-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2024-10-01-D-1112-CL1",
+      "action": "warning",
+      "issue": "Result table discrepancy",
+      "note": "The immune-mediated event count of 128 among 228 does not match the printed 55.7%.",
+      "handling": "Preserve all printed values.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/endpoints"
+      ],
+      "category": "source_variation"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2024-10-01-D-1112-CL1"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2024-10-01-D-1112-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2024-10-01-D-1112-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1137/",
+      "sha256": "cdff89f622506ccdd63c85c69cd66082442a55fb57f79134805157c03eb048c2"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf",
+      "sha256": "fcffbd9b5bff5589ee897dccc9cbb9e9dba6fdc21254375569ff21e687903153",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11314/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_TrG.pdf",
+      "sha256": "2150d3f760306bc2610d46deecbbb914c64bc99761131368986111a2d69929bd",
+      "pages": 23
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37423228/",
+      "sha256": "66c4e4efc20088990ec53bf0eb0093e7e531d5aa964a072e7c772901171b449a",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

@@ -1,0 +1,4767 @@
+{
+  "record_id": "DE-GBA-2022-12-15-D-903",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Brukinsa",
+    "indication": "Adults with relapsed or refractory chronic lymphocytic leukaemia.",
+    "patient_groups": 4,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Zanubrutinib",
+    "metadata_source": "procedure",
+    "brand": "Brukinsa",
+    "active_substance_de": "Zanubrutinib",
+    "company": "BeiGene Germany GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Eine Brukinsa-Monotherapie wird angewendet zur Behandlung erwachsener Patienten mit chronischer lymphatischer Leukämie (CLL).",
+    "decision_scope_de": "Eine Brukinsa-Monotherapie wird angewendet zur Behandlung erwachsener Patienten mit rezidivierter/refraktärer chronischer lymphatischer Leukämie (CLL).",
+    "authorisation_date": "2022-11-15",
+    "indication_extension_date": "2022-11-15",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Chronic lymphocytic leukaemia",
+    "regimen": "Zanubrutinib as monotherapy",
+    "biomarker": null,
+    "stage": "Relapsed or refractory",
+    "prior_therapy_condition": null,
+    "population": "Adults with relapsed or refractory chronic lymphocytic leukaemia."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-12-15-D-903",
+    "procedure_start": "2022-12-15",
+    "decision_date": "2023-06-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/6047/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Previous use of a BTK inhibitor and venetoclax"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to previous use of a BTK inhibitor and venetoclax.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      }
+    ],
+    "target_population": "Adults with relapsed or refractory chronic lymphocytic leukaemia.",
+    "group_ids": [
+      "DE-GBA-2022-12-15-D-903-01",
+      "DE-GBA-2022-12-15-D-903-02",
+      "DE-GBA-2022-12-15-D-903-03",
+      "DE-GBA-2022-12-15-D-903-04"
+    ],
+    "number_of_groups": 4,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2022-12-15-D-903-01",
+      "label": "a",
+      "population": "Adults with relapsed or refractory chronic lymphocytic leukaemia without previous BTK or BCL2 inhibitors.",
+      "population_de": "Erwachsene mit rezidivierter/refraktärer chronischer lymphatischer Leukämie (CLL), die weder einen BTK-Inhibitor noch einen BCL2-Inhibitor erhalten haben",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 2000,
+        "high": 3000,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16,
+              17
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Ibrutinib",
+          "name_de": "Ibrutinib",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Venetoclax + Rituximab",
+          "name_de": "Venetoclax + Rituximab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "eine Chemoimmuntherapie mit FCR oder BR oder ClbR (jeweils nur bei langem rezidivfreien Intervall und fehlenden genetischen Risikofaktoren)",
+          "name_de": "eine Chemoimmuntherapie mit FCR oder BR oder ClbR (jeweils nur bei langem rezidivfreien Intervall und fehlenden genetischen Risikofaktoren)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2",
+            "/economic_evidence/0/comparator_cost/options/3",
+            "/economic_evidence/0/comparator_cost/options/4"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ALPINE"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA assessed ALPINE overall at its final progression-free survival analysis.",
+      "hta_conclusion": {
+        "extent": "minor",
+        "certainty_grade": "indication",
+        "rating_de": "Hinweis auf einen geringen Zusatznutzen.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "ibrutinib"
+      },
+      "decision_basis": "The G-BA found an indication of minor added benefit over ibrutinib. Fewer serious events, discontinuations and selected adverse events drove the decision. Survival, overall symptoms and quality of life offered no additional advantage.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_OS"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in overall survival.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_OS_2",
+            "GBA_OS_3"
+          ],
+          "tag": "No rating impact",
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact",
+          "agency_reason": "The age interaction did not recur for other outcomes, so the G-BA considered it insufficient for separate conclusions.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "PFS",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_PFS"
+          ],
+          "tag": "No rating impact",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA disagreed internally about the relevance of progression determined mainly from scans and laboratory tests. The result did not change the rating.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_FATIGUE",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_C30_FATIGUE"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in fatigue.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_NAUSEA_VOMITING",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_C30_NAUSEA_VOMITING"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in nausea and vomiting.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_PAIN",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_C30_PAIN"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in pain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_APPETITE",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_C30_APPETITE"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in appetite loss.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_DIARRHOEA",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_C30_DIARRHOEA"
+          ],
+          "tag": "No rating impact",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "no_impact",
+          "agency_reason": "An isolated advantage for diarrhoea did not establish an overall symptom benefit.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_DYSPNOEA",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_C30_DYSPNOEA"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in dyspnoea.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_INSOMNIA",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_C30_INSOMNIA"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in insomnia.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_CONSTIPATION",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_C30_CONSTIPATION"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in constipation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_GLOBAL",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_C30_GLOBAL"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in global health status.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_PHYSICAL",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_C30_PHYSICAL"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in physical functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_ROLE",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_C30_ROLE"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in role functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_COGNITIVE",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_C30_COGNITIVE"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in cognitive functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_EMOTIONAL",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_C30_EMOTIONAL"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in emotional functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "C30_SOCIAL",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_C30_SOCIAL"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in social functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_EQ_5D_VAS"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in health status.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_AE"
+          ],
+          "tag": "No rating impact",
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA reported overall adverse events for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_SAE"
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Fewer serious adverse events favoured zanubrutinib.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_SEVERE_AE"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in severe adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_AE_STOP"
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Fewer patients stopped study treatment because of adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_INFECTIONS",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_SEVERE_INFECTIONS"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in severe infections and infestations.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "SEVERE_CARDIAC",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_SEVERE_CARDIAC"
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Fewer severe cardiac disorders favoured zanubrutinib.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "BLEEDING",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_BLEEDING"
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact",
+          "agency_reason": "The G-BA found no statistically significant difference in bleeding events excluding laboratory findings.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint_code": "MUSCLE_SPASMS",
+          "evidence_id": "ALPINE",
+          "analysis_ids": [
+            "GBA_MUSCLE_SPASMS"
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports",
+          "agency_reason": "Fewer muscle spasms favoured zanubrutinib.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ]
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "Fewer serious events, adverse-event withdrawals, severe cardiac disorders and muscle spasms."
+        ],
+        "limitations": [
+          "Open treatment increased the risk of bias for symptoms, quality of life and some adverse events. Frequent previous chemoimmunotherapy and incomplete reporting of high-risk genetics limited transferability to German practice. The G-BA judged these uncertainties insufficient to lower certainty."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall survival (OS)",
+            "text": "Overall survival did not differ significantly. The benefit in patients under 65 was confined to this outcome. The G-BA found the age interaction insufficient to support a separate conclusion.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Progression-free survival (PFS)",
+            "text": "Zanubrutinib prolonged progression-free survival. The G-BA considered deaths separately. Progression was assessed mainly through scans and blood tests, which may detect changes before patients notice symptoms. Members differed on how much this mattered to patients. The finding did not change the rating.",
+            "endpoint_codes": [
+              "PFS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Symptoms and health status",
+            "text": "Only diarrhoea worsened significantly later with zanubrutinib. Other symptom scales and the EQ-5D visual analogue scale showed no significant difference. The G-BA assigned no overall morbidity advantage.",
+            "endpoint_codes": [
+              "C30_FATIGUE",
+              "C30_NAUSEA_VOMITING",
+              "C30_PAIN",
+              "C30_APPETITE",
+              "C30_DIARRHOEA",
+              "C30_DYSPNOEA",
+              "C30_INSOMNIA",
+              "C30_CONSTIPATION",
+              "EQ_5D_VAS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Health-related quality of life",
+            "text": "Global health and all five QLQ-C30 functioning scales showed no significant differences.",
+            "endpoint_codes": [
+              "C30_GLOBAL",
+              "C30_PHYSICAL",
+              "C30_ROLE",
+              "C30_COGNITIVE",
+              "C30_EMOTIONAL",
+              "C30_SOCIAL"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall safety and treatment discontinuation",
+            "text": "Serious adverse events were less frequent with zanubrutinib (42.0% versus 50.0%) and fewer patients stopped treatment because of adverse events. Severe events showed no significant difference.",
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Cardiac disorders and muscle spasms",
+            "text": "Severe cardiac events and muscle spasms were less frequent with zanubrutinib. Bleeding and severe infections did not differ significantly.",
+            "endpoint_codes": [
+              "SEVERE_INFECTIONS",
+              "SEVERE_CARDIAC",
+              "BLEEDING",
+              "MUSCLE_SPASMS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Masking and previous treatment",
+            "text": "Open treatment increased the risk of bias for symptoms, quality of life and some adverse events. Frequent previous chemoimmunotherapy and incomplete reporting of high-risk genetics limited transferability to German practice. The G-BA judged these uncertainties insufficient to lower certainty.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          3,
+          5,
+          6,
+          7
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Ibrutinib oder − Venetoclax + Rituximab oder − eine Chemoimmuntherapie mit FCR oder BR oder ClbR (jeweils nur bei langem rezidivfreien Intervall und fehlenden genetischen Risikofaktoren)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2022-12-15-D-903-02",
+      "label": "b",
+      "population": "Adults with relapsed or refractory chronic lymphocytic leukaemia previously treated with at least one BTK inhibitor.",
+      "population_de": "Erwachsene mit rezidivierter/refraktärer chronischer lymphatischer Leukämie (CLL) nach einer Vortherapie mit mindestens einem BTK-Inhibitor",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 4620,
+        "high": 6060,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16,
+              17
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Venetoclax + Rituximab",
+          "name_de": "Venetoclax + Rituximab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The sponsor submitted no data for patients previously treated with a BTK inhibitor.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "venetoclax plus rituximab"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of zanubrutinib compared with venetoclax plus rituximab. The sponsor submitted no data for patients previously treated with a BTK inhibitor.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "The sponsor submitted no data for patients previously treated with a BTK inhibitor."
+        ],
+        "limitations": [
+          "The sponsor submitted no data for patients previously treated with a BTK inhibitor."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence after prior targeted therapy",
+            "text": "The sponsor submitted no data for patients previously treated with a BTK inhibitor.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Venetoclax + Rituximab",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The sponsor submitted no data for patients previously treated with a BTK inhibitor.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2022-12-15-D-903-03",
+      "label": "c",
+      "population": "Adults with relapsed or refractory chronic lymphocytic leukaemia previously treated with at least one BCL2 inhibitor.",
+      "population_de": "Erwachsene mit rezidivierter/refraktärer chronischer lymphatischer Leukämie (CLL) nach einer Vortherapie mit mindestens einem BCL2-Inhibitor",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1410,
+        "high": 2260,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16,
+              17
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Ibrutinib",
+          "name_de": "Ibrutinib",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/2/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ALPINE"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "ALPINE included only seven versus eight previously treated with a BCL2 inhibitor. The sponsor supplied no separate analysis, so the G-BA could not use it for this group.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "comparator": "ibrutinib"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of zanubrutinib compared with ibrutinib. ALPINE included only seven versus eight previously treated with a BCL2 inhibitor. The sponsor supplied no separate analysis, so the G-BA could not use it for this group.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "ALPINE included only seven versus eight previously treated with a BCL2 inhibitor. The sponsor supplied no separate analysis, so the G-BA could not use it for this group."
+        ],
+        "limitations": [
+          "ALPINE included only seven versus eight previously treated with a BCL2 inhibitor. The sponsor supplied no separate analysis, so the G-BA could not use it for this group."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence after prior targeted therapy",
+            "text": "ALPINE included only seven versus eight previously treated with a BCL2 inhibitor. The sponsor supplied no separate analysis, so the G-BA could not use it for this group.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Ibrutinib",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "ALPINE included only seven versus eight previously treated with a BCL2 inhibitor. The sponsor supplied no separate analysis, so the G-BA could not use it for this group.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2022-12-15-D-903-04",
+      "label": "d",
+      "population": "Adults with relapsed or refractory chronic lymphocytic leukaemia previously treated with at least one BTK inhibitor and a BCL2 inhibitor.",
+      "population_de": "Erwachsene mit rezidivierter/refraktärer chronischer lymphatischer Leukämie (CLL) nach einer Vortherapie mit mindestens einem BTK-Inhibitor und einem BCL2-Inhibitor",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 770,
+        "high": 1430,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16,
+              17
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Idelalisib in Kombination mit Rituximab",
+          "name_de": "Idelalisib in Kombination mit Rituximab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/3/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Bendamustin in Kombination mit Rituximab",
+          "name_de": "Bendamustin in Kombination mit Rituximab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/3/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Chlorambucil in Kombination mit Rituximab",
+          "name_de": "Chlorambucil in Kombination mit Rituximab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/3/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Best-Supportive-Care",
+          "name_de": "Best-Supportive-Care",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/3/comparator_cost/options/3"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The sponsor submitted no data after both drug classes.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "comparator": "individualised selection of rituximab with idelalisib, bendamustine or chlorambucil, or best supportive care"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of zanubrutinib compared with individualised selection of rituximab with idelalisib, bendamustine or chlorambucil, or best supportive care. The sponsor submitted no data after both drug classes.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "The sponsor submitted no data after both drug classes."
+        ],
+        "limitations": [
+          "The sponsor submitted no data after both drug classes."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              11
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence after prior targeted therapy",
+            "text": "The sponsor submitted no data after both drug classes.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  11
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Patientenindividuelle Therapie unter Auswahl von • Idelalisib in Kombination mit Rituximab, • Bendamustin in Kombination mit Rituximab, • Chlorambucil in Kombination mit Rituximab und • Best-Supportive-Care; unter Berücksichtigung der Komorbiditäten, des Allgemeinzustandes, von genetischen Risikofaktoren sowie Erfolg und Verträglichkeit der Vortherapie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The sponsor submitted no data after both drug classes.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              11
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "ALPINE",
+      "group_ids": [
+        "DE-GBA-2022-12-15-D-903-01",
+        "DE-GBA-2022-12-15-D-903-03"
+      ],
+      "role": "Direct randomised comparison used for group a. No separate analysis was available for group c.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "open-label",
+        "population": "Adults with relapsed or refractory CLL or small lymphocytic lymphoma.",
+        "eligibility": "At least one previous systemic therapy, no BTK inhibitor, iwCLL treatment criteria, ECOG performance status 0–2 and life expectancy over six months.",
+        "interventions": [
+          "Zanubrutinib"
+        ],
+        "trial_control_arms": [
+          "Ibrutinib"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              14,
+              15
+            ]
+          }
+        ],
+        "allocation": "1:1 stratified by age, region, refractoriness and del(17p)/TP53 status.",
+        "timing": "Continuous treatment until progression, unacceptable toxicity or discontinuation. Ongoing at assessment. Prespecified cuts on 31 December 2020, 1 December 2021 and 8 August 2022. The G-BA used the last, event-driven PFS analysis.",
+        "data_cutoff": "2022-08-08",
+        "randomised_n": 652,
+        "randomised_by_arm": [
+          {
+            "arm": "Zanubrutinib",
+            "n": 327
+          },
+          {
+            "arm": "Ibrutinib",
+            "n": 325
+          }
+        ]
+      },
+      "links": {
+        "reports": [
+          {
+            "cohort": "ALPINE",
+            "source": "publication",
+            "publication": "https://pubmed.ncbi.nlm.nih.gov/36511784/",
+            "doi": "10.1056/nejmoa2211582",
+            "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+            "pmid": "36511784"
+          },
+          {
+            "cohort": "ALPINE",
+            "source": "publication2",
+            "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9928683/",
+            "doi": "10.1200/jco.22.00510",
+            "extraction_basis": "Primary paper, full text and abstract",
+            "pmid": "36395435"
+          }
+        ],
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/36511784/",
+        "doi": "10.1056/nejmoa2211582",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "36511784"
+      },
+      "primary_endpoints": [
+        "ORR"
+      ],
+      "secondary_endpoints": [
+        "OS",
+        "PFS",
+        "Symptoms",
+        "HRQOL",
+        "Safety"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB59B_OS_1",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9928683/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Results, Figure 3C",
+              "population": "ALPINE prespecified interim analysis, first 415 participants randomised",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Overall survival at 12 months",
+              "status": "reported",
+              "data_cutoff": "2020-12-31",
+              "data": {
+                "intervention": {
+                  "percent": 97
+                },
+                "comparator": {
+                  "percent": 92.7
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.25,
+                    1.16
+                  ],
+                  "estimate": 0.54
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Results, Figure 3C"
+                }
+              ]
+            },
+            {
+              "id": "GBA_OS",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 5, Gesamtüberleben (row 5.1.13)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to death from any cause.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. 48 (14,7)",
+                  "n": 327,
+                  "events": 48,
+                  "percent": 14.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "n. e. 60 (18,5)",
+                  "n": 325,
+                  "events": 60,
+                  "percent": 18.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,76 [0,51; 1,11] 0,153",
+                  "measure": "HR",
+                  "estimate": 0.76,
+                  "ci95": [
+                    0.51,
+                    1.11
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.153
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "source_endpoint": "Gesamtüberleben",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=5"
+            },
+            {
+              "id": "GBA_OS_2",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 5, < 65 Jahre (row 5.1.15)",
+              "population": "ALPINE participants under 65 years",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Overall survival by age. Age interaction p=0.039.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. 7 (5,6)",
+                  "n": 126,
+                  "events": 7,
+                  "percent": 5.6,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "n. e. 19 (15,2)",
+                  "n": 125,
+                  "events": 19,
+                  "percent": 15.2,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,35 [0,15; 0,82] 0,012",
+                  "measure": "HR",
+                  "estimate": 0.35,
+                  "ci95": [
+                    0.15,
+                    0.82
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.012
+                },
+                "age_interaction_p": 0.039
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "source_endpoint": "< 65 Jahre",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=5"
+            },
+            {
+              "id": "GBA_OS_3",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 5, ≥ 65 Jahre (row 5.1.16)",
+              "population": "ALPINE participants aged 65 years or older",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Overall survival by age. Age interaction p=0.039.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. 41 (20,4)",
+                  "n": 201,
+                  "events": 41,
+                  "percent": 20.4,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "n. e. 41 (20,5)",
+                  "n": 200,
+                  "events": 41,
+                  "percent": 20.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,96 [0,62; 1,48] 0,851",
+                  "measure": "HR",
+                  "estimate": 0.96,
+                  "ci95": [
+                    0.62,
+                    1.48
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.851
+                },
+                "age_interaction_p": 0.039
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11
+                  ]
+                }
+              ],
+              "source_endpoint": "≥ 65 Jahre",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB59B_PFS_1",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9928683/",
+              "role": "key_secondary",
+              "analysis_type": "overall",
+              "locator": "Results, progression-free survival and Figure 3A",
+              "population": "ALPINE prespecified interim analysis, first 415 participants randomised",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Investigator-assessed 12-month progression-free survival and events (P value descriptive only)",
+              "status": "reported",
+              "data_cutoff": "2020-12-31",
+              "data": {
+                "intervention": {
+                  "n": 207,
+                  "percent": 94.9,
+                  "ci95": [
+                    90.7,
+                    97.2
+                  ],
+                  "pfs_events": 21
+                },
+                "comparator": {
+                  "n": 208,
+                  "percent": 84,
+                  "ci95": [
+                    78.1,
+                    88.5
+                  ],
+                  "pfs_events": 44
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.23,
+                    0.69
+                  ],
+                  "estimate": 0.4,
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Results, progression-free survival and Figure 3A"
+                }
+              ]
+            },
+            {
+              "id": "PUB59_PFS_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/36511784/",
+              "role": "key_secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "ALPINE final PFS analysis, 652 participants with relapsed or refractory CLL or SLL",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Investigator assessment of progression-free survival at 24 months",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 78.4
+                },
+                "comparator": {
+                  "percent": 65.9
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.49,
+                    0.86
+                  ],
+                  "p_value": 0.002,
+                  "p_operator": "=",
+                  "estimate": 0.65
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "id": "GBA_PFS",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 5, Progressionsfreies Überleben (row 5.3.13)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time from treatment start to progression or death, whichever came first.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [34,3; n.e.] 88 (26,9)",
+                  "n": 327,
+                  "events": 88,
+                  "percent": 26.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    34.3,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "35,0 [33,2; 44,3] 120 (36,9)",
+                  "n": 325,
+                  "events": 120,
+                  "percent": 36.9,
+                  "median": 35.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    33.2,
+                    44.3
+                  ]
+                },
+                "effect": {
+                  "text": "0,65 [0,49; 0,86] 0,0024",
+                  "measure": "HR",
+                  "estimate": 0.65,
+                  "ci95": [
+                    0.49,
+                    0.86
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0024
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Progressionsfreies Überleben",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "C30_FATIGUE",
+          "label": "Fatigue",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_FATIGUE",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 6, Fatigue (row 6.1.13)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first deterioration in fatigue, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "28,0 [22,6; n. b.] 141 (43,1)",
+                  "n": 327,
+                  "events": 141,
+                  "percent": 43.1,
+                  "median": 28.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    22.6,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "30,4 [16,6; n. b.] 136 (41,8)",
+                  "n": 325,
+                  "events": 136,
+                  "percent": 41.8,
+                  "median": 30.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    16.6,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,91 [0,72; 1,16] 0,463",
+                  "measure": "HR",
+                  "estimate": 0.91,
+                  "ci95": [
+                    0.72,
+                    1.16
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.463
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Fatigue",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Fatigue",
+          "definition": "Time to first deterioration in fatigue, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_NAUSEA_VOMITING",
+          "label": "Nausea and vomiting",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_NAUSEA_VOMITING",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 6, Übelkeit und Erbrechen (row 6.1.14)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first deterioration in nausea and vomiting, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [36,0; n. b.] 78 (23,9)",
+                  "n": 327,
+                  "events": 78,
+                  "percent": 23.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    36.0,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. 75 (23,1)",
+                  "n": 325,
+                  "events": 75,
+                  "percent": 23.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,87 [0,64; 1,20] 0,404",
+                  "measure": "HR",
+                  "estimate": 0.87,
+                  "ci95": [
+                    0.64,
+                    1.2
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.404
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Übelkeit und Erbrechen",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Übelkeit und Erbrechen",
+          "definition": "Time to first deterioration in nausea and vomiting, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_PAIN",
+          "label": "Pain",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_PAIN",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 6, Schmerzen (row 6.1.15)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first deterioration in pain, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "22,1 [16,6; 28,8] 161 (49,2)",
+                  "n": 327,
+                  "events": 161,
+                  "percent": 49.2,
+                  "median": 22.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    16.6,
+                    28.8
+                  ]
+                },
+                "comparator": {
+                  "text": "14,1 [11,2; 19,6] 160 (49,2)",
+                  "n": 325,
+                  "events": 160,
+                  "percent": 49.2,
+                  "median": 14.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    11.2,
+                    19.6
+                  ]
+                },
+                "effect": {
+                  "text": "0,85 [0,69; 1,06] 0,158",
+                  "measure": "HR",
+                  "estimate": 0.85,
+                  "ci95": [
+                    0.69,
+                    1.06
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.158
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Schmerzen",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Schmerzen",
+          "definition": "Time to first deterioration in pain, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_APPETITE",
+          "label": "Appetite loss",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_APPETITE",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 6, Appetitverlust (row 6.1.16)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first deterioration in appetite loss, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. 84 (25,7)",
+                  "n": 327,
+                  "events": 84,
+                  "percent": 25.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "n. e. 78 (24,0)",
+                  "n": 325,
+                  "events": 78,
+                  "percent": 24.0,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "0,90 [0,66; 1,23] 0,515",
+                  "measure": "HR",
+                  "estimate": 0.9,
+                  "ci95": [
+                    0.66,
+                    1.23
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.515
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Appetitverlust",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Appetitverlust",
+          "definition": "Time to first deterioration in appetite loss, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_DIARRHOEA",
+          "label": "Diarrhoea",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_DIARRHOEA",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 6, Diarrhö (row 6.1.17)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first deterioration in diarrhoea, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. 73 (22,3)",
+                  "n": 327,
+                  "events": 73,
+                  "percent": 22.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "n. e. [36,1; n. b.] 89 (27,4)",
+                  "n": 325,
+                  "events": 89,
+                  "percent": 27.4,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    36.1,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,68 [0,50; 0,93] 0,015",
+                  "measure": "HR",
+                  "estimate": 0.68,
+                  "ci95": [
+                    0.5,
+                    0.93
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.015
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Diarrhö",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Diarrhö",
+          "definition": "Time to first deterioration in diarrhoea, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_DYSPNOEA",
+          "label": "Dyspnoea",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_DYSPNOEA",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 6, Dyspnoe (row 6.1.18)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first deterioration in dyspnoea, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "39,4 [n. b.; n. b.] 96 (29,4)",
+                  "n": 327,
+                  "events": 96,
+                  "percent": 29.4,
+                  "median": 39.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    null,
+                    null
+                  ],
+                  "median_ci95_lower_status": "not_estimable",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "43,7 [34,8; n. b.] 91 (28,0)",
+                  "n": 325,
+                  "events": 91,
+                  "percent": 28.0,
+                  "median": 43.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    34.8,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,96 [0,72; 1,28] 0,779",
+                  "measure": "HR",
+                  "estimate": 0.96,
+                  "ci95": [
+                    0.72,
+                    1.28
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.779
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Dyspnoe",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Dyspnoe",
+          "definition": "Time to first deterioration in dyspnoea, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_INSOMNIA",
+          "label": "Insomnia",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_INSOMNIA",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 6, Schlaflosigkeit (row 6.1.19)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first deterioration in insomnia, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [30,5; n. b.] 117 (35,8)",
+                  "n": 327,
+                  "events": 117,
+                  "percent": 35.8,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    30.5,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. [25,3; n. b.] 111 (34,2)",
+                  "n": 325,
+                  "events": 111,
+                  "percent": 34.2,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    25.3,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,90 [0,70; 1,17] 0,450",
+                  "measure": "HR",
+                  "estimate": 0.9,
+                  "ci95": [
+                    0.7,
+                    1.17
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.45
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Schlaflosigkeit",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Schlaflosigkeit",
+          "definition": "Time to first deterioration in insomnia, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_CONSTIPATION",
+          "label": "Constipation",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_CONSTIPATION",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 6, Obstipation (row 6.1.20)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first deterioration in constipation, increase ≥10 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [36,0; n. b.] 101 (30,9)",
+                  "n": 327,
+                  "events": 101,
+                  "percent": 30.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    36.0,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "36,3 [36,1; n. b.] 81 (24,9)",
+                  "n": 325,
+                  "events": 81,
+                  "percent": 24.9,
+                  "median": 36.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    36.1,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "1,16 [0,87; 1,55] 0,322",
+                  "measure": "HR",
+                  "estimate": 1.16,
+                  "ci95": [
+                    0.87,
+                    1.55
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.322
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Obstipation",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Obstipation",
+          "definition": "Time to first deterioration in constipation, increase ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_GLOBAL",
+          "label": "Global health status",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_GLOBAL",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 7, allgemeiner Gesundheitszust and (row 7.1.13)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first deterioration in global health status, decrease ≥10 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "39,4 [33,2; n. b.] 119 (36,4)",
+                  "n": 327,
+                  "events": 119,
+                  "percent": 36.4,
+                  "median": 39.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    33.2,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. [24,9; n. b.] 116 (35,7)",
+                  "n": 325,
+                  "events": 116,
+                  "percent": 35.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    24.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,89 [0,69; 1,15] 0,366",
+                  "measure": "HR",
+                  "estimate": 0.89,
+                  "ci95": [
+                    0.69,
+                    1.15
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.366
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "allgemeiner Gesundheitszust and",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "allgemeiner Gesundheitszust and",
+          "definition": "Time to first deterioration in global health status, decrease ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_PHYSICAL",
+          "label": "Physical functioning",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_PHYSICAL",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 7, physische Funktion (row 7.1.14)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first deterioration in physical functioning, decrease ≥10 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [33,1; n. b.] 118 (36,1)",
+                  "n": 327,
+                  "events": 118,
+                  "percent": 36.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    33.1,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. [31,4; n. b.] 105 (32,3)",
+                  "n": 325,
+                  "events": 105,
+                  "percent": 32.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    31.4,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,96 [0,74; 1,25] 0,768",
+                  "measure": "HR",
+                  "estimate": 0.96,
+                  "ci95": [
+                    0.74,
+                    1.25
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.768
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "physische Funktion",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "physische Funktion",
+          "definition": "Time to first deterioration in physical functioning, decrease ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_ROLE",
+          "label": "Role functioning",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_ROLE",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 7, Rollenfunktion (row 7.1.15)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first deterioration in role functioning, decrease ≥10 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "30,2 [19,9; n. b.] 148 (45,3)",
+                  "n": 327,
+                  "events": 148,
+                  "percent": 45.3,
+                  "median": 30.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    19.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "30,5 [19,4; n. b.] 130 (40,0)",
+                  "n": 325,
+                  "events": 130,
+                  "percent": 40.0,
+                  "median": 30.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    19.4,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "1,01 [0,80; 1,28] 0,920",
+                  "measure": "HR",
+                  "estimate": 1.01,
+                  "ci95": [
+                    0.8,
+                    1.28
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.92
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Rollenfunktion",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Rollenfunktion",
+          "definition": "Time to first deterioration in role functioning, decrease ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_COGNITIVE",
+          "label": "Cognitive functioning",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_COGNITIVE",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 7, kognitive Funktion (row 7.1.16)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first deterioration in cognitive functioning, decrease ≥10 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "22,1 [14,3; 25,0] 166 (50,8)",
+                  "n": 327,
+                  "events": 166,
+                  "percent": 50.8,
+                  "median": 22.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    14.3,
+                    25.0
+                  ]
+                },
+                "comparator": {
+                  "text": "24,9 [16,7; n. b.] 138 (42,5)",
+                  "n": 325,
+                  "events": 138,
+                  "percent": 42.5,
+                  "median": 24.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    16.7,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "1,09 [0,87; 1,36] 0,470",
+                  "measure": "HR",
+                  "estimate": 1.09,
+                  "ci95": [
+                    0.87,
+                    1.36
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.47
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "kognitive Funktion",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "kognitive Funktion",
+          "definition": "Time to first deterioration in cognitive functioning, decrease ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_EMOTIONAL",
+          "label": "Emotional functioning",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_EMOTIONAL",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 7, emotionale Funktion (row 7.1.17)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first deterioration in emotional functioning, decrease ≥10 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. [36,0; n. b.] 107 (32,7)",
+                  "n": 327,
+                  "events": 107,
+                  "percent": 32.7,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    36.0,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "n. e. 91 (28,0)",
+                  "n": 325,
+                  "events": 91,
+                  "percent": 28.0,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "1,02 [0,77; 1,35] 0,873",
+                  "measure": "HR",
+                  "estimate": 1.02,
+                  "ci95": [
+                    0.77,
+                    1.35
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.873
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "emotionale Funktion",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "emotionale Funktion",
+          "definition": "Time to first deterioration in emotional functioning, decrease ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "C30_SOCIAL",
+          "label": "Social functioning",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_C30_SOCIAL",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 7, soziale Funktion (row 7.1.18)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first deterioration in social functioning, decrease ≥10 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "27,7 [22,1; n. b.] 142 (43,4)",
+                  "n": 327,
+                  "events": 142,
+                  "percent": 43.4,
+                  "median": 27.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    22.1,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "43,7 [30,6; n. b.] 107 (32,9)",
+                  "n": 325,
+                  "events": 107,
+                  "percent": 32.9,
+                  "median": 43.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    30.6,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "1,23 [0,96; 1,59] 0,102",
+                  "measure": "HR",
+                  "estimate": 1.23,
+                  "ci95": [
+                    0.96,
+                    1.59
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.102
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "soziale Funktion",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "soziale Funktion",
+          "definition": "Time to first deterioration in social functioning, decrease ≥10 points from baseline.",
+          "instrument": "EORTC QLQ-C30"
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_EQ_5D_VAS",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 6, Gesundheitszustand (EQ-5D VAS) (row 6.1.22)",
+              "population": "ALPINE overall population used by the G-BA for group a.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Time to first decrease of ≥15 points from baseline.",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n. e. 85 (26,0)",
+                  "n": 327,
+                  "events": 85,
+                  "percent": 26.0,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "text": "n. e. [35,9; n. b.] 91 (28,0)",
+                  "n": 325,
+                  "events": 91,
+                  "percent": 28.0,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached",
+                  "median_ci95": [
+                    35.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,80 [0,59; 1,07] 0,128",
+                  "measure": "HR",
+                  "estimate": 0.8,
+                  "ci95": [
+                    0.59,
+                    1.07
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.128
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12
+                  ]
+                }
+              ],
+              "source_endpoint": "Gesundheitszustand (EQ-5D VAS)",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=6"
+            }
+          ],
+          "instrument": "EQ-5D VAS"
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB59B_AE_1",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9928683/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, safety",
+              "population": "Treated participants in interim population",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Adverse events",
+              "status": "reported",
+              "data_cutoff": "2020-12-31",
+              "data": {
+                "intervention": {
+                  "percent": 95.6
+                },
+                "comparator": {
+                  "percent": 99
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Results, safety"
+                }
+              ]
+            },
+            {
+              "id": "GBA_AE",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 8, Unerwünschte Ereignisse gesamt (row 8.1.12)",
+              "population": "ALPINE safety population receiving at least one dose.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Any adverse event",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "318 (98,1)",
+                  "n": 324,
+                  "events": 318,
+                  "percent": 98.1
+                },
+                "comparator": {
+                  "text": "321 (99,1)",
+                  "n": 324,
+                  "events": 321,
+                  "percent": 99.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "source_endpoint": "Unerwünschte Ereignisse gesamt",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_SAE",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 8, Schwerwiegende unerwünschte Ereignisse (row 8.1.14)",
+              "population": "ALPINE safety population receiving at least one dose.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Serious adverse events",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "136 (42,0)",
+                  "n": 324,
+                  "events": 136,
+                  "percent": 42.0
+                },
+                "comparator": {
+                  "text": "162 (50,0)",
+                  "n": 324,
+                  "events": 162,
+                  "percent": 50.0
+                },
+                "effect": {
+                  "text": "0,84 [0,71; 0,99] 0,043 AD = 8%",
+                  "measure": "RR",
+                  "estimate": 0.84,
+                  "ci95": [
+                    0.71,
+                    0.99
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.043,
+                  "absolute_difference": 8,
+                  "absolute_difference_unit": "percentage_points"
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "source_endpoint": "Schwerwiegende unerwünschte Ereignisse",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB59B_SEVERE_AE_1",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9928683/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, safety",
+              "population": "Treated participants in interim population, severe events grade ≥3",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Severe adverse events",
+              "status": "reported",
+              "data_cutoff": "2020-12-31",
+              "data": {
+                "intervention": {
+                  "percent": 55.9
+                },
+                "comparator": {
+                  "percent": 51.2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Results, safety"
+                }
+              ]
+            },
+            {
+              "id": "GBA_SEVERE_AE",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 8, Schwere unerwünschte Ereignisse (row 8.1.16)",
+              "population": "ALPINE safety population receiving at least one dose.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "CTCAE grade ≥3",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "218 (67,3)",
+                  "n": 324,
+                  "events": 218,
+                  "percent": 67.3
+                },
+                "comparator": {
+                  "text": "228 (70,4)",
+                  "n": 324,
+                  "events": 228,
+                  "percent": 70.4
+                },
+                "effect": {
+                  "text": "0,96 [0,86; 1,06] 0,530",
+                  "measure": "RR",
+                  "estimate": 0.96,
+                  "ci95": [
+                    0.86,
+                    1.06
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.53
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "source_endpoint": "Schwere unerwünschte Ereignisse",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB59B_AE_STOP_1",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9928683/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, safety",
+              "population": "Treated participants in interim population",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Discontinuation due to adverse events",
+              "status": "reported",
+              "data_cutoff": "2020-12-31",
+              "data": {
+                "intervention": {
+                  "percent": 7.8
+                },
+                "comparator": {
+                  "percent": 13
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Results, safety"
+                }
+              ]
+            },
+            {
+              "id": "GBA_AE_STOP",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 8, Therapieabbrüche aufgrund von unerwünschten Ereignissen (row 8.1.18)",
+              "population": "ALPINE safety population receiving at least one dose.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Treatment discontinuation due to adverse events",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "50 (15,4)",
+                  "n": 324,
+                  "events": 50,
+                  "percent": 15.4
+                },
+                "comparator": {
+                  "text": "72 (22,2)",
+                  "n": 324,
+                  "events": 72,
+                  "percent": 22.2
+                },
+                "effect": {
+                  "text": "0,69 [0,50; 0,96] 0,028 AD = 6,6%",
+                  "measure": "RR",
+                  "estimate": 0.69,
+                  "ci95": [
+                    0.5,
+                    0.96
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.028,
+                  "absolute_difference": 6.6,
+                  "absolute_difference_unit": "percentage_points"
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "source_endpoint": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_INFECTIONS",
+          "label": "Severe infections and infestations",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_SEVERE_INFECTIONS",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 8, Infektionen und parasitäre Erkrankungen (SOC, schwere UEsf) (row 8.1.20)",
+              "population": "ALPINE safety population receiving at least one dose.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Severe infections and infestations",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "86 (26,5)",
+                  "n": 324,
+                  "events": 86,
+                  "percent": 26.5
+                },
+                "comparator": {
+                  "text": "91 (28,1)",
+                  "n": 324,
+                  "events": 91,
+                  "percent": 28.1
+                },
+                "effect": {
+                  "text": "0,95 [0,74; 1,22] 0,753",
+                  "measure": "RR",
+                  "estimate": 0.95,
+                  "ci95": [
+                    0.74,
+                    1.22
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.753
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "source_endpoint": "Infektionen und parasitäre Erkrankungen (SOC, schwere UEsf)",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Infektionen und parasitäre Erkrankungen (SOC, schwere UEsf)",
+          "definition": "Severe infections and infestations"
+        },
+        {
+          "code": "SEVERE_CARDIAC",
+          "label": "Severe cardiac disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_SEVERE_CARDIAC",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 8, Herzerkrank- ungen (SOC, schwere UEsf) (row 8.1.21)",
+              "population": "ALPINE safety population receiving at least one dose.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Severe cardiac disorders",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "17 (5,2)",
+                  "n": 324,
+                  "events": 17,
+                  "percent": 5.2
+                },
+                "comparator": {
+                  "text": "31 (9,6)",
+                  "n": 324,
+                  "events": 31,
+                  "percent": 9.6
+                },
+                "effect": {
+                  "text": "0,55 [0,31; 0,97] 0,038 AD = 4,4%",
+                  "measure": "RR",
+                  "estimate": 0.55,
+                  "ci95": [
+                    0.31,
+                    0.97
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.038,
+                  "absolute_difference": 4.4,
+                  "absolute_difference_unit": "percentage_points"
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "source_endpoint": "Herzerkrank- ungen (SOC, schwere UEsf)",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Herzerkrank- ungen (SOC, schwere UEsf)",
+          "definition": "Severe cardiac disorders"
+        },
+        {
+          "code": "BLEEDING",
+          "label": "Bleeding events excluding laboratory findings",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_BLEEDING",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 8, Blutungen (SMQg, UEs) (row 8.1.22)",
+              "population": "ALPINE safety population receiving at least one dose.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Bleeding events excluding laboratory findings",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "137 (42,3)",
+                  "n": 324,
+                  "events": 137,
+                  "percent": 42.3
+                },
+                "comparator": {
+                  "text": "134 (41,4)",
+                  "n": 324,
+                  "events": 134,
+                  "percent": 41.4
+                },
+                "effect": {
+                  "text": "1,02 [0,85; 1,23] 0,875",
+                  "measure": "RR",
+                  "estimate": 1.02,
+                  "ci95": [
+                    0.85,
+                    1.23
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.875
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "source_endpoint": "Blutungen (SMQg, UEs)",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Blutungen (SMQg, UEs)",
+          "definition": "Bleeding events excluding laboratory findings"
+        },
+        {
+          "code": "MUSCLE_SPASMS",
+          "label": "Muscle spasms",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_MUSCLE_SPASMS",
+              "source": "decision",
+              "analysis_type": "direct",
+              "group_ids": [
+                "DE-GBA-2022-12-15-D-903-01"
+              ],
+              "locator": "Decision p. 8, Muskelspasmen (PT, UEs) (row 8.1.23)",
+              "population": "ALPINE safety population receiving at least one dose.",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Muscle spasms",
+              "data_cutoff": "2022-08-08",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "10 (3,1)",
+                  "n": 324,
+                  "events": 10,
+                  "percent": 3.1
+                },
+                "comparator": {
+                  "text": "41 (12,7)",
+                  "n": 324,
+                  "events": 41,
+                  "percent": 12.7
+                },
+                "effect": {
+                  "text": "0,24 [0,12; 0,48] < 0,001 AD = 9,6%",
+                  "measure": "RR",
+                  "estimate": 0.24,
+                  "ci95": [
+                    0.12,
+                    0.48
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "absolute_difference": 9.6,
+                  "absolute_difference_unit": "percentage_points"
+                }
+              },
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    12,
+                    13
+                  ]
+                }
+              ],
+              "source_endpoint": "Muskelspasmen (PT, UEs)",
+              "source_url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Muskelspasmen (PT, UEs)",
+          "definition": "Muscle spasms"
+        },
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB59B_ORR_1",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9928683/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "ALPINE prespecified interim analysis, first 415 participants randomised",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Investigator-assessed partial or complete response",
+              "status": "reported",
+              "data_cutoff": "2020-12-31",
+              "data": {
+                "intervention": {
+                  "n": 207,
+                  "percent": 78.3,
+                  "ci95": [
+                    72,
+                    83.7
+                  ]
+                },
+                "comparator": {
+                  "n": 208,
+                  "percent": 62.5,
+                  "ci95": [
+                    55.5,
+                    69.1
+                  ]
+                },
+                "effect": {
+                  "measure": "P value",
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "AF",
+          "label": "Atrial fibrillation or flutter",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB59B_AF_1",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9928683/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, Figure 4B",
+              "population": "Treated participants in interim population",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Any grade",
+              "status": "reported",
+              "data_cutoff": "2020-12-31",
+              "data": {
+                "intervention": {
+                  "percent": 2.5
+                },
+                "comparator": {
+                  "percent": 10.1
+                },
+                "effect": {
+                  "measure": "P value",
+                  "p_value": 0.001,
+                  "p_operator": "="
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Results, Figure 4B"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Atrial fibrillation or flutter",
+          "definition": "Any grade"
+        },
+        {
+          "code": "DOR",
+          "label": "Duration of response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB59B_DOR_1",
+              "source": "publication2",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9928683/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Results, duration of response following the Figure 3A progression-free survival estimates",
+              "population": "Responders in the ALPINE prespecified interim analysis",
+              "intervention": "Zanubrutinib",
+              "comparator": "Ibrutinib",
+              "measurement": "Estimated proportion of responses lasting ≥12 months",
+              "status": "reported",
+              "data_cutoff": "2020-12-31",
+              "data": {
+                "intervention": {
+                  "n": 162,
+                  "percent": 89.8,
+                  "ci95": [
+                    78.1,
+                    95.4
+                  ]
+                },
+                "comparator": {
+                  "n": 130,
+                  "percent": 77.9,
+                  "ci95": [
+                    64.7,
+                    86.7
+                  ]
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Results, duration of response following the Figure 3A progression-free survival estimates"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03734016",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-05-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Zanubrutinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "amount": 65843.2
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Ibrutinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "context_de": "Ibrutinib Monotherapie",
+            "amount": 73188.5
+          },
+          {
+            "name": "Venetoclax + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "context_de": "Venetoclax + Rituximab",
+            "components": [
+              {
+                "name": "Venetoclax",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 69760.32,
+                "context_de": "Venetoclax + Rituximab"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Venetoclax + Rituximab"
+              }
+            ],
+            "amount": 89191.96
+          },
+          {
+            "name": "Fludarabin + Cyclophosphamid + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "context_de": "Chemoimmuntherapie mit FCR oder BR oder ClbR Fludarabin + Cyclophosphamid + Rituximab (FCR)",
+            "components": [
+              {
+                "name": "Fludarabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 1892.46,
+                "context_de": "Chemoimmuntherapie mit FCR oder BR oder ClbR Fludarabin + Cyclophosphamid + Rituximab (FCR)"
+              },
+              {
+                "name": "Cyclophosphamid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 219.48,
+                "context_de": "Chemoimmuntherapie mit FCR oder BR oder ClbR Fludarabin + Cyclophosphamid + Rituximab (FCR)"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Chemoimmuntherapie mit FCR oder BR oder ClbR Fludarabin + Cyclophosphamid + Rituximab (FCR)"
+              }
+            ],
+            "amount": 21543.58
+          },
+          {
+            "name": "Bendamustin + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "context_de": "Bendamustin + Rituximab (BR)",
+            "components": [
+              {
+                "name": "Bendamustin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 6022.64,
+                "context_de": "Bendamustin + Rituximab (BR)"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Bendamustin + Rituximab (BR)"
+              }
+            ],
+            "amount": 25454.28
+          },
+          {
+            "name": "Chlorambucil + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "context_de": "Chlorambucil + Rituximab (ClbR)",
+            "components": [
+              {
+                "name": "Chlorambucil",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "amount": 166.1,
+                "context_de": "Chlorambucil + Rituximab (ClbR)"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Chlorambucil + Rituximab (ClbR)"
+              }
+            ],
+            "amount": 19597.74
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            12,
+            13
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2022-12-15-D-903-01"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-05-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Zanubrutinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "amount": 65843.2
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Venetoclax + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "context_de": "Venetoclax + Rituximab",
+            "components": [
+              {
+                "name": "Venetoclax",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "amount": 69760.32,
+                "context_de": "Venetoclax + Rituximab"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Venetoclax + Rituximab"
+              }
+            ],
+            "amount": 89191.96
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            12,
+            13
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2022-12-15-D-903-02"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-05-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Zanubrutinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "amount": 65843.2
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Ibrutinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "context_de": "Ibrutinib Monotherapie",
+            "amount": 73188.5
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            12,
+            13
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2022-12-15-D-903-03"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-05-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Zanubrutinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "amount": 65843.2
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Idelalisib + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "Idelalisib in Kombination mit Rituximab",
+            "components": [
+              {
+                "name": "Idelalisib",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "amount": 49818.61,
+                "context_de": "Idelalisib in Kombination mit Rituximab"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "amount": 26005.24,
+                "context_de": "Idelalisib in Kombination mit Rituximab"
+              }
+            ],
+            "amount": 75823.85
+          },
+          {
+            "name": "Bendamustin + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "Bendamustin in Kombination mit Rituximab",
+            "components": [
+              {
+                "name": "Bendamustin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "amount": 6022.64,
+                "context_de": "Bendamustin in Kombination mit Rituximab"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Bendamustin in Kombination mit Rituximab"
+              }
+            ],
+            "amount": 25454.28
+          },
+          {
+            "name": "Chlorambucil + Rituximab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "Chlorambucil in Kombination mit Rituximab",
+            "components": [
+              {
+                "name": "Chlorambucil",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "amount": 166.1,
+                "context_de": "Chlorambucil in Kombination mit Rituximab"
+              },
+              {
+                "name": "Rituximab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "amount": 19431.64,
+                "context_de": "Chlorambucil in Kombination mit Rituximab"
+              }
+            ],
+            "amount": 19597.74
+          },
+          {
+            "name": "Best-Supportive-Care",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "context_de": "Best-Supportive-Care"
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            14
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts. When best supportive care is the comparator, its costs also apply on the intervention side.",
+      "group_id": "DE-GBA-2022-12-15-D-903-04"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "issue": "Safety percentages and absolute difference",
+      "note": "Some displayed percentages differ slightly from simple fractions, including 318 of 324 (98.1%) and 134 of 324 (41.4%). For discontinuations the stated 6.6 percentage points differs from the gap between 15.4% and 22.2%.",
+      "handling": "Used the printed figures.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13
+          ]
+        }
+      ],
+      "id": "DE-GBA-2022-12-15-D-903-CL01",
+      "action": "warning",
+      "category": "source_discrepancy",
+      "field_paths": [
+        "/pivotal_trials",
+        "/patient_groups"
+      ]
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2022-12-15-D-903-CL01"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2022-12-15-D-903-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2022-12-15-D-903-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/910/",
+      "sha256": "66cfcd18488558d1d6d54b7439f80c411527284d0f0a053f9c15bf3e29d1a701"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6047/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_BAnz.pdf",
+      "sha256": "839553deb7e2b133ce1c7f709c5f561f8087bb79522ec27d10b228dbbc0a1ef2",
+      "pages": 17
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9566/2023-06-15_AM-RL-XII_Zanubrutinib_D-903_TrG.pdf",
+      "sha256": "e9f3fa10572c01acbe3bcf071886bb47f48b6d0442d0099e40436f7acb76abd4",
+      "pages": 30
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36511784/",
+      "sha256": "0c90dcb14ab7f56172a30bd0bb30a619ab7c73de6a36a458449340ade46bfb0a",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    },
+    "publication2": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9928683/",
+      "sha256": "ae89c800cadbd76f4ab461ddd9b3cae263d5770999efbd0fa45de97eab0500b4",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

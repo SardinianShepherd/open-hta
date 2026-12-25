@@ -1,0 +1,732 @@
+{
+  "record_id": "DE-GBA-2025-05-01-D-1183",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Keytruda",
+    "indication": "Adults receiving first-line treatment for unresectable, non-epithelioid malignant pleural mesothelioma.",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Pembrolizumab",
+    "metadata_source": "procedure",
+    "brand": "Keytruda",
+    "active_substance_de": "Pembrolizumab",
+    "company": "MSD Sharp & Dohme GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Keytruda ist in Kombination mit Pemetrexed und Platin-Chemotherapie zur Erstlinienbehandlung des nicht resezierbaren nicht-epitheloiden malignen Pleuramesothelioms bei Erwachsenen angezeigt.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2025-04-04",
+    "indication_extension_date": "2025-04-04",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Malignant pleural mesothelioma",
+    "regimen": "Pembrolizumab with pemetrexed and platinum chemotherapy",
+    "biomarker": "Non-epithelioid histology",
+    "stage": "Unresectable",
+    "prior_therapy_condition": "First line",
+    "population": "Adults receiving first-line treatment for unresectable, non-epithelioid malignant pleural mesothelioma."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-05-01-D-1183",
+    "procedure_start": "2025-05-01",
+    "decision_date": "2025-10-16",
+    "decision_url": "https://www.g-ba.de/beschluesse/7470/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit ruling for the population in scope.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults receiving first-line treatment for unresectable, non-epithelioid malignant pleural mesothelioma.",
+    "group_ids": [
+      "DE-GBA-2025-05-01-D-1183-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2025-05-01-D-1183-01",
+      "label": "a",
+      "population": "Adults receiving first-line treatment for unresectable, non-epithelioid malignant pleural mesothelioma.",
+      "population_de": "Erwachsene Patientinnen und Patienten mit nicht resezierbarem, nicht-epitheloidem malignem Pleuramesotheliom; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 55,
+        "high": 105,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Nivolumab in Kombination mit Ipilimumab",
+          "name_de": "Nivolumab in Kombination mit Ipilimumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "KEYNOTE-483"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA reviewed the non-epithelioid analysis from both phases of KEYNOTE-483.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Nivolumab plus ipilimumab"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of pembrolizumab with pemetrexed and platinum chemotherapy over nivolumab with ipilimumab. Neither control arm in KEYNOTE-483 provided this comparison.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No comparison with nivolumab plus ipilimumab was available."
+        ],
+        "limitations": [
+          "No comparison with nivolumab plus ipilimumab was available."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Control arms in KEYNOTE-483",
+            "text": "The submitted analysis compared 52 participants on the pembrolizumab combination with 56 on pemetrexed and platinum chemotherapy. Phase II also included pembrolizumab monotherapy until an interim analysis. Neither control answered the question of benefit against dual immunotherapy.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "– Nivolumab in Kombination mit Ipilimumab",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The G-BA reviewed the non-epithelioid analysis from both phases of KEYNOTE-483.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "KEYNOTE-483",
+      "role": "Completed registration trial excluded for its comparator",
+      "design": {
+        "phase": "II/III",
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "Adults with unresectable advanced or metastatic malignant pleural mesothelioma",
+        "eligibility": "Both epithelioid and non-epithelioid histologies. The dossier restricted analysis to non-epithelioid disease.",
+        "interventions": [
+          "Pembrolizumab plus pemetrexed and platinum chemotherapy"
+        ],
+        "trial_control_arms": [
+          "Pemetrexed plus platinum chemotherapy",
+          "Pembrolizumab alone (phase II only)"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "allocation": "Phase II randomisation was 1:1:1 stratified by histology. The pembrolizumab monotherapy arm closed after the July 2021 interim analysis. Phase III compared the combination with chemotherapy alone.",
+        "analysis_set": "Non-epithelioid population across phases II and III, 52 on the combination and 56 on chemotherapy alone.",
+        "data_cutoff": "2022-09-16",
+        "recruitment_and_follow_up": "Phase II at 19 sites in Italy and Canada from November 2016 to September 2022. Phase III at 54 sites in France, Italy and Canada from January 2017 to November 2024.",
+        "hierarchy_note": "The G-BA does not specify the primary endpoint in its description of the study."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/37931632/",
+        "doi": "10.1016/s0140-6736(23)01613-6",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "37931632"
+      },
+      "primary_endpoints": [
+        "OS"
+      ],
+      "secondary_endpoints": [],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB33_OS_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/37931632/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "All randomised patients with untreated advanced pleural mesothelioma",
+              "intervention": "Pembrolizumab + platinum + pemetrexed",
+              "comparator": "Platinum + pemetrexed",
+              "measurement": "Median overall survival at final database lock",
+              "status": "reported",
+              "data_cutoff": "2022-12-15",
+              "data": {
+                "intervention": {
+                  "n": 222,
+                  "median": 17.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    14.4,
+                    21.3
+                  ]
+                },
+                "comparator": {
+                  "n": 218,
+                  "median": 16.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    13.1,
+                    18.2
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.64,
+                    0.98
+                  ],
+                  "p_value": 0.0324,
+                  "p_operator": "=",
+                  "estimate": 0.79
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ]
+            },
+            {
+              "id": "PUB33_OS_2",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/37931632/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Findings",
+              "population": "All randomised patients with untreated advanced pleural mesothelioma",
+              "intervention": "Pembrolizumab + platinum + pemetrexed",
+              "comparator": "Platinum + pemetrexed",
+              "measurement": "3-year survival",
+              "status": "reported",
+              "data_cutoff": "2022-12-15",
+              "data": {
+                "intervention": {
+                  "percent": 25,
+                  "ci95": [
+                    20,
+                    33
+                  ]
+                },
+                "comparator": {
+                  "percent": 17,
+                  "ci95": [
+                    13,
+                    24
+                  ]
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Findings"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_TRAE",
+          "label": "Severe treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB33_SEVERE_TRAE_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/37931632/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Findings",
+              "population": "Safety population",
+              "intervention": "Pembrolizumab + platinum + pemetrexed",
+              "comparator": "Platinum + pemetrexed",
+              "measurement": "Grade 3 or 4 treatment-related adverse events",
+              "status": "reported",
+              "data_cutoff": "2022-12-15",
+              "data": {
+                "intervention": {
+                  "n": 222,
+                  "events": 60,
+                  "percent": 27
+                },
+                "comparator": {
+                  "n": 211,
+                  "events": 32,
+                  "percent": 15
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Findings"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Severe treatment-related adverse events",
+          "definition": "Grade 3 or 4 treatment-related adverse events"
+        },
+        {
+          "code": "TRAE_ADMIT",
+          "label": "Admission due to serious treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB33_TRAE_ADMIT_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/37931632/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Findings",
+              "population": "Safety population",
+              "intervention": "Pembrolizumab + platinum + pemetrexed",
+              "comparator": "Platinum + pemetrexed",
+              "measurement": "Hospital admissions for serious treatment-related adverse events",
+              "status": "reported",
+              "data_cutoff": "2022-12-15",
+              "data": {
+                "intervention": {
+                  "n": 222,
+                  "events": 40,
+                  "percent": 18
+                },
+                "comparator": {
+                  "n": 211,
+                  "events": 12,
+                  "percent": 6
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Findings"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Admission due to serious treatment-related adverse events",
+          "definition": "Hospital admissions for serious treatment-related adverse events"
+        },
+        {
+          "code": "TRAE_FATAL",
+          "label": "Fatal treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB33_TRAE_FATAL_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/37931632/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Abstract, Findings",
+              "population": "Safety population",
+              "intervention": "Pembrolizumab + platinum + pemetrexed",
+              "comparator": "Platinum + pemetrexed",
+              "measurement": "Grade 5 treatment-related adverse events",
+              "status": "reported",
+              "data_cutoff": "2022-12-15",
+              "data": {
+                "intervention": {
+                  "n": 222,
+                  "events": 2
+                },
+                "comparator": {
+                  "n": 211,
+                  "events": 1
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Findings"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Fatal treatment-related adverse events",
+          "definition": "Grade 5 treatment-related adverse events"
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2025-05-01-D-1183-01"
+      ],
+      "registry_id": "NCT02784171",
+      "primary_endpoint_source": "publication",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2025-08-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab + Pemetrexed + Cisplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab in Kombination mit Pemetrexed und Cisplatin",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "amount": 81438.79,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab in Kombination mit Pemetrexed und Cisplatin"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 18621.48,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab in Kombination mit Pemetrexed und Cisplatin"
+              },
+              {
+                "name": "Cisplatin",
+                "amount": 2017.18,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab in Kombination mit Pemetrexed und Cisplatin"
+              }
+            ],
+            "amount": 102077.45
+          },
+          {
+            "name": "Pembrolizumab + Pemetrexed + Carboplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab in Kombination mit Pemetrexed und Carboplatin",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "amount": 81438.79,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab in Kombination mit Pemetrexed und Carboplatin"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 18621.48,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab in Kombination mit Pemetrexed und Carboplatin"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 6873.0,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab in Kombination mit Pemetrexed und Carboplatin"
+              }
+            ],
+            "amount": 106933.27
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Nivolumab + Ipilimumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Nivolumab",
+                "amount": 76379.04,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Ipilimumab",
+                "amount": 57271.75,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ]
+              }
+            ],
+            "amount": 133650.79
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2025-05-01-D-1183-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2025-05-01-D-1183-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2025-05-01-D-1183-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1203/",
+      "sha256": "e7d89bfe2c208ee025084d8dbd538c60bbb5b9777611382657ba35f0be8eab14"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7470/2025-10-16_AM-RL-XII_Pembrolizumab_D-1183_BAnz.pdf",
+      "sha256": "d80710a4fdb88b575692de0309f17ab08832d78396cfce9d7397166eabb41899",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11972/2025-10-16_AM-RL-XII_Pembrolizumab_D-1183_TrG.pdf",
+      "sha256": "74351bba015c518660b0142de67bde3509a2ae48b678d3cb7bcad4eac4532896",
+      "pages": 19
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37931632/",
+      "sha256": "07ad52a8b6d0a6b03a23863c82689a216e4fe44b25dd0f7a24c0f396b88522c2",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

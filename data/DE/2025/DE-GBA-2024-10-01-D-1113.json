@@ -1,0 +1,4013 @@
+{
+  "record_id": "DE-GBA-2024-10-01-D-1113",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Mektovi",
+    "indication": "Adults with advanced BRAF V600E-mutated non-small cell lung cancer",
+    "patient_groups": 3,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 1
+  },
+  "product": {
+    "active_substance": "Binimetinib",
+    "metadata_source": "procedure",
+    "brand": "Mektovi",
+    "active_substance_de": "Binimetinib",
+    "company": "Pierre Fabre Pharma GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Binimetinib in Kombination mit Encorafenib wird angewendet bei erwachsenen Patienten mit fortgeschrittenem nicht-kleinzelligen Lungenkarzinom mit einer BRAF-V600E-Mutation.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2024-08-29",
+    "indication_extension_date": "2024-08-29",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Non-small cell lung cancer",
+    "regimen": "Binimetinib with encorafenib",
+    "biomarker": "BRAF V600E",
+    "stage": "Advanced",
+    "prior_therapy_condition": null,
+    "population": "Adults with advanced BRAF V600E-mutated non-small cell lung cancer"
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-10-01-D-1113",
+    "procedure_start": "2024-10-01",
+    "decision_date": "2025-03-20",
+    "decision_url": "https://www.g-ba.de/beschluesse/7118/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Treatment line and PD-L1 expression"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to treatment line and PD-L1 expression.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "target_population": "Adults with advanced BRAF V600E-mutated non-small cell lung cancer",
+    "group_ids": [
+      "DE-GBA-2024-10-01-D-1113-01",
+      "DE-GBA-2024-10-01-D-1113-02",
+      "DE-GBA-2024-10-01-D-1113-03"
+    ],
+    "number_of_groups": 3,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2024-10-01-D-1113-01",
+      "label": "a",
+      "population": "Adults with advanced BRAF V600E-mutated non-small cell lung cancer receiving first-line treatment with PD-L1 expression ≥50%",
+      "population_de": "Erwachsene mit fortgeschrittenem nicht-kleinzelligem Lungenkarzinom (non-small cell lung cancer, NSCLC) mit einer PD-L1-Expression ≥ 50 % und einer BRAF-V600E-Mutation; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 31,
+        "high": 102,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Dabrafenib in Kombination mit Trametinib",
+          "name_de": "Dabrafenib in Kombination mit Trametinib",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Pembrolizumab als Monotherapie",
+          "name_de": "Pembrolizumab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Atezolizumab als Monotherapie",
+          "name_de": "Atezolizumab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Cemiplimab als Monotherapie",
+          "name_de": "Cemiplimab als Monotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/4",
+            "/economic_evidence/0/comparator_cost/options/5"
+          ]
+        },
+        {
+          "name": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/9",
+            "/economic_evidence/0/comparator_cost/options/10"
+          ]
+        },
+        {
+          "name": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/6",
+            "/economic_evidence/0/comparator_cost/options/7"
+          ]
+        },
+        {
+          "name": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/8"
+          ]
+        },
+        {
+          "name": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/11",
+            "/economic_evidence/0/comparator_cost/options/12",
+            "/economic_evidence/0/comparator_cost/options/13",
+            "/economic_evidence/0/comparator_cost/options/14"
+          ]
+        },
+        {
+          "name": "Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/15",
+            "/economic_evidence/0/comparator_cost/options/16",
+            "/economic_evidence/0/comparator_cost/options/17",
+            "/economic_evidence/0/comparator_cost/options/18",
+            "/economic_evidence/0/comparator_cost/options/19"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "PHAROS"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "PHAROS provided uncontrolled observations in metastatic disease. The G-BA could not use these to estimate relative effects.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "comparator": "Dabrafenib plus trametinib or eligible immunotherapy regimens, including pembrolizumab, atezolizumab or cemiplimab alone and specified chemotherapy combinations for ECOG performance status 0–1"
+      },
+      "decision_basis": "The G-BA found no proof of added benefit for binimetinib plus encorafenib against the designated first-line options at this PD-L1 level. PHAROS had no control arm, and the company found no suitable evidence for an indirect comparison.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "Neither a direct nor an indirect comparison was available."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "PHAROS study population",
+            "text": "The ongoing open-label, multicentre phase II trial included 59 untreated and 39 previously treated patients with metastatic BRAF V600-mutated disease. The primary outcome was objective response. Secondary outcomes included overall survival, response duration and progression-free survival.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          },
+          {
+            "topic": "Comparative evidence",
+            "text": "The reference treatment for this population was dabrafenib plus trametinib or eligible immunotherapy regimens, including pembrolizumab, atezolizumab or cemiplimab alone and specified chemotherapy combinations for ECOG performance status 0–1. All participants in PHAROS received the study combination. The company found no suitable data for an indirect comparison, leaving mortality, morbidity, quality of life and harms unassessable against the reference treatment.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Dabrafenib in Kombination mit Trametinib oder − Pembrolizumab als Monotherapie oder − Atezolizumab als Monotherapie oder − Cemiplimab als Monotherapie oder − Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "PHAROS provided uncontrolled observations in metastatic disease. The G-BA could not use these to estimate relative effects.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2024-10-01-D-1113-02",
+      "label": "b",
+      "population": "Adults with advanced BRAF V600E-mutated non-small cell lung cancer receiving first-line treatment with PD-L1 expression <50%",
+      "population_de": "Erwachsene mit fortgeschrittenem nicht-kleinzelligem Lungenkarzinom (non-small cell lung cancer, NSCLC) mit einer PD-L1-Expression < 50 % und einer BRAF-V600E-Mutation; Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 90,
+        "high": 251,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Dabrafenib in Kombination mit Trametinib",
+          "name_de": "Dabrafenib in Kombination mit Trametinib",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/7",
+            "/economic_evidence/1/comparator_cost/options/8"
+          ]
+        },
+        {
+          "name": "Atezolizumab als Monotherapie (nur für Patientinnen und Patienten mit einer PD-L1- Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen)",
+          "name_de": "Atezolizumab als Monotherapie (nur für Patientinnen und Patienten mit einer PD-L1- Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/4",
+            "/economic_evidence/1/comparator_cost/options/5"
+          ]
+        },
+        {
+          "name": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/6"
+          ]
+        },
+        {
+          "name": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/2",
+            "/economic_evidence/1/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/9",
+            "/economic_evidence/1/comparator_cost/options/10",
+            "/economic_evidence/1/comparator_cost/options/11",
+            "/economic_evidence/1/comparator_cost/options/12"
+          ]
+        },
+        {
+          "name": "Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "name_de": "Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/13",
+            "/economic_evidence/1/comparator_cost/options/14",
+            "/economic_evidence/1/comparator_cost/options/15",
+            "/economic_evidence/1/comparator_cost/options/16",
+            "/economic_evidence/1/comparator_cost/options/17"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "PHAROS"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "PHAROS provided uncontrolled observations in metastatic disease. The G-BA could not use these to estimate relative effects.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 4,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "comparator": "Dabrafenib plus trametinib, atezolizumab alone if PD-L1 expression on tumour-infiltrating immune cells is ≥10%, or specified immunotherapy and chemotherapy regimens for ECOG performance status 0–1"
+      },
+      "decision_basis": "The G-BA found no proof of added benefit for binimetinib plus encorafenib against the designated first-line options at this PD-L1 level. PHAROS had no control arm, and the company found no suitable evidence for an indirect comparison.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "Neither a direct nor an indirect comparison was available."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "PHAROS study population",
+            "text": "The ongoing open-label, multicentre phase II trial included 59 untreated and 39 previously treated patients with metastatic BRAF V600-mutated disease. The primary outcome was objective response. Secondary outcomes included overall survival, response duration and progression-free survival.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          },
+          {
+            "topic": "Comparative evidence",
+            "text": "The reference treatment for this population was dabrafenib plus trametinib, atezolizumab alone if PD-L1 expression on tumour-infiltrating immune cells is ≥10%, or specified immunotherapy and chemotherapy regimens for ECOG performance status 0–1. All participants in PHAROS received the study combination. The company found no suitable data for an indirect comparison, leaving mortality, morbidity, quality of life and harms unassessable against the reference treatment.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Dabrafenib in Kombination mit Trametinib oder − Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Atezolizumab als Monotherapie (nur für Patientinnen und Patienten mit einer PD-L1- Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen) oder − Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) oder − Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "PHAROS provided uncontrolled observations in metastatic disease. The G-BA could not use these to estimate relative effects.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2024-10-01-D-1113-03",
+      "label": "c",
+      "population": "Adults with advanced BRAF V600E-mutated non-small cell lung cancer after first-line treatment",
+      "population_de": "Erwachsene mit fortgeschrittenem nicht-kleinzelligen Lungenkarzinom (NSCLC) mit einer BRAF-V600E-Mutation; nach Erstlinientherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1,
+        "high": 123,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Dabrafenib in Kombination mit Trametinib",
+          "name_de": "Dabrafenib in Kombination mit Trametinib",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/2/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "PHAROS"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "PHAROS provided uncontrolled observations in metastatic disease. The G-BA could not use these to estimate relative effects.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 4,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "comparator": "Dabrafenib plus trametinib"
+      },
+      "decision_basis": "The G-BA found no proof of added benefit for binimetinib plus encorafenib against dabrafenib plus trametinib after first-line treatment. PHAROS had no control arm, and the company found no suitable evidence for an indirect comparison.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "Neither a direct nor an indirect comparison was available."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "PHAROS study population",
+            "text": "The ongoing open-label, multicentre phase II trial included 59 untreated and 39 previously treated patients with metastatic BRAF V600-mutated disease. Previous treatment included platinum chemotherapy, a PD-1 or PD-L1 inhibitor or combinations with chemotherapy or another immunotherapy. The primary outcome was objective response. Secondary outcomes included overall survival, response duration and progression-free survival.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          },
+          {
+            "topic": "Comparative evidence",
+            "text": "The reference treatment for this population was dabrafenib plus trametinib. All participants in PHAROS received the study combination. The company found no suitable data for an indirect comparison, leaving mortality, morbidity, quality of life and harms unassessable against the reference treatment.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "− Dabrafenib in Kombination mit Trametinib",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "PHAROS provided uncontrolled observations in metastatic disease. The G-BA could not use these to estimate relative effects.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "PHAROS",
+      "role": "Contextual trial evidence. The G-BA did not use these publication results to estimate added benefit.",
+      "design": {
+        "phase": "II",
+        "randomised": false,
+        "masking": "Open-label",
+        "population": "Treatment-naive BRAF V600E-mutant metastatic NSCLC / Previously treated BRAF V600E-mutant metastatic NSCLC",
+        "eligibility": null,
+        "interventions": [
+          "Encorafenib plus binimetinib"
+        ],
+        "trial_control_arms": [],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Methods and results in the registered trial report or abstract"
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+        "doi": "10.1200/jco.23.00774",
+        "extraction_basis": "Main article and abstract",
+        "pmid": "37270692",
+        "registry": "https://clinicaltrials.gov/study/NCT03915951"
+      },
+      "primary_endpoints": [
+        "ORR"
+      ],
+      "secondary_endpoints": [
+        "DOR",
+        "DCR",
+        "OS",
+        "PFS"
+      ],
+      "endpoints": [
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Objective response by independent radiology review",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "Treatment-naive BRAF V600E-mutant metastatic NSCLC",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 59,
+                  "percent": 75,
+                  "ci95": [
+                    62,
+                    85
+                  ]
+                }
+              },
+              "id": "PUB-106-105-01",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            },
+            {
+              "role": "primary",
+              "measurement": "Objective response by independent radiology review",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "Previously treated BRAF V600E-mutant metastatic NSCLC",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 39,
+                  "percent": 46,
+                  "ci95": [
+                    30,
+                    63
+                  ]
+                }
+              },
+              "id": "PUB-106-105-06",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "DOR",
+          "label": "Duration of response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Median duration of response",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "Treatment-naive responders",
+              "locator": "Table 2",
+              "data": {
+                "intervention": {
+                  "n": 44,
+                  "median": "not estimable",
+                  "median_ci95_note": "Unreported bound was not estimable or not reached.",
+                  "median_ci95": [
+                    23.1,
+                    null
+                  ]
+                }
+              },
+              "id": "PUB-106-105-02",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            },
+            {
+              "role": "secondary",
+              "measurement": "Median duration of response",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "Previously treated responders",
+              "locator": "Table 2",
+              "data": {
+                "intervention": {
+                  "n": 18,
+                  "unit": "months",
+                  "median": 16.7,
+                  "median_ci95_note": "Unreported bound was not estimable or not reached.",
+                  "median_ci95": [
+                    7.4,
+                    null
+                  ]
+                }
+              },
+              "id": "PUB-106-105-07",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "DCR",
+          "label": "Disease control rate",
+          "section": "clinical",
+          "code_status": "provisional",
+          "source_term": "Disease control rate",
+          "definition": "Disease control after 24 weeks",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Disease control after 24 weeks",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "Treatment-naive BRAF V600E-mutant metastatic NSCLC",
+              "locator": "Table 2",
+              "data": {
+                "intervention": {
+                  "n": 59,
+                  "percent": 64,
+                  "ci95": [
+                    51,
+                    76
+                  ]
+                }
+              },
+              "id": "PUB-106-105-03",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            },
+            {
+              "role": "secondary",
+              "measurement": "Disease control after 24 weeks",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "Previously treated BRAF V600E-mutant metastatic NSCLC",
+              "locator": "Table 2",
+              "data": {
+                "intervention": {
+                  "n": 39,
+                  "percent": 41,
+                  "ci95": [
+                    26,
+                    58
+                  ]
+                }
+              },
+              "id": "PUB-106-105-08",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Deaths and median overall survival",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "Treatment-naive BRAF V600E-mutant metastatic NSCLC",
+              "locator": "Results, antitumor activity",
+              "data": {
+                "intervention": {
+                  "n": 59,
+                  "events": 17,
+                  "percent": 29,
+                  "median": "not estimable"
+                }
+              },
+              "id": "PUB-106-105-04",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            },
+            {
+              "role": "secondary",
+              "measurement": "Deaths and median overall survival",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "Previously treated BRAF V600E-mutant metastatic NSCLC",
+              "locator": "Results, antitumor activity",
+              "data": {
+                "intervention": {
+                  "n": 39,
+                  "events": 13,
+                  "percent": 33,
+                  "median": "not estimable"
+                }
+              },
+              "id": "PUB-106-105-09",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Median progression-free survival",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "Treatment-naive BRAF V600E-mutant metastatic NSCLC",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 59,
+                  "median": "not estimable",
+                  "median_ci95_note": "Unreported bound was not estimable or not reached.",
+                  "median_ci95": [
+                    15.7,
+                    null
+                  ]
+                }
+              },
+              "id": "PUB-106-105-05",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            },
+            {
+              "role": "secondary",
+              "measurement": "Median progression-free survival",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "Previously treated BRAF V600E-mutant metastatic NSCLC",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 39,
+                  "unit": "months",
+                  "median": 9.3,
+                  "median_ci95_note": "Unreported bound was not estimable or not reached.",
+                  "median_ci95": [
+                    6.2,
+                    null
+                  ]
+                }
+              },
+              "id": "PUB-106-105-10",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Any adverse event regardless of causality",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "All treated participants",
+              "locator": "Results, safety",
+              "data": {
+                "intervention": {
+                  "n": 98,
+                  "events": 97,
+                  "percent": 99
+                }
+              },
+              "id": "PUB-106-105-11",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            },
+            {
+              "role": "safety",
+              "measurement": "Any treatment-related adverse event",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "All treated participants",
+              "locator": "Results, safety and Table 3",
+              "data": {
+                "intervention": {
+                  "n": 98,
+                  "events": 92,
+                  "percent": 94
+                }
+              },
+              "id": "PUB-106-105-12",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade 3 treatment-related adverse events",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "All treated participants",
+              "locator": "Results, safety and Table 3",
+              "data": {
+                "intervention": {
+                  "n": 98,
+                  "events": 37,
+                  "percent": 38
+                }
+              },
+              "id": "PUB-106-105-13",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            },
+            {
+              "role": "safety",
+              "measurement": "Grade 4 treatment-related adverse events",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "All treated participants",
+              "locator": "Results, safety and Table 3",
+              "data": {
+                "intervention": {
+                  "n": 98,
+                  "events": 3,
+                  "percent": 3
+                }
+              },
+              "id": "PUB-106-105-14",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Serious treatment-related adverse events",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "All treated participants",
+              "locator": "Results, safety",
+              "data": {
+                "intervention": {
+                  "n": 98,
+                  "percent": 14
+                }
+              },
+              "id": "PUB-106-105-15",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Permanent discontinuation due to treatment-related adverse events",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "All treated participants",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 98,
+                  "events": 15,
+                  "percent": 15
+                }
+              },
+              "id": "PUB-106-105-16",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade 5 treatment-related adverse event",
+              "intervention": "Encorafenib plus binimetinib",
+              "comparator": null,
+              "population": "All treated participants",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 98,
+                  "total_events": 1
+                }
+              },
+              "id": "PUB-106-105-17",
+              "source": "publication",
+              "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+              "status": "reported",
+              "data_cutoff": "2022-09-22",
+              "cutoff_note": null
+            }
+          ]
+        }
+      ],
+      "gba_acceptance": "PHAROS provided uncontrolled observations in metastatic disease. The G-BA could not use these to estimate relative effects.",
+      "registry_id": "NCT03915951",
+      "group_ids": [
+        "DE-GBA-2024-10-01-D-1113-01",
+        "DE-GBA-2024-10-01-D-1113-02",
+        "DE-GBA-2024-10-01-D-1113-03"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2025-03-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Binimetinib + Encorafenib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Binimetinib",
+                "amount": 37647.79,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "Binimetinib + Encorafenib"
+              },
+              {
+                "name": "Encorafenib",
+                "amount": 81256.95,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "Binimetinib + Encorafenib"
+              }
+            ],
+            "amount": 118904.74
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Monotherapien mit Immuncheckpoint-Inhibitoren",
+            "amount": 67771.78
+          },
+          {
+            "name": "Cemiplimab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "amount": 71009.05
+          },
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "amount": 90059.96
+          },
+          {
+            "name": "Dabrafenib + Trametinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Dabrafenib",
+                "amount": 70934.34,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "Dabrafenib + Trametinib"
+              },
+              {
+                "name": "Trametinib",
+                "amount": 53117.84,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "Dabrafenib + Trametinib"
+              }
+            ],
+            "amount": 124052.18
+          },
+          {
+            "name": "Nivolumab + Ipilimumab + Cisplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "context_de": "Nivolumab + Ipilimumab + 2 Zyklen platinbasierte Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)2 Nivolumab + Ipilimumab + Cisplatin + Pemetrexed",
+            "components": [
+              {
+                "name": "Nivolumab",
+                "amount": 76219.31,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)2"
+              },
+              {
+                "name": "Ipilimumab",
+                "amount": 57271.75,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)2"
+              },
+              {
+                "name": "Cisplatin",
+                "amount": 231.86,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)2"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 2140.4,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)2"
+              }
+            ],
+            "eligibility_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 135863.32
+          },
+          {
+            "name": "Nivolumab + Ipilimumab + Carboplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Nivolumab",
+                "amount": 76219.31,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)2"
+              },
+              {
+                "name": "Ipilimumab",
+                "amount": 57271.75,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)2"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 1003.02,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)2"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 2140.4,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      7
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)2"
+              }
+            ],
+            "eligibility_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 136634.48
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin",
+            "low": 92961.54,
+            "high": 95877.32,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "condition": "Bevacizumab 7.5 mg/kg",
+            "value_de": "Kombination mit 7,5 mg/kg Bevacizumab: 92 961,54 € - 95 877,32 € (4 - 6 Induktionszyklen) oder Kombination mit 15 mg/kg Bevacizumab: 111 821,05 € - 114 736,83 € (4 - 6 Induktionszyklen)",
+            "context_de": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1) Induktionstherapie (4 – 6 Zyklen) Erhaltungstherapie",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "low": 15579.72,
+                "high": 23369.58,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Bevacizumab (7,5 mg/kg oder 15,5 mg/kg)",
+                "low": 4450.16,
+                "high": 6675.24,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "condition": "Bevacizumab 7.5 mg/kg",
+                "value_de": "4 450,16 € - 6 675,24 € oder 8 785,68 € - 13 178,52 €",
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Paclitaxel",
+                "low": 3825.52,
+                "high": 5738.28,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Carboplatin",
+                "low": 2006.04,
+                "high": 3009.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Erhaltungstherapie",
+                "low": 44402.2,
+                "high": 52192.06,
+                "value_de": "44 402,20 - 52 192,06 €"
+              },
+              {
+                "name": "Bevacizumab (7,5 mg/kg oder 15,5 mg/kg)",
+                "low": 12682.96,
+                "high": 14908.04,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "condition": "Bevacizumab 7.5 mg/kg",
+                "value_de": "12 682,96 € - 14 908,04 € oder 25 039,19 € -29 432,03 €",
+                "context_de": "Erhaltungstherapie"
+              }
+            ],
+            "eligibility_de": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin",
+            "low": 111821.05,
+            "high": 114736.83,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "condition": "Bevacizumab 15 mg/kg",
+            "value_de": "Kombination mit 7,5 mg/kg Bevacizumab: 92 961,54 € - 95 877,32 € (4 - 6 Induktionszyklen) oder Kombination mit 15 mg/kg Bevacizumab: 111 821,05 € - 114 736,83 € (4 - 6 Induktionszyklen)",
+            "context_de": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1) Induktionstherapie (4 – 6 Zyklen) Erhaltungstherapie",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "low": 15579.72,
+                "high": 23369.58,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Bevacizumab (7,5 mg/kg oder 15,5 mg/kg)",
+                "low": 8785.68,
+                "high": 13178.52,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "condition": "Bevacizumab 15.5 mg/kg",
+                "value_de": "4 450,16 € - 6 675,24 € oder 8 785,68 € - 13 178,52 €",
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Paclitaxel",
+                "low": 3825.52,
+                "high": 5738.28,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Carboplatin",
+                "low": 2006.04,
+                "high": 3009.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Atezolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Erhaltungstherapie",
+                "low": 44402.2,
+                "high": 52192.06,
+                "value_de": "44 402,20 - 52 192,06 €"
+              },
+              {
+                "name": "Bevacizumab (7,5 mg/kg oder 15,5 mg/kg)",
+                "low": 25039.19,
+                "high": 29432.03,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "condition": "Bevacizumab 15.5 mg/kg",
+                "value_de": "12 682,96 € - 14 908,04 € oder 25 039,19 € -29 432,03 €",
+                "context_de": "Erhaltungstherapie"
+              }
+            ],
+            "note": "The G-BA labels the higher-dose bevacizumab components 15.5 mg/kg and the corresponding total 15 mg/kg. Both labels are preserved.",
+            "eligibility_de": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Carboplatin + nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Atezolizumab + Carboplatin + nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1) Induktionstherapie Erhaltungstherapie",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "low": 15579.72,
+                "high": 23369.58,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie",
+                "low": 2006.04,
+                "high": 3009.06,
+                "value_de": "2 006,04 € - 3 009,06"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "low": 9786.0,
+                "high": 14679.0,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie"
+              },
+              {
+                "name": "Atezolizumab",
+                "low": 44402.2,
+                "high": 52192.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "Erhaltungstherapie"
+              }
+            ],
+            "eligibility_de": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "low": 79563.82,
+            "high": 85459.84
+          },
+          {
+            "name": "Pembrolizumab + Pemetrexed + Carboplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab + Pemetrexed + platinhaltige Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) Pembrolizumab + Pemetrexed + Carboplatin",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "amount": 90059.96,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 18621.48,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 8726.27,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              }
+            ],
+            "eligibility_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 117407.71
+          },
+          {
+            "name": "Pembrolizumab + Pemetrexed + Cisplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "amount": 90059.96,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 18621.48,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Cisplatin",
+                "amount": 2017.18,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              }
+            ],
+            "eligibility_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 110698.62
+          },
+          {
+            "name": "Cemiplimab + Carboplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) + Carboplatin + Pemetrexed",
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "amount": 71009.05,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 8726.27,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Pemetrexed"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 18621.48,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Pemetrexed"
+              }
+            ],
+            "eligibility_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 98356.8
+          },
+          {
+            "name": "Cemiplimab + Cisplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "context_de": "+ Cisplatin + Pemetrexed",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "amount": 2017.18,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Pemetrexed"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 18621.48,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Pemetrexed"
+              }
+            ],
+            "eligibility_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 91647.71
+          },
+          {
+            "name": "Cemiplimab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "context_de": "+ Carboplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 8726.27,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Paclitaxel"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 18953.12,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Paclitaxel"
+              }
+            ],
+            "eligibility_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 98688.44
+          },
+          {
+            "name": "Cemiplimab + Cisplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "context_de": "+ Cisplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "amount": 2286.18,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Paclitaxel"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 18953.12,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Paclitaxel"
+              }
+            ],
+            "eligibility_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 92248.35
+          },
+          {
+            "name": "Durvalumab + Tremelimumab; Induktionsphase",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "context_de": "Durvalumab in Kombination mit Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "amount": 23837.76,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Tremelimumab",
+                "amount": 20157.84,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              }
+            ],
+            "phase": "Antibody induction",
+            "eligibility_de": "Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 43995.6
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + Carboplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "+ Carboplatin + Pemetrexed (Induktionsphase)",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 2006.04,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Pemetrexed (Induktionsphase)"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 4280.8,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Pemetrexed (Induktionsphase)"
+              }
+            ],
+            "phase": "Combination induction",
+            "eligibility_de": "Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 50282.44
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + Cisplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "+ Cisplatin + Pemetrexed (Induktionsphase)",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "amount": 463.72,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Pemetrexed (Induktionsphase)"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 4280.8,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Pemetrexed (Induktionsphase)"
+              }
+            ],
+            "phase": "Combination induction",
+            "eligibility_de": "Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 48740.12
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + Carboplatin +nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "+ Carboplatin + nab-Paclitaxel (Induktionsphase)",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 2006.04,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + nab-Paclitaxel (Induktionsphase)"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "amount": 9786.0,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + nab-Paclitaxel (Induktionsphase)"
+              }
+            ],
+            "phase": "Combination induction",
+            "eligibility_de": "Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 53781.6
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + Pemetrexed; Erhaltungsphase",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Antikörper-Erhaltungstherapie inklusive histologiebasierter Erhaltungstherapie mit Pemetrexed",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "amount": 59594.4,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Antikörper-Erhaltungstherapie inklusive histologiebasierter Erhaltungstherapie mit Pemetrexed"
+              },
+              {
+                "name": "Einmalgabe Tremelimumab",
+                "amount": 5039.46,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Antikörper-Erhaltungstherapie inklusive histologiebasierter Erhaltungstherapie mit Pemetrexed"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 10702.0,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "context_de": "Antikörper-Erhaltungstherapie inklusive histologiebasierter Erhaltungstherapie mit Pemetrexed"
+              }
+            ],
+            "phase": "Maintenance",
+            "eligibility_de": "Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "amount": 75335.86
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded. In the nivolumab plus ipilimumab doublet with platinum chemotherapy, the G-BA omits paclitaxel because its indication is squamous disease and BRAF V600E tumours are predominantly adenocarcinomas.",
+      "group_id": "DE-GBA-2024-10-01-D-1113-01"
+    },
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2025-03-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Binimetinib + Encorafenib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Binimetinib",
+                "amount": 37647.79,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "Binimetinib + Encorafenib"
+              },
+              {
+                "name": "Encorafenib",
+                "amount": 81256.95,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "Binimetinib + Encorafenib"
+              }
+            ],
+            "amount": 118904.74
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Atezolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "context_de": "Monotherapie mit Immuncheckpoint-Inhibitoren",
+            "eligibility_de": "Atezolizumab als Monotherapie (nur für Patientinnen und Patienten mit einer PD-L1- Expression ≥ 10 % bei tumorinfiltrierenden Immunzellen)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 67771.78
+          },
+          {
+            "name": "Dabrafenib + Trametinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Dabrafenib",
+                "amount": 70934.34,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "Dabrafenib + Trametinib"
+              },
+              {
+                "name": "Trametinib",
+                "amount": 53117.84,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "Dabrafenib + Trametinib"
+              }
+            ],
+            "amount": 124052.18
+          },
+          {
+            "name": "Nivolumab + Ipilimumab + Cisplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15,
+                  16
+                ]
+              }
+            ],
+            "context_de": "Nivolumab + Ipilimumab + 2 Zyklen platinbasierte Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) 2 Nivolumab + Ipilimumab + Cisplatin + Pemetrexed",
+            "components": [
+              {
+                "name": "Nivolumab",
+                "amount": 76219.31,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1) 2"
+              },
+              {
+                "name": "Ipilimumab",
+                "amount": 57271.75,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1) 2"
+              },
+              {
+                "name": "Cisplatin",
+                "amount": 231.86,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1) 2"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 2140.4,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1) 2"
+              }
+            ],
+            "eligibility_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 135863.32
+          },
+          {
+            "name": "Nivolumab + Ipilimumab + Carboplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Nivolumab",
+                "amount": 76219.31,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1) 2"
+              },
+              {
+                "name": "Ipilimumab",
+                "amount": 57271.75,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1) 2"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 1003.02,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1) 2"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 2140.4,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1) 2"
+              }
+            ],
+            "eligibility_de": "Nivolumab in Kombination mit Ipilimumab und 2 Zyklen platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 136634.48
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin",
+            "low": 92961.54,
+            "high": 95877.32,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "condition": "Bevacizumab 7.5 mg/kg",
+            "value_de": "Kombination mit 7,5 mg/kg Bevacizumab: 92 961,54 € - 95 877,32 € (4 - 6 Induktionszyklen) oder Kombination mit 15 mg/kg Bevacizumab: 111 821,05 € - 114 736,83 € (4 - 6 Induktionszyklen)",
+            "context_de": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1) Induktionstherapie (4 – 6 Zyklen) Erhaltungstherapie",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "low": 15579.72,
+                "high": 23369.58,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Bevacizumab (7,5 mg/kg oder 15,5 mg/kg)",
+                "low": 4450.16,
+                "high": 6675.24,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "condition": "Bevacizumab 7.5 mg/kg",
+                "value_de": "4 450,16 € - 6 675,24 € oder 8 785,68 € - 13 178,52 €",
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Paclitaxel",
+                "low": 3825.52,
+                "high": 5738.28,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Carboplatin",
+                "low": 2006.04,
+                "high": 3009.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Atezolizumab",
+                "low": 44402.2,
+                "high": 52192.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "context_de": "Erhaltungstherapie"
+              },
+              {
+                "name": "Bevacizumab (7,5 mg/kg oder 15,5 mg/kg)",
+                "low": 12682.96,
+                "high": 14908.04,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "condition": "Bevacizumab 7.5 mg/kg",
+                "value_de": "12 682,96 € - 14 908,04 € oder 25 039,19 € - 29 432,03 €",
+                "context_de": "Erhaltungstherapie"
+              }
+            ],
+            "eligibility_de": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin",
+            "low": 111821.05,
+            "high": 114736.83,
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "condition": "Bevacizumab 15 mg/kg",
+            "value_de": "Kombination mit 7,5 mg/kg Bevacizumab: 92 961,54 € - 95 877,32 € (4 - 6 Induktionszyklen) oder Kombination mit 15 mg/kg Bevacizumab: 111 821,05 € - 114 736,83 € (4 - 6 Induktionszyklen)",
+            "context_de": "Atezolizumab + Bevacizumab + Paclitaxel + Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1) Induktionstherapie (4 – 6 Zyklen) Erhaltungstherapie",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "low": 15579.72,
+                "high": 23369.58,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Bevacizumab (7,5 mg/kg oder 15,5 mg/kg)",
+                "low": 8785.68,
+                "high": 13178.52,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "condition": "Bevacizumab 15.5 mg/kg",
+                "value_de": "4 450,16 € - 6 675,24 € oder 8 785,68 € - 13 178,52 €",
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Paclitaxel",
+                "low": 3825.52,
+                "high": 5738.28,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Carboplatin",
+                "low": 2006.04,
+                "high": 3009.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie (4 – 6 Zyklen)"
+              },
+              {
+                "name": "Atezolizumab",
+                "low": 44402.2,
+                "high": 52192.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "context_de": "Erhaltungstherapie"
+              },
+              {
+                "name": "Bevacizumab (7,5 mg/kg oder 15,5 mg/kg)",
+                "low": 25039.19,
+                "high": 29432.03,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "condition": "Bevacizumab 15.5 mg/kg",
+                "value_de": "12 682,96 € - 14 908,04 € oder 25 039,19 € - 29 432,03 €",
+                "context_de": "Erhaltungstherapie"
+              }
+            ],
+            "note": "The G-BA labels the higher-dose bevacizumab components 15.5 mg/kg and the corresponding total 15 mg/kg. Both labels are preserved.",
+            "eligibility_de": "Atezolizumab in Kombination mit Bevacizumab, Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Atezolizumab + Carboplatin + nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "context_de": "Atezolizumab + Carboplatin + nab-Paclitaxel (nur für Patientinnen und Patienten mit ECOG PS 0-1) Induktionstherapie Erhaltungstherapie",
+            "components": [
+              {
+                "name": "Atezolizumab",
+                "low": 15579.72,
+                "high": 23369.58,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie",
+                "low": 2006.04,
+                "high": 3009.06,
+                "value_de": "2 006,04 € - 3 009,06"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "low": 9786.0,
+                "high": 14679.0,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "context_de": "Induktionstherapie"
+              },
+              {
+                "name": "Atezolizumab",
+                "low": 44402.2,
+                "high": 52192.06,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "context_de": "Erhaltungstherapie"
+              }
+            ],
+            "eligibility_de": "Atezolizumab in Kombination mit nab-Paclitaxel und Carboplatin (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "low": 79563.82,
+            "high": 85459.84
+          },
+          {
+            "name": "Pembrolizumab + Pemetrexed + Carboplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab + Pemetrexed + platinhaltige Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) Pembrolizumab + Pemetrexed + Carboplatin",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "amount": 90059.96,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab + Pemetrexed + platinhaltige Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 18621.48,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab + Pemetrexed + platinhaltige Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 8726.27,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab + Pemetrexed + platinhaltige Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              }
+            ],
+            "eligibility_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 117407.71
+          },
+          {
+            "name": "Pembrolizumab + Pemetrexed + Cisplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "amount": 90059.96,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab + Pemetrexed + platinhaltige Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 18621.48,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab + Pemetrexed + platinhaltige Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Cisplatin",
+                "amount": 2017.18,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "Pembrolizumab + Pemetrexed + platinhaltige Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              }
+            ],
+            "eligibility_de": "Pembrolizumab in Kombination mit Pemetrexed und platinhaltiger Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 110698.62
+          },
+          {
+            "name": "Cemiplimab + Carboplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ],
+            "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1) + Carboplatin + Pemetrexed",
+            "components": [
+              {
+                "name": "Cemiplimab",
+                "amount": 71009.05,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 8726.27,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Pemetrexed"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 18621.48,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Pemetrexed"
+              }
+            ],
+            "eligibility_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 98356.8
+          },
+          {
+            "name": "Cemiplimab + Cisplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ],
+            "context_de": "+ Cisplatin + Pemetrexed",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "amount": 2017.18,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Pemetrexed"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 18621.48,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Pemetrexed"
+              }
+            ],
+            "eligibility_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 91647.71
+          },
+          {
+            "name": "Cemiplimab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ],
+            "context_de": "+ Carboplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 8726.27,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Paclitaxel"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 18953.12,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Paclitaxel"
+              }
+            ],
+            "eligibility_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 98688.44
+          },
+          {
+            "name": "Cemiplimab + Cisplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17,
+                  18
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Cisplatin",
+                "amount": 2286.18,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Paclitaxel"
+              },
+              {
+                "name": "Paclitaxel",
+                "amount": 18953.12,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      17
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Paclitaxel"
+              }
+            ],
+            "eligibility_de": "Cemiplimab in Kombination mit platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 92248.35
+          },
+          {
+            "name": "Durvalumab + Tremelimumab; Induktionsphase",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ],
+            "context_de": "(Cemiplimab + Cisplatin + Paclitaxel) Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "amount": 23837.76,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              },
+              {
+                "name": "Tremelimumab",
+                "amount": 20157.84,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "context_de": "(nur für Patientinnen und Patienten mit ECOG PS 0-1)"
+              }
+            ],
+            "phase": "Antibody induction",
+            "eligibility_de": "Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 43995.6
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + Carboplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ],
+            "context_de": "+ Carboplatin + Pemetrexed (Induktionsphase)",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 2006.04,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Pemetrexed (Induktionsphase)"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 4280.8,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + Pemetrexed (Induktionsphase)"
+              }
+            ],
+            "phase": "Combination induction",
+            "eligibility_de": "Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 50282.44
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + Cisplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ],
+            "context_de": "+ Cisplatin + Pemetrexed (Induktionsphase)",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "amount": 463.72,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Pemetrexed (Induktionsphase)"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 4280.8,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "context_de": "+ Cisplatin + Pemetrexed (Induktionsphase)"
+              }
+            ],
+            "phase": "Combination induction",
+            "eligibility_de": "Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 48740.12
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + Carboplatin +nab-Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ],
+            "context_de": "+ Carboplatin + nab-Paclitaxel (Induktionsphase)",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "amount": 2006.04,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + nab-Paclitaxel (Induktionsphase)"
+              },
+              {
+                "name": "nab-Paclitaxel",
+                "amount": 9786.0,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "context_de": "+ Carboplatin + nab-Paclitaxel (Induktionsphase)"
+              }
+            ],
+            "phase": "Combination induction",
+            "eligibility_de": "Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 53781.6
+          },
+          {
+            "name": "Durvalumab + Tremelimumab + Pemetrexed; Erhaltungsphase",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ],
+            "context_de": "Antikörper-Erhaltungstherapie inklusive histologiebasierter Erhaltungstherapie mit Pemetrexed",
+            "components": [
+              {
+                "name": "Durvalumab",
+                "amount": 59594.4,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "context_de": "Antikörper-Erhaltungstherapie inklusive histologiebasierter Erhaltungstherapie mit Pemetrexed"
+              },
+              {
+                "name": "Einmalgabe Tremelimumab",
+                "amount": 5039.46,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "context_de": "Antikörper-Erhaltungstherapie inklusive histologiebasierter Erhaltungstherapie mit Pemetrexed"
+              },
+              {
+                "name": "Pemetrexed",
+                "amount": 10702.0,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      18
+                    ]
+                  }
+                ],
+                "context_de": "Antikörper-Erhaltungstherapie inklusive histologiebasierter Erhaltungstherapie mit Pemetrexed"
+              }
+            ],
+            "phase": "Maintenance",
+            "eligibility_de": "Durvalumab in Kombination Tremelimumab und platinbasierter Chemotherapie (nur für Patientinnen und Patienten mit ECOG PS 0-1)",
+            "eligibility_references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ],
+            "amount": 75335.86
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            15,
+            16,
+            17,
+            18
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2024-10-01-D-1113-02"
+    },
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2025-03-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Binimetinib + Encorafenib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  23
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Binimetinib",
+                "amount": 37647.79,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      23
+                    ]
+                  }
+                ],
+                "context_de": "Binimetinib + Encorafenib"
+              },
+              {
+                "name": "Encorafenib",
+                "amount": 81256.95,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      23
+                    ]
+                  }
+                ],
+                "context_de": "Binimetinib + Encorafenib"
+              }
+            ],
+            "amount": 118904.74
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Dabrafenib + Trametinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  23
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Dabrafenib",
+                "amount": 70934.34,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      23
+                    ]
+                  }
+                ],
+                "context_de": "Dabrafenib + Trametinib"
+              },
+              {
+                "name": "Trametinib",
+                "amount": 53117.84,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      23
+                    ]
+                  }
+                ],
+                "context_de": "Dabrafenib + Trametinib"
+              }
+            ],
+            "amount": 124052.18
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            23
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2024-10-01-D-1113-03"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2024-10-01-D-1113-R01"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1135/",
+      "sha256": "5ac8dc161442e0cc1b661b19fa3388a484dab38feaf1a589f21f2885851697ac"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7118/2025-03-20_AM-RL-XII-XIIa_Binimetinib_D-1113_BAnz.pdf",
+      "sha256": "680488b460bab7360934983461eb50929ca87ac1508c2fcbf76110af182e565c",
+      "pages": 26
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11315/2025-03-20_AM-RL-XII-XIIa_Binimetinib_D-1113_TrG.pdf",
+      "sha256": "b8dde5b13eeeca74fd1471579c7576f888329693a16af67e17ada10b7a9ac26e",
+      "pages": 40
+    },
+    "publication": {
+      "url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3750471/1?col=81522199720002711",
+      "sha256": "4e7230ed5c4832d6aeefe76794b139537da9755d77819968c26d3187f566dec8",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

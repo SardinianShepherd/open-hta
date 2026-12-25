@@ -1,0 +1,804 @@
+{
+  "record_id": "DE-GBA-2025-01-01-D-1125",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Tevimbra",
+    "indication": "Adults with unresectable locally advanced or metastatic oesophageal squamous cell carcinoma after platinum-based chemotherapy.",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 1
+  },
+  "product": {
+    "active_substance": "Tislelizumab",
+    "metadata_source": "procedure",
+    "brand": "Tevimbra",
+    "active_substance_de": "Tislelizumab",
+    "company": "BeiGene Germany GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Plattenepithelkarzinom des Ösophagus (Oesophageal squamous cell carcinoma, OSCC) Tevimbra als Monotherapie wird angewendet zur Behandlung des nicht resezierbaren, lokal fortgeschrittenen oder metastasierten OSCC nach vorheriger platinbasierter Chemotherapie bei erwachsenen Patienten.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2023-09-15",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Oesophageal squamous cell carcinoma",
+    "regimen": "Tislelizumab monotherapy",
+    "biomarker": null,
+    "stage": "Unresectable, locally advanced or metastatic",
+    "prior_therapy_condition": "Previous platinum-based chemotherapy",
+    "population": "Adults with unresectable locally advanced or metastatic oesophageal squamous cell carcinoma after platinum-based chemotherapy."
+  },
+  "assessment": {
+    "scope": "initial_assessment",
+    "scope_label": "Initial assessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-01-01-D-1125",
+    "procedure_start": "2025-01-01",
+    "decision_date": "2025-06-18",
+    "decision_url": "https://www.g-ba.de/beschluesse/7259/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit ruling for the population in scope.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults with unresectable locally advanced or metastatic oesophageal squamous cell carcinoma after platinum-based chemotherapy.",
+    "group_ids": [
+      "DE-GBA-2025-01-01-D-1125-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2025-01-01-D-1125-01",
+      "label": "a",
+      "population": "Adults with unresectable locally advanced or metastatic oesophageal squamous cell carcinoma after platinum-based chemotherapy.",
+      "population_de": "Erwachsene mit einem nicht resezierbaren, lokal fortgeschrittenen oder metastasierten Plattenepithelkarzinom des Ösophagus nach vorheriger platinbasierter Chemotherapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 330,
+        "high": 540,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Nivolumab",
+          "name_de": "Nivolumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "RATIONALE-302"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA excluded RATIONALE 302 because the control was physician-selected chemotherapy.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Nivolumab"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of tislelizumab monotherapy over nivolumab. RATIONALE 302 compared tislelizumab with chemotherapy and supplied no usable evidence against nivolumab.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The control options did not include nivolumab."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Second-line treatment",
+            "text": "Guidelines recommended checkpoint inhibition after fluoropyrimidine and platinum chemotherapy for patients who had not received immunotherapy. Nivolumab was the only other approved checkpoint inhibitor in this setting.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Trial control and applicability",
+            "text": "Prior platinum treatment was documented for 498 of 512 participants. The control options were docetaxel, paclitaxel and irinotecan. The study could therefore inform none of the four outcome categories for the comparison with nivolumab.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "- Nivolumab",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The G-BA excluded RATIONALE 302 because the control was physician-selected chemotherapy.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "RATIONALE-302",
+      "role": "The G-BA excluded RATIONALE 302 because the control was physician-selected chemotherapy.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "Unresectable locally advanced or metastatic oesophageal squamous cell carcinoma after first-line systemic therapy, ECOG performance status 0–1. Prior platinum therapy in 498/512 (97.3%).",
+        "eligibility": "Unresectable locally advanced or metastatic oesophageal squamous cell carcinoma after first-line systemic therapy, ECOG performance status 0–1. Prior platinum therapy in 498/512 (97.3%).",
+        "interventions": [
+          "Tislelizumab"
+        ],
+        "trial_control_arms": [
+          "Physician choice of docetaxel, paclitaxel or irinotecan"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Methods and results"
+          }
+        ],
+        "timing": "132 centres in Europe, Asia and North America, 2018 to 2022.",
+        "randomised_n": 512,
+        "allocation": "1:1"
+      },
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462531/",
+        "doi": "10.1200/jco.21.01926",
+        "extraction_basis": "Main article and abstract",
+        "pmid": "35442766",
+        "registry": "https://clinicaltrials.gov/study/NCT03430843"
+      },
+      "primary_endpoints": [
+        "Overall survival"
+      ],
+      "secondary_endpoints": [
+        "Morbidity",
+        "Health-related quality of life",
+        "Adverse events"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Median overall survival and deaths at final analysis",
+              "intervention": "Tislelizumab",
+              "comparator": "Paclitaxel, docetaxel or irinotecan",
+              "population": "Intention-to-treat population with previously treated esophageal squamous cell carcinoma",
+              "locator": "Results, Figure 2",
+              "data": {
+                "intervention": {
+                  "n": 256,
+                  "events": 197,
+                  "percent": 77.0,
+                  "unit": "months",
+                  "median": 8.6,
+                  "median_ci95": [
+                    7.5,
+                    10.4
+                  ]
+                },
+                "comparator": {
+                  "n": 256,
+                  "events": 213,
+                  "percent": 83.2,
+                  "unit": "months",
+                  "median": 6.3,
+                  "median_ci95": [
+                    5.3,
+                    7
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.7,
+                  "ci95": [
+                    0.57,
+                    0.85
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0001,
+                  "p_sidedness": "one-sided"
+                }
+              },
+              "id": "PUB-82-82-01",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462531/",
+              "status": "reported",
+              "data_cutoff": "2020-12-01",
+              "cutoff_note": null
+            },
+            {
+              "role": "key secondary",
+              "measurement": "Median overall survival at final analysis",
+              "intervention": "Tislelizumab",
+              "comparator": "Paclitaxel, docetaxel or irinotecan",
+              "population": "Prespecified PD-L1 tumor area positivity ≥10% (157 patients)",
+              "locator": "Results, Figure 2",
+              "data": {
+                "intervention": {
+                  "unit": "months",
+                  "median": 10.3,
+                  "median_ci95": [
+                    8.5,
+                    16.1
+                  ]
+                },
+                "comparator": {
+                  "unit": "months",
+                  "median": 6.8,
+                  "median_ci95": [
+                    4.1,
+                    8.3
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.54,
+                  "ci95": [
+                    0.36,
+                    0.79
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0006,
+                  "p_sidedness": "one-sided"
+                }
+              },
+              "id": "PUB-82-82-02",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462531/",
+              "status": "reported",
+              "data_cutoff": "2020-12-01",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Investigator-assessed progression or death",
+              "intervention": "Tislelizumab",
+              "comparator": "Paclitaxel, docetaxel or irinotecan",
+              "population": "Intention-to-treat population with previously treated esophageal squamous cell carcinoma",
+              "locator": "Results, Figure 4",
+              "data": {
+                "intervention": {
+                  "n": 256,
+                  "events": 223,
+                  "percent": 87.1,
+                  "unit": "months",
+                  "median": 1.6,
+                  "median_ci95": [
+                    1.4,
+                    2.7
+                  ]
+                },
+                "comparator": {
+                  "n": 256,
+                  "events": 180,
+                  "percent": 70.3,
+                  "unit": "months",
+                  "median": 2.1,
+                  "median_ci95": [
+                    1.5,
+                    2.7
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.83,
+                  "ci95": [
+                    0.67,
+                    1.01
+                  ]
+                }
+              },
+              "id": "PUB-82-82-03",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462531/",
+              "status": "reported",
+              "data_cutoff": "2020-12-01",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Investigator-assessed response per RECIST 1.1",
+              "intervention": "Tislelizumab",
+              "comparator": "Paclitaxel, docetaxel or irinotecan",
+              "population": "Intention-to-treat population with previously treated esophageal squamous cell carcinoma",
+              "locator": "Results, Table 2",
+              "data": {
+                "intervention": {
+                  "n": 256,
+                  "events": 52,
+                  "percent": 20.3,
+                  "ci95": [
+                    15.6,
+                    25.8
+                  ]
+                },
+                "comparator": {
+                  "n": 256,
+                  "events": 25,
+                  "percent": 9.8,
+                  "ci95": [
+                    6.4,
+                    14.1
+                  ]
+                }
+              },
+              "id": "PUB-82-82-04",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462531/",
+              "status": "reported",
+              "data_cutoff": "2020-12-01",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "DOR",
+          "label": "Duration of response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Duration of investigator-assessed response",
+              "intervention": "Tislelizumab",
+              "comparator": "Paclitaxel, docetaxel or irinotecan",
+              "population": "Responders",
+              "locator": "Results, Table 2",
+              "data": {
+                "intervention": {
+                  "n": 52,
+                  "unit": "months",
+                  "median": 7.1,
+                  "median_ci95": [
+                    4.1,
+                    11.3
+                  ]
+                },
+                "comparator": {
+                  "n": 25,
+                  "unit": "months",
+                  "median": 4,
+                  "median_ci95": [
+                    2.1,
+                    8.2
+                  ]
+                }
+              },
+              "id": "PUB-82-82-05",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462531/",
+              "status": "reported",
+              "data_cutoff": "2020-12-01",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Treatment-related adverse events",
+              "intervention": "Tislelizumab",
+              "comparator": "Paclitaxel, docetaxel or irinotecan",
+              "population": "Treated population",
+              "locator": "Results, safety and Table 3",
+              "data": {
+                "intervention": {
+                  "n": 255,
+                  "percent": 73.3
+                },
+                "comparator": {
+                  "n": 240,
+                  "percent": 93.8
+                }
+              },
+              "id": "PUB-82-82-06",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462531/",
+              "status": "reported",
+              "data_cutoff": "2020-12-01",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Serious treatment-related adverse events",
+              "intervention": "Tislelizumab",
+              "comparator": "Paclitaxel, docetaxel or irinotecan",
+              "population": "Treated population",
+              "locator": "Results, safety and Table 3",
+              "data": {
+                "intervention": {
+                  "n": 255,
+                  "percent": 14.1
+                },
+                "comparator": {
+                  "n": 240,
+                  "percent": 19.6
+                }
+              },
+              "id": "PUB-82-82-07",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462531/",
+              "status": "reported",
+              "data_cutoff": "2020-12-01",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade ≥3 treatment-related adverse events",
+              "intervention": "Tislelizumab",
+              "comparator": "Paclitaxel, docetaxel or irinotecan",
+              "population": "Treated population",
+              "locator": "Results, safety and Table 3",
+              "data": {
+                "intervention": {
+                  "n": 255,
+                  "percent": 18.8
+                },
+                "comparator": {
+                  "n": 240,
+                  "percent": 55.8
+                }
+              },
+              "id": "PUB-82-82-08",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462531/",
+              "status": "reported",
+              "data_cutoff": "2020-12-01",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Discontinuation due to treatment-related adverse events",
+              "intervention": "Tislelizumab",
+              "comparator": "Paclitaxel, docetaxel or irinotecan",
+              "population": "Treated population",
+              "locator": "Results, safety and Table 3",
+              "data": {
+                "intervention": {
+                  "n": 255,
+                  "percent": 6.7
+                },
+                "comparator": {
+                  "n": 240,
+                  "percent": 13.8
+                }
+              },
+              "id": "PUB-82-82-09",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462531/",
+              "status": "reported",
+              "data_cutoff": "2020-12-01",
+              "cutoff_note": null
+            }
+          ]
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Deaths attributed to treatment-related adverse events",
+              "intervention": "Tislelizumab",
+              "comparator": "Paclitaxel, docetaxel or irinotecan",
+              "population": "Treated population",
+              "locator": "Results, safety",
+              "data": {
+                "intervention": {
+                  "n": 255,
+                  "events": 5,
+                  "percent": 2
+                },
+                "comparator": {
+                  "n": 240,
+                  "events": 7,
+                  "percent": 2.9
+                }
+              },
+              "id": "PUB-82-82-10",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462531/",
+              "status": "reported",
+              "data_cutoff": "2020-12-01",
+              "cutoff_note": null
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03430843",
+      "group_ids": [
+        "DE-GBA-2025-01-01-D-1125-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-06-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Tislelizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "amount": 75142.25
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Nivolumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "low": 75571.6,
+            "high": 75862.26
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2025-01-01-D-1125-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2025-01-01-D-1125-R01"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1115/",
+      "sha256": "72985051bcd9933c2f5a2eff5c9b94e650c5ecefa4ac73127f9fb7cdc8ea62dc"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7259/2025-06-18_AM-RL-XII_Tislelizumab_D-1125_BAnz.pdf",
+      "sha256": "f4b7f6ffab260eda27dbd7b6e8a4da4d09ce3db3cc89f6909849da538fa2a701",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11573/2025-06-18_AM-RL-XII_Tislelizumab_D-1125_TrG.pdf",
+      "sha256": "f6fa211871a9a34ff8ea4c2ec0657f449e67bcbf08499c0959212e04966718a4",
+      "pages": 16
+    },
+    "publication": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9462531/",
+      "sha256": "21d7dae73f10947b4f34d43cb9f2c707b7191fdd57cf46518b646312691b3ce2",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

@@ -1,0 +1,2835 @@
+{
+  "record_id": "DE-GBA-2025-05-15-D-1182",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Rinvoq",
+    "indication": "Adults with giant cell arteritis.",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Upadacitinib",
+    "metadata_source": "procedure",
+    "brand": "Rinvoq",
+    "active_substance_de": "Upadacitinib",
+    "company": "AbbVie Deutschland GmbH & Co. KG"
+  },
+  "indication": {
+    "approved_wording_de": "RINVOQ wird angewendet zur Behandlung der Riesenzellarteriitis bei erwachsenen Patienten.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2025-04-04",
+    "indication_extension_date": "2025-04-04",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Giant cell arteritis",
+    "regimen": "Upadacitinib",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "population": "Adults with giant cell arteritis."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-05-15-D-1182",
+    "procedure_start": "2025-05-15",
+    "decision_date": "2025-11-06",
+    "decision_url": "https://www.g-ba.de/beschluesse/7514/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Suitability of glucocorticoid treatment"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to suitability of glucocorticoid treatment.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults with giant cell arteritis.",
+    "group_ids": [
+      "DE-GBA-2025-05-15-D-1182-01",
+      "DE-GBA-2025-05-15-D-1182-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2025-05-15-D-1182-01",
+      "label": "a",
+      "population": "Adults with giant cell arteritis for whom glucocorticoid monotherapy is suitable.",
+      "population_de": "Erwachsene mit Riesenzellarteriitis, die für eine alleinige Therapie mit Glukokortikoiden in Frage kommen",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 2600,
+        "high": 3200,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "eine Therapie mit systemischen Glukokortikoiden",
+          "name_de": "eine Therapie mit systemischen Glukokortikoiden",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "SELECT-GCA"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA used the new-onset population from the 15 mg and placebo arms over 52 weeks.",
+      "hta_conclusion": {
+        "extent": "minor",
+        "certainty_grade": "hint",
+        "rating_de": "Anhaltspunkt für einen geringen Zusatznutzen",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Systemic glucocorticoids"
+      },
+      "decision_basis": "The G-BA found a hint of minor added benefit of upadacitinib over systemic glucocorticoids alone. SELECT-GCA showed a moderate improvement in sustained remission on low-dose steroids without relevant differences in mortality, quality of life or harms. Uncertainty about patient selection, imputation and dropout limited certainty.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_MORTALITY_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "There was no significant mortality difference.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "REMISSION",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_REMISSION_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited sustained symptom control at a steroid dose consistent with the guideline target and judged the effect moderate.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "REMISSION_PROTOCOL",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_REMISSION_PROTOCOL_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The primary definition permanently treated rescue therapy as failure even if patients subsequently achieved remission. This could disadvantage the control arm.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "STEROID_FREE",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_STEROID_FREE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA presented this result as supplementary because remission was assessed at only one time point.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "COMPLETE_REMISSION",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_COMPLETE_REMISSION_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "A JAK inhibitor may lower acute-phase proteins independently of symptomatic benefit. The G-BA rejected this potentially biased definition.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "FACIT_FATIGUE_IMP",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_FACIT_FATIGUE_IMP_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in the proportion reporting improvement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FACIT_FATIGUE_DET",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_FACIT_FATIGUE_DET_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in the proportion reporting deterioration.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS_IMP",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_EQ_5D_VAS_IMP_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in the proportion reporting improvement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS_DET",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_EQ_5D_VAS_DET_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in the proportion reporting deterioration.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PAIN_PGIC_IMP",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_PAIN_PGIC_IMP_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "No substantial improvement analysis used the required treatment policy and multiple imputation strategy.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "PAIN_PGIC_DET",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_PAIN_PGIC_DET_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in the proportion reporting deterioration.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SF36_PCS_IMP",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_SF36_PCS_IMP_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in the proportion reporting improvement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SF36_PCS_DET",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_SF36_PCS_DET_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in the proportion reporting deterioration.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SF36_MCS_IMP",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_SF36_MCS_IMP_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in the proportion reporting improvement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SF36_MCS_DET",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_SF36_MCS_DET_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in the proportion reporting deterioration.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Total event counts were presented without a comparative judgement.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_SAE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_SEVERE_AE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in severe adverse events (ctcae grade ≥3).",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_AE_STOP_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in treatment discontinuation due to adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "INFECTION",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_INFECTION_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in infections.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE_INFECTION",
+          "evidence_id": "SELECT-GCA",
+          "analysis_ids": [
+            "GBA_SELECT_GCA_SAE_INFECTION_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in serious infections.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "More patients remained symptom-free while taking at most 5 mg of glucocorticoids daily."
+        ],
+        "limitations": [
+          "Some participants had comorbidities increasing the risk of glucocorticoid toxicity.",
+          "Imputation and unequal discontinuation raised the risk of bias."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Sustained remission",
+            "text": "From weeks 36 to 52, 56.1% versus 36.8% remained free of signs and symptoms while taking at most 5 mg of glucocorticoids daily (RR 1.50, 95% CI 1.08 to 2.07). The G-BA valued sustained symptom control at a guideline target intended to reduce steroid toxicity. It judged the effect moderate.",
+            "endpoint_codes": [
+              "REMISSION"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Definitions of remission",
+            "text": "The original definition counted any rescue adjustment as failure and could miss later remission, particularly with glucocorticoids alone. Steroid-free remission at week 52 covered only one time point. Adding inflammatory markers could favour upadacitinib because JAK inhibition may affect those markers independently of symptomatic improvement.",
+            "endpoint_codes": [
+              "REMISSION_PROTOCOL",
+              "STEROID_FREE",
+              "COMPLETE_REMISSION"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Patient-reported outcomes",
+            "text": "No significant differences emerged in improvement or worsening of FACIT-Fatigue, EQ-5D VAS or SF-36 physical and mental scores. Substantial worsening of pain on PGIC also showed no significant difference. No suitable analysis assessed substantial pain improvement.",
+            "endpoint_codes": [
+              "FACIT_FATIGUE_IMP",
+              "FACIT_FATIGUE_DET",
+              "EQ_5D_VAS_IMP",
+              "EQ_5D_VAS_DET",
+              "PAIN_PGIC_IMP",
+              "PAIN_PGIC_DET",
+              "SF36_PCS_IMP",
+              "SF36_PCS_DET",
+              "SF36_MCS_IMP",
+              "SF36_MCS_DET"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  6,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "All-cause mortality",
+            "text": "Two participants died in each arm. The G-BA found no significant difference.",
+            "endpoint_codes": [
+              "MORTALITY"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "The G-BA found no significant difference in serious events, grade 3 or higher events, treatment discontinuations, infections or serious infections. Total adverse events were reported for context.",
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP",
+              "INFECTION",
+              "SAE_INFECTION"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Suitability for steroid monotherapy and missing data",
+            "text": "Comorbidities associated with glucocorticoid toxicity affected 29% versus 36%, raising doubts about eligibility for monotherapy. Despite low study-level bias, imputation increased uncertainty for morbidity and quality of life. High and unequal dropout increased bias for mortality and safety except adverse event discontinuations.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "REMISSION",
+              "STEROID_FREE",
+              "FACIT_FATIGUE_IMP",
+              "FACIT_FATIGUE_DET",
+              "EQ_5D_VAS_IMP",
+              "EQ_5D_VAS_DET",
+              "PAIN_PGIC_IMP",
+              "PAIN_PGIC_DET",
+              "SF36_PCS_IMP",
+              "SF36_PCS_DET",
+              "SF36_MCS_IMP",
+              "SF36_MCS_DET",
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP",
+              "INFECTION",
+              "SAE_INFECTION"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          5,
+          6
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "- eine Therapie mit systemischen Glukokortikoiden",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2025-05-15-D-1182-02",
+      "label": "b",
+      "population": "Adults with giant cell arteritis for whom glucocorticoid monotherapy is unsuitable.",
+      "population_de": "Erwachsene mit Riesenzellarteriitis, die für eine alleinige Glukokortikoid-Therapie nicht in Frage kommen",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 10500,
+        "high": 12700,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "eine Therapie mit systemischen Glukokortikoiden in Kombination mit Tocilizumab",
+          "name_de": "eine Therapie mit systemischen Glukokortikoiden in Kombination mit Tocilizumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "There was no eligible study for this population.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Systemic glucocorticoids plus tocilizumab"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of upadacitinib over systemic glucocorticoids with tocilizumab in adults unsuitable for glucocorticoids alone. No relevant comparison was submitted.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [
+          "No comparative results were available for any outcome category."
+        ],
+        "limitations": [
+          "No comparative results were available for any outcome category."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              11
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Treatment options when steroid monotherapy is unsuitable",
+            "text": "The G-BA required systemic glucocorticoids combined with tocilizumab. SELECT-GCA used a placebo and steroid control and provided no comparison against that regimen.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "- eine Therapie mit systemischen Glukokortikoiden in Kombination mit Tocilizumab",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "There was no eligible study for this population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              11
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "SELECT-GCA",
+      "role": "Pivotal study",
+      "design": {
+        "phase": "Not specified in the reasons",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "Adults with active new or relapsing giant cell arteritis",
+        "eligibility": "Clinically stable on at least 20 mg prednisone or prednisolone and eligible to taper. Specified infections, uncontrolled hypertension and recent cardiovascular events were exclusion criteria.",
+        "interventions": [
+          "Upadacitinib 15 mg plus glucocorticoids tapered by week 26"
+        ],
+        "trial_control_arms": [
+          "Placebo plus glucocorticoids tapered by week 52"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "randomised_n": 428,
+        "allocation": "209 received 15 mg upadacitinib and 112 received placebo. The 7.5 mg arm was outside the licence.",
+        "analysis_set": "148 vs 76 participants with new-onset disease. Relapsing patients could belong to the other population. The 52-week extension was excluded because selected participants could be randomised again.",
+        "protocol": "Open taper to 20 mg followed by blinded taper. Relapse or inability to taper prompted open-label rescue with at least 20 mg daily.",
+        "status": "Completed multicentre trial"
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/40174237/",
+        "doi": "10.1056/nejmoa2413449",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "40174237"
+      },
+      "primary_endpoints": [
+        "Protocol-defined sustained remission from weeks 12 to 52"
+      ],
+      "secondary_endpoints": [
+        "Morbidity",
+        "Health-related quality of life",
+        "Adverse events"
+      ],
+      "endpoints": [
+        {
+          "code": "MORTALITY",
+          "label": "All-cause mortality",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_MORTALITY_1",
+              "source": "decision",
+              "source_endpoint": "Gesamtmortalität",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 3, Gesamtmortalität",
+              "measurement": "Deaths through week 52 collected through adverse event reporting.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 2,
+                  "percent": 1.4
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 2,
+                  "percent": 2.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.51,
+                  "ci95": [
+                    0.07,
+                    3.57
+                  ],
+                  "p_value": 0.597,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Gesamtmortalität",
+          "definition": "Deaths through week 52 collected through adverse event reporting."
+        },
+        {
+          "code": "REMISSION",
+          "label": "Sustained remission",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "components": [
+                {
+                  "name": "Absence of signs and symptoms",
+                  "intervention_percent": 66.2,
+                  "comparator_percent": 51.3
+                },
+                {
+                  "name": "Daily glucocorticoids at most 5 mg",
+                  "intervention_percent": 62.2,
+                  "comparator_percent": 44.7
+                }
+              ],
+              "id": "GBA_SELECT_GCA_REMISSION_1",
+              "source": "decision",
+              "source_endpoint": "Anhaltende Remission",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Anhaltende Remission",
+              "measurement": "No signs or symptoms and glucocorticoids at most 5 mg daily throughout weeks 36 to 52. Treatment policy with non-responder and multiple imputation.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 83,
+                  "percent": 56.1
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 28,
+                  "percent": 36.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.5,
+                  "ci95": [
+                    1.08,
+                    2.07
+                  ],
+                  "p_value": 0.014,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Anhaltende Remission",
+          "definition": "No signs or symptoms and glucocorticoids at most 5 mg daily throughout weeks 36 to 52. Treatment policy with non-responder and multiple imputation."
+        },
+        {
+          "code": "REMISSION_PROTOCOL",
+          "label": "Protocol-defined sustained remission",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_REMISSION_PROTOCOL_1",
+              "source": "decision",
+              "source_endpoint": "Anhaltende Remission",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    7,
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Anhaltende Remission",
+              "measurement": "Absence of symptoms and adherence to the planned taper from weeks 12 to 52.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": null,
+              "gap_reason": "The primary definition permanently treated rescue therapy as failure even if patients subsequently achieved remission. This could disadvantage the control arm.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Anhaltende Remission",
+          "definition": "Absence of symptoms and adherence to the planned taper from weeks 12 to 52."
+        },
+        {
+          "code": "STEROID_FREE",
+          "label": "Steroid-free remission",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "components": [
+                {
+                  "name": "Absence of signs and symptoms",
+                  "intervention_percent": 79.7,
+                  "comparator_percent": 72.4
+                },
+                {
+                  "name": "No steroid use",
+                  "intervention_percent": 60.8,
+                  "comparator_percent": 39.5
+                }
+              ],
+              "id": "GBA_SELECT_GCA_STEROID_FREE_1",
+              "source": "decision",
+              "source_endpoint": "Steroidfreie Remission",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Steroidfreie Remission",
+              "measurement": "No signs or symptoms and no glucocorticoid use at week 52. Treatment policy with non-responder and multiple imputation.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 87,
+                  "percent": 58.8
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 28,
+                  "percent": 36.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.57,
+                  "ci95": [
+                    1.14,
+                    2.15
+                  ],
+                  "p_value": 0.006,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Steroidfreie Remission",
+          "definition": "No signs or symptoms and no glucocorticoid use at week 52. Treatment policy with non-responder and multiple imputation."
+        },
+        {
+          "code": "COMPLETE_REMISSION",
+          "label": "Complete sustained remission",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_COMPLETE_REMISSION_1",
+              "source": "reasons",
+              "source_endpoint": "Komplette anhaltende Remission",
+              "references": [
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "locator": "Written reasons p. 9, complete sustained remission",
+              "measurement": "Sustained remission additionally requiring normal C-reactive protein and erythrocyte sedimentation rate.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 2.32,
+                  "ci95": [
+                    1.43,
+                    3.75
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/40-268-12042/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_TrG.pdf#page=9"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Komplette anhaltende Remission",
+          "definition": "Sustained remission additionally requiring normal C-reactive protein and erythrocyte sedimentation rate."
+        },
+        {
+          "code": "FACIT_FATIGUE_IMP",
+          "label": "Fatigue (FACIT-Fatigue) improvement",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_FACIT_FATIGUE_IMP_1",
+              "source": "decision",
+              "source_endpoint": "Fatigue Verbesserung",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Fatigue Verbesserung",
+              "measurement": "Fatigue (FACIT-Fatigue) improvement at week 52 with threshold of 8 points on the 0–52 scale. Treatment policy including rescue therapy, with multiple imputation.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 25,
+                  "percent": 16.9
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 8,
+                  "percent": 10.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.66,
+                  "ci95": [
+                    0.67,
+                    4.14
+                  ],
+                  "p_value": 0.273,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Fatigue Verbesserung",
+          "definition": "Fatigue (FACIT-Fatigue) improvement at week 52 with threshold of 8 points on the 0–52 scale. Treatment policy including rescue therapy, with multiple imputation."
+        },
+        {
+          "code": "FACIT_FATIGUE_DET",
+          "label": "Fatigue (FACIT-Fatigue) deterioration",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_FACIT_FATIGUE_DET_1",
+              "source": "decision",
+              "source_endpoint": "Fatigue Verschlechterung",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Fatigue Verschlechterung",
+              "measurement": "Fatigue (FACIT-Fatigue) deterioration at week 52 with threshold of 8 points on the 0–52 scale. Treatment policy including rescue therapy, with multiple imputation.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 28,
+                  "percent": 18.9
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 15,
+                  "percent": 19.7
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.94,
+                  "ci95": [
+                    0.5,
+                    1.79
+                  ],
+                  "p_value": 0.861,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Fatigue Verschlechterung",
+          "definition": "Fatigue (FACIT-Fatigue) deterioration at week 52 with threshold of 8 points on the 0–52 scale. Treatment policy including rescue therapy, with multiple imputation."
+        },
+        {
+          "code": "EQ_5D_VAS_IMP",
+          "label": "Health status (EQ-5D VAS) improvement",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_EQ_5D_VAS_IMP_1",
+              "source": "decision",
+              "source_endpoint": "Gesundheitszustand Verbesserung",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Gesundheitszustand Verbesserung",
+              "measurement": "Health status (EQ-5D VAS) improvement at week 52 with threshold of 15 points on the 0–100 scale. Treatment policy including rescue therapy, with multiple imputation.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 38,
+                  "percent": 25.7
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 15,
+                  "percent": 19.7
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.32,
+                  "ci95": [
+                    0.72,
+                    2.44
+                  ],
+                  "p_value": 0.37,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Gesundheitszustand Verbesserung",
+          "definition": "Health status (EQ-5D VAS) improvement at week 52 with threshold of 15 points on the 0–100 scale. Treatment policy including rescue therapy, with multiple imputation."
+        },
+        {
+          "code": "EQ_5D_VAS_DET",
+          "label": "Health status (EQ-5D VAS) deterioration",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_EQ_5D_VAS_DET_1",
+              "source": "decision",
+              "source_endpoint": "Gesundheitszustand Verschlechterung",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Gesundheitszustand Verschlechterung",
+              "measurement": "Health status (EQ-5D VAS) deterioration at week 52 with threshold of 15 points on the 0–100 scale. Treatment policy including rescue therapy, with multiple imputation.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 15,
+                  "percent": 10.1
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 15,
+                  "percent": 19.7
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.54,
+                  "ci95": [
+                    0.25,
+                    1.18
+                  ],
+                  "p_value": 0.124,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Gesundheitszustand Verschlechterung",
+          "definition": "Health status (EQ-5D VAS) deterioration at week 52 with threshold of 15 points on the 0–100 scale. Treatment policy including rescue therapy, with multiple imputation."
+        },
+        {
+          "code": "PAIN_PGIC_IMP",
+          "label": "Pain (PGIC) improvement",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_PAIN_PGIC_IMP_1",
+              "source": "decision",
+              "source_endpoint": "Schmerz Verbesserung",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Schmerz Verbesserung",
+              "measurement": "Pain (PGIC) improvement at week 52 with threshold of a large or very large change on the seven-point scale. Treatment policy including rescue therapy, with multiple imputation.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": null,
+              "gap_reason": "No substantial improvement analysis used the required treatment policy and multiple imputation strategy.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Schmerz Verbesserung",
+          "definition": "Pain (PGIC) improvement at week 52 with threshold of a large or very large change on the seven-point scale. Treatment policy including rescue therapy, with multiple imputation."
+        },
+        {
+          "code": "PAIN_PGIC_DET",
+          "label": "Pain (PGIC) deterioration",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_PAIN_PGIC_DET_1",
+              "source": "decision",
+              "source_endpoint": "Schmerz Verschlechterung",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Schmerz Verschlechterung",
+              "measurement": "Pain (PGIC) deterioration at week 52 with threshold of a large or very large change on the seven-point scale. Treatment policy including rescue therapy, with multiple imputation.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 1,
+                  "percent": 0.7
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 1,
+                  "percent": 1.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.51,
+                  "ci95": [
+                    0.03,
+                    8.1
+                  ],
+                  "p_value": 0.736,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Schmerz Verschlechterung",
+          "definition": "Pain (PGIC) deterioration at week 52 with threshold of a large or very large change on the seven-point scale. Treatment policy including rescue therapy, with multiple imputation."
+        },
+        {
+          "code": "SF36_PCS_IMP",
+          "label": "SF-36 physical component improvement",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_SF36_PCS_IMP_1",
+              "source": "decision",
+              "source_endpoint": "Körperlicher Summenscore Verbesserung",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Körperlicher Summenscore Verbesserung",
+              "measurement": "SF-36 physical component improvement at week 52 with threshold of 9.4 points. Treatment policy including rescue therapy, with multiple imputation.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 22,
+                  "percent": 14.9
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 9,
+                  "percent": 11.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.18,
+                  "ci95": [
+                    0.53,
+                    2.67
+                  ],
+                  "p_value": 0.683,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Körperlicher Summenscore Verbesserung",
+          "definition": "SF-36 physical component improvement at week 52 with threshold of 9.4 points. Treatment policy including rescue therapy, with multiple imputation."
+        },
+        {
+          "code": "SF36_PCS_DET",
+          "label": "SF-36 physical component deterioration",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_SF36_PCS_DET_1",
+              "source": "decision",
+              "source_endpoint": "Körperlicher Summenscore Verschlechterung",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Körperlicher Summenscore Verschlechterung",
+              "measurement": "SF-36 physical component deterioration at week 52 with threshold of 9.4 points. Treatment policy including rescue therapy, with multiple imputation.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 11,
+                  "percent": 7.4
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 7,
+                  "percent": 9.2
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.82,
+                  "ci95": [
+                    0.26,
+                    2.62
+                  ],
+                  "p_value": 0.742,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Körperlicher Summenscore Verschlechterung",
+          "definition": "SF-36 physical component deterioration at week 52 with threshold of 9.4 points. Treatment policy including rescue therapy, with multiple imputation."
+        },
+        {
+          "code": "SF36_MCS_IMP",
+          "label": "SF-36 mental component improvement",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_SF36_MCS_IMP_1",
+              "source": "decision",
+              "source_endpoint": "Psychischer Summenscore Verbesserung",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Psychischer Summenscore Verbesserung",
+              "measurement": "SF-36 mental component improvement at week 52 with threshold of 9.6 points. Treatment policy including rescue therapy, with multiple imputation.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 21,
+                  "percent": 14.2
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 11,
+                  "percent": 14.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1,
+                  "ci95": [
+                    0.43,
+                    2.31
+                  ],
+                  "p_value": 0.996,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Psychischer Summenscore Verbesserung",
+          "definition": "SF-36 mental component improvement at week 52 with threshold of 9.6 points. Treatment policy including rescue therapy, with multiple imputation."
+        },
+        {
+          "code": "SF36_MCS_DET",
+          "label": "SF-36 mental component deterioration",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_SF36_MCS_DET_1",
+              "source": "decision",
+              "source_endpoint": "Psychischer Summenscore Verschlechterung",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    8,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Psychischer Summenscore Verschlechterung",
+              "measurement": "SF-36 mental component deterioration at week 52 with threshold of 9.6 points. Treatment policy including rescue therapy, with multiple imputation.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 22,
+                  "percent": 14.9
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 4,
+                  "percent": 5.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 3.02,
+                  "ci95": [
+                    0.87,
+                    10.45
+                  ],
+                  "p_value": 0.081,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Psychischer Summenscore Verschlechterung",
+          "definition": "SF-36 mental component deterioration at week 52 with threshold of 9.6 points. Treatment policy including rescue therapy, with multiple imputation."
+        },
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_AE_1",
+              "source": "decision",
+              "source_endpoint": "Unerwünschte Ereignisse gesamt",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Unerwünschte Ereignisse gesamt",
+              "measurement": "Adverse events through week 52.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 147,
+                  "percent": 99.3
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 72,
+                  "percent": 94.7
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_SAE_1",
+              "source": "decision",
+              "source_endpoint": "Schwerwiegende unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Schwerwiegende unerwünschte Ereignisse",
+              "measurement": "Serious adverse events through week 52.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 36,
+                  "percent": 24.3
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 19,
+                  "percent": 25.0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.97,
+                  "ci95": [
+                    0.6,
+                    1.58
+                  ],
+                  "p_value": 0.923,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events (CTCAE grade ≥3)",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_SEVERE_AE_1",
+              "source": "decision",
+              "source_endpoint": "Schwere unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Schwere unerwünschte Ereignisse",
+              "measurement": "Severe adverse events (CTCAE grade ≥3) through week 52.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 51,
+                  "percent": 34.5
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 23,
+                  "percent": 30.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.14,
+                  "ci95": [
+                    0.76,
+                    1.71
+                  ],
+                  "p_value": 0.615,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_AE_STOP_1",
+              "source": "decision",
+              "source_endpoint": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "measurement": "Treatment discontinuation due to adverse events through week 52.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 26,
+                  "percent": 17.6
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 19,
+                  "percent": 25
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.7,
+                  "ci95": [
+                    0.42,
+                    1.19
+                  ],
+                  "p_value": 0.194,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "INFECTION",
+          "label": "Infections",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_INFECTION_1",
+              "source": "decision",
+              "source_endpoint": "Infektionen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Infektionen",
+              "measurement": "Infections through week 52.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 96,
+                  "percent": 64.9
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 42,
+                  "percent": 55.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.17,
+                  "ci95": [
+                    0.93,
+                    1.48
+                  ],
+                  "p_value": 0.172,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Infektionen",
+          "definition": "Infections through week 52."
+        },
+        {
+          "code": "SAE_INFECTION",
+          "label": "Serious infections",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "SELECT-GCA new-onset giant cell arteritis, 148 vs 76 participants",
+              "data_cutoff": null,
+              "intervention": "Upadacitinib 15 mg plus glucocorticoids tapered by week 26",
+              "comparator": "Placebo plus glucocorticoids tapered by week 52",
+              "analysis_type": "direct",
+              "cutoff_note": "The G-BA assessed the first 52 weeks. No calendar cutoff is given.",
+              "id": "GBA_SELECT_GCA_SAE_INFECTION_1",
+              "source": "decision",
+              "source_endpoint": "Schwerwiegende Infektionen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Schwerwiegende Infektionen",
+              "measurement": "Serious infections through week 52.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-15-D-1182-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 148,
+                  "events": 9,
+                  "percent": 6.1
+                },
+                "comparator": {
+                  "n": 76,
+                  "events": 8,
+                  "percent": 10.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.58,
+                  "ci95": [
+                    0.23,
+                    1.44
+                  ],
+                  "p_value": 0.309,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Schwerwiegende Infektionen",
+          "definition": "Serious infections through week 52."
+        },
+        {
+          "code": "SUSTAINED_REM",
+          "label": "Sustained remission",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB22_SUSTAINED_REM_1",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/40174237/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Patients with new-onset or relapsing giant-cell arteritis",
+              "intervention": "Upadacitinib 15 mg + 26-week glucocorticoid taper",
+              "comparator": "Placebo + 52-week glucocorticoid taper",
+              "measurement": "Absence of symptoms or signs from weeks 12–52 and adherence to the specified glucocorticoid taper",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 209,
+                  "percent": 46.4,
+                  "ci95": [
+                    39.6,
+                    53.2
+                  ]
+                },
+                "comparator": {
+                  "n": 112,
+                  "percent": 29,
+                  "ci95": [
+                    20.6,
+                    37.5
+                  ]
+                },
+                "effect": {
+                  "measure": "P value",
+                  "p_value": 0.002,
+                  "p_operator": "="
+                },
+                "other_arms": {
+                  "Upadacitinib 7.5 mg + 26-week glucocorticoid taper": {
+                    "n": 107,
+                    "percent": 41.1,
+                    "ci95": [
+                      31.8,
+                      50.4
+                    ]
+                  }
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Sustained remission",
+          "definition": "Absence of symptoms or signs from weeks 12–52 and adherence to the specified glucocorticoid taper"
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2025-05-15-D-1182-01"
+      ],
+      "registry_id": "NCT03725202",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-09-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Upadacitinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "amount": 14166.34
+          },
+          {
+            "name": "Prednisolon",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "note": "Costs vary by patient."
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Prednisolon",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "note": "Costs vary by patient."
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2025-05-15-D-1182-01"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-09-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Upadacitinib",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "amount": 14166.34
+          },
+          {
+            "name": "Prednisolon",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "note": "Costs vary by patient."
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Tocilizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "amount": 21031.55
+          },
+          {
+            "name": "Prednisolon",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "note": "Costs vary by patient."
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2025-05-15-D-1182-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2025-05-15-D-1182-CL01",
+      "level": 2,
+      "category": "source_discrepancy",
+      "action": "warning",
+      "issue": "SF-36 responder thresholds",
+      "note": "The decision specifies 9.4 points for physical and 9.6 for mental scores. The reasons describe a threshold of 10 points for both.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/endpoints"
+      ],
+      "handling": "Use the exact thresholds from the decision footnote and retain the qualitative judgement from the reasons."
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2025-05-15-D-1182-CL01"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2025-05-15-D-1182-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2025-05-15-D-1182-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1217/",
+      "sha256": "ae8f8a6a7f05fff9300f0d556f60a5e9483ee944b857d8bd43a2c95a2ee66258"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf",
+      "sha256": "b232749c3b8468e74b5a38ddc12b2702c850bd8bdd9f2bfa07aabd396702d9a8",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12042/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_TrG.pdf",
+      "sha256": "2f5962683b702481a054da3362f93fdb20c626962523558112bb98c567e7ca08",
+      "pages": 23
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40174237/",
+      "sha256": "8e6564225310ee502185483f255549c16872abde37740a8c86960f58df013d83",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

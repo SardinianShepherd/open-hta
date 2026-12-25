@@ -1,0 +1,4581 @@
+{
+  "record_id": "DE-GBA-2024-09-15-D-1102",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Piasky",
+    "indication": "Adults and adolescents aged ≥12 years weighing ≥40 kg with paroxysmal nocturnal haemoglobinuria",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 2,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Crovalimab",
+    "metadata_source": "procedure",
+    "brand": "Piasky",
+    "active_substance_de": "Crovalimab",
+    "company": "Roche Pharma AG"
+  },
+  "indication": {
+    "approved_wording_de": "Piasky als Monotherapie wird angewendet zur Behandlung von erwachsenen und pädiatrischen Patienten ab 12 Jahren mit einem Gewicht von mindestens 40 kg mit paroxysmaler nächtlicher Hämoglobinurie (PNH): • Bei Patienten mit Hämolyse mit klinischen Symptomen, die auf eine hohe Krankheitsaktivität hinweisen. • Bei Patienten, die nach mindestens 6 Monaten Behandlung mit einem Inhibitor der Komplementkomponente 5 (C5) klinisch stabil sind.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2024-08-24",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Paroxysmal nocturnal haemoglobinuria",
+    "regimen": "Crovalimab",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "population": "Adults and adolescents aged ≥12 years weighing ≥40 kg with paroxysmal nocturnal haemoglobinuria"
+  },
+  "assessment": {
+    "scope": "initial_assessment",
+    "scope_label": "Initial assessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [
+      {
+        "date": "2025-05-06",
+        "effective_date": "2025-05-09",
+        "change": "Updated the annual treatment cost tables for both groups.",
+        "references": [
+          {
+            "source": "amendment",
+            "pdf_pages": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-09-15-D-1102",
+    "procedure_start": "2024-09-15",
+    "decision_date": "2025-03-06",
+    "decision_url": "https://www.g-ba.de/beschluesse/7103/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Previous complement inhibition and clinical stability"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to previous complement inhibition and clinical stability.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults and adolescents aged ≥12 years weighing ≥40 kg with paroxysmal nocturnal haemoglobinuria",
+    "group_ids": [
+      "DE-GBA-2024-09-15-D-1102-01",
+      "DE-GBA-2024-09-15-D-1102-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2024-09-15-D-1102-01",
+      "label": "a",
+      "population": "Adults and adolescents aged ≥12 years weighing ≥40 kg with paroxysmal nocturnal haemoglobinuria with high disease activity characterised by clinical symptoms of haemolysis",
+      "population_de": "Erwachsene und pädiatrische Patientinnen und Patienten ab 12 Jahren mit einem Körpergewicht von ≥ 40 kg mit paroxysmaler nächtlicher Hämoglobinurie (PNH) mit einer hohen Krankheitsaktivität, gekennzeichnet durch klinische Symptome einer Hämolyse",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 210,
+        "high": 595,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Eculizumab",
+          "name_de": "Eculizumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Ravulizumab",
+          "name_de": "Ravulizumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "COMMODORE 2"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA used the 16 November 2022 COMMODORE 2 analysis in adults without previous complement inhibitor treatment. No randomised paediatric comparison was available.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Eculizumab"
+      },
+      "decision_basis": "The G-BA found no proof of added benefit for crovalimab over eculizumab. No relevant differences emerged in mortality, assessable morbidity or harms. Quality-of-life evidence was unusable.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "DEATH",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_DEATH"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in all-cause mortality.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "TF",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_TF"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in transfusion avoidance.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "MAVE",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_MAVE"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in major adverse vascular events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FATIGUE",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_FATIGUE"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in fatigue.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_EQ_5D_VAS"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in health status (eq-5d vas).",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_AE"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA included adverse events for descriptive context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_SAE"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_SEVERE_AE"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in severe adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_AE_STOP"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in treatment discontinuation due to adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "IMIII",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_IMIII"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA included type iii hypersensitivity for descriptive context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "INF",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_INF"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA included infections and infestations for descriptive context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BTH",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_BTH"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Laboratory thresholds alone could qualify without clinically perceptible symptoms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "IL40",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_IL40"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The item list was used without the EORTC core questionnaire.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_HRQOL"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Only physical, role and global scales were collected.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SITE",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_SITE"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The decision provided no usable analysis of injection-site reactions.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "INFUSION",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_INFUSION"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The decision provided no usable analysis of infusion reactions.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "PGIS",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_PGIS"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Follow-up at week 33 came after controls could cross over.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "QLQ_PNH",
+          "evidence_id": "COMMODORE 2",
+          "analysis_ids": [
+            "2_QLQ_PNH"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Follow-up at week 33 came after controls could cross over.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "No randomised paediatric comparison. Incomplete quality-of-life data and open allocation limited interpretation."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Trial population and follow-up",
+            "text": "The G-BA used the 16 November 2022 COMMODORE 2 analysis in adults without previous complement inhibitor treatment. No randomised paediatric comparison was available. The primary set excluded one additional patient who died after a myocardial infarction that preceded dosing because no post-baseline LDH was available.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "DEATH"
+            ]
+          },
+          {
+            "topic": "Mortality and transfusion avoidance",
+            "text": "The primary analysis counted one death per arm. Through week 25, neither avoidance of red cell transfusions nor major adverse vascular events differed significantly. Breakthrough haemolysis could be defined by laboratory changes without perceptible symptoms and was excluded.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "DEATH",
+              "TF",
+              "MAVE",
+              "BTH"
+            ]
+          },
+          {
+            "topic": "Fatigue and health status",
+            "text": "FACIT-Fatigue did not differ significantly. EQ-5D VAS showed no significant difference. The EORTC symptom list lacked the core questionnaire. PGIS follow-up occurred after switching was possible.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "FATIGUE",
+              "EQ_5D_VAS",
+              "IL40",
+              "PGIS"
+            ]
+          },
+          {
+            "topic": "Health-related quality of life",
+            "text": "Only selected QLQ-C30 scales were collected. The G-BA could not assess quality of life. QLQ-AA/PNH follow-up occurred only after controls could switch treatment.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "HRQOL",
+              "QLQ_PNH"
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "The G-BA found no significant difference in severe events or discontinuation due to adverse events. Serious events did not differ significantly.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ]
+          },
+          {
+            "topic": "Hypersensitivity and other reactions",
+            "text": "Neither arm recorded type III hypersensitivity. The decision tabulated infections but found no usable injection-site or infusion reaction data.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "IMIII",
+              "INF",
+              "SITE",
+              "INFUSION"
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Eculizumab oder Ravulizumab",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2024-09-15-D-1102-02",
+      "label": "b",
+      "population": "Adults and adolescents aged ≥12 years weighing ≥40 kg with paroxysmal nocturnal haemoglobinuria who are clinically stable after at least six months on a C5 inhibitor",
+      "population_de": "Erwachsene und pädiatrische Patientinnen und Patienten ab 12 Jahren mit einem Körpergewicht von ≥ 40 kg mit paroxysmaler nächtlicher Hämoglobinurie (PNH), die einen C5- Inhibitor seit ≥ 6 Monaten erhalten und klinisch stabil sind",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 50,
+        "high": 154,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Eculizumab",
+          "name_de": "Eculizumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Ravulizumab",
+          "name_de": "Ravulizumab",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "COMMODORE 1"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA used corrected COMMODORE 1 analyses at 31 May 2023 after a programming error affected the dataset. Adults switched from eculizumab or continued it. No randomised paediatric comparison was available.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Eculizumab"
+      },
+      "decision_basis": "The G-BA found no proof of added benefit for crovalimab over eculizumab. Better fatigue response was offset by more severe events. Open treatment allocation also reduced confidence in patient reports.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "DEATH",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_DEATH"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in all-cause mortality.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "TF",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_TF"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in transfusion avoidance.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "MAVE",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_MAVE"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in major adverse vascular events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FATIGUE",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_FATIGUE"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA identified a benefit for fatigue.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_EQ_5D_VAS"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in health status (eq-5d vas).",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_AE"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA included adverse events for descriptive context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_SAE"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_SEVERE_AE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA weighed the excess of severe adverse events against efficacy benefits.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "rating_impact": "detracts",
+          "status": "assessed",
+          "agency_direction": "unfavourable"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_AE_STOP"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in treatment discontinuation due to adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "IMIII",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_IMIII"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA included type iii hypersensitivity for descriptive context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "INF",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_INF"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA included infections and infestations for descriptive context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BTH",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_BTH"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Laboratory thresholds alone could qualify without clinically perceptible symptoms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "IL40",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_IL40"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The item list was used without the EORTC core questionnaire.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_HRQOL"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Only physical, role and global scales were collected.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SITE",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_SITE"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The decision provided no usable analysis of injection-site reactions.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "INFUSION",
+          "evidence_id": "COMMODORE 1",
+          "analysis_ids": [
+            "1_INFUSION"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The decision provided no usable analysis of infusion reactions.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "FATIGUE",
+          "SEVERE_AE"
+        ],
+        "limitations": [
+          "No randomised paediatric comparison. Incomplete quality-of-life data and open allocation limited interpretation."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Trial population and follow-up",
+            "text": "The G-BA used corrected COMMODORE 1 analyses at 31 May 2023 after a programming error affected the dataset. Adults switched from eculizumab or continued it. No randomised paediatric comparison was available. Recruitment ended early and safety replaced lactate dehydrogenase as the primary outcome.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "DEATH"
+            ]
+          },
+          {
+            "topic": "Mortality and transfusion avoidance",
+            "text": "No deaths occurred. Through week 25, neither avoidance of red cell transfusions nor major adverse vascular events differed significantly. Breakthrough haemolysis could be defined by laboratory changes without perceptible symptoms and was excluded.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  13,
+                  14
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "DEATH",
+              "TF",
+              "MAVE",
+              "BTH"
+            ]
+          },
+          {
+            "topic": "Fatigue and health status",
+            "text": "FACIT-Fatigue improved by at least eight points in 23.3% versus 2.7%. The G-BA credited the difference despite high risk of bias from open allocation. EQ-5D VAS showed no significant difference. The EORTC symptom list lacked the core questionnaire.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  13,
+                  14
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "FATIGUE",
+              "EQ_5D_VAS",
+              "IL40"
+            ]
+          },
+          {
+            "topic": "Health-related quality of life",
+            "text": "Only selected QLQ-C30 scales were collected. The G-BA could not assess quality of life.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  14
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "HRQOL"
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "Grade 3–4 events affected 18.2% versus 2.4%. The exact p-value and asymptotic interval differ in significance because the methods differed. The G-BA weighed this harm against the fatigue benefit. Neither arm recorded discontinuations. Serious events did not differ significantly.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  9,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ]
+          },
+          {
+            "topic": "Hypersensitivity and other reactions",
+            "text": "Seven patients switching to crovalimab had type III hypersensitivity versus none continuing eculizumab. The G-BA reported this separately without assigning it independent weight. The decision tabulated infections but found no usable injection-site or infusion reaction data.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "IMIII",
+              "INF",
+              "SITE",
+              "INFUSION"
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Eculizumab oder Ravulizumab",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "COMMODORE 2",
+      "role": "Randomised noninferiority comparison in untreated adults.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "Adults and adolescents aged ≥12 years weighing ≥40 kg with paroxysmal nocturnal haemoglobinuria with high disease activity characterised by clinical symptoms of haemolysis",
+        "eligibility": "Complement inhibitor naive, ≥1 PNH symptom in the prior three months and LDH ≥2 × ULN.",
+        "interventions": [
+          "Crovalimab"
+        ],
+        "trial_control_arms": [
+          "Eculizumab"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "timing": "24 randomised weeks. Prespecified primary cutoff 16 November 2022.",
+        "analysis_sets": "Randomised evidence covered only adults. Primary analyses 134 vs 69, safety 135 vs 69.",
+        "randomised_by_arm": [
+          {
+            "arm": "Crovalimab",
+            "n": 135
+          },
+          {
+            "arm": "Eculizumab",
+            "n": 69
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://uu.diva-portal.org/smash/get/diva2:1906768/FULLTEXT01",
+        "doi": "10.1002/ajh.27412",
+        "extraction_basis": "Main article and abstract",
+        "pmid": "38884175",
+        "registry": "https://clinicaltrials.gov/study/NCT04434092"
+      },
+      "primary_endpoints": [
+        "Transfusion avoidance",
+        "Haemolysis control"
+      ],
+      "secondary_endpoints": [
+        "Morbidity",
+        "Adverse events"
+      ],
+      "endpoints": [
+        {
+          "code": "DEATH",
+          "label": "All-cause mortality",
+          "section": "clinical",
+          "source_term": "Gesamtüberlebena",
+          "definition": "Deaths from fatal adverse event records.",
+          "analyses": [
+            {
+              "id": "2_DEATH",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 6], Gesamtüberlebena",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Deaths from fatal adverse event records.",
+              "data_cutoff": "2022-11-16",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 134,
+                  "text": "1 (0,7)",
+                  "events": 1,
+                  "percent": 0.7
+                },
+                "comparator": {
+                  "n": 69,
+                  "text": "1 (1,4)",
+                  "events": 1,
+                  "percent": 1.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "0,51 [0,03; 8,11] 0,736b",
+                  "estimate": 0.51,
+                  "ci95": [
+                    0.03,
+                    8.11
+                  ],
+                  "p_value": 0.736,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "TF",
+          "label": "Transfusion avoidance",
+          "section": "clinical",
+          "source_term": "Personen ohne Transfusionc",
+          "definition": "No red cell transfusion received or required by protocol through week 25.",
+          "analyses": [
+            {
+              "id": "2_TF",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 6], Personen ohne Transfusionc",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "No red cell transfusion received or required by protocol through week 25.",
+              "data_cutoff": "2022-11-16",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 134,
+                  "text": "88 (65,7)",
+                  "events": 88,
+                  "percent": 65.7
+                },
+                "comparator": {
+                  "n": 69,
+                  "text": "47 (68,1)",
+                  "events": 47,
+                  "percent": 68.1
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "0,96 [0,79; 1,18] 0,790d",
+                  "estimate": 0.96,
+                  "ci95": [
+                    0.79,
+                    1.18
+                  ],
+                  "p_value": 0.79,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "MAVE",
+          "label": "Major adverse vascular events",
+          "section": "clinical",
+          "source_term": "MAVE (Major Adverse Vascular Event)e",
+          "definition": "Major adverse vascular events through week 25.",
+          "analyses": [
+            {
+              "id": "2_MAVE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 6], MAVE (Major Adverse Vascular Event)e",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Major adverse vascular events through week 25.",
+              "data_cutoff": "2022-11-16",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 134,
+                  "text": "0 (0,0)",
+                  "events": 0,
+                  "percent": 0.0
+                },
+                "comparator": {
+                  "n": 69,
+                  "text": "1 (1,4)",
+                  "events": 1,
+                  "percent": 1.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "0,17 [0,01; 4,19] 0,173d",
+                  "estimate": 0.17,
+                  "ci95": [
+                    0.01,
+                    4.19
+                  ],
+                  "p_value": 0.173,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "FATIGUE",
+          "label": "Fatigue",
+          "section": "pro",
+          "source_term": "Fatigue (FACIT-Fatigue) Verbesserung um ≥ 8 Punkte zu Woche 25 im Vergleich zum Studienbeginnf",
+          "definition": "FACIT-Fatigue increase ≥8 points at week 25.",
+          "analyses": [
+            {
+              "id": "2_FATIGUE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 6], Fatigue (FACIT-Fatigue) Verbesserung um ≥ 8 Punkte zu Woche 25 im Vergleich zum Studienbeginnf",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "FACIT-Fatigue increase ≥8 points at week 25.",
+              "data_cutoff": "2022-11-16",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 128,
+                  "text": "55 (43,0)",
+                  "events": 55,
+                  "percent": 43.0
+                },
+                "comparator": {
+                  "n": 66,
+                  "text": "23 (34,8)",
+                  "events": 23,
+                  "percent": 34.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "1,23 [0,84; 1,81] 0,322d",
+                  "estimate": 1.23,
+                  "ci95": [
+                    0.84,
+                    1.81
+                  ],
+                  "p_value": 0.322,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "source_term": "Gesundheitszustand (EQ-5D VAS) Verbesserung um ≥ 15 Punkte zu Woche 25 im Vergleich zum Studienbeginng",
+          "definition": "EQ-5D VAS increase ≥15 points at week 25.",
+          "analyses": [
+            {
+              "id": "2_EQ_5D_VAS",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [4, 6], Gesundheitszustand (EQ-5D VAS) Verbesserung um ≥ 15 Punkte zu Woche 25 im Vergleich zum Studienbeginng",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "EQ-5D VAS increase ≥15 points at week 25.",
+              "data_cutoff": "2022-11-16",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 127,
+                  "text": "31 (24,4)",
+                  "events": 31,
+                  "percent": 24.4
+                },
+                "comparator": {
+                  "n": 68,
+                  "text": "17 (25,0)",
+                  "events": 17,
+                  "percent": 25.0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "0,98 [0,58; 1,63] 0,964d",
+                  "estimate": 0.98,
+                  "ci95": [
+                    0.58,
+                    1.63
+                  ],
+                  "p_value": 0.964,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "source_term": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+          "definition": "Adverse events during the randomised period.",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "All-grade adverse events of any cause",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "population": "Safety analysis over the 24-week primary treatment period",
+              "locator": "Table 1",
+              "data": {
+                "intervention": {
+                  "n": 135,
+                  "events": 105,
+                  "percent": 77.8
+                },
+                "comparator": {
+                  "n": 69,
+                  "events": 55,
+                  "percent": 79.7
+                }
+              },
+              "id": "PUB-113-113-07",
+              "source": "publication",
+              "source_url": "https://uu.diva-portal.org/smash/get/diva2:1906768/FULLTEXT01",
+              "status": "reported",
+              "data_cutoff": "2022-11-16",
+              "cutoff_note": "Primary treatment period of 24 weeks. One crovalimab recipient had no post-baseline LDH assessment."
+            },
+            {
+              "id": "2_AE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 6], Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Adverse events during the randomised period.",
+              "data_cutoff": "2022-11-16",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 135,
+                  "text": "105 (77,8)",
+                  "events": 105,
+                  "percent": 77.8
+                },
+                "comparator": {
+                  "n": 69,
+                  "text": "55 (79,7)",
+                  "events": 55,
+                  "percent": 79.7
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "source_term": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+          "definition": "Serious adverse events during the randomised period.",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Serious adverse events",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "population": "Safety analysis over the 24-week primary treatment period",
+              "locator": "Table 1",
+              "data": {
+                "intervention": {
+                  "n": 135,
+                  "events": 14,
+                  "percent": 10.4
+                },
+                "comparator": {
+                  "n": 69,
+                  "events": 9,
+                  "percent": 13
+                }
+              },
+              "id": "PUB-113-113-09",
+              "source": "publication",
+              "source_url": "https://uu.diva-portal.org/smash/get/diva2:1906768/FULLTEXT01",
+              "status": "reported",
+              "data_cutoff": "2022-11-16",
+              "cutoff_note": "Primary treatment period of 24 weeks. One crovalimab recipient had no post-baseline LDH assessment."
+            },
+            {
+              "id": "2_SAE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 6], Schwerwiegende unerwünschte Ereignisse (SUE)",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Serious adverse events during the randomised period.",
+              "data_cutoff": "2022-11-16",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 135,
+                  "text": "14 (10,4)",
+                  "events": 14,
+                  "percent": 10.4
+                },
+                "comparator": {
+                  "n": 69,
+                  "text": "9 (13,0)",
+                  "events": 9,
+                  "percent": 13.0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "0,80 [0,36; 1,74] 0,615h",
+                  "estimate": 0.8,
+                  "ci95": [
+                    0.36,
+                    1.74
+                  ],
+                  "p_value": 0.615,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "source_term": "Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)",
+          "definition": "Severe adverse events during the randomised period. CTCAE grades 3–4.",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade 3–5 adverse events",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "population": "Safety analysis over the 24-week primary treatment period",
+              "locator": "Table 1",
+              "data": {
+                "intervention": {
+                  "n": 135,
+                  "events": 24,
+                  "percent": 17.8
+                },
+                "comparator": {
+                  "n": 69,
+                  "events": 17,
+                  "percent": 24.6
+                }
+              },
+              "id": "PUB-113-113-08",
+              "source": "publication",
+              "source_url": "https://uu.diva-portal.org/smash/get/diva2:1906768/FULLTEXT01",
+              "status": "reported",
+              "data_cutoff": "2022-11-16",
+              "cutoff_note": "Primary treatment period of 24 weeks. One crovalimab recipient had no post-baseline LDH assessment."
+            },
+            {
+              "id": "2_SEVERE_AE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 6], Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Severe adverse events during the randomised period. CTCAE grades 3–4.",
+              "data_cutoff": "2022-11-16",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 135,
+                  "text": "24 (17,8)",
+                  "events": 24,
+                  "percent": 17.8
+                },
+                "comparator": {
+                  "n": 69,
+                  "text": "17 (24,6)",
+                  "events": 17,
+                  "percent": 24.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "0,72 [0,42; 1,25] 0,309h",
+                  "estimate": 0.72,
+                  "ci95": [
+                    0.42,
+                    1.25
+                  ],
+                  "p_value": 0.309,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "source_term": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+          "definition": "Treatment discontinuation due to adverse events during the randomised period.",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Adverse events leading to discontinuation of study treatment",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "population": "Safety analysis over the 24-week primary treatment period",
+              "locator": "Table 1",
+              "data": {
+                "intervention": {
+                  "n": 135,
+                  "events": 1,
+                  "percent": 0.7
+                },
+                "comparator": {
+                  "n": 69,
+                  "events": 1,
+                  "percent": 1.4
+                }
+              },
+              "id": "PUB-113-113-10",
+              "source": "publication",
+              "source_url": "https://uu.diva-portal.org/smash/get/diva2:1906768/FULLTEXT01",
+              "status": "reported",
+              "data_cutoff": "2022-11-16",
+              "cutoff_note": "Primary treatment period of 24 weeks. One crovalimab recipient had no post-baseline LDH assessment."
+            },
+            {
+              "id": "2_AE_STOP",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 6], Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Treatment discontinuation due to adverse events during the randomised period.",
+              "data_cutoff": "2022-11-16",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 135,
+                  "text": "1 (0,7)",
+                  "events": 1,
+                  "percent": 0.7
+                },
+                "comparator": {
+                  "n": 69,
+                  "text": "1 (1,4)",
+                  "events": 1,
+                  "percent": 1.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "0,51 [0,03; 8,05] 0,736h",
+                  "estimate": 0.51,
+                  "ci95": [
+                    0.03,
+                    8.05
+                  ],
+                  "p_value": 0.736,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "IMIII",
+          "label": "Type III hypersensitivity",
+          "section": "safety",
+          "source_term": "Typ-III-Hyper- sensitivitäts- reaktioni (Typ-III- Allergie [PT, UEs])",
+          "definition": "Type III hypersensitivity during the randomised period.",
+          "analyses": [
+            {
+              "id": "2_IMIII",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 6], Typ-III-Hyper- sensitivitäts- reaktioni (Typ-III- Allergie [PT, UEs])",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Type III hypersensitivity during the randomised period.",
+              "data_cutoff": "2022-11-16",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 135,
+                  "text": "0 (0,0)",
+                  "events": 0,
+                  "percent": 0.0
+                },
+                "comparator": {
+                  "n": 69,
+                  "text": "0 (0,0)",
+                  "events": 0,
+                  "percent": 0.0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "INF",
+          "label": "Infections and infestations",
+          "section": "safety",
+          "source_term": "Infektionenj,k (Infektionen und",
+          "definition": "Infections and infestations during the randomised period.",
+          "analyses": [
+            {
+              "id": "2_INF",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [5, 6], Infektionenj,k (Infektionen und",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Infections and infestations during the randomised period.",
+              "data_cutoff": "2022-11-16",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    11,
+                    12
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 135,
+                  "text": "32 (23,7)",
+                  "events": 32,
+                  "percent": 23.7
+                },
+                "comparator": {
+                  "n": 69,
+                  "text": "25 (36,2)",
+                  "events": 25,
+                  "percent": 36.2
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "0,65 [0,42; 1,01] 0,061h",
+                  "estimate": 0.65,
+                  "ci95": [
+                    0.42,
+                    1.01
+                  ],
+                  "p_value": 0.061,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "BTH",
+          "label": "Breakthrough haemolysis",
+          "section": "clinical",
+          "source_term": "Breakthrough haemolysis",
+          "definition": "Breakthrough haemolysis",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Proportion experiencing breakthrough hemolysis, crovalimab minus eculizumab",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "population": "C5 inhibitor-naive patients with paroxysmal nocturnal hemoglobinuria evaluable for efficacy",
+              "locator": "Abstract and Results, Figure 1B footnote on direction of comparison",
+              "data": {
+                "intervention": {
+                  "n": 134,
+                  "events": 14,
+                  "percent": 10.4
+                },
+                "comparator": {
+                  "n": 69,
+                  "events": 10,
+                  "percent": 14.5
+                },
+                "effect": {
+                  "measure": "Weighted difference pp",
+                  "estimate": -3.9,
+                  "ci95": [
+                    -14.8,
+                    5.3
+                  ]
+                }
+              },
+              "id": "PUB-113-113-03",
+              "source": "publication",
+              "source_url": "https://uu.diva-portal.org/smash/get/diva2:1906768/FULLTEXT01",
+              "status": "reported",
+              "data_cutoff": "2022-11-16",
+              "cutoff_note": "Primary treatment period of 24 weeks. One crovalimab recipient had no post-baseline LDH assessment."
+            },
+            {
+              "id": "2_BTH",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [3, 4, 5], Breakthrough haemolysis",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Breakthrough haemolysis",
+              "data_cutoff": "2022-11-16",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Laboratory thresholds alone could qualify without clinically perceptible symptoms.",
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "IL40",
+          "label": "EORTC IL40 symptoms",
+          "section": "pro",
+          "source_term": "EORTC IL40 symptoms",
+          "definition": "EORTC IL40 symptoms",
+          "analyses": [
+            {
+              "id": "2_IL40",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [3, 4, 5], EORTC IL40 symptoms",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "EORTC IL40 symptoms",
+              "data_cutoff": "2022-11-16",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "The item list was used without the EORTC core questionnaire.",
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "HRQOL",
+          "label": "Global health status and quality of life",
+          "section": "pro",
+          "source_term": "Global health status and quality of life",
+          "definition": "Global health status and quality of life",
+          "analyses": [
+            {
+              "id": "2_HRQOL",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [3, 4, 5], Global health status and quality of life",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Global health status and quality of life",
+              "data_cutoff": "2022-11-16",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Only physical, role and global scales were collected.",
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "SITE",
+          "label": "Injection-site reactions",
+          "section": "safety",
+          "source_term": "Injection-site reactions",
+          "definition": "Injection-site reactions",
+          "analyses": [
+            {
+              "id": "2_SITE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [3, 4, 5], Injection-site reactions",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Injection-site reactions",
+              "data_cutoff": "2022-11-16",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "The decision provided no usable analysis of injection-site reactions.",
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "INFUSION",
+          "label": "Infusion reactions",
+          "section": "safety",
+          "source_term": "Infusion reactions",
+          "definition": "Infusion reactions",
+          "analyses": [
+            {
+              "id": "2_INFUSION",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [3, 4, 5], Infusion reactions",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Infusion reactions",
+              "data_cutoff": "2022-11-16",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "The decision provided no usable analysis of infusion reactions.",
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "PGIS",
+          "label": "Patient Global Impression of Severity",
+          "section": "pro",
+          "source_term": "Patient Global Impression of Severity",
+          "definition": "Patient Global Impression of Severity",
+          "analyses": [
+            {
+              "id": "2_PGIS",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [3, 4, 5], Patient Global Impression of Severity",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Patient Global Impression of Severity",
+              "data_cutoff": "2022-11-16",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Follow-up at week 33 came after controls could cross over.",
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "QLQ_PNH",
+          "label": "QLQ-AA/PNH quality of life",
+          "section": "pro",
+          "source_term": "QLQ-AA/PNH quality of life",
+          "definition": "QLQ-AA/PNH quality of life",
+          "analyses": [
+            {
+              "id": "2_QLQ_PNH",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [3, 4, 5], QLQ-AA/PNH quality of life",
+              "population": "Adults in COMMODORE 2 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "QLQ-AA/PNH quality of life",
+              "data_cutoff": "2022-11-16",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4,
+                    5
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    9,
+                    10,
+                    11
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Follow-up at week 33 came after controls could cross over.",
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "HEMOLYSIS_CONTROL",
+          "label": "Hemolysis control",
+          "section": "clinical",
+          "code_status": "provisional",
+          "source_term": "Hemolysis control",
+          "definition": "Centrally assessed LDH ≤1.5 times the upper limit of normal",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Centrally assessed LDH ≤1.5 times the upper limit of normal",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "population": "C5 inhibitor-naive patients with paroxysmal nocturnal hemoglobinuria evaluable for efficacy",
+              "locator": "Figure 1A",
+              "data": {
+                "intervention": {
+                  "n": 134,
+                  "percent": 79.3
+                },
+                "comparator": {
+                  "n": 69,
+                  "percent": 79
+                },
+                "effect": {
+                  "measure": "OR",
+                  "estimate": 1.0,
+                  "ci95": [
+                    0.6,
+                    1.8
+                  ]
+                }
+              },
+              "id": "PUB-113-113-01",
+              "source": "publication",
+              "source_url": "https://uu.diva-portal.org/smash/get/diva2:1906768/FULLTEXT01",
+              "status": "reported",
+              "data_cutoff": "2022-11-16",
+              "cutoff_note": "Primary treatment period of 24 weeks. One crovalimab recipient had no post-baseline LDH assessment."
+            }
+          ]
+        },
+        {
+          "code": "TRANSFUSION_AVOID",
+          "label": "Transfusion avoidance",
+          "section": "clinical",
+          "code_status": "provisional",
+          "source_term": "Transfusion avoidance",
+          "definition": "Proportion avoiding transfusion",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Proportion avoiding transfusion",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "population": "C5 inhibitor-naive patients with paroxysmal nocturnal hemoglobinuria evaluable for efficacy",
+              "locator": "Results, Figure 1A",
+              "data": {
+                "intervention": {
+                  "n": 134,
+                  "events": 88,
+                  "percent": 65.7
+                },
+                "comparator": {
+                  "n": 69,
+                  "events": 47,
+                  "percent": 68.1
+                },
+                "effect": {
+                  "measure": "Weighted difference pp",
+                  "estimate": -2.8,
+                  "ci95": [
+                    -15.7,
+                    11.1
+                  ]
+                }
+              },
+              "id": "PUB-113-113-02",
+              "source": "publication",
+              "source_url": "https://uu.diva-portal.org/smash/get/diva2:1906768/FULLTEXT01",
+              "status": "reported",
+              "data_cutoff": "2022-11-16",
+              "cutoff_note": "Primary treatment period of 24 weeks. One crovalimab recipient had no post-baseline LDH assessment."
+            }
+          ]
+        },
+        {
+          "code": "HB_STABLE",
+          "label": "Hemoglobin stabilization",
+          "section": "clinical",
+          "code_status": "provisional",
+          "source_term": "Hemoglobin stabilization",
+          "definition": "Proportion with stabilized hemoglobin",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Proportion with stabilized hemoglobin",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "population": "C5 inhibitor-naive patients with paroxysmal nocturnal hemoglobinuria evaluable for efficacy",
+              "locator": "Results, Figure 1B",
+              "data": {
+                "intervention": {
+                  "n": 134,
+                  "events": 85,
+                  "percent": 63.4
+                },
+                "comparator": {
+                  "n": 69,
+                  "events": 42,
+                  "percent": 60.9
+                },
+                "effect": {
+                  "measure": "Weighted difference pp",
+                  "estimate": 2.2,
+                  "ci95": [
+                    -11.4,
+                    16.3
+                  ]
+                }
+              },
+              "id": "PUB-113-113-04",
+              "source": "publication",
+              "source_url": "https://uu.diva-portal.org/smash/get/diva2:1906768/FULLTEXT01",
+              "status": "reported",
+              "data_cutoff": "2022-11-16",
+              "cutoff_note": "Primary treatment period of 24 weeks. One crovalimab recipient had no post-baseline LDH assessment."
+            }
+          ]
+        },
+        {
+          "code": "FACIT_F",
+          "label": "FACIT-Fatigue",
+          "section": "pro",
+          "code_status": "provisional",
+          "source_term": "FACIT-Fatigue",
+          "definition": "Adjusted mean change in FACIT-Fatigue at week 25, descriptive after hierarchical testing stopped",
+          "analyses": [
+            {
+              "role": "secondary",
+              "measurement": "Adjusted mean change in FACIT-Fatigue at week 25, descriptive after hierarchical testing stopped",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "population": "Efficacy population",
+              "locator": "Results, Figure 3",
+              "data": {
+                "intervention": {
+                  "change": 7.8,
+                  "ci95": [
+                    6.5,
+                    9
+                  ]
+                },
+                "comparator": {
+                  "change": 5.2,
+                  "ci95": [
+                    3.4,
+                    6.9
+                  ]
+                },
+                "effect": {
+                  "measure": "Difference",
+                  "estimate": 2.6,
+                  "ci95": [
+                    0.7,
+                    4.6
+                  ]
+                }
+              },
+              "id": "PUB-113-113-05",
+              "source": "publication",
+              "source_url": "https://uu.diva-portal.org/smash/get/diva2:1906768/FULLTEXT01",
+              "status": "reported",
+              "data_cutoff": "2022-11-16",
+              "cutoff_note": "Primary treatment period of 24 weeks. One crovalimab recipient had no post-baseline LDH assessment."
+            },
+            {
+              "role": "secondary",
+              "measurement": "Improvement ≥5 points in FACIT-Fatigue by week 25",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "population": "Patients assessed for FACIT-Fatigue response",
+              "locator": "Results, Figure 3",
+              "data": {
+                "intervention": {
+                  "n": 128,
+                  "events": 75,
+                  "percent": 58.6
+                },
+                "comparator": {
+                  "n": 66,
+                  "events": 36,
+                  "percent": 54.5
+                }
+              },
+              "id": "PUB-113-113-06",
+              "source": "publication",
+              "source_url": "https://uu.diva-portal.org/smash/get/diva2:1906768/FULLTEXT01",
+              "status": "reported",
+              "data_cutoff": "2022-11-16",
+              "cutoff_note": "Primary treatment period of 24 weeks. One crovalimab recipient had no post-baseline LDH assessment."
+            }
+          ]
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Adverse events leading to death",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "population": "Safety analysis over the 24-week primary treatment period",
+              "locator": "Table 1",
+              "data": {
+                "intervention": {
+                  "n": 135,
+                  "events": 2,
+                  "percent": 1.5
+                },
+                "comparator": {
+                  "n": 69,
+                  "events": 1,
+                  "percent": 1.4
+                }
+              },
+              "id": "PUB-113-113-11",
+              "source": "publication",
+              "source_url": "https://uu.diva-portal.org/smash/get/diva2:1906768/FULLTEXT01",
+              "status": "reported",
+              "data_cutoff": "2022-11-16",
+              "cutoff_note": "Primary treatment period of 24 weeks. One crovalimab recipient had no post-baseline LDH assessment."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT04434092",
+      "group_ids": [
+        "DE-GBA-2024-09-15-D-1102-01"
+      ]
+    },
+    {
+      "trial_id": "COMMODORE 1",
+      "role": "Randomised switch comparison after eculizumab.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "Adults and adolescents aged ≥12 years weighing ≥40 kg with paroxysmal nocturnal haemoglobinuria who are clinically stable after at least six months on a C5 inhibitor",
+        "eligibility": "Stable on eculizumab for ≥6 months with LDH ≤1.5 × ULN and no major vascular event in six months.",
+        "interventions": [
+          "Crovalimab"
+        ],
+        "trial_control_arms": [
+          "Eculizumab"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              13,
+              14
+            ]
+          }
+        ],
+        "timing": "24 randomised weeks. Recruitment stopped at about 45% of target. Original cutoff 16 November 2022, FDA-requested later data corrected during consultation.",
+        "analysis_sets": "Randomised evidence covered only adults. Tables report 44 versus 42 patients with endpoint-specific questionnaire sets.",
+        "randomised_by_arm": [
+          {
+            "arm": "Crovalimab",
+            "n": 45
+          },
+          {
+            "arm": "Eculizumab",
+            "n": 44
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38924124/",
+        "doi": "10.1002/ajh.27413",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "38924124",
+        "registry": "https://clinicaltrials.gov/study/NCT04432584"
+      },
+      "primary_endpoints": [
+        "Adverse events, changed from week 25 LDH after early closure"
+      ],
+      "secondary_endpoints": [
+        "Morbidity",
+        "Quality of life"
+      ],
+      "endpoints": [
+        {
+          "code": "DEATH",
+          "label": "All-cause mortality",
+          "section": "clinical",
+          "source_term": "Gesamtüberlebena",
+          "definition": "Deaths from fatal adverse event records.",
+          "analyses": [
+            {
+              "id": "1_DEATH",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [7, 10], Gesamtüberlebena",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Deaths from fatal adverse event records.",
+              "data_cutoff": "2023-05-31",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 44,
+                  "text": "0 (0)",
+                  "events": 0,
+                  "percent": 0
+                },
+                "comparator": {
+                  "n": 42,
+                  "text": "0 (0)",
+                  "events": 0,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "TF",
+          "label": "Transfusion avoidance",
+          "section": "clinical",
+          "source_term": "Personen ohne Transfusionc",
+          "definition": "No red cell transfusion received or required by protocol through week 25.",
+          "analyses": [
+            {
+              "id": "1_TF",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [8, 10], Personen ohne Transfusionc",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "No red cell transfusion received or required by protocol through week 25.",
+              "data_cutoff": "2023-05-31",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 44,
+                  "text": "35 (79,5)",
+                  "events": 35,
+                  "percent": 79.5
+                },
+                "comparator": {
+                  "n": 42,
+                  "text": "34 (81,0)",
+                  "events": 34,
+                  "percent": 81.0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "0,98 [0,80; 1,21] 0,913d",
+                  "estimate": 0.98,
+                  "ci95": [
+                    0.8,
+                    1.21
+                  ],
+                  "p_value": 0.913,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "MAVE",
+          "label": "Major adverse vascular events",
+          "section": "clinical",
+          "source_term": "MAVE (Major Adverse Vascular Event)e",
+          "definition": "Major adverse vascular events through week 25.",
+          "analyses": [
+            {
+              "id": "1_MAVE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [8, 10], MAVE (Major Adverse Vascular Event)e",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Major adverse vascular events through week 25.",
+              "data_cutoff": "2023-05-31",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 44,
+                  "text": "0 (0)",
+                  "events": 0,
+                  "percent": 0
+                },
+                "comparator": {
+                  "n": 42,
+                  "text": "1 (2,4)",
+                  "events": 1,
+                  "percent": 2.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "0,32 [0,01; 7,61] 0,363d",
+                  "estimate": 0.32,
+                  "ci95": [
+                    0.01,
+                    7.61
+                  ],
+                  "p_value": 0.363,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "FATIGUE",
+          "label": "Fatigue",
+          "section": "pro",
+          "source_term": "Fatigue (FACIT-Fatigue)f Verbesserung um ≥ 8 Punkte zu Woche 25 im Vergleich zum Studienbeginn",
+          "definition": "FACIT-Fatigue increase ≥8 points at week 25.",
+          "analyses": [
+            {
+              "id": "1_FATIGUE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [8, 10], Fatigue (FACIT-Fatigue)f Verbesserung um ≥ 8 Punkte zu Woche 25 im Vergleich zum Studienbeginn",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "FACIT-Fatigue increase ≥8 points at week 25.",
+              "data_cutoff": "2023-05-31",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 43,
+                  "text": "10 (23,3)",
+                  "events": 10,
+                  "percent": 23.3
+                },
+                "comparator": {
+                  "n": 37,
+                  "text": "1 (2,7)",
+                  "events": 1,
+                  "percent": 2.7
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "8,60 [1,16; 64,10] 0,008d AD = 20,6%",
+                  "estimate": 8.6,
+                  "ci95": [
+                    1.16,
+                    64.1
+                  ],
+                  "p_value": 0.008,
+                  "p_operator": "=",
+                  "absolute_difference": 20.6,
+                  "absolute_difference_unit": "percentage_points"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "source_term": "Gesundheitszustand (EQ-5D VAS) Verbesserung um ≥ 15 Punkte zu Woche 25 im Vergleich zum Studienbeginng",
+          "definition": "EQ-5D VAS increase ≥15 points at week 25.",
+          "analyses": [
+            {
+              "id": "1_EQ_5D_VAS",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [8, 10], Gesundheitszustand (EQ-5D VAS) Verbesserung um ≥ 15 Punkte zu Woche 25 im Vergleich zum Studienbeginng",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "EQ-5D VAS increase ≥15 points at week 25.",
+              "data_cutoff": "2023-05-31",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 43,
+                  "text": "11 (25,6)",
+                  "events": 11,
+                  "percent": 25.6
+                },
+                "comparator": {
+                  "n": 37,
+                  "text": "7 (18,9)",
+                  "events": 7,
+                  "percent": 18.9
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "1,35 [0,58; 3,13] 0,591d",
+                  "estimate": 1.35,
+                  "ci95": [
+                    0.58,
+                    3.13
+                  ],
+                  "p_value": 0.591,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "source_term": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+          "definition": "Adverse events during the randomised period.",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Any adverse event over 24 weeks",
+              "intervention": "Switch to crovalimab",
+              "comparator": "Continue eculizumab",
+              "population": "Patients with prior eculizumab exposure, 45 versus 44 randomized, with safety as revised primary objective",
+              "locator": "Abstract, main findings",
+              "data": {
+                "intervention": {
+                  "percent": 77
+                },
+                "comparator": {
+                  "percent": 67
+                }
+              },
+              "id": "PUB-113-113b-01",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38924124/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Primary treatment period of 24 weeks."
+            },
+            {
+              "id": "1_AE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [9, 10], Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Adverse events during the randomised period.",
+              "data_cutoff": "2023-05-31",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 44,
+                  "text": "35 (79,5)",
+                  "events": 35,
+                  "percent": 79.5
+                },
+                "comparator": {
+                  "n": 42,
+                  "text": "28 (66,7)",
+                  "events": 28,
+                  "percent": 66.7
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=9"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "source_term": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+          "definition": "Serious adverse events during the randomised period.",
+          "analyses": [
+            {
+              "id": "1_SAE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [9, 10], Schwerwiegende unerwünschte Ereignisse (SUE)",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Serious adverse events during the randomised period.",
+              "data_cutoff": "2023-05-31",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 44,
+                  "text": "6 (13,6)",
+                  "events": 6,
+                  "percent": 13.6
+                },
+                "comparator": {
+                  "n": 42,
+                  "text": "1 (2,4)",
+                  "events": 1,
+                  "percent": 2.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "5,73 [0,72; 45,59] 0,066h",
+                  "estimate": 5.73,
+                  "ci95": [
+                    0.72,
+                    45.59
+                  ],
+                  "p_value": 0.066,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=9"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "source_term": "Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)",
+          "definition": "Severe adverse events during the randomised period. CTCAE grades 3–4.",
+          "analyses": [
+            {
+              "id": "1_SEVERE_AE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [9, 10], Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Severe adverse events during the randomised period. CTCAE grades 3–4.",
+              "data_cutoff": "2023-05-31",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 44,
+                  "text": "8 (18,2)",
+                  "events": 8,
+                  "percent": 18.2
+                },
+                "comparator": {
+                  "n": 42,
+                  "text": "1 (2,4)",
+                  "events": 1,
+                  "percent": 2.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "7,64 [0,998; 58,46] 0,018h,i AD = 15,8%",
+                  "estimate": 7.64,
+                  "ci95": [
+                    0.998,
+                    58.46
+                  ],
+                  "p_value": 0.018,
+                  "p_operator": "=",
+                  "absolute_difference": 15.8,
+                  "absolute_difference_unit": "percentage_points"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=9"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "source_term": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+          "definition": "Treatment discontinuation due to adverse events during the randomised period.",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Adverse events leading to withdrawal",
+              "intervention": "Switch to crovalimab",
+              "comparator": "Continue eculizumab",
+              "population": "Patients with prior eculizumab exposure, 45 versus 44 randomized, with safety as revised primary objective",
+              "locator": "Abstract, main findings",
+              "data": {
+                "intervention": {
+                  "events": 0
+                },
+                "comparator": {
+                  "events": 0
+                }
+              },
+              "id": "PUB-113-113b-02",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38924124/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Primary treatment period of 24 weeks."
+            },
+            {
+              "id": "1_AE_STOP",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [9, 10], Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Treatment discontinuation due to adverse events during the randomised period.",
+              "data_cutoff": "2023-05-31",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "data": {
+                "intervention": {
+                  "n": 44,
+                  "text": "0 (0)",
+                  "events": 0,
+                  "percent": 0
+                },
+                "comparator": {
+                  "n": 42,
+                  "text": "0 (0)",
+                  "events": 0,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=9"
+            }
+          ]
+        },
+        {
+          "code": "IMIII",
+          "label": "Type III hypersensitivity",
+          "section": "safety",
+          "source_term": "Typ-III-Hyper- sensitivitäts- reaktionj (Typ-III- Allergie [PT, UEs])",
+          "definition": "Type III hypersensitivity during the randomised period.",
+          "analyses": [
+            {
+              "id": "1_IMIII",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [9, 10], Typ-III-Hyper- sensitivitäts- reaktionj (Typ-III- Allergie [PT, UEs])",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Type III hypersensitivity during the randomised period.",
+              "data_cutoff": "2023-05-31",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 44,
+                  "text": "7 (15,9)",
+                  "events": 7,
+                  "percent": 15.9
+                },
+                "comparator": {
+                  "n": 42,
+                  "text": "0 (0)",
+                  "events": 0,
+                  "percent": 0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "-k; 0,007h",
+                  "estimate": null,
+                  "estimate_status": "not_informative",
+                  "p_value": 0.007,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=9"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "INF",
+          "label": "Infections and infestations",
+          "section": "safety",
+          "source_term": "Infektionenl,m (Infektionen und parasitäre Erkrankungen [SOC, UEs])",
+          "definition": "Infections and infestations during the randomised period.",
+          "analyses": [
+            {
+              "id": "1_INF",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [9, 10], Infektionenl,m (Infektionen und parasitäre Erkrankungen [SOC, UEs])",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Infections and infestations during the randomised period.",
+              "data_cutoff": "2023-05-31",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    13,
+                    14,
+                    15
+                  ]
+                }
+              ],
+              "statistical_test": "IQWiG relative risks with asymptotic intervals and unconditional exact CSZ tests.",
+              "data": {
+                "intervention": {
+                  "n": 44,
+                  "text": "19 (43,2)",
+                  "events": 19,
+                  "percent": 43.2
+                },
+                "comparator": {
+                  "n": 42,
+                  "text": "17 (40,5)",
+                  "events": 17,
+                  "percent": 40.5
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "1,07 [0,65; 1,76] 0,827h",
+                  "estimate": 1.07,
+                  "ci95": [
+                    0.65,
+                    1.76
+                  ],
+                  "p_value": 0.827,
+                  "p_operator": "="
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=9"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "BTH",
+          "label": "Breakthrough haemolysis",
+          "section": "clinical",
+          "source_term": "Breakthrough haemolysis",
+          "definition": "Breakthrough haemolysis",
+          "analyses": [
+            {
+              "id": "1_BTH",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [7, 8, 9], Breakthrough haemolysis",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Breakthrough haemolysis",
+              "data_cutoff": "2023-05-31",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Laboratory thresholds alone could qualify without clinically perceptible symptoms.",
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "IL40",
+          "label": "EORTC IL40 symptoms",
+          "section": "pro",
+          "source_term": "EORTC IL40 symptoms",
+          "definition": "EORTC IL40 symptoms",
+          "analyses": [
+            {
+              "id": "1_IL40",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [7, 8, 9], EORTC IL40 symptoms",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "EORTC IL40 symptoms",
+              "data_cutoff": "2023-05-31",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "The item list was used without the EORTC core questionnaire.",
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "HRQOL",
+          "label": "Global health status and quality of life",
+          "section": "pro",
+          "source_term": "Global health status and quality of life",
+          "definition": "Global health status and quality of life",
+          "analyses": [
+            {
+              "id": "1_HRQOL",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [7, 8, 9], Global health status and quality of life",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Global health status and quality of life",
+              "data_cutoff": "2023-05-31",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "Only physical, role and global scales were collected.",
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "SITE",
+          "label": "Injection-site reactions",
+          "section": "safety",
+          "source_term": "Injection-site reactions",
+          "definition": "Injection-site reactions",
+          "analyses": [
+            {
+              "id": "1_SITE",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [7, 8, 9], Injection-site reactions",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Injection-site reactions",
+              "data_cutoff": "2023-05-31",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "The decision provided no usable analysis of injection-site reactions.",
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "INFUSION",
+          "label": "Infusion reactions",
+          "section": "safety",
+          "source_term": "Infusion reactions",
+          "definition": "Infusion reactions",
+          "analyses": [
+            {
+              "id": "1_INFUSION",
+              "source": "decision",
+              "analysis_type": "G-BA assessment",
+              "locator": "Decision, p. [7, 8, 9], Infusion reactions",
+              "population": "Adults in COMMODORE 1 randomised treatment period",
+              "intervention": "Crovalimab",
+              "comparator": "Eculizumab",
+              "measurement": "Infusion reactions",
+              "data_cutoff": "2023-05-31",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8,
+                    9
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    10,
+                    11,
+                    13,
+                    14
+                  ]
+                }
+              ],
+              "data": null,
+              "gap_reason": "The decision provided no usable analysis of infusion reactions.",
+              "group_ids": [
+                "DE-GBA-2024-09-15-D-1102-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional"
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Adverse events leading to death",
+              "intervention": "Switch to crovalimab",
+              "comparator": "Continue eculizumab",
+              "population": "Patients with prior eculizumab exposure, 45 versus 44 randomized, with safety as revised primary objective",
+              "locator": "Abstract, main findings",
+              "data": {
+                "intervention": {
+                  "events": 0
+                },
+                "comparator": {
+                  "events": 0
+                }
+              },
+              "id": "PUB-113-113b-03",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/38924124/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "Primary treatment period of 24 weeks."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT04432584",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2024-09-15-D-1102-02"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-02-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Crovalimab",
+            "references": [
+              {
+                "source": "amendment",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ],
+            "amount": 368315.48
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Eculizumab",
+            "references": [
+              {
+                "source": "amendment",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ],
+            "low": 360229.28,
+            "high": 480305.71
+          },
+          {
+            "name": "Ravulizumab",
+            "references": [
+              {
+                "source": "amendment",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ],
+            "low": 285263.55,
+            "high": 313339.07
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "amendment",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. The amendment replaces this annual treatment cost table.",
+      "group_id": "DE-GBA-2024-09-15-D-1102-01"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-02-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Crovalimab",
+            "references": [
+              {
+                "source": "amendment",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ],
+            "amount": 368315.48
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Eculizumab",
+            "references": [
+              {
+                "source": "amendment",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ],
+            "low": 360229.28,
+            "high": 480305.71
+          },
+          {
+            "name": "Ravulizumab",
+            "references": [
+              {
+                "source": "amendment",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ],
+            "low": 285263.55,
+            "high": 313339.07
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "amendment",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. The amendment replaces this annual treatment cost table.",
+      "group_id": "DE-GBA-2024-09-15-D-1102-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2024-09-15-D-1102-CL1",
+      "action": "audit",
+      "issue": "Result table discrepancy",
+      "note": "The exact severe adverse event p-value and asymptotic risk interval in COMMODORE 1 differ in significance.",
+      "handling": "Preserve both and the G-BA adverse judgement per footnote i.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            14,
+            15
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/1/endpoints"
+      ],
+      "category": "source_variation"
+    },
+    {
+      "id": "DE-GBA-2024-09-15-D-1102-S02",
+      "references": [
+        {
+          "source": "amendment",
+          "pdf_pages": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "field_paths": [
+        "/economic_evidence/0/intervention/options/0/amount",
+        "/economic_evidence/0/comparator_cost/options/0/low",
+        "/economic_evidence/0/comparator_cost/options/0/high",
+        "/economic_evidence/0/comparator_cost/options/1/low",
+        "/economic_evidence/0/comparator_cost/options/1/high",
+        "/economic_evidence/1/intervention/options/0/amount",
+        "/economic_evidence/1/comparator_cost/options/0/low",
+        "/economic_evidence/1/comparator_cost/options/0/high",
+        "/economic_evidence/1/comparator_cost/options/1/low",
+        "/economic_evidence/1/comparator_cost/options/1/high"
+      ],
+      "category": "resolution_history",
+      "action": "applied_amendment",
+      "issue": "Subsequent amendment",
+      "note": "Updated the annual treatment cost tables for both groups.",
+      "handling": "Applied the replacement within its stated scope. The original benefit conclusions remain in force.",
+      "applied_values": {
+        "/economic_evidence/0/intervention/options/0/amount": 368315.48,
+        "/economic_evidence/0/comparator_cost/options/0/low": 360229.28,
+        "/economic_evidence/0/comparator_cost/options/0/high": 480305.71,
+        "/economic_evidence/0/comparator_cost/options/1/low": 285263.55,
+        "/economic_evidence/0/comparator_cost/options/1/high": 313339.07,
+        "/economic_evidence/1/intervention/options/0/amount": 368315.48,
+        "/economic_evidence/1/comparator_cost/options/0/low": 360229.28,
+        "/economic_evidence/1/comparator_cost/options/0/high": 480305.71,
+        "/economic_evidence/1/comparator_cost/options/1/low": 285263.55,
+        "/economic_evidence/1/comparator_cost/options/1/high": 313339.07
+      }
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2024-09-15-D-1102-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/1/paper_gap"
+        ],
+        "id": "DE-GBA-2024-09-15-D-1102-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1127/",
+      "sha256": "6385d5917de799a3b6600265acaaa9182307d231562a50f035f1394caa610bc4"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7103/2025-03-06_AM-RL-XII_Crovalimab_D-1102_BAnz.pdf",
+      "sha256": "18cc3257e3d3c3912fe0dba0772e05a28204eeaa804777233aac8f54ce398259",
+      "pages": 13
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11278/2025-03-06_AM-RL-XII_Crovalimab_D-1102_TrG.pdf",
+      "sha256": "c5b8a288f0f47524bc462ae1a14af0014ea24ff22aa0509f5cb4f6dc5ab7d99c",
+      "pages": 28
+    },
+    "amendment": {
+      "url": "https://www.g-ba.de/downloads/39-261-7196/2025-05-06_AM-RL-XII_Crovalimab_D-1102_Therapiekosten_BAnz.pdf",
+      "sha256": "2c96d5e4ea435dbaba6bde142ce6a375f98f6285f9f6f45ea96bc38ad578cdb5",
+      "pages": 3
+    },
+    "amendment_reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11468/2025-05-06_AM-RL-XII_Crovalimab_D-1102_Therapiekosten_TrG.pdf",
+      "sha256": "59c4234e03ef34c8d782f0a543221348f536390cf1f696af727905df4891b9ed",
+      "pages": 5
+    },
+    "publication": {
+      "url": "https://uu.diva-portal.org/smash/get/diva2:1906768/FULLTEXT01",
+      "sha256": "1fe2be27f49c16f2dc36749e155fe01ece6d2f39184402e04f22285725e22e69",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    },
+    "publication2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38924124/",
+      "sha256": "fb400b3b11d564608f15bffbe215a1037db0f4ea64066dc35be35c2422194181",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

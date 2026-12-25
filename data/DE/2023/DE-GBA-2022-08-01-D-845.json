@@ -1,0 +1,5485 @@
+{
+  "record_id": "DE-GBA-2022-08-01-D-845",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Keytruda",
+    "indication": "Adults with persistent, recurrent or metastatic cervical cancer and PD-L1 CPS ≥1",
+    "patient_groups": 3,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Pembrolizumab",
+    "metadata_source": "procedure",
+    "brand": "Keytruda",
+    "active_substance_de": "Pembrolizumab",
+    "company": "MSD Sharp & Dohme GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Keytruda ist in Kombination mit Chemotherapie mit oder ohne Bevacizumab zur Behandlung des persistierenden, rezidivierenden oder metastasierenden Zervixkarzinoms mit PD-L1- exprimierenden Tumoren (CPS ≥ 1) bei Erwachsenen angezeigt.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2022-04-25",
+    "indication_extension_date": "2022-04-25",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Cervical cancer",
+    "regimen": "Pembrolizumab with chemotherapy with or without bevacizumab",
+    "biomarker": "PD-L1 combined positive score ≥1",
+    "stage": "Persistent, recurrent or metastatic",
+    "prior_therapy_condition": null,
+    "population": "Adults with persistent, recurrent or metastatic cervical cancer and PD-L1 CPS ≥1"
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-08-01-D-845",
+    "procedure_start": "2022-08-01",
+    "decision_date": "2023-02-02",
+    "decision_url": "https://www.g-ba.de/beschluesse/5858/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Line of therapy and chemotherapy backbone"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to line of therapy and chemotherapy backbone.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults with persistent, recurrent or metastatic cervical cancer and PD-L1 CPS ≥1",
+    "group_ids": [
+      "DE-GBA-2022-08-01-D-845-01",
+      "DE-GBA-2022-08-01-D-845-02",
+      "DE-GBA-2022-08-01-D-845-03"
+    ],
+    "number_of_groups": 3,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2022-08-01-D-845-01",
+      "label": "a1",
+      "population": "Adults with persistent, recurrent or metastatic cervical cancer and PD-L1 CPS ≥1 receiving first-line pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+      "population_de": "Erwachsene Patientinnen mit persistierendem, rezidivierendem oder metastasierendem Zervixkarzinom, deren Tumoren PD-L1 mit CPS ≥ 1 exprimieren; Erstlinie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "amount": null,
+        "approximate": true,
+        "shared_estimate": {
+          "low": 1060,
+          "high": 1230,
+          "group_ids": [
+            "DE-GBA-2022-08-01-D-845-01",
+            "DE-GBA-2022-08-01-D-845-02"
+          ]
+        },
+        "note": "The G-BA reports a combined statutory health insurance (GKV) estimate for these groups. Count the total once.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Therapie nach ärztlicher Maßgabe",
+          "name_de": "Therapie nach ärztlicher Maßgabe",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0",
+            "/economic_evidence/0/comparator_cost/options/1",
+            "/economic_evidence/0/comparator_cost/options/2",
+            "/economic_evidence/0/comparator_cost/options/3"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "KEYNOTE-826"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "KEYNOTE-826 allowed physicians to select the platinum drug and decide on bevacizumab before randomisation. The G-BA evaluated the patients with CPS ≥1.",
+      "hta_conclusion": {
+        "extent": "considerable",
+        "certainty_grade": "indication",
+        "rating_de": "Hinweis auf einen beträchtlichen Zusatznutzen",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Treatment at physician discretion"
+      },
+      "decision_basis": "The G-BA found an indication of considerable added benefit. The survival advantage outweighed more frequent treatment discontinuation and specific toxicities.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_OS_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA judged the survival advantage substantial.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "PFS",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_PFS_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Radiological progression could occur without changes in symptoms. PFS did not determine the rating.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FATIGUE",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_FATIGUE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in fatigue.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "NAUSEA_VOMIT",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_NAUSEA_VOMIT_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in nausea and vomiting.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PAIN",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_PAIN_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in pain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DYSPNOEA",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_DYSPNOEA_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for dyspnoea.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "INSOMNIA",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_INSOMNIA_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in insomnia.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "APPETITE",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_APPETITE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in appetite loss.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "CONSTIPATION",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_CONSTIPATION_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in constipation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DIARRHOEA",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_DIARRHOEA_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in diarrhoea.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EXPERIENCE",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_EXPERIENCE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in symptom experience.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "LYMPH",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_LYMPH_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in lymphoedema.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "NEUROPATHY",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_NEUROPATHY_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for peripheral neuropathy.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "MENOPAUSE",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_MENOPAUSE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in menopausal symptoms.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_HRQOL_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in global health status and quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PHYSICAL",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_PHYSICAL_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in physical functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "ROLE",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_ROLE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in role functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EMOTIONAL",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_EMOTIONAL_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in emotional functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "COGNITIVE",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_COGNITIVE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in cognitive functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SOCIAL",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_SOCIAL_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in social functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEX",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_SEX_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in sexual activity.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "WORRY",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_WORRY_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in sexual worry.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BODY",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_BODY_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in body image.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_EQ_5D_VAS_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "Health status deteriorated later with pembrolizumab.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "VAGINAL",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_VAGINAL_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "More than half of baseline values were missing on this QLQ-CX24 scale.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "ENJOY",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_ENJOY_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "More than half of baseline values were missing on this QLQ-CX24 scale.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA presented any adverse event for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_SAE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_SEVERE_AE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in severe adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_AE_STOP_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for treatment discontinuation due to adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "IM_SAE",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_IM_SAE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for serious immune-mediated events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "IM_SEVERE",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_IM_SEVERE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe immune-mediated events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "G_SKIN",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_G_SKIN_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe skin and subcutaneous tissue disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "IM_AE",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_IM_AE_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "No total for the CPS ≥1 subgroup was available.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14
+              ]
+            }
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "IM_AE",
+          "evidence_id": "KEYNOTE-826",
+          "analysis_ids": [
+            "GBA_KEYNOTE-826_IM_AE_2"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Descriptive total across all PD-L1 strata.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "OS",
+          "EQ_5D_VAS"
+        ],
+        "limitations": [
+          "Some patients received carboplatin without a documented medical reason to avoid cisplatin.",
+          "The trial limited pembrolizumab to 35 cycles."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall survival (OS)",
+            "text": "At interim analysis 43.2% of patients receiving pembrolizumab and 56.0% of controls had died. The G-BA judged this a substantial improvement with low risk of bias. Median survival was 16.3 months in controls and had yet to be reached with pembrolizumab.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "OS"
+            ]
+          },
+          {
+            "topic": "Progression-free survival (PFS)",
+            "text": "Median PFS improved by 4.5 months. Death also counted in overall survival, and scans could detect progression without new symptoms. G-BA members differed on how directly this measured benefit to patients.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "PFS"
+            ]
+          },
+          {
+            "topic": "Symptoms and health status",
+            "text": "Breathlessness and peripheral neuropathy worsened sooner with pembrolizumab. The first deterioration in health status occurred 7.4 months later on the EQ-5D visual scale. The G-BA found no prevailing effect on morbidity.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "FATIGUE",
+              "NAUSEA_VOMIT",
+              "PAIN",
+              "DYSPNOEA",
+              "INSOMNIA",
+              "APPETITE",
+              "CONSTIPATION",
+              "DIARRHOEA",
+              "EXPERIENCE",
+              "LYMPH",
+              "NEUROPATHY",
+              "MENOPAUSE",
+              "VAGINAL",
+              "EQ_5D_VAS"
+            ]
+          },
+          {
+            "topic": "Health-related quality of life",
+            "text": "Core and cervical cancer questionnaires showed no significant difference in evaluable domains. Missing baseline responses precluded assessment of sexual enjoyment and sexual or vaginal functioning.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "HRQOL",
+              "PHYSICAL",
+              "ROLE",
+              "EMOTIONAL",
+              "COGNITIVE",
+              "SOCIAL",
+              "SEX",
+              "WORRY",
+              "ENJOY",
+              "BODY",
+              "VAGINAL"
+            ]
+          },
+          {
+            "topic": "Treatment discontinuations and overall safety",
+            "text": "Serious and grade 3 or higher adverse events showed no significant overall difference. Toxicity led to discontinuation of at least one component in 39.0% versus 25.1%.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ]
+          },
+          {
+            "topic": "Immune-mediated and skin disorders",
+            "text": "Serious and severe immune-mediated events were more frequent with pembrolizumab. Severe skin disorders affected 17 of 272 patients versus one of 275 controls. These specific harms counted against pembrolizumab.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "IM_AE",
+              "IM_SAE",
+              "IM_SEVERE",
+              "G_SKIN"
+            ]
+          },
+          {
+            "topic": "Platinum selection and certainty",
+            "text": "Most patients received carboplatin. At least 15.5% of those patients had no medical reason to avoid cisplatin, contrary to guideline recommendations. The low risk of bias in survival supported retaining an indication of benefit.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10,
+                  15
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Therapie nach ärztlicher Maßgabe",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2022-08-01-D-845-02",
+      "label": "a2",
+      "population": "Adults with persistent, recurrent or metastatic cervical cancer and PD-L1 CPS ≥1 receiving first-line pembrolizumab with a different chemotherapy backbone",
+      "population_de": "Erwachsene Patientinnen mit persistierendem, rezidivierendem oder metastasierendem Zervixkarzinom, deren Tumoren PD-L1 mit CPS ≥ 1 exprimieren; Erstlinie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "amount": null,
+        "approximate": true,
+        "shared_estimate": {
+          "low": 1060,
+          "high": 1230,
+          "group_ids": [
+            "DE-GBA-2022-08-01-D-845-01",
+            "DE-GBA-2022-08-01-D-845-02"
+          ]
+        },
+        "note": "The G-BA reports a combined statutory health insurance (GKV) estimate for these groups. Count the total once.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Therapie nach ärztlicher Maßgabe",
+          "name_de": "Therapie nach ärztlicher Maßgabe",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/1",
+            "/economic_evidence/1/comparator_cost/options/2",
+            "/economic_evidence/1/comparator_cost/options/3"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No applicable trial.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Treatment at physician discretion"
+      },
+      "decision_basis": "Added benefit was not established. Neither comparative data nor clinical knowledge supported applying the results with paclitaxel plus a platinum drug to other combinations.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "Neither comparative data nor clinical knowledge supported applying the results with paclitaxel plus a platinum drug to other combinations."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              15,
+              16
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Applicability of the first-line trial",
+            "text": "Neither comparative data nor clinical knowledge supported applying the results with paclitaxel plus a platinum drug to other combinations.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  15,
+                  16
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Therapie nach ärztlicher Maßgabe",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "No applicable trial.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              15,
+              16
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2022-08-01-D-845-03",
+      "label": "b",
+      "population": "Adults with persistent, recurrent or metastatic cervical cancer and PD-L1 CPS ≥1 eligible for further antineoplastic therapy after first-line chemotherapy",
+      "population_de": "Erwachsene Patientinnen mit persistierendem, rezidivierendem oder metastasierendem Zervixkarzinom, deren Tumoren PD-L1 mit CPS ≥ 1 exprimieren; nach einer Erstlinien- chemotherapie und für die eine weitere antineoplastische Therapie in Frage kommt",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 255,
+        "high": 295,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Therapie nach ärztlicher Maßgabe",
+          "name_de": "Therapie nach ärztlicher Maßgabe",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/2/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No applicable trial.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Treatment at physician discretion"
+      },
+      "decision_basis": "Added benefit was not established. No comparative evidence addressed further treatment after first-line chemotherapy. KEYNOTE-826 addressed first-line treatment.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "No comparative evidence addressed further treatment after first-line chemotherapy. KEYNOTE-826 addressed first-line treatment."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              15,
+              16
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Applicability of the first-line trial",
+            "text": "No comparative evidence addressed further treatment after first-line chemotherapy. KEYNOTE-826 addressed first-line treatment.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  15,
+                  16
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Therapie nach ärztlicher Maßgabe",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "No applicable trial.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              15,
+              16
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "KEYNOTE-826",
+      "role": "Direct randomised comparison of the studied first-line combinations",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "Adults with persistent, recurrent or metastatic cervical cancer",
+        "eligibility": "No previous systemic chemotherapy for advanced disease. The relevant first-line population had PD-L1 CPS ≥1 (273 versus 275).",
+        "interventions": [
+          "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab"
+        ],
+        "trial_control_arms": [
+          "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "allocation": "1:1 stratified by metastatic disease at diagnosis, planned bevacizumab use and PD-L1 status. Backbone selected before allocation.",
+        "timing": "Pembrolizumab capped at 35 cycles. Prespecified first interim analysis on 3 May 2021.",
+        "randomised_n": 617,
+        "randomised_by_arm": [
+          {
+            "arm": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+            "n": 308
+          },
+          {
+            "arm": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+            "n": 309
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/34534429/",
+        "doi": "10.1056/nejmoa2112435",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "34534429",
+        "registry": "https://clinicaltrials.gov/study/NCT03635567"
+      },
+      "primary_endpoints": [
+        "OS",
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "HRQOL",
+        "AE"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "source_term": "Gesamtüberleben",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Survival at 24 months and hazard of death",
+              "intervention": "Pembrolizumab plus chemotherapy with or without bevacizumab",
+              "comparator": "Placebo plus chemotherapy with or without bevacizumab",
+              "population": "PD-L1 combined positive score ≥1 (548 patients)",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "survival_percent": 53
+                },
+                "comparator": {
+                  "survival_percent": 41.7
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.64,
+                  "ci95": [
+                    0.5,
+                    0.81
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "id": "PUB-105-105-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/34534429/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            },
+            {
+              "role": "primary",
+              "measurement": "Survival at 24 months and hazard of death",
+              "intervention": "Pembrolizumab plus chemotherapy with or without bevacizumab",
+              "comparator": "Placebo plus chemotherapy with or without bevacizumab",
+              "population": "All 617 randomized patients",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "survival_percent": 50.4
+                },
+                "comparator": {
+                  "survival_percent": 40.4
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.67,
+                  "ci95": [
+                    0.54,
+                    0.84
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "id": "PUB-105-105-04",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/34534429/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            },
+            {
+              "role": "primary",
+              "measurement": "Survival at 24 months and hazard of death",
+              "intervention": "Pembrolizumab plus chemotherapy with or without bevacizumab",
+              "comparator": "Placebo plus chemotherapy with or without bevacizumab",
+              "population": "PD-L1 combined positive score ≥10 (317 patients)",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "survival_percent": 54.4
+                },
+                "comparator": {
+                  "survival_percent": 44.6
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.61,
+                  "ci95": [
+                    0.44,
+                    0.84
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.001
+                }
+              },
+              "id": "PUB-105-105-06",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/34534429/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            },
+            {
+              "id": "GBA_KEYNOTE-826_OS_1",
+              "source": "decision",
+              "locator": "Gesamtüberleben, p. 4",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time from randomisation to death.",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 273,
+                  "text": "n. e. [19,8; n. b.] 118 (43,2)",
+                  "events": 118,
+                  "percent": 43.2,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    19.8,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "n": 275,
+                  "text": "16,3 [14,5; 19,4] 154 (56,0)",
+                  "events": 154,
+                  "percent": 56.0,
+                  "median": 16.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    14.5,
+                    19.4
+                  ]
+                },
+                "effect": {
+                  "text": "0,64 [0,50; 0,81] < 0,001",
+                  "measure": "HR",
+                  "estimate": 0.64,
+                  "ci95": [
+                    0.5,
+                    0.81
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "source_term": "Progressionsfreies Überleben",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Median progression-free survival and hazard of progression or death",
+              "intervention": "Pembrolizumab plus chemotherapy with or without bevacizumab",
+              "comparator": "Placebo plus chemotherapy with or without bevacizumab",
+              "population": "PD-L1 combined positive score ≥1 (548 patients)",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "unit": "months",
+                  "median": 10.4
+                },
+                "comparator": {
+                  "unit": "months",
+                  "median": 8.2
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.62,
+                  "ci95": [
+                    0.5,
+                    0.77
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "id": "PUB-105-105-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/34534429/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            },
+            {
+              "role": "primary",
+              "measurement": "Median progression-free survival and hazard of progression or death",
+              "intervention": "Pembrolizumab plus chemotherapy with or without bevacizumab",
+              "comparator": "Placebo plus chemotherapy with or without bevacizumab",
+              "population": "All 617 randomized patients",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "unit": "months",
+                  "median": 10.4
+                },
+                "comparator": {
+                  "unit": "months",
+                  "median": 8.2
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.65,
+                  "ci95": [
+                    0.53,
+                    0.79
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "id": "PUB-105-105-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/34534429/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            },
+            {
+              "role": "primary",
+              "measurement": "Median progression-free survival and hazard of progression or death",
+              "intervention": "Pembrolizumab plus chemotherapy with or without bevacizumab",
+              "comparator": "Placebo plus chemotherapy with or without bevacizumab",
+              "population": "PD-L1 combined positive score ≥10 (317 patients)",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "unit": "months",
+                  "median": 10.4
+                },
+                "comparator": {
+                  "unit": "months",
+                  "median": 8.1
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.58,
+                  "ci95": [
+                    0.44,
+                    0.77
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "id": "PUB-105-105-05",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/34534429/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            },
+            {
+              "id": "GBA_KEYNOTE-826_PFS_1",
+              "source": "decision",
+              "locator": "Progressionsfreies Überleben, p. 4",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time from randomisation to radiological progression or death.",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 273,
+                  "text": "12,8 [10,4; 20,6] 139 (50,9)",
+                  "events": 139,
+                  "percent": 50.9,
+                  "median": 12.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    10.4,
+                    20.6
+                  ]
+                },
+                "comparator": {
+                  "n": 275,
+                  "text": "8,3 [7,7; 9,2] 178 (64,7)",
+                  "events": 178,
+                  "percent": 64.7,
+                  "median": 8.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.7,
+                    9.2
+                  ]
+                },
+                "effect": {
+                  "text": "0,60 [0,48; 0,75] < 0,001 AD = + 4,5 Monate",
+                  "measure": "HR",
+                  "estimate": 0.6,
+                  "ci95": [
+                    0.48,
+                    0.75
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "absolute_difference": 4.5,
+                  "absolute_difference_unit": "months"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "FATIGUE",
+          "label": "Fatigue",
+          "section": "pro",
+          "source_term": "Erschöpfung",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_FATIGUE_1",
+              "source": "decision",
+              "locator": "Erschöpfung, p. [4, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-C30, fatigue",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 246,
+                  "text": "1,4 [1,4; 2,1] 199 (80,9)",
+                  "events": 199,
+                  "percent": 80.9,
+                  "median": 1.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.4,
+                    2.1
+                  ]
+                },
+                "comparator": {
+                  "n": 253,
+                  "text": "2,0 [1,4; 2,2] 189 (74,7)",
+                  "events": 189,
+                  "percent": 74.7,
+                  "median": 2.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.4,
+                    2.2
+                  ]
+                },
+                "effect": {
+                  "text": "1,12 [0,92; 1,37] 0,257",
+                  "measure": "HR",
+                  "estimate": 1.12,
+                  "ci95": [
+                    0.92,
+                    1.37
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.257
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-C30, fatigue"
+        },
+        {
+          "code": "NAUSEA_VOMIT",
+          "label": "Nausea and vomiting",
+          "section": "pro",
+          "source_term": "Übelkeit und Erbrechen",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_NAUSEA_VOMIT_1",
+              "source": "decision",
+              "locator": "Übelkeit und Erbrechen, p. [4, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-C30, nausea and vomiting",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 246,
+                  "text": "2,9 [2,4; 3,7] 170 (69,1)",
+                  "events": 170,
+                  "percent": 69.1,
+                  "median": 2.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.4,
+                    3.7
+                  ]
+                },
+                "comparator": {
+                  "n": 253,
+                  "text": "2,7 [2,1; 3,9] 171 (67,6)",
+                  "events": 171,
+                  "percent": 67.6,
+                  "median": 2.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.1,
+                    3.9
+                  ]
+                },
+                "effect": {
+                  "text": "0,99 [0,80; 1,22] 0,912",
+                  "measure": "HR",
+                  "estimate": 0.99,
+                  "ci95": [
+                    0.8,
+                    1.22
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.912
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-C30, nausea and vomiting"
+        },
+        {
+          "code": "PAIN",
+          "label": "Pain",
+          "section": "pro",
+          "source_term": "Schmerzen",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_PAIN_1",
+              "source": "decision",
+              "locator": "Schmerzen, p. [4, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-C30, pain",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 246,
+                  "text": "4,5 [3,4; 5,8] 155 (63,0)",
+                  "events": 155,
+                  "percent": 63.0,
+                  "median": 4.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.4,
+                    5.8
+                  ]
+                },
+                "comparator": {
+                  "n": 253,
+                  "text": "3,4 [2,3; 4,7] 164 (64,8)",
+                  "events": 164,
+                  "percent": 64.8,
+                  "median": 3.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.3,
+                    4.7
+                  ]
+                },
+                "effect": {
+                  "text": "0,94 [0,76; 1,18] 0,607",
+                  "measure": "HR",
+                  "estimate": 0.94,
+                  "ci95": [
+                    0.76,
+                    1.18
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.607
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-C30, pain"
+        },
+        {
+          "code": "DYSPNOEA",
+          "label": "Dyspnoea",
+          "section": "pro",
+          "source_term": "Dyspnoe",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_DYSPNOEA_1",
+              "source": "decision",
+              "locator": "Dyspnoe, p. [5, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-C30, dyspnoea",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 246,
+                  "text": "3,6 [2,8; 4,6] 164 (66,7)",
+                  "events": 164,
+                  "percent": 66.7,
+                  "median": 3.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.8,
+                    4.6
+                  ]
+                },
+                "comparator": {
+                  "n": 253,
+                  "text": "6,2 [3,6; 8,3] 140 (55,3)",
+                  "events": 140,
+                  "percent": 55.3,
+                  "median": 6.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.6,
+                    8.3
+                  ]
+                },
+                "effect": {
+                  "text": "1,30 [1,03; 1,63] 0,025 AD = - 2,6 Monate",
+                  "measure": "HR",
+                  "estimate": 1.3,
+                  "ci95": [
+                    1.03,
+                    1.63
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.025,
+                  "absolute_difference": -2.6,
+                  "absolute_difference_unit": "months"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-C30, dyspnoea"
+        },
+        {
+          "code": "INSOMNIA",
+          "label": "Insomnia",
+          "section": "pro",
+          "source_term": "Schlaflosigkeit",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_INSOMNIA_1",
+              "source": "decision",
+              "locator": "Schlaflosigkeit, p. [5, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-C30, insomnia",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 246,
+                  "text": "5,5 [3,7; 7,6] 141 (57,3)",
+                  "events": 141,
+                  "percent": 57.3,
+                  "median": 5.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.7,
+                    7.6
+                  ]
+                },
+                "comparator": {
+                  "n": 253,
+                  "text": "6,3 [4,9; 8,7] 137 (54,2)",
+                  "events": 137,
+                  "percent": 54.2,
+                  "median": 6.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.9,
+                    8.7
+                  ]
+                },
+                "effect": {
+                  "text": "1,08 [0,85; 1,36] 0,544",
+                  "measure": "HR",
+                  "estimate": 1.08,
+                  "ci95": [
+                    0.85,
+                    1.36
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.544
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-C30, insomnia"
+        },
+        {
+          "code": "APPETITE",
+          "label": "Appetite loss",
+          "section": "pro",
+          "source_term": "Appetitverlust",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_APPETITE_1",
+              "source": "decision",
+              "locator": "Appetitverlust, p. [5, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-C30, appetite loss",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 246,
+                  "text": "5,5 [4,2; 8,3] 144 (58,5)",
+                  "events": 144,
+                  "percent": 58.5,
+                  "median": 5.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.2,
+                    8.3
+                  ]
+                },
+                "comparator": {
+                  "n": 253,
+                  "text": "5,9 [4,5; 7,6] 139 (54,9)",
+                  "events": 139,
+                  "percent": 54.9,
+                  "median": 5.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.5,
+                    7.6
+                  ]
+                },
+                "effect": {
+                  "text": "0,99 [0,78; 1,25] 0,925",
+                  "measure": "HR",
+                  "estimate": 0.99,
+                  "ci95": [
+                    0.78,
+                    1.25
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.925
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-C30, appetite loss"
+        },
+        {
+          "code": "CONSTIPATION",
+          "label": "Constipation",
+          "section": "pro",
+          "source_term": "Verstopfung",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_CONSTIPATION_1",
+              "source": "decision",
+              "locator": "Verstopfung, p. [5, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-C30, constipation",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 246,
+                  "text": "4,1 [2,2; 6,9] 142 (57,7)",
+                  "events": 142,
+                  "percent": 57.7,
+                  "median": 4.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.2,
+                    6.9
+                  ]
+                },
+                "comparator": {
+                  "n": 253,
+                  "text": "4,7 [3,0; 7,0] 148 (58,5)",
+                  "events": 148,
+                  "percent": 58.5,
+                  "median": 4.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.0,
+                    7.0
+                  ]
+                },
+                "effect": {
+                  "text": "0,99 [0,78; 1,25] 0,924",
+                  "measure": "HR",
+                  "estimate": 0.99,
+                  "ci95": [
+                    0.78,
+                    1.25
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.924
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-C30, constipation"
+        },
+        {
+          "code": "DIARRHOEA",
+          "label": "Diarrhoea",
+          "section": "pro",
+          "source_term": "Diarrhö",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_DIARRHOEA_1",
+              "source": "decision",
+              "locator": "Diarrhö, p. [5, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-C30, diarrhoea",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 246,
+                  "text": "4,2 [2,9; 7,0] 146 (59,3)",
+                  "events": 146,
+                  "percent": 59.3,
+                  "median": 4.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.9,
+                    7.0
+                  ]
+                },
+                "comparator": {
+                  "n": 253,
+                  "text": "6,5 [4,9; 9,9] 131 (51,8)",
+                  "events": 131,
+                  "percent": 51.8,
+                  "median": 6.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.9,
+                    9.9
+                  ]
+                },
+                "effect": {
+                  "text": "1,21 [0,95; 1,54] 0,116",
+                  "measure": "HR",
+                  "estimate": 1.21,
+                  "ci95": [
+                    0.95,
+                    1.54
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.116
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-C30, diarrhoea"
+        },
+        {
+          "code": "EXPERIENCE",
+          "label": "Symptom experience",
+          "section": "pro",
+          "source_term": "Symptomerleben",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_EXPERIENCE_1",
+              "source": "decision",
+              "locator": "Symptomerleben, p. [5, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-CX24, symptom experience",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 244,
+                  "text": "n. e. 81 (33,2)",
+                  "events": 81,
+                  "percent": 33.2,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 251,
+                  "text": "n. e. [12,6; n. b.] 88 (35,1)",
+                  "events": 88,
+                  "percent": 35.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    12.6,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,80 [0,59; 1,09] 0,152",
+                  "measure": "HR",
+                  "estimate": 0.8,
+                  "ci95": [
+                    0.59,
+                    1.09
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.152
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-CX24, symptom experience"
+        },
+        {
+          "code": "LYMPH",
+          "label": "Lymphoedema",
+          "section": "pro",
+          "source_term": "Lymphödem",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_LYMPH_1",
+              "source": "decision",
+              "locator": "Lymphödem, p. [5, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-CX24, lymphoedema",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 244,
+                  "text": "9,7 [6,3; 17,4] 123 (50,4)",
+                  "events": 123,
+                  "percent": 50.4,
+                  "median": 9.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.3,
+                    17.4
+                  ]
+                },
+                "comparator": {
+                  "n": 251,
+                  "text": "11,1 [6,2; n. b.] 112 (44,6)",
+                  "events": 112,
+                  "percent": 44.6,
+                  "median": 11.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.2,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "1,06 [0,82; 1,37] 0,654",
+                  "measure": "HR",
+                  "estimate": 1.06,
+                  "ci95": [
+                    0.82,
+                    1.37
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.654
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-CX24, lymphoedema"
+        },
+        {
+          "code": "NEUROPATHY",
+          "label": "Peripheral neuropathy",
+          "section": "pro",
+          "source_term": "periphere Neuropathie",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_NEUROPATHY_1",
+              "source": "decision",
+              "locator": "periphere Neuropathie, p. [5, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-CX24, peripheral neuropathy",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 244,
+                  "text": "1,4 [1,0; 1,6] 207 (84,8)",
+                  "events": 207,
+                  "percent": 84.8,
+                  "median": 1.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.0,
+                    1.6
+                  ]
+                },
+                "comparator": {
+                  "n": 251,
+                  "text": "1,7 [1,4; 2,1] 197 (78,5)",
+                  "events": 197,
+                  "percent": 78.5,
+                  "median": 1.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.4,
+                    2.1
+                  ]
+                },
+                "effect": {
+                  "text": "1,22 [1,00; 1,49] 0,049 AD = - 0,3 Monate",
+                  "measure": "HR",
+                  "estimate": 1.22,
+                  "ci95": [
+                    1.0,
+                    1.49
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.049,
+                  "absolute_difference": -0.3,
+                  "absolute_difference_unit": "months"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-CX24, peripheral neuropathy"
+        },
+        {
+          "code": "MENOPAUSE",
+          "label": "Menopausal symptoms",
+          "section": "pro",
+          "source_term": "menopausale Symptome",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_MENOPAUSE_1",
+              "source": "decision",
+              "locator": "menopausale Symptome, p. [5, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-CX24, menopausal symptoms",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 244,
+                  "text": "5,5 [3,0; 9,1] 134 (54,9)",
+                  "events": 134,
+                  "percent": 54.9,
+                  "median": 5.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.0,
+                    9.1
+                  ]
+                },
+                "comparator": {
+                  "n": 251,
+                  "text": "6,9 [5,0; 12,1] 126 (50,2)",
+                  "events": 126,
+                  "percent": 50.2,
+                  "median": 6.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.0,
+                    12.1
+                  ]
+                },
+                "effect": {
+                  "text": "1,14 [0,89; 1,46] 0,285",
+                  "measure": "HR",
+                  "estimate": 1.14,
+                  "ci95": [
+                    0.89,
+                    1.46
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.285
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-CX24, menopausal symptoms"
+        },
+        {
+          "code": "HRQOL",
+          "label": "Global health status and quality of life",
+          "section": "pro",
+          "source_term": "globaler Gesundheits- status",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_HRQOL_1",
+              "source": "decision",
+              "locator": "globaler Gesundheits- status, p. [6, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-C30, global health status and quality of life",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 246,
+                  "text": "4,1 [3,1; 6,3] 156 (63,4)",
+                  "events": 156,
+                  "percent": 63.4,
+                  "median": 4.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.1,
+                    6.3
+                  ]
+                },
+                "comparator": {
+                  "n": 253,
+                  "text": "3,5 [2,8; 4,6] 172 (68,0)",
+                  "events": 172,
+                  "percent": 68.0,
+                  "median": 3.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.8,
+                    4.6
+                  ]
+                },
+                "effect": {
+                  "text": "0,85 [0,68; 1,06] 0,149",
+                  "measure": "HR",
+                  "estimate": 0.85,
+                  "ci95": [
+                    0.68,
+                    1.06
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.149
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "PHYSICAL",
+          "label": "Physical functioning",
+          "section": "pro",
+          "source_term": "körperliche Funktion",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_PHYSICAL_1",
+              "source": "decision",
+              "locator": "körperliche Funktion, p. [6, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-C30, physical functioning",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 246,
+                  "text": "3,4 [2,8; 4,1] 171 (69,5)",
+                  "events": 171,
+                  "percent": 69.5,
+                  "median": 3.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.8,
+                    4.1
+                  ]
+                },
+                "comparator": {
+                  "n": 253,
+                  "text": "3,5 [3,0; 4,8] 166 (65,6)",
+                  "events": 166,
+                  "percent": 65.6,
+                  "median": 3.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.0,
+                    4.8
+                  ]
+                },
+                "effect": {
+                  "text": "1,09 [0,88; 1,36] 0,414",
+                  "measure": "HR",
+                  "estimate": 1.09,
+                  "ci95": [
+                    0.88,
+                    1.36
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.414
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-C30, physical functioning"
+        },
+        {
+          "code": "ROLE",
+          "label": "Role functioning",
+          "section": "pro",
+          "source_term": "Rollenfunktion",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_ROLE_1",
+              "source": "decision",
+              "locator": "Rollenfunktion, p. [6, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-C30, role functioning",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 246,
+                  "text": "2,1 [1,5; 2,9] 189 (76,8)",
+                  "events": 189,
+                  "percent": 76.8,
+                  "median": 2.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.5,
+                    2.9
+                  ]
+                },
+                "comparator": {
+                  "n": 253,
+                  "text": "2,8 [2,1; 3,3] 188 (74,3)",
+                  "events": 188,
+                  "percent": 74.3,
+                  "median": 2.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.1,
+                    3.3
+                  ]
+                },
+                "effect": {
+                  "text": "1,00 [0,81; 1,23] 0,983",
+                  "measure": "HR",
+                  "estimate": 1.0,
+                  "ci95": [
+                    0.81,
+                    1.23
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.983
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-C30, role functioning"
+        },
+        {
+          "code": "EMOTIONAL",
+          "label": "Emotional functioning",
+          "section": "pro",
+          "source_term": "emotionale Funktion",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_EMOTIONAL_1",
+              "source": "decision",
+              "locator": "emotionale Funktion, p. [6, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-C30, emotional functioning",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 246,
+                  "text": "6,9 [5,4; 12,9] 130 (52,8)",
+                  "events": 130,
+                  "percent": 52.8,
+                  "median": 6.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.4,
+                    12.9
+                  ]
+                },
+                "comparator": {
+                  "n": 253,
+                  "text": "7,0 [5,7; 13,9] 128 (50,6)",
+                  "events": 128,
+                  "percent": 50.6,
+                  "median": 7.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.7,
+                    13.9
+                  ]
+                },
+                "effect": {
+                  "text": "1,02 [0,80; 1,31] 0,860",
+                  "measure": "HR",
+                  "estimate": 1.02,
+                  "ci95": [
+                    0.8,
+                    1.31
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.86
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-C30, emotional functioning"
+        },
+        {
+          "code": "COGNITIVE",
+          "label": "Cognitive functioning",
+          "section": "pro",
+          "source_term": "kognitive Funktion",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_COGNITIVE_1",
+              "source": "decision",
+              "locator": "kognitive Funktion, p. [6, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-C30, cognitive functioning",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 246,
+                  "text": "2,8 [2,1; 3,8] 180 (73,2)",
+                  "events": 180,
+                  "percent": 73.2,
+                  "median": 2.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.1,
+                    3.8
+                  ]
+                },
+                "comparator": {
+                  "n": 253,
+                  "text": "3,5 [2,8; 4,4] 166 (65,6)",
+                  "events": 166,
+                  "percent": 65.6,
+                  "median": 3.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.8,
+                    4.4
+                  ]
+                },
+                "effect": {
+                  "text": "1,10 [0,89; 1,36] 0,394",
+                  "measure": "HR",
+                  "estimate": 1.1,
+                  "ci95": [
+                    0.89,
+                    1.36
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.394
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-C30, cognitive functioning"
+        },
+        {
+          "code": "SOCIAL",
+          "label": "Social functioning",
+          "section": "pro",
+          "source_term": "soziale Funktion",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_SOCIAL_1",
+              "source": "decision",
+              "locator": "soziale Funktion, p. [6, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-C30, social functioning",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 246,
+                  "text": "2,8 [2,1; 4,1] 173 (70,3)",
+                  "events": 173,
+                  "percent": 70.3,
+                  "median": 2.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.1,
+                    4.1
+                  ]
+                },
+                "comparator": {
+                  "n": 253,
+                  "text": "3,5 [2,7; 4,2] 163 (64,4)",
+                  "events": 163,
+                  "percent": 64.4,
+                  "median": 3.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.7,
+                    4.2
+                  ]
+                },
+                "effect": {
+                  "text": "1,12 [0,90; 1,39] 0,322",
+                  "measure": "HR",
+                  "estimate": 1.12,
+                  "ci95": [
+                    0.9,
+                    1.39
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.322
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-C30, social functioning"
+        },
+        {
+          "code": "SEX",
+          "label": "Sexual activity",
+          "section": "pro",
+          "source_term": "sexuelle Aktivität",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_SEX_1",
+              "source": "decision",
+              "locator": "sexuelle Aktivität, p. [6, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-CX24, sexual activity",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 236,
+                  "text": "n. e. 41 (17,4)",
+                  "events": 41,
+                  "percent": 17.4,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 248,
+                  "text": "n. e. 33 (13,3)",
+                  "events": 33,
+                  "percent": 13.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "1,16 [0,73; 1,85] 0,520",
+                  "measure": "HR",
+                  "estimate": 1.16,
+                  "ci95": [
+                    0.73,
+                    1.85
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.52
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-CX24, sexual activity"
+        },
+        {
+          "code": "WORRY",
+          "label": "Sexual worry",
+          "section": "pro",
+          "source_term": "Sorge vor schmerzhaftem Geschlechts- verkehr, sexueller Aktivität und sexuellem Erleben",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_WORRY_1",
+              "source": "decision",
+              "locator": "Sorge vor schmerzhaftem Geschlechts- verkehr, sexueller Aktivität und sexuellem Erleben, p. [6, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-CX24, sexual worry",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 234,
+                  "text": "n. e. 73 (31,2)",
+                  "events": 73,
+                  "percent": 31.2,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 244,
+                  "text": "n. e. [16,3; n. b.] 65 (26,6)",
+                  "events": 65,
+                  "percent": 26.6,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    16.3,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "1,02 [0,73; 1,43] 0,918",
+                  "measure": "HR",
+                  "estimate": 1.02,
+                  "ci95": [
+                    0.73,
+                    1.43
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.918
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-CX24, sexual worry"
+        },
+        {
+          "code": "BODY",
+          "label": "Body image",
+          "section": "pro",
+          "source_term": "Körperbild",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_BODY_1",
+              "source": "decision",
+              "locator": "Körperbild, p. [6, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥10-point deterioration in EORTC QLQ-CX24, body image",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 244,
+                  "text": "3,0 [2,0; 4,2] 157 (64,3)",
+                  "events": 157,
+                  "percent": 64.3,
+                  "median": 3.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.0,
+                    4.2
+                  ]
+                },
+                "comparator": {
+                  "n": 251,
+                  "text": "2,2 [1,5; 3,3] 169 (67,3)",
+                  "events": 169,
+                  "percent": 67.3,
+                  "median": 2.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    1.5,
+                    3.3
+                  ]
+                },
+                "effect": {
+                  "text": "0,91 [0,73; 1,13] 0,394",
+                  "measure": "HR",
+                  "estimate": 0.91,
+                  "ci95": [
+                    0.73,
+                    1.13
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.394
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first ≥10-point deterioration in EORTC QLQ-CX24, body image"
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "source_term": "Gesundheitszustand (EQ-5D VAS)",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_EQ_5D_VAS_1",
+              "source": "decision",
+              "locator": "Gesundheitszustand (EQ-5D VAS), p. 5,8",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first ≥15-point deterioration from baseline according to the reasons.",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 248,
+                  "text": "14,7 [8,0; n. b.] 116 (46,8)",
+                  "events": 116,
+                  "percent": 46.8,
+                  "median": 14.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.0,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "n": 254,
+                  "text": "7,3 [5,0; 13,1] 133 (52,4)",
+                  "events": 133,
+                  "percent": 52.4,
+                  "median": 7.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.0,
+                    13.1
+                  ]
+                },
+                "effect": {
+                  "text": "0,76 [0,59; 0,98] 0,034 AD = + 7,4 Monate",
+                  "measure": "HR",
+                  "estimate": 0.76,
+                  "ci95": [
+                    0.59,
+                    0.98
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.034,
+                  "absolute_difference": 7.4,
+                  "absolute_difference_unit": "months"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "VAGINAL",
+          "label": "Sexual and vaginal function",
+          "section": "pro",
+          "source_term": "sexuelle/vaginale Funktionsfähigkeit",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_VAGINAL_1",
+              "source": "decision",
+              "locator": "sexuelle/vaginale Funktionsfähigkeit, p. [5, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Sexual and vaginal function",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8
+                  ]
+                }
+              ],
+              "status": "unusable",
+              "gap_reason": "More than half of baseline values were missing on this QLQ-CX24 scale.",
+              "data": null,
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Sexual and vaginal function"
+        },
+        {
+          "code": "ENJOY",
+          "label": "Sexual enjoyment",
+          "section": "pro",
+          "source_term": "sexueller Genuss",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_ENJOY_1",
+              "source": "decision",
+              "locator": "sexueller Genuss, p. [6, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Sexual enjoyment",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8
+                  ]
+                }
+              ],
+              "status": "unusable",
+              "gap_reason": "More than half of baseline values were missing on this QLQ-CX24 scale.",
+              "data": null,
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Sexual enjoyment"
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "source_term": "Unerwünschte Ereignisse gesamt",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_AE_1",
+              "source": "decision",
+              "locator": "Unerwünschte Ereignisse gesamt, p. [7, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first any adverse event. Excludes disease progression. Severe events were CTCAE grade ≥3. Discontinuation concerns any component.",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 272,
+                  "text": "0,6 [0,4; 0,6] 270 (99,3)",
+                  "events": 270,
+                  "percent": 99.3,
+                  "median": 0.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.4,
+                    0.6
+                  ]
+                },
+                "comparator": {
+                  "n": 275,
+                  "text": "0,4 [0,4; 0,6] 273 (99,3)",
+                  "events": 273,
+                  "percent": 99.3,
+                  "median": 0.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.4,
+                    0.6
+                  ]
+                },
+                "effect": {
+                  "text": "-",
+                  "measure": "HR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "source_term": "Schwerwiegende unerwünschte Ereignisse",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_SAE_1",
+              "source": "decision",
+              "locator": "Schwerwiegende unerwünschte Ereignisse, p. [7, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first serious adverse events. Excludes disease progression. Severe events were CTCAE grade ≥3. Discontinuation concerns any component.",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 272,
+                  "text": "68,6 [31,3; n. b.] 137 (50,4)",
+                  "events": 137,
+                  "percent": 50.4,
+                  "median": 68.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    31.3,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "n": 275,
+                  "text": "n. e. [57,4; n. b.] 117 (42,5)",
+                  "events": 117,
+                  "percent": 42.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    57.4,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "1,20 [0,94; 1,54] 0,148",
+                  "measure": "HR",
+                  "estimate": 1.2,
+                  "ci95": [
+                    0.94,
+                    1.54
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.148
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "source_term": "Schwere unerwünschte Ereignisse",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_SEVERE_AE_1",
+              "source": "decision",
+              "locator": "Schwere unerwünschte Ereignisse, p. [7, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first severe adverse events. Excludes disease progression. Severe events were CTCAE grade ≥3. Discontinuation concerns any component.",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 272,
+                  "text": "9,1 [7,1; 11,4] 222 (81,6)",
+                  "events": 222,
+                  "percent": 81.6,
+                  "median": 9.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    7.1,
+                    11.4
+                  ]
+                },
+                "comparator": {
+                  "n": 275,
+                  "text": "11,9 [9,1; 13,4] 206 (74,9)",
+                  "events": 206,
+                  "percent": 74.9,
+                  "median": 11.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    9.1,
+                    13.4
+                  ]
+                },
+                "effect": {
+                  "text": "1,19 [0,99; 1,44] 0,067",
+                  "measure": "HR",
+                  "estimate": 1.19,
+                  "ci95": [
+                    0.99,
+                    1.44
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.067
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "source_term": "Abbruch wegen UE",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_AE_STOP_1",
+              "source": "decision",
+              "locator": "Abbruch wegen UE, p. [7, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first treatment discontinuation due to adverse events. Excludes disease progression. Severe events were CTCAE grade ≥3. Discontinuation concerns any component.",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 272,
+                  "text": "n. e. [66,1; n. b.] 106 (39,0)",
+                  "events": 106,
+                  "percent": 39.0,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    66.1,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "n": 275,
+                  "text": "n. e. 69 (25,1)",
+                  "events": 69,
+                  "percent": 25.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "1,54 [1,14; 2,09] 0,005",
+                  "measure": "HR",
+                  "estimate": 1.54,
+                  "ci95": [
+                    1.14,
+                    2.09
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.005
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "IM_SAE",
+          "label": "Serious immune-mediated events",
+          "section": "safety",
+          "source_term": "immun- vermittelte SUEsg",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_IM_SAE_1",
+              "source": "decision",
+              "locator": "immun- vermittelte SUEsg, p. [7, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first serious immune-mediated events. Excludes disease progression. Severe events were CTCAE grade ≥3. Discontinuation concerns any component.",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 272,
+                  "text": "n. e. 23 (8,5)",
+                  "events": 23,
+                  "percent": 8.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 275,
+                  "text": "n. e. 10 (3,6)",
+                  "events": 10,
+                  "percent": 3.6,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "2,21 [1,05; 4,65] 0,036",
+                  "measure": "HR",
+                  "estimate": 2.21,
+                  "ci95": [
+                    1.05,
+                    4.65
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.036
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first serious immune-mediated events. Excludes disease progression. Severe events were CTCAE grade ≥3. Discontinuation concerns any component."
+        },
+        {
+          "code": "IM_SEVERE",
+          "label": "Severe immune-mediated events",
+          "section": "safety",
+          "source_term": "immun- vermittele schwere UEs (CTCAE-Grad ≥ 3)g",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_IM_SEVERE_1",
+              "source": "decision",
+              "locator": "immun- vermittele schwere UEs (CTCAE-Grad ≥ 3)g, p. [7, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first severe immune-mediated events. Excludes disease progression. Severe events were CTCAE grade ≥3. Discontinuation concerns any component.",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 272,
+                  "text": "n. e. 38 (14,0)",
+                  "events": 38,
+                  "percent": 14.0,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 275,
+                  "text": "n. e. 14 (5,1)",
+                  "events": 14,
+                  "percent": 5.1,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "2,61 [1,41; 4,82] 0,002",
+                  "measure": "HR",
+                  "estimate": 2.61,
+                  "ci95": [
+                    1.41,
+                    4.82
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.002
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first severe immune-mediated events. Excludes disease progression. Severe events were CTCAE grade ≥3. Discontinuation concerns any component."
+        },
+        {
+          "code": "G_SKIN",
+          "label": "Severe skin and subcutaneous tissue disorders",
+          "section": "safety",
+          "source_term": "Erkrankungen der Haut und des Unterhaut- zellgewebes (SOC, schwere",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_G_SKIN_1",
+              "source": "decision",
+              "locator": "Erkrankungen der Haut und des Unterhaut- zellgewebes (SOC, schwere, p. [7, 8]",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first severe skin and subcutaneous tissue disorders. Excludes disease progression. Severe events were CTCAE grade ≥3. Discontinuation concerns any component.",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 272,
+                  "text": "n. e. 17 (6,3)",
+                  "events": 17,
+                  "percent": 6.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 275,
+                  "text": "n. e. 1 (0,4)",
+                  "events": 1,
+                  "percent": 0.4,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "effect": {
+                  "text": "17,46 [2,32; 131,17] 0,005",
+                  "measure": "HR",
+                  "estimate": 17.46,
+                  "ci95": [
+                    2.32,
+                    131.17
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.005
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first severe skin and subcutaneous tissue disorders. Excludes disease progression. Severe events were CTCAE grade ≥3. Discontinuation concerns any component."
+        },
+        {
+          "code": "IM_AE",
+          "label": "Immune-mediated events",
+          "section": "safety",
+          "source_term": "immunvermittelte UEs",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-826_IM_AE_1",
+              "source": "decision",
+              "locator": "immunvermittelte UEs, p. 7-8",
+              "population": "KEYNOTE-826 patients with PD-L1 CPS ≥1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Immune-mediated events",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8
+                  ]
+                }
+              ],
+              "status": "unavailable",
+              "gap_reason": "No total for the CPS ≥1 subgroup was available.",
+              "data": null,
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=7"
+            },
+            {
+              "id": "GBA_KEYNOTE-826_IM_AE_2",
+              "source": "decision",
+              "locator": "immunvermittelte UEs, p. 8",
+              "population": "Overall safety population, all PD-L1 strata",
+              "analysis_type": "supplementary",
+              "measurement": "Patients with immune-mediated adverse events, any grade.",
+              "intervention": "Pembrolizumab plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "comparator": "Placebo plus paclitaxel with cisplatin or carboplatin, with or without bevacizumab",
+              "data_cutoff": "2021-05-03",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 307,
+                  "events": 126,
+                  "percent": 41.0
+                },
+                "comparator": {
+                  "n": 309,
+                  "events": 82,
+                  "percent": 26.5
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-845-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Immune-mediated events"
+        },
+        {
+          "code": "ANEMIA",
+          "label": "Anemia",
+          "section": "safety",
+          "code_status": "provisional",
+          "source_term": "Anemia",
+          "definition": "Grade 3–5 anemia",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade 3–5 anemia",
+              "intervention": "Pembrolizumab plus chemotherapy with or without bevacizumab",
+              "comparator": "Placebo plus chemotherapy with or without bevacizumab",
+              "population": "Overall safety population",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 30.3
+                },
+                "comparator": {
+                  "percent": 26.9
+                }
+              },
+              "id": "PUB-105-105-07",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/34534429/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "NEUT",
+          "label": "Neutropenia",
+          "section": "safety",
+          "code_status": "provisional",
+          "source_term": "Neutropenia",
+          "definition": "Grade 3–5 neutropenia",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade 3–5 neutropenia",
+              "intervention": "Pembrolizumab plus chemotherapy with or without bevacizumab",
+              "comparator": "Placebo plus chemotherapy with or without bevacizumab",
+              "population": "Overall safety population",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 12.4
+                },
+                "comparator": {
+                  "percent": 9.7
+                }
+              },
+              "id": "PUB-105-105-08",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/34534429/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03635567",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2022-08-01-D-845-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-01-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab + Cisplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab in Kombination mit Cisplatin + Paclitaxel ± Bevacizumab",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 93522.22,
+                "context_de": "Pembrolizumab in Kombination mit Cisplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 1247.23,
+                "context_de": "Pembrolizumab in Kombination mit Cisplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 15562.91,
+                "context_de": "Pembrolizumab in Kombination mit Cisplatin + Paclitaxel ± Bevacizumab"
+              }
+            ],
+            "amount": 110332.36
+          },
+          {
+            "name": "Pembrolizumab + Cisplatin + Paclitaxel + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 93522.22,
+                "context_de": "Pembrolizumab in Kombination mit Cisplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 1247.23,
+                "context_de": "Pembrolizumab in Kombination mit Cisplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 15562.91,
+                "context_de": "Pembrolizumab in Kombination mit Cisplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 67616.4
+              }
+            ],
+            "amount": 177948.76
+          },
+          {
+            "name": "Pembrolizumab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "context_de": "Carboplatin + Paclitaxel ± Bevacizumab",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 93522.22,
+                "context_de": "Carboplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 5516.67,
+                "context_de": "Carboplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 15562.91,
+                "context_de": "Carboplatin + Paclitaxel ± Bevacizumab"
+              }
+            ],
+            "amount": 114601.8
+          },
+          {
+            "name": "Pembrolizumab + Carboplatin + Paclitaxel + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 93522.22,
+                "context_de": "Carboplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 5516.67,
+                "context_de": "Carboplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 15562.91,
+                "context_de": "Carboplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 67616.4
+              }
+            ],
+            "amount": 182218.2
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Cisplatin + Paclitaxel + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ],
+            "amount": 84426.54,
+            "context_de": "Therapie nach ärztlicher Maßgabe - Cisplatin + Paclitaxel + Bevacizumab",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 1247.23,
+                "context_de": "Therapie nach ärztlicher Maßgabe - Cisplatin + Paclitaxel + Bevacizumab"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 15562.91,
+                "context_de": "Therapie nach ärztlicher Maßgabe - Cisplatin + Paclitaxel + Bevacizumab"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 67616.4,
+                "context_de": "Therapie nach ärztlicher Maßgabe - Cisplatin + Paclitaxel + Bevacizumab"
+              }
+            ]
+          },
+          {
+            "name": "Cisplatin + Topotecan",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "amount": 9186.33,
+            "context_de": "- Cisplatin + Topotecan",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 1247.23,
+                "context_de": "- Cisplatin + Topotecan"
+              },
+              {
+                "name": "Topotecan",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 7939.1,
+                "context_de": "- Cisplatin + Topotecan"
+              }
+            ]
+          },
+          {
+            "name": "Carboplatin + Paclitaxel + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "amount": 88695.98,
+            "context_de": "- Carboplatin + Paclitaxel + Bevacizumab",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 5516.67,
+                "context_de": "- Carboplatin + Paclitaxel + Bevacizumab"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 15562.91,
+                "context_de": "- Carboplatin + Paclitaxel + Bevacizumab"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 67616.4,
+                "context_de": "- Carboplatin + Paclitaxel + Bevacizumab"
+              }
+            ]
+          },
+          {
+            "name": "Paclitaxel + Topotecan + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "amount": 91118.41,
+            "context_de": "- Paclitaxel + Topotecan + Bevacizumab",
+            "components": [
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 15562.91,
+                "context_de": "- Paclitaxel + Topotecan + Bevacizumab"
+              },
+              {
+                "name": "Topotecan",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 7939.1,
+                "context_de": "- Paclitaxel + Topotecan + Bevacizumab"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 67616.4,
+                "context_de": "- Paclitaxel + Topotecan + Bevacizumab"
+              }
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts. The G-BA omits four unlicensed comparator doublets. These combine paclitaxel with cisplatin, carboplatin or topotecan, or carboplatin with topotecan.",
+      "group_id": "DE-GBA-2022-08-01-D-845-01"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-01-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab in Kombination mit einer anderen als der in der Zulassungsstudie genannten Chemotherapie ± Bevacizumab",
+            "amount": 93522.22
+          },
+          {
+            "name": "andere Chemotherapie",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "note": "The G-BA could not quantify this cost."
+          },
+          {
+            "name": "Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "amount": 67616.4
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Cisplatin + Paclitaxel + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "Therapie nach ärztlicher Maßgabe - Cisplatin + Paclitaxel + Bevacizumab",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "amount": 1247.23,
+                "context_de": "Therapie nach ärztlicher Maßgabe - Cisplatin + Paclitaxel + Bevacizumab"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "amount": 15562.91,
+                "context_de": "Therapie nach ärztlicher Maßgabe - Cisplatin + Paclitaxel + Bevacizumab"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "amount": 67616.4,
+                "context_de": "Therapie nach ärztlicher Maßgabe - Cisplatin + Paclitaxel + Bevacizumab"
+              }
+            ],
+            "amount": 84426.54
+          },
+          {
+            "name": "Cisplatin + Topotecan",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "context_de": "- Cisplatin + Topotecan",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "amount": 1247.23,
+                "context_de": "- Cisplatin + Topotecan"
+              },
+              {
+                "name": "Topotecan",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "amount": 7939.1,
+                "context_de": "- Cisplatin + Topotecan"
+              }
+            ],
+            "amount": 9186.33
+          },
+          {
+            "name": "Carboplatin + Paclitaxel + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ],
+            "amount": 88695.98,
+            "context_de": "- Carboplatin + Paclitaxel + Bevacizumab",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "amount": 5516.67,
+                "context_de": "- Carboplatin + Paclitaxel + Bevacizumab"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "amount": 15562.91,
+                "context_de": "- Carboplatin + Paclitaxel + Bevacizumab"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      14
+                    ]
+                  }
+                ],
+                "amount": 67616.4,
+                "context_de": "- Carboplatin + Paclitaxel + Bevacizumab"
+              }
+            ]
+          },
+          {
+            "name": "Paclitaxel + Topotecan + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "amount": 91118.41,
+            "context_de": "- Paclitaxel + Topotecan + Bevacizumab",
+            "components": [
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 15562.91,
+                "context_de": "- Paclitaxel + Topotecan + Bevacizumab"
+              },
+              {
+                "name": "Topotecan",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 7939.1,
+                "context_de": "- Paclitaxel + Topotecan + Bevacizumab"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 67616.4,
+                "context_de": "- Paclitaxel + Topotecan + Bevacizumab"
+              }
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            14,
+            15
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts. The G-BA omits four unlicensed comparator doublets. These combine paclitaxel with cisplatin, carboplatin or topotecan, or carboplatin with topotecan.",
+      "group_id": "DE-GBA-2022-08-01-D-845-02"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-01-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab + Cisplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab in Kombination mit Cisplatin + Paclitaxel ± Bevacizumab",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 93522.22,
+                "context_de": "Pembrolizumab in Kombination mit Cisplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 1247.23,
+                "context_de": "Pembrolizumab in Kombination mit Cisplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 15562.91,
+                "context_de": "Pembrolizumab in Kombination mit Cisplatin + Paclitaxel ± Bevacizumab"
+              }
+            ],
+            "amount": 110332.36
+          },
+          {
+            "name": "Pembrolizumab + Cisplatin + Paclitaxel + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 93522.22,
+                "context_de": "Pembrolizumab in Kombination mit Cisplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 1247.23,
+                "context_de": "Pembrolizumab in Kombination mit Cisplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 15562.91,
+                "context_de": "Pembrolizumab in Kombination mit Cisplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 67616.4
+              }
+            ],
+            "amount": 177948.76
+          },
+          {
+            "name": "Pembrolizumab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "context_de": "Carboplatin + Paclitaxel ± Bevacizumab",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 93522.22,
+                "context_de": "Carboplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 5516.67,
+                "context_de": "Carboplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 15562.91,
+                "context_de": "Carboplatin + Paclitaxel ± Bevacizumab"
+              }
+            ],
+            "amount": 114601.8
+          },
+          {
+            "name": "Pembrolizumab + Carboplatin + Paclitaxel + Bevacizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 93522.22,
+                "context_de": "Carboplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 5516.67,
+                "context_de": "Carboplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 15562.91,
+                "context_de": "Carboplatin + Paclitaxel ± Bevacizumab"
+              },
+              {
+                "name": "Bevacizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 67616.4
+              }
+            ],
+            "amount": 182218.2
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Therapie nach ärztlicher Maßgabe",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ],
+            "note": "The G-BA omits monotherapy costs for nab-paclitaxel, vinorelbine, ifosfamide, topotecan, pemetrexed, irinotecan and pembrolizumab because these uses were unlicensed."
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            16,
+            17
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2022-08-01-D-845-03"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "issue": "Reported values or definitions",
+      "note": "The EQ-5D VAS row points to note d (increase ≥10 points). The reasons specify deterioration by ≥15 points.",
+      "handling": "The measurement follows the reasons. The estimate and numbers are from the decision.",
+      "action": "warning",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13
+          ]
+        }
+      ],
+      "id": "DE-GBA-2022-08-01-D-845-CL01",
+      "category": "source_discrepancy",
+      "field_paths": [
+        "/pivotal_trials",
+        "/patient_groups"
+      ]
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2022-08-01-D-845-CL01"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2022-08-01-D-845-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2022-08-01-D-845-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/857/",
+      "sha256": "72785e9b20247a6be29e220064edd821b9f862687911186363b6af274975e442"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5858/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_BAnz.pdf",
+      "sha256": "6a3165dcb95b3a6cf3f7a51cb3b5d3424e4798a08750bc9bb586d08cba9b1cf2",
+      "pages": 18
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9241/2023-02-02_AM-RL-XII_Pembrolizumab_D-845_TrG.pdf",
+      "sha256": "b871d4d2086e245ef3325b61ba96273968433f090e4979b3e340fb8690efff3d",
+      "pages": 27
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34534429/",
+      "sha256": "202cef8850266887e1c6658a206fb4320ae2962ee9d1cce1f14f5f090109dd68",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

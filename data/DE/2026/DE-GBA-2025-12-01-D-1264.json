@@ -1,0 +1,2461 @@
+{
+  "record_id": "DE-GBA-2025-12-01-D-1264",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Keytruda",
+    "indication": "Adults with resectable, locally advanced head and neck squamous cell carcinoma expressing PD-L1 at a combined positive score (CPS) ≥1, receiving neoadjuvant and adjuvant therapy.",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Pembrolizumab",
+    "metadata_source": "procedure",
+    "brand": "Keytruda",
+    "active_substance_de": "Pembrolizumab",
+    "company": "MSD Sharp & Dohme GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "KEYTRUDA® ist als Monotherapie zur neoadjuvanten Behandlung und anschließend zur adjuvanten Behandlung in Kombination mit Strahlentherapie mit oder ohne begleitende Cisplatin-Therapie und dann als Monotherapie des resezierbaren lokal fortgeschrittenen Plattenepithelkarzinoms der Kopf-Hals-Region bei Erwachsenen mit PD-L1-exprimierenden Tumoren (CPS ≥ 1) angezeigt.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2025-10-24",
+    "indication_extension_date": "2025-10-24",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Head and neck squamous cell carcinoma",
+    "regimen": "Pembrolizumab before surgery, then with radiotherapy with or without cisplatin, then alone",
+    "biomarker": "PD-L1 CPS ≥1",
+    "stage": "Resectable locally advanced",
+    "prior_therapy_condition": null,
+    "population": "Adults with resectable, locally advanced head and neck squamous cell carcinoma expressing PD-L1 at a combined positive score (CPS) ≥1, receiving neoadjuvant and adjuvant therapy."
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-12-01-D-1264",
+    "procedure_start": "2025-12-01",
+    "decision_date": "2026-05-21",
+    "decision_url": "https://www.g-ba.de/beschluesse/7818/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Suitability for cisplatin"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to suitability for cisplatin.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      }
+    ],
+    "target_population": "Adults with resectable, locally advanced head and neck squamous cell carcinoma expressing PD-L1 at a combined positive score (CPS) ≥1, receiving neoadjuvant and adjuvant therapy.",
+    "group_ids": [
+      "DE-GBA-2025-12-01-D-1264-01",
+      "DE-GBA-2025-12-01-D-1264-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2025-12-01-D-1264-01",
+      "label": "a",
+      "population": "Adults with resectable, locally advanced head and neck squamous cell carcinoma expressing PD-L1 at a combined positive score (CPS) ≥1, receiving neoadjuvant and adjuvant therapy, eligible for cisplatin.",
+      "population_de": "Erwachsene mit resezierbarem lokal fortgeschrittenem Plattenepithelkarzinom der Kopf- Hals-Region, deren Tumoren PD-L1 mit einem CPS ≥ 1 exprimieren, die für eine cisplatinbasierte Therapie geeignet sind; neoadjuvante und adjuvante Therapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 2190,
+        "high": 3640,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Operation (Tumorresektion) gefolgt von adjuvanter Radiochemotherapie mit Cisplatin",
+          "name_de": "Operation (Tumorresektion) gefolgt von adjuvanter Radiochemotherapie mit Cisplatin",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0",
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Operation (Tumorresektion) gefolgt von adjuvanter Radiotherapie",
+          "name_de": "Operation (Tumorresektion) gefolgt von adjuvanter Radiotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0",
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "KEYNOTE-689"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "KEYNOTE-689 provided the cisplatin-eligible, PD-L1 CPS ≥1 comparison. The G-BA used the first cutoff on 25 July 2024.",
+      "hta_conclusion": {
+        "extent": "minor",
+        "certainty_grade": "hint",
+        "rating_de": "Anhaltspunkt für einen geringen Zusatznutzen",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Resection followed by individualised adjuvant radiotherapy with or without concurrent cisplatin."
+      },
+      "decision_basis": "The G-BA found a hint of minor added benefit from perioperative pembrolizumab compared with surgery and postoperative radiotherapy with or without cisplatin. Longer survival drove the judgement despite unassessable morbidity and quality of life and limitations in safety comparisons. The survival model omitted a prespecified adjustment and trial criteria for cisplatin differed from German guidance.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "KEYNOTE-689",
+          "analysis_ids": [
+            "GBA_KEYNOTE_689_OS_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "The G-BA credited a significant and clinically relevant survival gain of minor extent.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "EFS",
+          "evidence_id": "KEYNOTE-689",
+          "analysis_ids": [
+            "GBA_KEYNOTE_689_EFS_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The analyses did not reliably capture failed curative therapy, including failure to operate or to achieve complete resection.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HNSCC_SYMPTOMS",
+          "evidence_id": "KEYNOTE-689",
+          "analysis_ids": [
+            "GBA_KEYNOTE_689_HNSCC_SYMPTOMS_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Assessments were tied to treatment phases. Baseline timing could differ by four weeks and questionnaire schedules did not align.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "KEYNOTE-689",
+          "analysis_ids": [
+            "GBA_KEYNOTE_689_EQ_5D_VAS_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Assessments were tied to treatment phases. Baseline timing could differ by four weeks and questionnaire schedules did not align.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "KEYNOTE-689",
+          "analysis_ids": [
+            "GBA_KEYNOTE_689_HRQOL_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Assessments were tied to treatment phases. Baseline timing could differ by four weeks and questionnaire schedules did not align.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "KEYNOTE-689",
+          "analysis_ids": [
+            "GBA_KEYNOTE_689_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA reported total adverse events for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "KEYNOTE-689",
+          "analysis_ids": [
+            "GBA_KEYNOTE_689_SAE_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Crossing curves violated proportional hazards and prevented interpretation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "KEYNOTE-689",
+          "analysis_ids": [
+            "GBA_KEYNOTE_689_SEVERE_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The later occurrence of severe events reflected shifted treatment timing with similar proportions affected. No benefit was credited.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "KEYNOTE-689",
+          "analysis_ids": [
+            "GBA_KEYNOTE_689_AE_STOP_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Crossing curves violated proportional hazards and prevented interpretation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE_IMMUNE",
+          "evidence_id": "KEYNOTE-689",
+          "analysis_ids": [
+            "GBA_KEYNOTE_689_AE_IMMUNE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Reported for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE_IMMUNE",
+          "evidence_id": "KEYNOTE-689",
+          "analysis_ids": [
+            "GBA_KEYNOTE_689_SAE_IMMUNE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified an increased risk despite neutral overall safety.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SEVERE_IMMUNE",
+          "evidence_id": "KEYNOTE-689",
+          "analysis_ids": [
+            "GBA_KEYNOTE_689_SEVERE_IMMUNE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified an increased risk despite neutral overall safety.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "OS"
+        ],
+        "limitations": [
+          "Potential selective reporting of survival.",
+          "Some patients may have received less cisplatin than recommended in Germany.",
+          "Differing treatment schedules affected questionnaires and safety comparisons."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall survival (OS)",
+            "text": "Median survival was not reached with pembrolizumab and was 61.8 months with control. The hazard ratio of 0.72 supported a clinically relevant improvement of minor extent.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Survival model and cisplatin eligibility",
+            "text": "The study had low overall risk of bias, but the survival analysis omitted prespecified adjustment for PD-L1 TPS. Selective reporting could not be ruled out. The protocol used a margin below 1 mm or extranodal spread for cisplatin. German recommendations for relevant sites use below 5 mm, so an unknown number may have been undertreated.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10,
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Event-free survival (EFS)",
+            "text": "The main measure did not adequately capture failure of curative treatment. Adapted analyses added no surgery or incomplete resection. Counting 37 untreated people, 34 controls, as failures at randomisation biased the comparison. Excluding them or assuming outcomes also left uncertainty. In the second sensitivity analysis the event-rate advantage depended on counting failure to achieve margin-negative resection.",
+            "endpoint_codes": [
+              "EFS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Patient-reported outcomes",
+            "text": "Assessments were tied to treatment phases. Baseline timing could differ by four weeks and questionnaire schedules did not align. The G-BA could not interpret EORTC QLQ-C30 or QLQ-H&N35 symptoms and functioning or EQ-5D VAS health status.",
+            "endpoint_codes": [
+              "HNSCC_SYMPTOMS",
+              "EQ_5D_VAS",
+              "HRQOL"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "The G-BA found no overall safety difference. Crossing curves made time to serious events and discontinuation uninterpretable. Severe events appeared later with pembrolizumab, but surgery and radiation also began later. Nearly parallel curves and similar proportions affected did not establish a safety advantage.",
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15,
+                  16,
+                  17
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Immune-mediated adverse events",
+            "text": "In the full safety population, serious immune-mediated events affected 8.0% versus 0.3% and severe events affected 10.0% versus 0.6%. The G-BA identified both disadvantages even though aggregate safety showed no overall difference.",
+            "endpoint_codes": [
+              "AE_IMMUNE",
+              "SAE_IMMUNE",
+              "SEVERE_IMMUNE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Ein Therapieschema bestehend aus − einer Operation (Tumorresektion) − gefolgt von einer individualisierten Therapie unter Auswahl von: o adjuvanter Radiochemotherapie mit Cisplatin und o adjuvanter Radiotherapie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2025-12-01-D-1264-02",
+      "label": "b",
+      "population": "Adults with resectable, locally advanced head and neck squamous cell carcinoma expressing PD-L1 at a combined positive score (CPS) ≥1, receiving neoadjuvant and adjuvant therapy, ineligible for cisplatin.",
+      "population_de": "Erwachsene mit resezierbarem lokal fortgeschrittenem Plattenepithelkarzinom der Kopf- Hals-Region, deren Tumoren PD-L1 mit einem CPS ≥ 1 exprimieren, die für eine cisplatinbasierte Therapie nicht geeignet sind; neoadjuvante und adjuvante Therapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 360,
+        "high": 600,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Operation (Tumorresektion) gefolgt von adjuvanter Radiochemotherapie mit Mitomycin + 5-FU",
+          "name_de": "Operation (Tumorresektion) gefolgt von adjuvanter Radiochemotherapie mit Mitomycin + 5-FU",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "Operation (Tumorresektion) gefolgt von adjuvanter Radiochemotherapie mit Carboplatin + 5-FU",
+          "name_de": "Operation (Tumorresektion) gefolgt von adjuvanter Radiochemotherapie mit Carboplatin + 5-FU",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/3"
+          ]
+        },
+        {
+          "name": "Operation (Tumorresektion) gefolgt von adjuvanter Radiochemotherapie mit Docetaxel",
+          "name_de": "Operation (Tumorresektion) gefolgt von adjuvanter Radiochemotherapie mit Docetaxel",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/4"
+          ]
+        },
+        {
+          "name": "Operation (Tumorresektion) gefolgt von adjuvanter Radiotherapie",
+          "name_de": "Operation (Tumorresektion) gefolgt von adjuvanter Radiotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/1"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The dossier only addressed cisplatin-eligible patients.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "comparator": "Resection followed by individualised radiotherapy alone or chemoradiotherapy using mitomycin plus 5-fluorouracil, carboplatin plus 5-fluorouracil or docetaxel."
+      },
+      "decision_basis": "The G-BA found no proven added benefit of perioperative pembrolizumab versus surgery and individualised postoperative treatment. No evidence was submitted for adults unable to receive cisplatin.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The submitted comparison cannot establish efficacy or safety in this population."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17,
+              18
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Cisplatin eligibility",
+            "text": "The submitted KEYNOTE-689 analyses concerned people suitable for cisplatin. There were no data against the options for patients who could not receive cisplatin.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  17,
+                  18
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Ein Therapieschema bestehend aus: − einer Operation (Tumorresektion) − gefolgt von einer individualisierten Therapie unter Auswahl von: o adjuvanter Radiochemotherapie mit: o Mitomycin + 5-FU oder o Carboplatin + 5-FU oder o Docetaxel und o adjuvanter Radiotherapie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The dossier only addressed cisplatin-eligible patients.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17,
+              18
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "KEYNOTE-689",
+      "role": "Ongoing randomised pivotal study",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "Newly diagnosed resectable stage III or IVA head and neck squamous cell carcinoma, ECOG 0–1, irrespective of PD-L1.",
+        "eligibility": "Newly diagnosed resectable stage III or IVA head and neck squamous cell carcinoma, ECOG 0–1, irrespective of PD-L1.",
+        "interventions": [
+          "Pembrolizumab before surgery, then pembrolizumab with radiotherapy with or without cisplatin, followed by pembrolizumab alone"
+        ],
+        "trial_control_arms": [
+          "Surgery followed by radiotherapy with or without cisplatin"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ],
+        "allocation": "1:1 stratified by tumour site, stage and PD-L1 tumour proportion score (TPS)",
+        "data_cutoff": "2024-07-25",
+        "randomised_n": 714,
+        "randomised_by_arm": [
+          {
+            "arm": "Pembrolizumab before surgery, then pembrolizumab with radiotherapy with or without cisplatin, followed by pembrolizumab alone",
+            "n": 363
+          },
+          {
+            "arm": "Surgery followed by radiotherapy with or without cisplatin",
+            "n": 351
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/40532178/",
+        "doi": "10.1056/nejmoa2415434",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "40532178",
+        "registry": "https://clinicaltrials.gov/study/NCT03765918"
+      },
+      "primary_endpoints": [
+        "Event-free survival"
+      ],
+      "secondary_endpoints": [
+        "Overall survival",
+        "Morbidity",
+        "Quality of life",
+        "Adverse events"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE_689_OS_1",
+              "source": "decision",
+              "locator": "Overall survival, decision p. 4 (table row 4.1.16)",
+              "population": "Cisplatin-eligible participants with CPS ≥1",
+              "intervention": "Pembrolizumab before surgery, then pembrolizumab with radiotherapy with or without cisplatin, followed by pembrolizumab alone",
+              "comparator": "Surgery followed by radiotherapy with or without cisplatin",
+              "measurement": "Time from randomisation to death. Cox model stratified by site and stage.",
+              "data_cutoff": "2024-07-25",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 347,
+                  "text": "n. e. 106 (30,5)",
+                  "events": 106,
+                  "percent": 30.5,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 335,
+                  "text": "61,8 [49,2; n. b.] 128 (38,2)",
+                  "events": 128,
+                  "percent": 38.2,
+                  "median": 61.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    49.2,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,72 [0,56; 0,94] 0,014b",
+                  "measure": "HR",
+                  "estimate": 0.72,
+                  "ci95": [
+                    0.56,
+                    0.94
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.014
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-12-01-D-1264-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7818/2026-05-21_AM-RL-XII_Pembrolizumab_D-1264_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "EFS",
+          "label": "Event-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "36-month event-free survival",
+              "intervention": "Perioperative pembrolizumab and standard care",
+              "comparator": "Standard care",
+              "population": "PD-L1 CPS ≥10, first hierarchical population",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 234,
+                  "survival_percent": 59.8
+                },
+                "comparator": {
+                  "n": 231,
+                  "survival_percent": 45.9
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.66,
+                  "ci95": [
+                    0.49,
+                    0.88
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.004
+                }
+              },
+              "id": "PUB-85-85-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/40532178/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "First interim analysis, median follow-up 38.3 months. The abstract gives no calendar cutoff."
+            },
+            {
+              "role": "primary",
+              "measurement": "36-month event-free survival",
+              "intervention": "Perioperative pembrolizumab and standard care",
+              "comparator": "Standard care",
+              "population": "PD-L1 CPS ≥1, second hierarchical population",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 347,
+                  "survival_percent": 58.2
+                },
+                "comparator": {
+                  "n": 335,
+                  "survival_percent": 44.9
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.7,
+                  "ci95": [
+                    0.55,
+                    0.89
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.003
+                }
+              },
+              "id": "PUB-85-85-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/40532178/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "First interim analysis, median follow-up 38.3 months. The abstract gives no calendar cutoff."
+            },
+            {
+              "role": "primary",
+              "measurement": "36-month event-free survival",
+              "intervention": "Perioperative pembrolizumab and standard care",
+              "comparator": "Standard care",
+              "population": "Overall population",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 363,
+                  "survival_percent": 57.6
+                },
+                "comparator": {
+                  "n": 351,
+                  "survival_percent": 46.4
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.73,
+                  "ci95": [
+                    0.58,
+                    0.92
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.008
+                }
+              },
+              "id": "PUB-85-85-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/40532178/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "First interim analysis, median follow-up 38.3 months. The abstract gives no calendar cutoff."
+            },
+            {
+              "id": "GBA_KEYNOTE_689_EFS_1",
+              "source": "decision",
+              "locator": "Event-free survival, decision p. 4",
+              "population": "Cisplatin-eligible participants with CPS ≥1",
+              "intervention": "Pembrolizumab before surgery, then pembrolizumab with radiotherapy with or without cisplatin, followed by pembrolizumab alone",
+              "comparator": "Surgery followed by radiotherapy with or without cisplatin",
+              "measurement": "Centrally reviewed event-free survival and adapted analyses of curative failure",
+              "data_cutoff": "2024-07-25",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "analysis_type": "Assessment of available evidence",
+              "data": null,
+              "gap_reason": "The analyses did not reliably capture failed curative therapy, including failure to operate or to achieve complete resection.",
+              "group_ids": [
+                "DE-GBA-2025-12-01-D-1264-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7818/2026-05-21_AM-RL-XII_Pembrolizumab_D-1264_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Event-free survival",
+          "definition": "Centrally reviewed event-free survival and adapted analyses of curative failure"
+        },
+        {
+          "code": "HNSCC_SYMPTOMS",
+          "label": "Disease symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE_689_HNSCC_SYMPTOMS_1",
+              "source": "decision",
+              "locator": "Disease symptoms, decision p. 4",
+              "population": "Cisplatin-eligible participants with CPS ≥1",
+              "intervention": "Pembrolizumab before surgery, then pembrolizumab with radiotherapy with or without cisplatin, followed by pembrolizumab alone",
+              "comparator": "Surgery followed by radiotherapy with or without cisplatin",
+              "measurement": "EORTC QLQ-C30 and QLQ-H&N35 symptom scales",
+              "data_cutoff": "2024-07-25",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "analysis_type": "Assessment of available evidence",
+              "data": null,
+              "gap_reason": "Assessments were tied to treatment phases. Baseline timing could differ by four weeks and questionnaire schedules did not align.",
+              "group_ids": [
+                "DE-GBA-2025-12-01-D-1264-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7818/2026-05-21_AM-RL-XII_Pembrolizumab_D-1264_BAnz.pdf#page=4"
+            }
+          ],
+          "instrument": "EORTC QLQ-C30 and QLQ-H&N35 symptom scales",
+          "code_status": "provisional",
+          "source_term": "Disease symptoms",
+          "definition": "EORTC QLQ-C30 and QLQ-H&N35 symptom scales"
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE_689_EQ_5D_VAS_1",
+              "source": "decision",
+              "locator": "Health status (EQ-5D VAS), decision p. 5",
+              "population": "Cisplatin-eligible participants with CPS ≥1",
+              "intervention": "Pembrolizumab before surgery, then pembrolizumab with radiotherapy with or without cisplatin, followed by pembrolizumab alone",
+              "comparator": "Surgery followed by radiotherapy with or without cisplatin",
+              "measurement": "EQ-5D VAS",
+              "data_cutoff": "2024-07-25",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Assessment of available evidence",
+              "data": null,
+              "gap_reason": "Assessments were tied to treatment phases. Baseline timing could differ by four weeks and questionnaire schedules did not align.",
+              "group_ids": [
+                "DE-GBA-2025-12-01-D-1264-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7818/2026-05-21_AM-RL-XII_Pembrolizumab_D-1264_BAnz.pdf#page=5"
+            }
+          ],
+          "instrument": "EQ-5D VAS"
+        },
+        {
+          "code": "HRQOL",
+          "label": "Health-related quality of life",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE_689_HRQOL_1",
+              "source": "decision",
+              "locator": "Health-related quality of life, decision p. 5",
+              "population": "Cisplatin-eligible participants with CPS ≥1",
+              "intervention": "Pembrolizumab before surgery, then pembrolizumab with radiotherapy with or without cisplatin, followed by pembrolizumab alone",
+              "comparator": "Surgery followed by radiotherapy with or without cisplatin",
+              "measurement": "EORTC QLQ-C30 and QLQ-H&N35 functioning scales",
+              "data_cutoff": "2024-07-25",
+              "status": "unusable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Assessment of available evidence",
+              "data": null,
+              "gap_reason": "Assessments were tied to treatment phases. Baseline timing could differ by four weeks and questionnaire schedules did not align.",
+              "group_ids": [
+                "DE-GBA-2025-12-01-D-1264-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7818/2026-05-21_AM-RL-XII_Pembrolizumab_D-1264_BAnz.pdf#page=5"
+            }
+          ],
+          "instrument": "EORTC QLQ-C30 and QLQ-H&N35 functioning scales"
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE_689_AE_1",
+              "source": "decision",
+              "locator": "Any adverse event, decision p. 6 (table row 6.1.16)",
+              "population": "CPS ≥1 safety population excluding specified progression events",
+              "intervention": "Pembrolizumab before surgery, then pembrolizumab with radiotherapy with or without cisplatin, followed by pembrolizumab alone",
+              "comparator": "Surgery followed by radiotherapy with or without cisplatin",
+              "measurement": "Time to first any adverse event excluding progression terms",
+              "data_cutoff": "2024-07-25",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 345,
+                  "text": "3,1 [3,0; 3,4] 333 (96,5)",
+                  "events": 333,
+                  "percent": 96.5,
+                  "median": 3.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    3.0,
+                    3.4
+                  ]
+                },
+                "comparator": {
+                  "n": 300,
+                  "text": "0,7 [0,4; 0,9] 291 (97,0)",
+                  "events": 291,
+                  "percent": 97.0,
+                  "median": 0.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    0.4,
+                    0.9
+                  ]
+                },
+                "effect": {
+                  "text": "-",
+                  "measure": "HR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-12-01-D-1264-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7818/2026-05-21_AM-RL-XII_Pembrolizumab_D-1264_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE_689_SAE_1",
+              "source": "decision",
+              "locator": "Serious adverse events, decision p. 6 (table row 6.1.18)",
+              "population": "CPS ≥1 safety population excluding specified progression events",
+              "intervention": "Pembrolizumab before surgery, then pembrolizumab with radiotherapy with or without cisplatin, followed by pembrolizumab alone",
+              "comparator": "Surgery followed by radiotherapy with or without cisplatin",
+              "measurement": "Time to first serious adverse events excluding progression terms",
+              "data_cutoff": "2024-07-25",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 345,
+                  "text": "37,0 [24,9; n. b.] 171 (49,6)",
+                  "events": 171,
+                  "percent": 49.6,
+                  "median": 37.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    24.9,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "n": 300,
+                  "text": "n. e. [30,9; n. b.] 112 (37,3)",
+                  "events": 112,
+                  "percent": 37.3,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    30.9,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "n. b.",
+                  "estimate": null,
+                  "estimate_status": "not_estimable"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-12-01-D-1264-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7818/2026-05-21_AM-RL-XII_Pembrolizumab_D-1264_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Treatment-related events grade ≥3",
+              "intervention": "Perioperative pembrolizumab and standard care",
+              "comparator": "Standard care",
+              "population": "Treated population",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 44.6
+                },
+                "comparator": {
+                  "percent": 42.9
+                }
+              },
+              "id": "PUB-85-85-04",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/40532178/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "First interim analysis, median follow-up 38.3 months. The abstract gives no calendar cutoff."
+            },
+            {
+              "id": "GBA_KEYNOTE_689_SEVERE_AE_1",
+              "source": "decision",
+              "locator": "Severe adverse events, decision p. 6 (table row 6.1.20)",
+              "population": "CPS ≥1 safety population excluding specified progression events",
+              "intervention": "Pembrolizumab before surgery, then pembrolizumab with radiotherapy with or without cisplatin, followed by pembrolizumab alone",
+              "comparator": "Surgery followed by radiotherapy with or without cisplatin",
+              "measurement": "Time to first grade 3 or 4 event excluding progression terms",
+              "data_cutoff": "2024-07-25",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 345,
+                  "text": "11,9 [9,3; 14,0] 263 (76,2)",
+                  "events": 263,
+                  "percent": 76.2,
+                  "median": 11.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    9.3,
+                    14.0
+                  ]
+                },
+                "comparator": {
+                  "n": 300,
+                  "text": "9,0 [6,4; 10,0] 224 (74,7)",
+                  "events": 224,
+                  "percent": 74.7,
+                  "median": 9.0,
+                  "unit": "months",
+                  "median_ci95": [
+                    6.4,
+                    10.0
+                  ]
+                },
+                "effect": {
+                  "text": "0,64 [0,54; 0,78] < 0,001d",
+                  "measure": "HR",
+                  "estimate": 0.64,
+                  "ci95": [
+                    0.54,
+                    0.78
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-12-01-D-1264-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7818/2026-05-21_AM-RL-XII_Pembrolizumab_D-1264_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE_689_AE_STOP_1",
+              "source": "decision",
+              "locator": "Treatment discontinuation due to adverse events, decision p. 6 (table row 6.1.22)",
+              "population": "CPS ≥1 safety population excluding specified progression events",
+              "intervention": "Pembrolizumab before surgery, then pembrolizumab with radiotherapy with or without cisplatin, followed by pembrolizumab alone",
+              "comparator": "Surgery followed by radiotherapy with or without cisplatin",
+              "measurement": "Time to first treatment discontinuation due to adverse events excluding progression terms",
+              "data_cutoff": "2024-07-25",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "Time to event",
+              "data": {
+                "intervention": {
+                  "n": 345,
+                  "text": "n. e. 85 (24,6)",
+                  "events": 85,
+                  "percent": 24.6,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reached"
+                },
+                "comparator": {
+                  "n": 300,
+                  "text": "n. e. [28,0; n.b.] 45 (15,0)",
+                  "events": 45,
+                  "percent": 15.0,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    28.0,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "n. b.",
+                  "estimate": null,
+                  "estimate_status": "not_estimable"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-12-01-D-1264-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7818/2026-05-21_AM-RL-XII_Pembrolizumab_D-1264_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "AE_IMMUNE",
+          "label": "Immune-mediated events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE_689_AE_IMMUNE_1",
+              "source": "decision",
+              "locator": "Immune-mediated events, decision p. 7 (table row 7.1.12)",
+              "population": "Full trial safety set regardless of CPS",
+              "intervention": "Pembrolizumab before surgery, then pembrolizumab with radiotherapy with or without cisplatin, followed by pembrolizumab alone",
+              "comparator": "Surgery followed by radiotherapy with or without cisplatin",
+              "measurement": "Immune-mediated events",
+              "data_cutoff": "2024-07-25",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "Event risk",
+              "data": {
+                "intervention": {
+                  "n": 361,
+                  "text": "158 (43,8)",
+                  "events": 158,
+                  "percent": 43.8
+                },
+                "comparator": {
+                  "n": 315,
+                  "text": "34 (10,8)",
+                  "events": 34,
+                  "percent": 10.8
+                },
+                "effect": {
+                  "text": "-",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-12-01-D-1264-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7818/2026-05-21_AM-RL-XII_Pembrolizumab_D-1264_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Immun- vermittelte UEse (ergänzend dargestellt)",
+          "definition": "Immune-mediated events"
+        },
+        {
+          "code": "SAE_IMMUNE",
+          "label": "Serious immune-mediated events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE_689_SAE_IMMUNE_1",
+              "source": "decision",
+              "locator": "Serious immune-mediated events, decision p. 7 (table row 7.1.13)",
+              "population": "Full trial safety set regardless of CPS",
+              "intervention": "Pembrolizumab before surgery, then pembrolizumab with radiotherapy with or without cisplatin, followed by pembrolizumab alone",
+              "comparator": "Surgery followed by radiotherapy with or without cisplatin",
+              "measurement": "Serious immune-mediated events",
+              "data_cutoff": "2024-07-25",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "Event risk",
+              "data": {
+                "intervention": {
+                  "n": 361,
+                  "text": "29 (8,0)",
+                  "events": 29,
+                  "percent": 8.0
+                },
+                "comparator": {
+                  "n": 315,
+                  "text": "1 (0,3)",
+                  "events": 1,
+                  "percent": 0.3
+                },
+                "effect": {
+                  "text": "25,30 [3,47; 184,70] < 0,001",
+                  "measure": "RR",
+                  "estimate": 25.3,
+                  "ci95": [
+                    3.47,
+                    184.7
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-12-01-D-1264-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7818/2026-05-21_AM-RL-XII_Pembrolizumab_D-1264_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Immun- vermittelte SUEse",
+          "definition": "Serious immune-mediated events"
+        },
+        {
+          "code": "SEVERE_IMMUNE",
+          "label": "Severe immune-mediated events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE_689_SEVERE_IMMUNE_1",
+              "source": "decision",
+              "locator": "Severe immune-mediated events, decision p. 7 (table row 7.1.14)",
+              "population": "Full trial safety set regardless of CPS",
+              "intervention": "Pembrolizumab before surgery, then pembrolizumab with radiotherapy with or without cisplatin, followed by pembrolizumab alone",
+              "comparator": "Surgery followed by radiotherapy with or without cisplatin",
+              "measurement": "Severe immune-mediated events",
+              "data_cutoff": "2024-07-25",
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "Event risk",
+              "data": {
+                "intervention": {
+                  "n": 361,
+                  "text": "36 (10,0)",
+                  "events": 36,
+                  "percent": 10.0
+                },
+                "comparator": {
+                  "n": 315,
+                  "text": "2 (0,6)",
+                  "events": 2,
+                  "percent": 0.6
+                },
+                "effect": {
+                  "text": "15,71 [3,81; 64,71] < 0,001",
+                  "measure": "RR",
+                  "estimate": 15.71,
+                  "ci95": [
+                    3.81,
+                    64.71
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2025-12-01-D-1264-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-7818/2026-05-21_AM-RL-XII_Pembrolizumab_D-1264_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Immun- vermittelte schwere UEse",
+          "definition": "Severe immune-mediated events"
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Treatment-related deaths",
+              "intervention": "Perioperative pembrolizumab and standard care",
+              "comparator": "Standard care",
+              "population": "Treated population",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 1.1
+                },
+                "comparator": {
+                  "percent": 0.3
+                }
+              },
+              "id": "PUB-85-85-05",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/40532178/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "First interim analysis, median follow-up 38.3 months. The abstract gives no calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "IMMAE",
+          "label": "Immune-related adverse events",
+          "section": "safety",
+          "code_status": "provisional",
+          "source_term": "Immune-related adverse events",
+          "definition": "Potential immune-mediated events grade ≥3",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Potential immune-mediated events grade ≥3",
+              "intervention": "Perioperative pembrolizumab and standard care",
+              "comparator": "Standard care",
+              "population": "Treated population",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "percent": 10
+                }
+              },
+              "id": "PUB-85-85-06",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/40532178/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "First interim analysis, median follow-up 38.3 months. The abstract gives no calendar cutoff."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03765918",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2025-12-01-D-1264-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2026-03-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab + Radiotherapie",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "note": "Tumour resection costs vary by patient and are additional.",
+            "value_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie): 83 655,72 € - 84 267,27 € (zzgl. der patientenindividuell unterschiedlich anfallenden Kosten für die Operation (Tumorresektion))",
+            "context_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie mit oder ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie)",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 79566.63,
+                "context_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie mit oder ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie)"
+              },
+              {
+                "name": "Operation (Tumorresektion)",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "note": "Costs vary by patient.",
+                "context_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie mit oder ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie)"
+              },
+              {
+                "name": "Radiotherapie",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 4089.09,
+                "high": 4700.64,
+                "context_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie mit oder ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie)"
+              }
+            ],
+            "period": "Neoadjuvant monotherapy, surgery, adjuvant combination and subsequent pembrolizumab monotherapy",
+            "low": 83655.72,
+            "high": 84267.27
+          },
+          {
+            "name": "Pembrolizumab + Radiotherapie + Cisplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "low": 83987.98,
+            "high": 84554.15,
+            "note": "Tumour resection costs vary by patient and are additional.",
+            "value_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie mit begleitender Cisplatin-Gabe mit anschließender Behandlung als Monotherapie): 83 987,98 € - 84 554,15 €",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 79566.63,
+                "context_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie mit oder ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie)"
+              },
+              {
+                "name": "Operation (Tumorresektion)",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "note": "Costs vary by patient.",
+                "context_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie mit oder ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie)"
+              },
+              {
+                "name": "Radiotherapie",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 4089.09,
+                "high": 4700.64,
+                "context_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie mit oder ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie)"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 87.64,
+                "high": 286.88,
+                "context_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie mit oder ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie)"
+              },
+              {
+                "name": "Radiotherapie + Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 4421.35,
+                "high": 4987.52,
+                "context_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie mit oder ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie)"
+              }
+            ],
+            "period": "Neoadjuvant monotherapy, surgery, adjuvant combination and subsequent pembrolizumab monotherapy"
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Operation (Tumorresektion)",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "context_de": "Ein Therapieschema bestehend aus einer Operation (Tumorresektion), gefolgt von einer individualisierten Therapie unter Auswahl von adjuvanter Radiochemotherapie mit Cisplatin und adjuvanter Radiotherapie"
+          },
+          {
+            "name": "Radiotherapie",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "value_de": "4 089,09 € - 4 700,64 € (zzgl. der patientenindividuell unterschiedlich anfallenden Kosten für die Operation (Tumorresektion))",
+            "context_de": "Adjuvante Radiotherapie",
+            "low": 4089.09,
+            "high": 4700.64
+          },
+          {
+            "name": "Radiotherapie + Cisplatin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "note": "Tumour resection costs vary by patient and are additional.",
+            "value_de": "Adjuvante Radiochemotherapie mit Cisplatin: 4 903,37 € - 7 196,50 € (zzgl. der patientenindividuell unterschiedlich anfallenden Kosten für die Operation (Tumorresektion))",
+            "context_de": "Adjuvante Radiochemotherapie",
+            "components": [
+              {
+                "name": "Radiotherapie",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 4333.71,
+                "high": 4700.64,
+                "context_de": "Adjuvante Radiochemotherapie"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 569.66,
+                "high": 2495.86,
+                "context_de": "Adjuvante Radiochemotherapie"
+              },
+              {
+                "name": "Radiotherapie + Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "low": 4903.37,
+                "high": 7196.5,
+                "context_de": "Adjuvante Radiochemotherapie"
+              }
+            ],
+            "low": 4903.37,
+            "high": 7196.5
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts. The costs of tumour resection vary by patient and are additional to the totals.",
+      "group_id": "DE-GBA-2025-12-01-D-1264-01"
+    },
+    {
+      "unit": "per_patient_first_year",
+      "currency": "EUR",
+      "price_date": "2026-03-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab + Radiotherapie",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "note": "Tumour resection costs vary by patient and are additional.",
+            "value_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie): 83 655,72 € - 84 267,27 € (zzgl. der patientenindividuell unterschiedlich anfallenden Kosten für die Operation (Tumorresektion))",
+            "context_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie)",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "amount": 79566.63,
+                "context_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie)"
+              },
+              {
+                "name": "Operation (Tumorresektion)",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "note": "Costs vary by patient.",
+                "context_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie)"
+              },
+              {
+                "name": "Radiotherapie",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "low": 4089.09,
+                "high": 4700.64,
+                "context_de": "Pembrolizumab (neoadjuvante Behandlung als Monotherapie, gefolgt von adjuvanter Behandlung in Kombination mit Radiotherapie ohne begleitende Cisplatin-Gabe mit anschließender Behandlung als Monotherapie)"
+              }
+            ],
+            "period": "Neoadjuvant monotherapy, surgery, adjuvant combination and subsequent pembrolizumab monotherapy",
+            "low": 83655.72,
+            "high": 84267.27
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Operation (Tumorresektion)",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "context_de": "Ein Therapieschema bestehend aus einer Operation (Tumorresektion), gefolgt von einer individualisierten Therapie unter Auswahl von adjuvanter Radiochemotherapie mit Mitomycin + 5- FU oder Carboplatin + 5-FU oder Docetaxel und adjuvanter Radiotherapie Operation (Tumorresektion)"
+          },
+          {
+            "name": "Radiotherapie",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "value_de": "4 089,09 € - 4 700,64 € (zzgl. der patientenindividuell unterschiedlich anfallenden Kosten für die Operation (Tumorresektion))",
+            "context_de": "Adjuvante Radiotherapie",
+            "low": 4089.09,
+            "high": 4700.64
+          },
+          {
+            "name": "Radiotherapie + Mitomycin + 5-FU",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "note": "Tumour resection costs vary by patient and are additional.",
+            "value_de": "Radiotherapie + Mitomycin + 5-FU: 6 563,71 € - 9 881,55 € (zzgl. der patientenindividuell unterschiedlich anfallenden Kosten für die Operation (Tumorresektion))",
+            "context_de": "Adjuvante Radiochemotherapien",
+            "components": [
+              {
+                "name": "Radiotherapie",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "low": 4333.71,
+                "high": 4700.64,
+                "value_de": "4 333 ,71 € - 4 700,64 € (zzgl. der patientenindividuell unterschiedlich anfallenden Kosten für die Operation (Tumorresektion))",
+                "context_de": "Adjuvante Radiochemotherapien"
+              },
+              {
+                "name": "Mitomycin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "low": 1222.19,
+                "high": 2922.03,
+                "context_de": "Adjuvante Radiochemotherapien"
+              },
+              {
+                "name": "5-FU",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "low": 1007.81,
+                "high": 2258.88,
+                "context_de": "Adjuvante Radiochemotherapien"
+              },
+              {
+                "name": "Mitomycin + 5-FU",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "low": 2230.0,
+                "high": 5180.91,
+                "context_de": "Adjuvante Radiochemotherapien"
+              }
+            ],
+            "low": 6563.71,
+            "high": 9881.55
+          },
+          {
+            "name": "Radiotherapie + Carboplatin + 5-FU",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ],
+            "note": "Tumour resection costs vary by patient and are additional.",
+            "value_de": "Radiotherapie + Carboplatin + 5-FU: 11 277,66 € - 12 136,01 € (zzgl. der patientenindividuell unterschiedlich anfallenden Kosten für die Operation (Tumorresektion))",
+            "context_de": "Therapie",
+            "components": [
+              {
+                "name": "Radiotherapie",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "low": 4333.71,
+                "high": 4700.64,
+                "value_de": "4 333 ,71 € - 4 700,64 € (zzgl. der patientenindividuell unterschiedlich anfallenden Kosten für die Operation (Tumorresektion))",
+                "context_de": "Adjuvante Radiochemotherapien"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "low": 5061.55,
+                "high": 5419.75,
+                "context_de": "Therapie"
+              },
+              {
+                "name": "5-FU",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "low": 1882.4,
+                "high": 2015.62,
+                "context_de": "Therapie"
+              },
+              {
+                "name": "Carboplatin + 5-FU",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "low": 6943.95,
+                "high": 7435.37,
+                "context_de": "Therapie"
+              }
+            ],
+            "low": 11277.66,
+            "high": 12136.01
+          },
+          {
+            "name": "Radiotherapie + Docetaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ],
+            "note": "Tumour resection costs vary by patient and are additional.",
+            "value_de": "Radiotherapie + Docetaxel: 15 368,49 € - 15 735,42 € (zzgl. der patientenindividuell unterschiedlich anfallenden Kosten für die Operation (Tumorresektion))",
+            "components": [
+              {
+                "name": "Radiotherapie",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      12
+                    ]
+                  }
+                ],
+                "low": 4333.71,
+                "high": 4700.64,
+                "value_de": "4 333 ,71 € - 4 700,64 € (zzgl. der patientenindividuell unterschiedlich anfallenden Kosten für die Operation (Tumorresektion))",
+                "context_de": "Adjuvante Radiochemotherapien"
+              },
+              {
+                "name": "Docetaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      13
+                    ]
+                  }
+                ],
+                "amount": 11034.78
+              }
+            ],
+            "low": 15368.49,
+            "high": 15735.42
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            12,
+            13
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts. The costs of tumour resection vary by patient and are additional to the totals.",
+      "group_id": "DE-GBA-2025-12-01-D-1264-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2025-12-01-D-1264-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2025-12-01-D-1264-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1288/",
+      "sha256": "cf927a6117038b227dadd0fd44092ac59c9128e9d907973bd60513d6efb906f4"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7818/2026-05-21_AM-RL-XII_Pembrolizumab_D-1264_BAnz.pdf",
+      "sha256": "468a77a2722f0b63a69e5855d3815094f1710cda2ec509235dca577e81259c12",
+      "pages": 15
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12637/2026-05-21_AM-RL-XII_Pembrolizumab_D-1264_TrG.pdf",
+      "sha256": "f85bb86f9ff7a1ed2c6a1d44d11c1eb668e47958f9303fd2143d7ffe0f55dd81",
+      "pages": 41
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40532178/",
+      "sha256": "b4ba749c7313003dcbc57f8bec4f02474a2a957bce71878d30c4734c44d3ca8b",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

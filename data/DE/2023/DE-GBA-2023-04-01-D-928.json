@@ -1,0 +1,3246 @@
+{
+  "record_id": "DE-GBA-2023-04-01-D-928",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Nubeqa",
+    "indication": "Adult men with metastatic hormone-sensitive prostate cancer",
+    "patient_groups": 1,
+    "added_benefit": "considerable",
+    "certainty": "indication",
+    "source_inconsistencies": 1,
+    "review_flags": 1
+  },
+  "product": {
+    "active_substance": "Darolutamide",
+    "metadata_source": "procedure",
+    "brand": "Nubeqa",
+    "active_substance_de": "Darolutamid",
+    "company": "Bayer Vital GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Nubeqa wird angewendet zur Behandlung erwachsener Männer mit metastasiertem hormonsensitivem Prostatakarzinom (mHSPC) in Kombination mit Docetaxel und einer Androgendeprivationstherapie.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2023-02-27",
+    "indication_extension_date": "2023-02-27",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Prostate cancer",
+    "regimen": "Darolutamide with docetaxel and androgen deprivation therapy",
+    "biomarker": null,
+    "stage": "Metastatic hormone-sensitive disease",
+    "prior_therapy_condition": null,
+    "population": "Adult men with metastatic hormone-sensitive prostate cancer"
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-04-01-D-928",
+    "procedure_start": "2023-04-01",
+    "decision_date": "2023-09-21",
+    "decision_url": "https://www.g-ba.de/beschluesse/6173/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit conclusion for this population.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adult men with metastatic hormone-sensitive prostate cancer",
+    "group_ids": [
+      "DE-GBA-2023-04-01-D-928-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2023-04-01-D-928-01",
+      "label": "a",
+      "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+      "population_de": "Erwachsene Männer mit metastasiertem hormonsensitivem Prostatakarzinom (mHSPC)",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 2590,
+        "high": 3640,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "die konventionelle Androgendeprivation in Kombination mit Apalutamid",
+          "name_de": "die konventionelle Androgendeprivation in Kombination mit Apalutamid",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "die konventionelle Androgendeprivation in Kombination mit Enzalutamid",
+          "name_de": "die konventionelle Androgendeprivation in Kombination mit Enzalutamid",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        },
+        {
+          "name": "die konventionelle Androgendeprivation in Kombination mit Abirateronacetat und Prednison oder Prednisolon (nur für Patienten mit neu diagnostiziertem Hochrisiko- Prostatakarzinom)",
+          "name_de": "die konventionelle Androgendeprivation in Kombination mit Abirateronacetat und Prednison oder Prednisolon (nur für Patienten mit neu diagnostiziertem Hochrisiko- Prostatakarzinom)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/2"
+          ]
+        },
+        {
+          "name": "die konventionelle Androgendeprivation in Kombination mit Docetaxel mit oder ohne Prednison oder Prednisolon",
+          "name_de": "die konventionelle Androgendeprivation in Kombination mit Docetaxel mit oder ohne Prednison oder Prednisolon",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/3"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "ARASENS"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "ARASENS provided direct randomised evidence with low risk of bias for survival.",
+      "hta_conclusion": {
+        "extent": "considerable",
+        "certainty_grade": "indication",
+        "rating_de": "Hinweis auf einen beträchtlichen Zusatznutzen.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Conventional androgen deprivation plus docetaxel, with or without prednisone or prednisolone"
+      },
+      "decision_basis": "An indication of considerable added benefit followed from clear survival gains and delayed skeletal complications and worst pain. The safety findings did not offset those benefits.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_OS_1"
+          ],
+          "agency_reason": "The G-BA judged the survival improvement substantial.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                10
+              ]
+            }
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SSE",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_SSE_1"
+          ],
+          "agency_reason": "Delaying symptomatic skeletal complications matters in palliative care.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "SSE_RT",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_SSE_RT_1"
+          ],
+          "agency_reason": "Only first events were counted, precluding separate component effects.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SSE_FRACTURE",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_SSE_FRACTURE_1"
+          ],
+          "agency_reason": "Only first events were counted, precluding separate component effects.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SSE_CORD",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_SSE_CORD_1"
+          ],
+          "agency_reason": "Only first events were counted, precluding separate component effects.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SSE_SURGERY",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_SSE_SURGERY_1"
+          ],
+          "agency_reason": "Only first events were counted, precluding separate component effects.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BPI_WORST",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_BPI_WORST_1"
+          ],
+          "agency_reason": "Worst pain worsened later with darolutamide.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "NFPSI_DRSP",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_NFPSI_DRSP_1"
+          ],
+          "agency_reason": "The corrected response analysis showed no significant difference.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BPI_INTERFERENCE",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_BPI_INTERFERENCE_1"
+          ],
+          "agency_reason": "The standardised confidence interval overlapped the range of trivial effects.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "favourable",
+          "status": "assessed",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BPI_INTENSITY",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_BPI_INTENSITY_1"
+          ],
+          "agency_reason": "These items overlap the separate worst-pain outcome.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "NFPSI_TSE",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_NFPSI_TSE_1"
+          ],
+          "agency_reason": "A statistically favourable change did not establish a clinically relevant difference.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "favourable",
+          "status": "assessed",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_HRQOL_1"
+          ],
+          "agency_reason": "No suitable quality-of-life data were collected.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "tag": "Not usable",
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_AE_1"
+          ],
+          "agency_reason": "The G-BA presented the overall adverse event rate for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "tag": "No rating impact",
+          "agency_direction": "not_stated",
+          "status": "supplementary",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_SAE_1"
+          ],
+          "agency_reason": "The G-BA found no relevant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_SEVERE_AE_1"
+          ],
+          "agency_reason": "The G-BA found no relevant difference in severe adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_AE_STOP_1"
+          ],
+          "agency_reason": "The G-BA found no relevant difference in treatment discontinuation due to adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "tag": "No difference",
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SKIN",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_SKIN_1"
+          ],
+          "agency_reason": "The G-BA identified a disadvantage for severe skin and subcutaneous tissue disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "tag": "Negative",
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "BONE_PAIN",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_BONE_PAIN_1"
+          ],
+          "agency_reason": "The G-BA identified an advantage for severe bone pain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "tag": "Favourable",
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "HTN",
+          "evidence_id": "ARASENS",
+          "analysis_ids": [
+            "GBA1_ARASENS_HTN_1"
+          ],
+          "agency_reason": "The G-BA identified a disadvantage for severe hypertension.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "tag": "Negative",
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "OS",
+          "SSE",
+          "BPI_WORST",
+          "BONE_PAIN"
+        ],
+        "limitations": [
+          "The trial supplied no adequate measure of health-related quality of life. Individual skeletal events were recorded only when they occurred first."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall survival",
+            "text": "ARASENS showed a clear survival advantage with darolutamide. Median survival had not been reached in the darolutamide group and was 48.9 months with placebo. The G-BA judged the risk of bias low both for the trial and for survival, supporting an indication of considerable added benefit.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  10
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "OS"
+            ]
+          },
+          {
+            "topic": "Symptomatic skeletal events",
+            "text": "The first symptomatic skeletal complication occurred later with darolutamide. The composite included radiation for symptoms, fractures, cord compression and orthopaedic surgery. Only the first event counted, so the component frequencies cannot establish separate treatment effects.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "SSE",
+              "SSE_RT",
+              "SSE_FRACTURE",
+              "SSE_CORD",
+              "SSE_SURGERY"
+            ]
+          },
+          {
+            "topic": "Pain and physical symptoms",
+            "text": "Median time to worsening of worst pain increased by three months. The pain intensity index included the same item and was supplementary. Pain interference and treatment symptoms favoured darolutamide statistically, but both standardised intervals included potentially trivial effects. The corrected physical symptom analysis showed no difference.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "BPI_WORST",
+              "BPI_INTERFERENCE",
+              "BPI_INTENSITY",
+              "NFPSI_TSE",
+              "NFPSI_DRSP"
+            ]
+          },
+          {
+            "topic": "Quality-of-life coverage",
+            "text": "The emotional and well-being questions in the prostate symptom instrument covered too little of health-related quality of life. The G-BA therefore assessed only the physical and treatment symptom scales under morbidity.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "HRQOL"
+            ]
+          },
+          {
+            "topic": "Serious events and discontinuations",
+            "text": "Nearly all patients experienced an adverse event. Time to serious events, grade 3 or higher events and treatment discontinuation did not differ significantly between arms.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ]
+          },
+          {
+            "topic": "Skin disorders, hypertension and bone pain",
+            "text": "Severe skin disorders and hypertension were more frequent with darolutamide, while severe bone pain was less frequent. The G-BA found no overall safety disadvantage to offset the survival and symptom gains.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "SKIN",
+              "HTN",
+              "BONE_PAIN"
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "- die konventionelle Androgendeprivation in Kombination mit Apalutamid oder - die konventionelle Androgendeprivation in Kombination mit Enzalutamid oder - die konventionelle Androgendeprivation in Kombination mit Abirateronacetat und Prednison oder Prednisolon (nur für Patienten mit neu diagnostiziertem Hochrisiko- Prostatakarzinom) oder - die konventionelle Androgendeprivation in Kombination mit Docetaxel mit oder ohne Prednison oder Prednisolon",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "ARASENS",
+      "role": "Pivotal direct evidence",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+        "eligibility": "ECOG 0 or 1 and surgical or medical androgen deprivation started within 12 weeks before entry. Prednisone or prednisolone permitted.",
+        "interventions": [
+          "Darolutamide plus docetaxel and androgen deprivation"
+        ],
+        "trial_control_arms": [
+          "Placebo plus docetaxel and androgen deprivation"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Results, Participants, and Table 2"
+          }
+        ],
+        "analysis_sets": "G-BA efficacy population 651 and 654. Safety update included disease-related events in 652 and 650 patients.",
+        "randomised_n": 1306,
+        "randomised_by_arm": [
+          {
+            "arm": "Darolutamide plus docetaxel and androgen deprivation",
+            "n": 651
+          },
+          {
+            "arm": "Placebo plus docetaxel and androgen deprivation",
+            "n": 655
+          }
+        ],
+        "data_cutoff": "2021-10-25"
+      },
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+        "doi": "10.1056/nejmoa2119115",
+        "extraction_basis": "Primary paper, full text and abstract",
+        "pmid": "35179323"
+      },
+      "primary_endpoints": [
+        "Overall survival"
+      ],
+      "secondary_endpoints": [
+        "Symptomatic skeletal events",
+        "Pain",
+        "Prostate cancer symptoms",
+        "Adverse events"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB38_OS_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Results, Figure 1",
+              "population": "Full analysis set, metastatic hormone-sensitive prostate cancer",
+              "intervention": "Darolutamide, docetaxel and androgen deprivation",
+              "comparator": "Placebo, docetaxel and androgen deprivation",
+              "measurement": "Observed deaths in primary analysis",
+              "status": "reported",
+              "data_cutoff": "2021-10-25",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 229
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 304
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.57,
+                    0.8
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.68
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, Figure 1"
+                }
+              ]
+            },
+            {
+              "id": "PUB38_OS_2",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Results, Figure 1",
+              "population": "Full analysis set, metastatic hormone-sensitive prostate cancer",
+              "intervention": "Darolutamide, docetaxel and androgen deprivation",
+              "comparator": "Placebo, docetaxel and androgen deprivation",
+              "measurement": "Four-year overall survival",
+              "status": "reported",
+              "data_cutoff": "2021-10-25",
+              "data": {
+                "intervention": {
+                  "percent": 62.7,
+                  "ci95": [
+                    58.7,
+                    66.7
+                  ]
+                },
+                "comparator": {
+                  "percent": 50.4,
+                  "ci95": [
+                    46.3,
+                    54.6
+                  ]
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, Figure 1"
+                }
+              ]
+            },
+            {
+              "id": "GBA1_ARASENS_OS_1",
+              "source": "decision",
+              "locator": "ARASENS, Overall survival, p. 3",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "Time to death from any cause",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 229,
+                  "percent": 35.2,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 229 (35,2)"
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 304,
+                  "percent": 46.5,
+                  "unit": "months",
+                  "median": 48.9,
+                  "median_ci95": [
+                    44.4,
+                    null
+                  ],
+                  "text": "48,9 [44,4; n. b.] 304 (46,5)"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.68,
+                  "ci95": [
+                    0.57,
+                    0.8
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "text": "0,68 [0,57; 0,80] < 0,001"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "SSE",
+          "label": "Symptomatic skeletal events",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB38_SSE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "Full analysis set, metastatic hormone-sensitive prostate cancer",
+              "intervention": "Darolutamide, docetaxel and androgen deprivation",
+              "comparator": "Placebo, docetaxel and androgen deprivation",
+              "measurement": "Median time in months and observed events",
+              "status": "reported",
+              "data_cutoff": "2021-10-25",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 95,
+                  "percent": 15,
+                  "median": "not reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 108,
+                  "percent": 17,
+                  "median": "not reached",
+                  "unit": "months"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.54,
+                    0.94
+                  ],
+                  "p_value": 0.02,
+                  "p_operator": "=",
+                  "estimate": 0.71
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ]
+            },
+            {
+              "id": "GBA1_ARASENS_SSE_1",
+              "source": "decision",
+              "locator": "ARASENS, Symptomatic skeletal events, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "Time to first qualifying skeletal event",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 95,
+                  "percent": 14.6,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 95 (14,6)"
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 108,
+                  "percent": 16.5,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 108 (16,5)"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.71,
+                  "ci95": [
+                    0.54,
+                    0.94
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.016,
+                  "text": "0,71 [0,54; 0,94] 0,016"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Symptomatic skeletal events",
+          "definition": "Time to first qualifying skeletal event"
+        },
+        {
+          "code": "SSE_RT",
+          "label": "External radiation to relieve skeletal symptoms",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA1_ARASENS_SSE_RT_1",
+              "source": "decision",
+              "locator": "ARASENS, External radiation to relieve skeletal symptoms, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "External radiation to relieve skeletal symptoms as the first skeletal event",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 60,
+                  "percent": 9.2,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 60 (9,2)"
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 89,
+                  "percent": 13.6,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 89 (13,6)"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "External radiation to relieve skeletal symptoms",
+          "definition": "External radiation to relieve skeletal symptoms as the first skeletal event"
+        },
+        {
+          "code": "SSE_FRACTURE",
+          "label": "New symptomatic pathological fracture",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA1_ARASENS_SSE_FRACTURE_1",
+              "source": "decision",
+              "locator": "ARASENS, New symptomatic pathological fracture, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "New symptomatic pathological fracture as the first skeletal event",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 17,
+                  "percent": 2.6,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 17 (2,6)"
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 8,
+                  "percent": 1.2,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 8 (1,2)"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "New symptomatic pathological fracture",
+          "definition": "New symptomatic pathological fracture as the first skeletal event"
+        },
+        {
+          "code": "SSE_CORD",
+          "label": "Spinal cord compression",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA1_ARASENS_SSE_CORD_1",
+              "source": "decision",
+              "locator": "ARASENS, Spinal cord compression, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "Spinal cord compression as the first skeletal event",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 14,
+                  "percent": 2.2,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 14 (2,2)"
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 9,
+                  "percent": 1.4,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 9 (1,4)"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Spinal cord compression",
+          "definition": "Spinal cord compression as the first skeletal event"
+        },
+        {
+          "code": "SSE_SURGERY",
+          "label": "Tumour-related orthopaedic surgery",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA1_ARASENS_SSE_SURGERY_1",
+              "source": "decision",
+              "locator": "ARASENS, Tumour-related orthopaedic surgery, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "Tumour-related orthopaedic surgery as the first skeletal event",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 4,
+                  "percent": 0.6,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 4 (0,6)"
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 2,
+                  "percent": 0.3,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 2 (0,3)"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Tumour-related orthopaedic surgery",
+          "definition": "Tumour-related orthopaedic surgery as the first skeletal event"
+        },
+        {
+          "code": "BPI_WORST",
+          "label": "Worst pain",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_ARASENS_BPI_WORST_1",
+              "source": "decision",
+              "locator": "ARASENS, Worst pain, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "BPI-SF item 3, time to first increase of ≥2 points on a 0–10 scale",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 377,
+                  "percent": 57.9,
+                  "unit": "months",
+                  "median": 16.6,
+                  "median_ci95": [
+                    13.8,
+                    22.1
+                  ],
+                  "text": "16,6 [13,8; 22,1] 377 (57,9)"
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 379,
+                  "percent": 58.0,
+                  "unit": "months",
+                  "median": 13.6,
+                  "median_ci95": [
+                    11.0,
+                    16.6
+                  ],
+                  "text": "13,6 [11,0; 16,6] 379 (58,0)"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.85,
+                  "ci95": [
+                    0.73,
+                    0.98
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.022,
+                  "absolute_difference": 3.0,
+                  "absolute_difference_unit": "months",
+                  "text": "0,85 [0,73; 0,98] 0,022 AD = 3,0 Monate"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Worst pain",
+          "definition": "BPI-SF item 3, time to first increase of ≥2 points on a 0–10 scale"
+        },
+        {
+          "code": "NFPSI_DRSP",
+          "label": "Prostate cancer physical symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_ARASENS_NFPSI_DRSP_1",
+              "source": "decision",
+              "locator": "ARASENS, Prostate cancer physical symptoms, p. 4",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "NFPSI-17 DRS-P, time to first decrease of ≥6 of 40 points",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 386,
+                  "percent": 59.3,
+                  "unit": "months",
+                  "median": 13.9,
+                  "median_ci95": [
+                    13.1,
+                    19.3
+                  ],
+                  "text": "13,9 [13,1; 19,3] 386 (59,3)"
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 370,
+                  "percent": 56.6,
+                  "unit": "months",
+                  "median": 13.8,
+                  "median_ci95": [
+                    11.0,
+                    16.4
+                  ],
+                  "text": "13,8 [11,0; 16,4] 370 (56,6)"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.902,
+                  "ci95": [
+                    0.78,
+                    1.04
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.156,
+                  "text": "0,902 [0,78; 1,04] 0,156"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Prostate cancer physical symptoms",
+          "definition": "NFPSI-17 DRS-P, time to first decrease of ≥6 of 40 points"
+        },
+        {
+          "code": "BPI_INTERFERENCE",
+          "label": "Pain interference, BPI-SF items 9a–g",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_ARASENS_BPI_INTERFERENCE_1",
+              "source": "decision",
+              "locator": "ARASENS, Pain interference, BPI-SF items 9a–g, p. 5",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "Pain interference, BPI-SF items 9a–g, mean during follow-up, lower is better. N reflects model inclusion and may differ at baseline.",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 618,
+                  "baseline_mean": 1.5,
+                  "baseline_sd": 2,
+                  "ls_mean": 1.6,
+                  "ls_mean_ci95": [
+                    1.4,
+                    1.8
+                  ]
+                },
+                "comparator": {
+                  "n": 617,
+                  "baseline_mean": 1.4,
+                  "baseline_sd": 1.9,
+                  "ls_mean": 1.8,
+                  "ls_mean_ci95": [
+                    1.6,
+                    1.9
+                  ]
+                },
+                "effect": {
+                  "measure": "MD",
+                  "estimate": -0.15,
+                  "ci95": [
+                    -0.3,
+                    0
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.044
+                },
+                "standardised_effect": {
+                  "measure": "SMD",
+                  "estimate": -0.11,
+                  "ci95": [
+                    -0.22,
+                    0
+                  ]
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Pain interference, BPI-SF items 9a–g",
+          "definition": "Pain interference, BPI-SF items 9a–g, mean during follow-up, lower is better. N reflects model inclusion and may differ at baseline."
+        },
+        {
+          "code": "BPI_INTENSITY",
+          "label": "Pain intensity, BPI-SF items 3–6",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_ARASENS_BPI_INTENSITY_1",
+              "source": "decision",
+              "locator": "ARASENS, Pain intensity, BPI-SF items 3–6, p. 5",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "Pain intensity, BPI-SF items 3–6, mean during follow-up, lower is better. N reflects model inclusion and may differ at baseline.",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 618,
+                  "baseline_mean": 1.5,
+                  "baseline_sd": 1.9,
+                  "ls_mean": 1.6,
+                  "ls_mean_ci95": [
+                    1.4,
+                    1.7
+                  ]
+                },
+                "comparator": {
+                  "n": 617,
+                  "baseline_mean": 1.4,
+                  "baseline_sd": 1.8,
+                  "ls_mean": 1.7,
+                  "ls_mean_ci95": [
+                    1.5,
+                    1.8
+                  ]
+                },
+                "effect": {
+                  "measure": "MD",
+                  "estimate": -0.08,
+                  "ci95": [
+                    -0.22,
+                    0.05
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.231
+                },
+                "standardised_effect": {
+                  "measure": "SMD",
+                  "estimate": -0.07,
+                  "ci95": [
+                    -0.18,
+                    0.05
+                  ]
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Pain intensity, BPI-SF items 3–6",
+          "definition": "Pain intensity, BPI-SF items 3–6, mean during follow-up, lower is better. N reflects model inclusion and may differ at baseline."
+        },
+        {
+          "code": "NFPSI_TSE",
+          "label": "Treatment-related symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_ARASENS_NFPSI_TSE_1",
+              "source": "decision",
+              "locator": "ARASENS, Treatment-related symptoms, p. 5",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "NFPSI-17 TSE change during follow-up, higher is better. N refers to analysis.",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 621,
+                  "baseline_mean": 11.6,
+                  "baseline_sd": 2,
+                  "change_mean": -0.6,
+                  "change_sd": 0.1
+                },
+                "comparator": {
+                  "n": 616,
+                  "baseline_mean": 11.7,
+                  "baseline_sd": 2.1,
+                  "change_mean": -0.8,
+                  "change_sd": 0.1
+                },
+                "effect": {
+                  "measure": "MD",
+                  "estimate": 0.18,
+                  "ci95": [
+                    0,
+                    0.36
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.044
+                },
+                "standardised_effect": {
+                  "measure": "SMD",
+                  "estimate": 0.11,
+                  "ci95": [
+                    0,
+                    0.23
+                  ]
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Treatment-related symptoms",
+          "definition": "NFPSI-17 TSE change during follow-up, higher is better. N refers to analysis."
+        },
+        {
+          "code": "HRQOL",
+          "label": "Health-related quality of life",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA1_ARASENS_HRQOL_1",
+              "source": "decision",
+              "locator": "ARASENS, Health-related quality of life, p. 5",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "Health-related quality of life",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "unavailable",
+              "data": null,
+              "gap_reason": "No suitable quality-of-life data were collected.",
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB38_AE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 3 and abstract",
+              "population": "Safety population. Severe adverse events were grade 3 or 4 and fatal events were grade 5.",
+              "intervention": "Darolutamide, docetaxel and androgen deprivation",
+              "comparator": "Placebo, docetaxel and androgen deprivation",
+              "measurement": "Adverse events",
+              "status": "reported",
+              "data_cutoff": "2021-10-25",
+              "data": {
+                "intervention": {
+                  "n": 652,
+                  "events": 649,
+                  "percent": 99.5
+                },
+                "comparator": {
+                  "n": 650,
+                  "events": 643,
+                  "percent": 98.9
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 3 and abstract"
+                }
+              ]
+            },
+            {
+              "id": "GBA1_ARASENS_AE_1",
+              "source": "decision",
+              "locator": "ARASENS, Any adverse event, p. 6",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "Safety update, time to first event including disease-related events. Any adverse event",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 652,
+                  "events": 649,
+                  "percent": 99.5,
+                  "unit": "months",
+                  "median": 0.5,
+                  "median_ci95": [
+                    0.5,
+                    0.6
+                  ],
+                  "text": "0,5 [0,5; 0,6] 649 (99,5)"
+                },
+                "comparator": {
+                  "n": 650,
+                  "events": 643,
+                  "percent": 98.9,
+                  "unit": "months",
+                  "median": 0.5,
+                  "median_ci95": [
+                    0.4,
+                    0.6
+                  ],
+                  "text": "0,5 [0,4; 0,6] 643 (98,9)"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB38_SAE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 3 and abstract",
+              "population": "Safety population. Severe adverse events were grade 3 or 4 and fatal events were grade 5.",
+              "intervention": "Darolutamide, docetaxel and androgen deprivation",
+              "comparator": "Placebo, docetaxel and androgen deprivation",
+              "measurement": "Serious adverse events",
+              "status": "reported",
+              "data_cutoff": "2021-10-25",
+              "data": {
+                "intervention": {
+                  "n": 652,
+                  "events": 292,
+                  "percent": 44.8
+                },
+                "comparator": {
+                  "n": 650,
+                  "events": 275,
+                  "percent": 42.3
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 3 and abstract"
+                }
+              ]
+            },
+            {
+              "id": "GBA1_ARASENS_SAE_1",
+              "source": "decision",
+              "locator": "ARASENS, Serious adverse events, p. 6",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "Safety update, time to first event including disease-related events. Serious adverse events",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 652,
+                  "events": 293,
+                  "percent": 44.9,
+                  "unit": "months",
+                  "median": 45.6,
+                  "median_ci95": [
+                    34.9,
+                    null
+                  ],
+                  "text": "45,6 [34,9; n. b.] 293 (44,9)"
+                },
+                "comparator": {
+                  "n": 650,
+                  "events": 275,
+                  "percent": 42.3,
+                  "unit": "months",
+                  "median": 40.0,
+                  "median_ci95": [
+                    28.8,
+                    null
+                  ],
+                  "text": "40,0 [28,8; n. b.] 275 (42,3)"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.94,
+                  "ci95": [
+                    0.8,
+                    1.11
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.464,
+                  "text": "0,94 [0,80; 1,11] 0,464"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB38_SEVERE_AE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 3 and abstract",
+              "population": "Safety population. Severe adverse events were grade 3 or 4 and fatal events were grade 5.",
+              "intervention": "Darolutamide, docetaxel and androgen deprivation",
+              "comparator": "Placebo, docetaxel and androgen deprivation",
+              "measurement": "Severe adverse events",
+              "status": "reported",
+              "data_cutoff": "2021-10-25",
+              "data": {
+                "intervention": {
+                  "n": 652,
+                  "percent": 66.1
+                },
+                "comparator": {
+                  "n": 650,
+                  "percent": 63.5
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 3 and abstract"
+                }
+              ]
+            },
+            {
+              "id": "GBA1_ARASENS_SEVERE_AE_1",
+              "source": "decision",
+              "locator": "ARASENS, Severe adverse events, p. 6",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "Safety update, time to first event including disease-related events. Severe adverse events, CTCAE grade ≥3",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 652,
+                  "events": 460,
+                  "percent": 70.6,
+                  "unit": "months",
+                  "median": 4.0,
+                  "median_ci95": [
+                    3.1,
+                    6.3
+                  ],
+                  "text": "4,0 [3,1; 6,3] 460 (70,6)"
+                },
+                "comparator": {
+                  "n": 650,
+                  "events": 439,
+                  "percent": 67.5,
+                  "unit": "months",
+                  "median": 3.9,
+                  "median_ci95": [
+                    2.9,
+                    5.7
+                  ],
+                  "text": "3,9 [2,9; 5,7] 439 (67,5)"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.98,
+                  "ci95": [
+                    0.86,
+                    1.11
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.699,
+                  "text": "0,98 [0,86; 1,11] 0,699"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB38_AE_STOP_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 3 and abstract",
+              "population": "Safety population. Severe adverse events were grade 3 or 4 and fatal events were grade 5.",
+              "intervention": "Darolutamide, docetaxel and androgen deprivation",
+              "comparator": "Placebo, docetaxel and androgen deprivation",
+              "measurement": "Discontinued darolutamide or placebo because of adverse events",
+              "status": "reported",
+              "data_cutoff": "2021-10-25",
+              "data": {
+                "intervention": {
+                  "n": 652,
+                  "events": 88,
+                  "percent": 13.5
+                },
+                "comparator": {
+                  "n": 650,
+                  "events": 69,
+                  "percent": 10.6
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 3 and abstract"
+                }
+              ]
+            },
+            {
+              "id": "PUB38_AE_STOP_DOCETAXEL",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 3, treatment discontinuation",
+              "population": "Safety population. Severe adverse events were grade 3 or 4 and fatal events were grade 5.",
+              "intervention": "Darolutamide, docetaxel and androgen deprivation",
+              "comparator": "Placebo, docetaxel and androgen deprivation",
+              "measurement": "Discontinued docetaxel because of adverse events",
+              "status": "reported",
+              "data_cutoff": "2021-10-25",
+              "data": {
+                "intervention": {
+                  "n": 652,
+                  "events": 52,
+                  "percent": 8.0
+                },
+                "comparator": {
+                  "n": 650,
+                  "events": 67,
+                  "percent": 10.3
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 3, treatment discontinuation"
+                }
+              ]
+            },
+            {
+              "id": "GBA1_ARASENS_AE_STOP_1",
+              "source": "decision",
+              "locator": "ARASENS, Treatment discontinuation due to adverse events, p. 6",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "Safety update, time to first event including disease-related events. Discontinuation of darolutamide, placebo or docetaxel",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 652,
+                  "events": 124,
+                  "percent": 19.0,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 124 (19,0)"
+                },
+                "comparator": {
+                  "n": 650,
+                  "events": 114,
+                  "percent": 17.5,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 114 (17,5)"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.96,
+                  "ci95": [
+                    0.74,
+                    1.24
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.759,
+                  "text": "0,96 [0,74; 1,24] 0,759"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "SKIN",
+          "label": "Severe skin and subcutaneous tissue disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA1_ARASENS_SKIN_1",
+              "source": "decision",
+              "locator": "ARASENS, Severe skin and subcutaneous tissue disorders, p. 6",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "Safety update, time to first event including disease-related events. Severe skin and subcutaneous tissue disorders, CTCAE grade ≥3",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 652,
+                  "events": 20,
+                  "percent": 3.1,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 20 (3,1)"
+                },
+                "comparator": {
+                  "n": 650,
+                  "events": 4,
+                  "percent": 0.6,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 4 (0,6)"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 4.64,
+                  "ci95": [
+                    1.58,
+                    13.62
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.002,
+                  "text": "4,64 [1,58; 13,62] 0,002"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Severe skin and subcutaneous tissue disorders",
+          "definition": "Safety update, time to first event including disease-related events. Severe skin and subcutaneous tissue disorders, CTCAE grade ≥3"
+        },
+        {
+          "code": "BONE_PAIN",
+          "label": "Severe bone pain",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA1_ARASENS_BONE_PAIN_1",
+              "source": "decision",
+              "locator": "ARASENS, Severe bone pain, p. 6",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "Safety update, time to first event including disease-related events. Severe bone pain, CTCAE grade ≥3",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 652,
+                  "events": 8,
+                  "percent": 1.2,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 8 (1,2)"
+                },
+                "comparator": {
+                  "n": 650,
+                  "events": 19,
+                  "percent": 2.9,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 19 (2,9)"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.35,
+                  "ci95": [
+                    0.15,
+                    0.8
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.009,
+                  "text": "0,35 [0,15; 0,80] 0,009"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Severe bone pain",
+          "definition": "Safety update, time to first event including disease-related events. Severe bone pain, CTCAE grade ≥3"
+        },
+        {
+          "code": "HTN",
+          "label": "Severe hypertension",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA1_ARASENS_HTN_1",
+              "source": "decision",
+              "locator": "ARASENS, Severe hypertension, p. 6",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                }
+              ],
+              "analysis_type": "G-BA decision table",
+              "population": "Adult men with metastatic hormone-sensitive prostate cancer",
+              "measurement": "Safety update, time to first event including disease-related events. Severe hypertension, CTCAE grade ≥3",
+              "intervention": "Darolutamide plus docetaxel and androgen deprivation",
+              "comparator": "Placebo plus docetaxel and androgen deprivation",
+              "data_cutoff": "2021-10-25",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 652,
+                  "events": 43,
+                  "percent": 6.6,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 43 (6,6)"
+                },
+                "comparator": {
+                  "n": 650,
+                  "events": 20,
+                  "percent": 3.1,
+                  "unit": "months",
+                  "median": null,
+                  "median_status": "not reached",
+                  "text": "n. e. 20 (3,1)"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.81,
+                  "ci95": [
+                    1.06,
+                    3.09
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.027,
+                  "text": "1,81 [1,06; 3,09] 0,027"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-04-01-D-928-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Severe hypertension",
+          "definition": "Safety update, time to first event including disease-related events. Severe hypertension, CTCAE grade ≥3"
+        },
+        {
+          "code": "CRPC",
+          "label": "Time to castration resistance",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB38_CRPC_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "Full analysis set, metastatic hormone-sensitive prostate cancer",
+              "intervention": "Darolutamide, docetaxel and androgen deprivation",
+              "comparator": "Placebo, docetaxel and androgen deprivation",
+              "measurement": "Median time in months and observed events",
+              "status": "reported",
+              "data_cutoff": "2021-10-25",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 225,
+                  "percent": 35,
+                  "median": "not reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 391,
+                  "percent": 60,
+                  "median": 19.1,
+                  "unit": "months"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.3,
+                    0.42
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.36
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Time to castration resistance",
+          "definition": "Median time in months and observed events"
+        },
+        {
+          "code": "PAIN_PROG",
+          "label": "Time to pain progression",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "PUB38_PAIN_PROG_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "Full analysis set, metastatic hormone-sensitive prostate cancer",
+              "intervention": "Darolutamide, docetaxel and androgen deprivation",
+              "comparator": "Placebo, docetaxel and androgen deprivation",
+              "measurement": "Median time in months and observed events",
+              "status": "reported",
+              "data_cutoff": "2021-10-25",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 222,
+                  "percent": 34,
+                  "median": "not reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 248,
+                  "percent": 38,
+                  "median": 27.5,
+                  "unit": "months"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.66,
+                    0.95
+                  ],
+                  "p_value": 0.01,
+                  "p_operator": "=",
+                  "estimate": 0.79
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Time to pain progression",
+          "definition": "Median time in months and observed events"
+        },
+        {
+          "code": "SSE_FREE",
+          "label": "Symptomatic skeletal event-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB38_SSE_FREE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "Full analysis set, metastatic hormone-sensitive prostate cancer",
+              "intervention": "Darolutamide, docetaxel and androgen deprivation",
+              "comparator": "Placebo, docetaxel and androgen deprivation",
+              "measurement": "Median time in months and observed events",
+              "status": "reported",
+              "data_cutoff": "2021-10-25",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 257,
+                  "percent": 40,
+                  "median": 51.2,
+                  "unit": "months"
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 329,
+                  "percent": 50,
+                  "median": 39.7,
+                  "unit": "months"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.52,
+                    0.72
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.61
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Symptomatic skeletal event-free survival",
+          "definition": "Median time in months and observed events"
+        },
+        {
+          "code": "NEXT_THERAPY",
+          "label": "Time to subsequent systemic treatment",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB38_NEXT_THERAPY_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "Full analysis set, metastatic hormone-sensitive prostate cancer",
+              "intervention": "Darolutamide, docetaxel and androgen deprivation",
+              "comparator": "Placebo, docetaxel and androgen deprivation",
+              "measurement": "Median time in months and observed events",
+              "status": "reported",
+              "data_cutoff": "2021-10-25",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 219,
+                  "percent": 34,
+                  "median": "not reached",
+                  "unit": "months"
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 395,
+                  "percent": 60,
+                  "median": 25.3,
+                  "unit": "months"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.33,
+                    0.46
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.39
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Time to subsequent systemic treatment",
+          "definition": "Median time in months and observed events"
+        },
+        {
+          "code": "SYMPTOMS",
+          "label": "Time to worsening physical symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "PUB38_SYMPTOMS_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Table 2",
+              "population": "Full analysis set, metastatic hormone-sensitive prostate cancer",
+              "intervention": "Darolutamide, docetaxel and androgen deprivation",
+              "comparator": "Placebo, docetaxel and androgen deprivation",
+              "measurement": "Median time in months and observed events",
+              "status": "reported",
+              "data_cutoff": "2021-10-25",
+              "data": {
+                "intervention": {
+                  "n": 651,
+                  "events": 351,
+                  "percent": 54,
+                  "median": 19.3,
+                  "unit": "months"
+                },
+                "comparator": {
+                  "n": 654,
+                  "events": 308,
+                  "percent": 47,
+                  "median": 19.4,
+                  "unit": "months"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.89,
+                    1.22
+                  ],
+                  "p_value": 0.59,
+                  "p_operator": "=",
+                  "estimate": 1.04
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Time to worsening physical symptoms",
+          "definition": "Median time in months and observed events"
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB38_AE_FATAL_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 3 and abstract",
+              "population": "Safety population. Severe adverse events were grade 3 or 4 and fatal events were grade 5.",
+              "intervention": "Darolutamide, docetaxel and androgen deprivation",
+              "comparator": "Placebo, docetaxel and androgen deprivation",
+              "measurement": "Fatal adverse events",
+              "status": "reported",
+              "data_cutoff": "2021-10-25",
+              "data": {
+                "intervention": {
+                  "n": 652,
+                  "events": 27,
+                  "percent": 4.1
+                },
+                "comparator": {
+                  "n": 650,
+                  "events": 26,
+                  "percent": 4
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 3 and abstract"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT02799602",
+      "group_ids": [
+        "DE-GBA-2023-04-01-D-928-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-09-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Darolutamid in Kombination mit Docetaxel und einer Androgendeprivationstherapie",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "Darolutamid in Kombination mit Docetaxel und einer Androgendeprivationstherapie",
+            "components": [
+              {
+                "name": "Darolutamid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 45213.72,
+                "context_de": "Darolutamid in Kombination mit Docetaxel und einer Androgendeprivationstherapie"
+              },
+              {
+                "name": "Docetaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 2939.04,
+                "context_de": "Darolutamid in Kombination mit Docetaxel und einer Androgendeprivationstherapie"
+              },
+              {
+                "name": "ggf. Prednison oder Prednisolon",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "low": 39.3,
+                "high": 42.93,
+                "context_de": "Darolutamid in Kombination mit Docetaxel und einer Androgendeprivationstherapie"
+              },
+              {
+                "name": "GnRH-Agonist/GnRH-Antagonist",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "low": 1283.7,
+                "high": 2459.86,
+                "condition": "Medical androgen deprivation",
+                "context_de": "Darolutamid in Kombination mit Docetaxel und einer Androgendeprivationstherapie"
+              },
+              {
+                "name": "Orchiektomie",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 4190.92,
+                "condition": "Surgical androgen deprivation",
+                "context_de": "Darolutamid in Kombination mit Docetaxel und einer Androgendeprivationstherapie"
+              }
+            ],
+            "low": 49436.46,
+            "high": 52386.61
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "konventionelle Androgendeprivation in Kombination mit Apalutamid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "konventionelle Androgendeprivation in Kombination mit Apalutamid",
+            "components": [
+              {
+                "name": "GnRH-Agonist/GnRH-Antagonist",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "low": 1283.7,
+                "high": 2459.86,
+                "condition": "Medical androgen deprivation",
+                "context_de": "konventionelle Androgendeprivation in Kombination mit Apalutamid"
+              },
+              {
+                "name": "Orchiektomie",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 4190.92,
+                "condition": "Surgical androgen deprivation",
+                "context_de": "konventionelle Androgendeprivation in Kombination mit Apalutamid"
+              },
+              {
+                "name": "Apalutamid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 35408.65,
+                "context_de": "konventionelle Androgendeprivation in Kombination mit Apalutamid"
+              }
+            ],
+            "low": 36692.35,
+            "high": 39599.57
+          },
+          {
+            "name": "konventionelle Androgendeprivation in Kombination mit Enzalutamid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "konventionelle Androgendeprivation in Kombination mit Enzalutamid",
+            "components": [
+              {
+                "name": "GnRH-Agonist/GnRH-Antagonist",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "low": 1283.7,
+                "high": 2459.86,
+                "condition": "Medical androgen deprivation",
+                "context_de": "konventionelle Androgendeprivation in Kombination mit Enzalutamid"
+              },
+              {
+                "name": "Orchiektomie",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 4190.92,
+                "condition": "Surgical androgen deprivation",
+                "context_de": "konventionelle Androgendeprivation in Kombination mit Enzalutamid"
+              },
+              {
+                "name": "Enzalutamid",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 39933.87,
+                "context_de": "konventionelle Androgendeprivation in Kombination mit Enzalutamid"
+              }
+            ],
+            "low": 41217.57,
+            "high": 44124.79
+          },
+          {
+            "name": "konventionelle Androgendeprivation in Kombination mit Abirateronacetat und Prednison oder Prednisolon",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "context_de": "konventionelle Androgendeprivation in Kombination mit Abirateronacetat und Prednison oder Prednisolon",
+            "components": [
+              {
+                "name": "GnRH-Agonist/GnRH-Antagonist",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "low": 1283.7,
+                "high": 2459.86,
+                "condition": "Medical androgen deprivation",
+                "context_de": "konventionelle Androgendeprivation in Kombination mit Abirateronacetat und Prednison oder Prednisolon"
+              },
+              {
+                "name": "Orchiektomie",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 4190.92,
+                "condition": "Surgical androgen deprivation",
+                "context_de": "konventionelle Androgendeprivation in Kombination mit Abirateronacetat und Prednison oder Prednisolon"
+              },
+              {
+                "name": "Abirateronacetat",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "amount": 1456.96,
+                "context_de": "konventionelle Androgendeprivation in Kombination mit Abirateronacetat und Prednison oder Prednisolon"
+              },
+              {
+                "name": "Prednison oder Prednisolon",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ],
+                "low": 47.82,
+                "high": 52.23,
+                "context_de": "konventionelle Androgendeprivation in Kombination mit Abirateronacetat und Prednison oder Prednisolon"
+              }
+            ],
+            "low": 2788.47,
+            "high": 5700.11
+          },
+          {
+            "name": "konventionelle Androgendeprivation in Kombination mit Docetaxel mit oder ohne Prednison oder Prednisolon",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "context_de": "konventionelle Androgendeprivation in Kombination mit Docetaxel mit oder ohne Prednison oder Prednisolon",
+            "components": [
+              {
+                "name": "GnRH-Agonist/GnRH-Antagonist",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 1283.7,
+                "high": 2459.86,
+                "condition": "Medical androgen deprivation",
+                "context_de": "konventionelle Androgendeprivation in Kombination mit Docetaxel mit oder ohne Prednison oder Prednisolon"
+              },
+              {
+                "name": "Orchiektomie",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 4190.92,
+                "condition": "Surgical androgen deprivation",
+                "context_de": "konventionelle Androgendeprivation in Kombination mit Docetaxel mit oder ohne Prednison oder Prednisolon"
+              },
+              {
+                "name": "Docetaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "amount": 2939.04,
+                "context_de": "konventionelle Androgendeprivation in Kombination mit Docetaxel mit oder ohne Prednison oder Prednisolon"
+              },
+              {
+                "name": "ggf. Prednison oder Prednisolon",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      9
+                    ]
+                  }
+                ],
+                "low": 39.3,
+                "high": 42.93,
+                "context_de": "konventionelle Androgendeprivation in Kombination mit Docetaxel mit oder ohne Prednison oder Prednisolon"
+              }
+            ],
+            "low": 4222.74,
+            "high": 7172.89
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts. Androgen deprivation uses medical or surgical castration.",
+      "group_id": "DE-GBA-2023-04-01-D-928-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "issue": "ARASENS allocation and analysis populations",
+      "note": "The G-BA reports 1,305 participants. The full publication states that 1,306 were randomised (651 and 655). Its full analysis set excludes one control participant (651 and 654).",
+      "handling": "Allocation follows the publication. Efficacy and safety analyses use their respective denominators.",
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "publication",
+          "locator": "Results, Participants, Tables 2 and 3"
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/0/design"
+      ],
+      "id": "DE-GBA-2023-04-01-D-928-CL01",
+      "action": "warning",
+      "category": "source_discrepancy"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2023-04-01-D-928-CL01"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2023-04-01-D-928-R01"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/934/",
+      "sha256": "e329e93cda240aa6bd9ca83e6ee18d646b955fcbeba7fd3bae2d555ded458a16"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6173/2023-09-21_AM-RL-XII_Darolutamid_D-928_BAnz.pdf",
+      "sha256": "d083e592a52381689c404adaa9820f68e032c138e955dcd3f43c2464b110ec6a",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9782/2023-09-21_AM-RL-XII_Darolutamid_D-928_TrG.pdf",
+      "sha256": "2393a13fb82711b1c88fbe2415d03869e639788d98d618387680eebb5063a843",
+      "pages": 22
+    },
+    "publication": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844551/",
+      "sha256": "4a68420c37660616e1fe614f553399f89e15a46599b70c8c3a516e78cd6de915",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

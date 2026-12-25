@@ -1,0 +1,878 @@
+{
+  "record_id": "DE-GBA-2024-07-01-D-1081",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Opdivo",
+    "indication": "Adults with unresectable or metastatic urothelial carcinoma receiving first-line treatment",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 1
+  },
+  "product": {
+    "active_substance": "Nivolumab",
+    "metadata_source": "procedure",
+    "brand": "Opdivo",
+    "active_substance_de": "Nivolumab",
+    "company": "Bristol-Myers Squibb GmbH & Co. KGaA"
+  },
+  "indication": {
+    "approved_wording_de": "OPDIVO ist in Kombination mit Cisplatin und Gemcitabin für die Erstlinientherapie des nicht resezierbaren oder metastasierten Urothelkarzinoms bei Erwachsenen indiziert.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2024-05-23",
+    "indication_extension_date": "2024-05-23",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Urothelial carcinoma",
+    "regimen": "Nivolumab with cisplatin and gemcitabine",
+    "biomarker": null,
+    "stage": "Unresectable or metastatic",
+    "prior_therapy_condition": "First line",
+    "population": "Adults with unresectable or metastatic urothelial carcinoma receiving first-line treatment"
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-07-01-D-1081",
+    "procedure_start": "2024-07-01",
+    "decision_date": "2024-12-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/6975/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit ruling for the population in scope.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults with unresectable or metastatic urothelial carcinoma receiving first-line treatment",
+    "group_ids": [
+      "DE-GBA-2024-07-01-D-1081-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2024-07-01-D-1081-01",
+      "label": "a",
+      "population": "Adults with unresectable or metastatic urothelial carcinoma receiving first-line treatment",
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Urothelkarzinom; Erstlinien- behandlung",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 435,
+        "high": 617,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA used the company’s estimate. The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Cisplatin in Kombination mit Gemcitabin gefolgt von Avelumab als Erhaltungstherapie (Erhaltungstherapie mit Avelumab nur für Patientinnen und Patienten, die progressionsfrei sind)",
+          "name_de": "Cisplatin in Kombination mit Gemcitabin gefolgt von Avelumab als Erhaltungstherapie (Erhaltungstherapie mit Avelumab nur für Patientinnen und Patienten, die progressionsfrei sind)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "CheckMate 901"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The submitted randomised comparison did not reflect the required treatment sequence for many controls.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Cisplatin plus gemcitabine followed by avelumab maintenance in patients without progression"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of nivolumab plus cisplatin and gemcitabine. CheckMate 901 did not reliably provide avelumab maintenance to controls without progression, so it could not establish benefit against the required treatment sequence.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The submitted randomised comparison did not reflect the required treatment sequence for many controls."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Avelumab maintenance after chemotherapy",
+            "text": "The protocol did not expressly require avelumab maintenance. In the control arm, 182 of 304 patients were progression-free after at least four cycles and eligible for maintenance. Only 22 received avelumab within ten weeks. The G-BA considered the comparator inadequately implemented in about half the arm.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Cisplatin in Kombination mit Gemcitabin gefolgt von Avelumab als Erhaltungstherapie (Erhaltungstherapie mit Avelumab nur für Patientinnen und Patienten, die progressionsfrei sind)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "The submitted randomised comparison did not reflect the required treatment sequence for many controls.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "CheckMate 901",
+      "role": "Submitted but excluded",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "Adults with unresectable or metastatic urothelial carcinoma receiving first-line treatment",
+        "eligibility": "Two of the four arms addressed first-line combination therapy.",
+        "interventions": [
+          "Nivolumab plus cisplatin and gemcitabine"
+        ],
+        "trial_control_arms": [
+          "Cisplatin plus gemcitabine"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "timing": "Ongoing multicentre trial since January 2018. Interim and final analyses planned after 267 and 356 deaths respectively.",
+        "allocation": "304 per relevant arm, randomised 1:1.",
+        "study_number": "CA209-901"
+      },
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314471/",
+        "doi": "10.1056/nejmoa2309863",
+        "extraction_basis": "Primary paper, full text and abstract",
+        "pmid": "37870949"
+      },
+      "primary_endpoints": [
+        "OS",
+        "PFS"
+      ],
+      "secondary_endpoints": [
+        "ORR",
+        "CR",
+        "DOR"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB1_OS_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314471/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Untreated advanced urothelial carcinoma, randomised comparison",
+              "intervention": "Nivolumab + gemcitabine + cisplatin",
+              "comparator": "Gemcitabine + cisplatin",
+              "measurement": "Median overall survival",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 304,
+                  "median": 21.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    18.6,
+                    26.4
+                  ]
+                },
+                "comparator": {
+                  "n": 304,
+                  "median": 18.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    14.7,
+                    22.4
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.63,
+                    0.96
+                  ],
+                  "p_value": 0.02,
+                  "p_operator": "=",
+                  "estimate": 0.78
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB1_PFS_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314471/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Untreated advanced urothelial carcinoma, randomised comparison",
+              "intervention": "Nivolumab + gemcitabine + cisplatin",
+              "comparator": "Gemcitabine + cisplatin",
+              "measurement": "Median progression-free survival",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 304,
+                  "median": 7.9,
+                  "unit": "months",
+                  "percent_at_12_months": 34.2
+                },
+                "comparator": {
+                  "n": 304,
+                  "median": 7.6,
+                  "unit": "months",
+                  "percent_at_12_months": 21.8
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.59,
+                    0.88
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "=",
+                  "estimate": 0.72
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ]
+        },
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB1_ORR_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314471/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Untreated advanced urothelial carcinoma, randomised comparison",
+              "intervention": "Nivolumab + gemcitabine + cisplatin",
+              "comparator": "Gemcitabine + cisplatin",
+              "measurement": "Overall objective response",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 57.6
+                },
+                "comparator": {
+                  "percent": 43.1
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ]
+        },
+        {
+          "code": "CR",
+          "label": "Complete response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB1_CR_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314471/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Untreated advanced urothelial carcinoma, randomised comparison",
+              "intervention": "Nivolumab + gemcitabine + cisplatin",
+              "comparator": "Gemcitabine + cisplatin",
+              "measurement": "Complete response",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "percent": 21.7
+                },
+                "comparator": {
+                  "percent": 11.8
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ]
+        },
+        {
+          "code": "DOR",
+          "label": "Duration of response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB1_DOR_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314471/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Complete responders",
+              "intervention": "Nivolumab + gemcitabine + cisplatin",
+              "comparator": "Gemcitabine + cisplatin",
+              "measurement": "Median duration of complete response",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "median": 37.1,
+                  "unit": "months"
+                },
+                "comparator": {
+                  "median": 13.2,
+                  "unit": "months"
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ]
+        },
+        {
+          "code": "TRAE",
+          "label": "Treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB1_TRAE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314471/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 3, treatment-related adverse events",
+              "population": "Safety population",
+              "intervention": "Nivolumab + gemcitabine + cisplatin",
+              "comparator": "Gemcitabine + cisplatin",
+              "measurement": "Any treatment-related event",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 304,
+                  "events": 296,
+                  "percent": 97.4
+                },
+                "comparator": {
+                  "n": 288,
+                  "events": 267,
+                  "percent": 92.7
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 3, treatment-related adverse events"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Treatment-related adverse events",
+          "definition": "Any treatment-related event"
+        },
+        {
+          "code": "SEVERE_TRAE",
+          "label": "Severe treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB1_SEVERE_TRAE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314471/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 3, treatment-related adverse events",
+              "population": "Safety population",
+              "intervention": "Nivolumab + gemcitabine + cisplatin",
+              "comparator": "Gemcitabine + cisplatin",
+              "measurement": "Grade ≥3 treatment-related events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 304,
+                  "events": 188,
+                  "percent": 61.8
+                },
+                "comparator": {
+                  "n": 288,
+                  "events": 149,
+                  "percent": 51.7
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 3, treatment-related adverse events"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Severe treatment-related adverse events",
+          "definition": "Grade ≥3 treatment-related events"
+        },
+        {
+          "code": "TRAE_STOP",
+          "label": "Discontinuation due to treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB1_TRAE_STOP_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314471/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, treatment-related adverse events leading to discontinuation",
+              "population": "Safety population",
+              "intervention": "Nivolumab + gemcitabine + cisplatin",
+              "comparator": "Gemcitabine + cisplatin",
+              "measurement": "Discontinuation due to treatment-related adverse events",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 304,
+                  "percent": 21.1
+                },
+                "comparator": {
+                  "n": 288,
+                  "percent": 17.4
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, treatment-related adverse events leading to discontinuation"
+                }
+              ],
+              "cutoff_note": "No exact data cutoff was identified for this analysis in the main paper."
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Discontinuation due to treatment-related adverse events",
+          "definition": "Discontinuation due to treatment-related adverse events"
+        }
+      ],
+      "exclusion_reason": "Avelumab maintenance was not routinely given to eligible controls.",
+      "registry_id": "NCT03036098",
+      "group_ids": [
+        "DE-GBA-2024-07-01-D-1081-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2024-12-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Nivolumab in Kombination mit Cisplatin und Gemcitabin inklusive anschließender Erhaltungstherapie mit Nivolumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "context_de": "Nivolumab in Kombination mit Cisplatin und Gemcitabin Erhaltungstherapie mit Nivolumab Nivolumab in Kombination mit Cisplatin und Gemcitabin inklusive anschließender Erhaltungstherapie mit Nivolumab",
+            "components": [
+              {
+                "name": "Nivolumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "amount": 26278.38,
+                "context_de": "Nivolumab in Kombination mit Cisplatin und Gemcitabin",
+                "period": "Induction"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "amount": 692.82,
+                "context_de": "Nivolumab in Kombination mit Cisplatin und Gemcitabin",
+                "period": "Induction"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "amount": 2153.52,
+                "context_de": "Nivolumab in Kombination mit Cisplatin und Gemcitabin",
+                "period": "Induction"
+              },
+              {
+                "name": "Induction subtotal",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "amount": 29124.72,
+                "context_de": "Nivolumab in Kombination mit Cisplatin und Gemcitabin",
+                "period": "Induction"
+              },
+              {
+                "name": "Nivolumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "amount": 49636.94,
+                "context_de": "Nivolumab in Kombination mit Cisplatin und Gemcitabin Erhaltungstherapie mit Nivolumab",
+                "period": "Maintenance"
+              }
+            ],
+            "amount": 78761.66
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Cisplatin in Kombination mit Gemcitabin inklusive anschließender Erhaltungstherapie mit Avelumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "value_de": "48 322,87 € (6 Zyklen Induktionstherapie) – 59 610,85 € (4 Zyklen Induktionstherapie)",
+            "context_de": "Cisplatin und Gemcitabin Erhaltungstherapie mit Avelumab Cisplatin in Kombination mit Gemcitabin inklusive anschließender Erhaltungstherapie mit Avelumab",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "low": 461.88,
+                "high": 692.82,
+                "context_de": "Cisplatin und Gemcitabin",
+                "period": "Induction"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "low": 2153.52,
+                "high": 3230.28,
+                "context_de": "Cisplatin und Gemcitabin",
+                "period": "Induction"
+              },
+              {
+                "name": "Induction subtotal",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "low": 2615.4,
+                "high": 3923.1,
+                "context_de": "Cisplatin und Gemcitabin",
+                "period": "Induction"
+              },
+              {
+                "name": "Avelumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      4
+                    ]
+                  }
+                ],
+                "low": 44399.77,
+                "high": 56995.45,
+                "value_de": "44 399,77 € (6 Zyklen Induktionstherapie) – 56 995,45 € (4 Zyklen Induktionstherapie)",
+                "context_de": "Cisplatin und Gemcitabin Erhaltungstherapie mit Avelumab",
+                "period": "Maintenance"
+              }
+            ],
+            "low": 48322.87,
+            "high": 59610.85
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2024-07-01-D-1081-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2024-07-01-D-1081-R01"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1098/",
+      "sha256": "55071909541e7efdb095e3348e56af0a3506ccff92be18630c2e84ff9c93002b"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6975/2024-12-19_AM-RL-XII_Nivolumab_D-1081_BAnz.pdf",
+      "sha256": "b10a532f1f24a0c124d2036fdd73e73b781b42ab4ece41baa98fc3c8f63a2f63",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11070/2024-12-19_AM-RL-XII_Nivolumab_D-1081_TrG.pdf",
+      "sha256": "2373f8549c0fdcec5df99779536a57a201e886c050efe1fbde52e3b8f38e5fa6",
+      "pages": 18
+    },
+    "publication": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12314471/",
+      "sha256": "1a757fc656d5f5f34044bc8e32f37614d8e3e19aa74a928ceea110bdbaafa4ff",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

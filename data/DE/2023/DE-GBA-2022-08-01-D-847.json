@@ -1,0 +1,614 @@
+{
+  "record_id": "DE-GBA-2022-08-01-D-847",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Keytruda",
+    "indication": "Patients aged 12 to under 18 years with advanced unresectable or metastatic melanoma",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Pembrolizumab",
+    "metadata_source": "procedure",
+    "brand": "Keytruda",
+    "active_substance_de": "Pembrolizumab",
+    "company": "MSD Sharp & Dohme GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Keytruda ist als Monotherapie zur Behandlung des fortgeschrittenen (nicht resezierbaren oder metastasierenden) Melanoms bei Kindern und Jugendlichen ab 12 Jahren und Erwachsenen angezeigt.",
+    "decision_scope_de": "Keytruda ist als Monotherapie zur Behandlung des fortgeschrittenen (nicht resezierbaren oder metastasierenden) Melanoms bei Kindern und Jugendlichen ab 12 Jahren angezeigt.",
+    "authorisation_date": "2022-06-22",
+    "indication_extension_date": "2022-06-22",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Melanoma",
+    "regimen": "Pembrolizumab as monotherapy",
+    "biomarker": null,
+    "stage": "Unresectable or metastatic disease in adolescents",
+    "prior_therapy_condition": null,
+    "population": "Patients aged 12 to under 18 years with advanced unresectable or metastatic melanoma"
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-08-01-D-847",
+    "procedure_start": "2022-08-01",
+    "decision_date": "2023-01-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/5827/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit conclusion for this population.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Patients aged 12 to under 18 years with advanced unresectable or metastatic melanoma",
+    "group_ids": [
+      "DE-GBA-2022-08-01-D-847-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2022-08-01-D-847-01",
+      "label": "a",
+      "population": "Patients aged 12 to under 18 years with advanced unresectable or metastatic melanoma",
+      "population_de": "Kinder und Jugendliche ab 12 Jahren mit einem fortgeschrittenen (nicht resezierbaren oder metastasierenden) Melanom",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1,
+        "high": 4,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Therapie nach ärztlicher Maßgabe",
+          "name_de": "Therapie nach ärztlicher Maßgabe",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "KEYNOTE-051"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No direct randomised comparison was identified. KEYNOTE-051 did not support a comparative assessment.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Treatment at the physician’s discretion"
+      },
+      "decision_basis": "The G-BA found no proven added benefit. The sponsor supplied only uncontrolled response and safety results for five eligible patients.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The small single-arm cohort and lack of an appropriate adult comparison precluded a conclusion."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Size and design of the paediatric cohort",
+            "text": "KEYNOTE-051 enrolled 161 children and adolescents across cancer cohorts by 10 January 2020. Nine had advanced melanoma and only five were at least 12 years old. Descriptive response and adverse event data for these five patients could not establish comparative benefit.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          },
+          {
+            "topic": "Transfer of evidence from adults",
+            "text": "Physician-directed treatment could include nivolumab or, for BRAF V600-mutated disease, selected BRAF or MEK inhibitors. The sponsor knew of no adult study comparing pembrolizumab with the specified treatment strategy that would support extrapolation.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Therapie nach ärztlicher Maßgabe",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "No direct randomised comparison was identified. KEYNOTE-051 did not support a comparative assessment.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "KEYNOTE-051",
+      "role": "Single-arm paediatric study. The G-BA excluded the descriptive melanoma results.",
+      "design": {
+        "phase": "I/II",
+        "randomised": false,
+        "masking": "Open-label",
+        "population": "Children and adolescents with various cancers",
+        "eligibility": "Age six months to under 18 years. Nine of 161 enrolled across cohorts had advanced melanoma, including five aged 12 or older.",
+        "interventions": [
+          "Pembrolizumab 2 mg/kg up to 200 mg every three weeks"
+        ],
+        "trial_control_arms": [],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Abstract, Methods and Findings"
+          }
+        ],
+        "timing": "Ongoing multicentre study at the dossier cutoff of 10 January 2020. Treatment for up to 24 months, until confirmed progression or unacceptable toxicity. The earlier publication reports 155 enrolled and 154 treated across tumour types, before the dossier population reached 161."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31812554/",
+        "doi": "10.1016/s1470-2045(19)30671-0",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "31812554",
+        "registry": "https://clinicaltrials.gov/study/NCT02332668"
+      },
+      "primary_endpoints": [
+        "DLT",
+        "ORR",
+        "SEVERE_AE",
+        "SAE",
+        "AE_STOP",
+        "AE_FATAL"
+      ],
+      "secondary_endpoints": [],
+      "endpoints": [
+        {
+          "code": "DLT",
+          "label": "Dose-limiting toxicity",
+          "section": "safety",
+          "code_status": "provisional",
+          "source_term": "Dose-limiting toxicity",
+          "definition": "Phase 1 dose-limiting toxicity",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Phase 1 dose-limiting toxicity",
+              "intervention": "Pembrolizumab",
+              "comparator": null,
+              "population": "Phase 1 dose evaluation",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "events": 0
+                }
+              },
+              "id": "PUB-111-111-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/31812554/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Objective response across solid tumors and other lymphomas",
+              "intervention": "Pembrolizumab",
+              "comparator": null,
+              "population": "Children with solid tumors and lymphomas other than Hodgkin lymphoma",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 136,
+                  "events": 8,
+                  "percent": 5.9,
+                  "ci95": [
+                    2.6,
+                    11.3
+                  ]
+                }
+              },
+              "id": "PUB-111-111-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/31812554/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade 3–5 adverse events",
+              "intervention": "Pembrolizumab",
+              "comparator": null,
+              "population": "All treated pediatric participants across tumor types",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 154,
+                  "events": 69,
+                  "percent": 45
+                }
+              },
+              "id": "PUB-111-111-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/31812554/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            },
+            {
+              "role": "safety",
+              "measurement": "Grade 3–5 treatment-related adverse events",
+              "intervention": "Pembrolizumab",
+              "comparator": null,
+              "population": "All treated pediatric participants across tumor types",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 154,
+                  "events": 13,
+                  "percent": 8
+                }
+              },
+              "id": "PUB-111-111-04",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/31812554/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Serious treatment-related adverse events",
+              "intervention": "Pembrolizumab",
+              "comparator": null,
+              "population": "All treated pediatric participants across tumor types",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 154,
+                  "events": 14,
+                  "percent": 9
+                }
+              },
+              "id": "PUB-111-111-05",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/31812554/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Treatment discontinuation due to treatment-related adverse events",
+              "intervention": "Pembrolizumab",
+              "comparator": null,
+              "population": "All treated pediatric participants across tumor types",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 154,
+                  "events": 4,
+                  "percent": 3
+                }
+              },
+              "id": "PUB-111-111-06",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/31812554/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Deaths from adverse events",
+              "intervention": "Pembrolizumab",
+              "comparator": null,
+              "population": "All treated pediatric participants across tumor types",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 154,
+                  "events": 2,
+                  "percent": 1
+                }
+              },
+              "id": "PUB-111-111-07",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/31812554/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT02332668",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review. The report includes multiple tumor types. Melanoma-specific response estimates are unavailable in the abstract.",
+      "group_ids": [
+        "DE-GBA-2022-08-01-D-847-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-01-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "low": 46761.11,
+            "high": 93522.22
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Therapie nach ärztlicher Maßgabe",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ],
+            "note": "The G-BA gives no price because nivolumab and the BRAF V600-directed combinations were unlicensed in the assessed paediatric indication."
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2022-08-01-D-847-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2022-08-01-D-847-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review. The report includes multiple tumor types. Melanoma-specific response estimates are unavailable in the abstract.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2022-08-01-D-847-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/855/",
+      "sha256": "e16810529e579c65831e9b4cd2915fc4165099fab12ccad189095fb7394bb092"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5827/2023-01-19_AM-RL-XII_Pembrolizumab_D-847_BAnz.pdf",
+      "sha256": "1e2e2dd9c19952a07a0751eedc16b29c0e9f83f816a7297507fca6e937ad73e6",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9203/2023-01-19_AM-RL-XII_Pembrolizumab_D-847_TrG.pdf",
+      "sha256": "e678be01d4eb1e1249706d4744e20a21b3fda3b4d92e3df5828c258c62ecfb30",
+      "pages": 15
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31812554/",
+      "sha256": "e24a040b83604078da69842ddb77e2102714bc32d41b63ce87fc7f69eab3489e",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

@@ -1,0 +1,3659 @@
+{
+  "record_id": "DE-GBA-2024-05-01-D-1059",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Keytruda",
+    "indication": "Adults with resectable non-small cell lung cancer at high risk of recurrence receiving neoadjuvant and adjuvant therapy",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 1
+  },
+  "product": {
+    "active_substance": "Pembrolizumab",
+    "metadata_source": "procedure",
+    "brand": "Keytruda",
+    "active_substance_de": "Pembrolizumab",
+    "company": "MSD Sharp & Dohme GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Keytruda ist in Kombination mit Platin-basierter Chemotherapie zur neoadjuvanten und anschließend als Monotherapie zur adjuvanten Behandlung des resezierbaren nicht- kleinzelligen Lungenkarzinoms mit hohem Rezidivrisiko bei Erwachsenen angezeigt.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2024-03-25",
+    "indication_extension_date": "2024-03-25",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Non-small cell lung cancer",
+    "regimen": "Pembrolizumab with platinum chemotherapy before surgery, then pembrolizumab alone",
+    "biomarker": null,
+    "stage": "Resectable with high recurrence risk",
+    "prior_therapy_condition": null,
+    "population": "Adults with resectable non-small cell lung cancer at high risk of recurrence receiving neoadjuvant and adjuvant therapy"
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-05-01-D-1059",
+    "procedure_start": "2024-05-01",
+    "decision_date": "2024-10-17",
+    "decision_url": "https://www.g-ba.de/beschluesse/6864/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Tumour cell PD-L1 expression at the 1% threshold"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to tumour cell PD-L1 expression at the 1% threshold.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3
+        ]
+      }
+    ],
+    "target_population": "Adults with resectable non-small cell lung cancer at high risk of recurrence receiving neoadjuvant and adjuvant therapy",
+    "group_ids": [
+      "DE-GBA-2024-05-01-D-1059-01",
+      "DE-GBA-2024-05-01-D-1059-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2024-05-01-D-1059-01",
+      "label": "a",
+      "population": "Adults with resectable non-small cell lung cancer at high risk of recurrence receiving neoadjuvant and adjuvant therapy with tumour cell PD-L1 expression ≥1%",
+      "population_de": "Erwachsene mit resezierbarem nicht-kleinzelligem Lungenkarzinom mit Tumorzell-PD-L1- Expression ≥ 1 % mit hohem Rezidivrisiko; neoadjuvante und adjuvante Therapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 3240,
+        "high": 3680,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18,
+              19
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Neoadjuvante Behandlung: Nivolumab in Kombination mit einer Platin-basierten Therapie Gefolgt von adjuvanter Behandlung: Best-Supportive-Care",
+          "name_de": "Neoadjuvante Behandlung: Nivolumab in Kombination mit einer Platin-basierten Therapie Gefolgt von adjuvanter Behandlung: Best-Supportive-Care",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0",
+            "/economic_evidence/0/comparator_cost/options/1",
+            "/economic_evidence/0/comparator_cost/options/2",
+            "/economic_evidence/0/comparator_cost/options/3"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "KEYNOTE-671"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "KEYNOTE-671 did not implement the required comparator in this population.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Neoadjuvant nivolumab plus platinum-based treatment followed by adjuvant best supportive care"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of perioperative pembrolizumab. The KEYNOTE-671 control did not include neoadjuvant nivolumab plus platinum treatment, the required comparison before adjuvant supportive care.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "KEYNOTE-671 did not implement the required comparator in this population."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Selection of neoadjuvant treatment",
+            "text": "The dossier combined all PD-L1 levels. For the 508 participants with tumour cell PD-L1 expression of at least 1%, chemotherapy alone before surgery did not reflect the specified immunotherapy combination.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Neoadjuvante Behandlung: Nivolumab in Kombination mit einer Platin-basierten Therapie Gefolgt von adjuvanter Behandlung: Best-Supportive-Care",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "KEYNOTE-671 did not implement the required comparator in this population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2024-05-01-D-1059-02",
+      "label": "b",
+      "population": "Adults with resectable non-small cell lung cancer at high risk of recurrence receiving neoadjuvant and adjuvant therapy with tumour cell PD-L1 expression <1%",
+      "population_de": "Erwachsene mit resezierbarem nicht-kleinzelligem Lungenkarzinom mit Tumorzell-PD-L1- Expression < 1 % mit hohem Rezidivrisiko; neoadjuvante und adjuvante Therapie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1850,
+        "high": 2100,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18,
+              19
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Cisplatin mit einem Drittgenerationszytostatikum",
+          "name_de": "Cisplatin mit einem Drittgenerationszytostatikum",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0",
+            "/economic_evidence/1/comparator_cost/options/1",
+            "/economic_evidence/1/comparator_cost/options/2",
+            "/economic_evidence/1/comparator_cost/options/3",
+            "/economic_evidence/1/comparator_cost/options/4",
+            "/economic_evidence/1/comparator_cost/options/11"
+          ]
+        },
+        {
+          "name": "Carboplatin mit einem Drittgenerationszytostatikum",
+          "name_de": "Carboplatin mit einem Drittgenerationszytostatikum",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/5",
+            "/economic_evidence/1/comparator_cost/options/6",
+            "/economic_evidence/1/comparator_cost/options/7",
+            "/economic_evidence/1/comparator_cost/options/8",
+            "/economic_evidence/1/comparator_cost/options/9",
+            "/economic_evidence/1/comparator_cost/options/11"
+          ]
+        },
+        {
+          "name": "Simultane Strahlenchemotherapie mit Platin-basierter Kombinationschemotherapie",
+          "name_de": "Simultane Strahlenchemotherapie mit Platin-basierter Kombinationschemotherapie",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/10",
+            "/economic_evidence/1/comparator_cost/options/11"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "KEYNOTE-671"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA accepted the submitted PD-L1 <1% subset of KEYNOTE-671 despite restricted chemotherapy choice.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 3,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "comparator": "Individualised neoadjuvant platinum-based chemotherapy or concurrent chemoradiotherapy followed by adjuvant best supportive care"
+      },
+      "decision_basis": "The G-BA found no proven added benefit of perioperative pembrolizumab against the individualised treatment strategy. Neither survival nor failure of curative treatment differed significantly. Specific harms favoured control, but the G-BA found no overall safety difference. Patient reports were unsuitable.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "KEYNOTE-671",
+          "analysis_ids": [
+            "GBA_2_OS"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference. Subsequent treatment was uncertain.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EFS",
+          "evidence_id": "KEYNOTE-671",
+          "analysis_ids": [
+            "GBA_2_EFS",
+            "GBA_2_EFS_component0",
+            "GBA_2_EFS_component1",
+            "GBA_2_EFS_component2",
+            "GBA_2_EFS_component3",
+            "GBA_2_EFS_component4",
+            "GBA_2_EFS_component5",
+            "GBA_2_EFS_component6"
+          ],
+          "tag": "No difference",
+          "agency_reason": "Neither the event rate nor time to failure differed significantly.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SYMPTOMS",
+          "evidence_id": "KEYNOTE-671",
+          "analysis_ids": [
+            "GBA_2_SYMPTOMS"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Differentially declining returns and 8–20 week measurement gaps made repeated-measures analyses uninterpretable.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "LC13",
+          "evidence_id": "KEYNOTE-671",
+          "analysis_ids": [
+            "GBA_2_LC13"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Differentially declining returns and 8–20 week measurement gaps made repeated-measures analyses uninterpretable.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "KEYNOTE-671",
+          "analysis_ids": [
+            "GBA_2_EQ_5D_VAS"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Differentially declining returns and 8–20 week measurement gaps made repeated-measures analyses uninterpretable.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "KEYNOTE-671",
+          "analysis_ids": [
+            "GBA_2_HRQOL"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Differentially declining returns and 8–20 week measurement gaps made repeated-measures analyses uninterpretable.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "KEYNOTE-671",
+          "analysis_ids": [
+            "GBA_2_AE"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The decision presents the total frequency of adverse events for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "KEYNOTE-671",
+          "analysis_ids": [
+            "GBA_2_SAE"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "KEYNOTE-671",
+          "analysis_ids": [
+            "GBA_2_SEVERE_AE"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in severe adverse events (ctcae grade ≥3).",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "KEYNOTE-671",
+          "analysis_ids": [
+            "GBA_2_AE_STOP"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant difference in treatment discontinuation due to an adverse event.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "IMMUNE_SAE",
+          "evidence_id": "KEYNOTE-671",
+          "analysis_ids": [
+            "GBA_2_IMMUNE_SAE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a higher risk of serious immune-mediated events with Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "OEDEMA",
+          "evidence_id": "KEYNOTE-671",
+          "analysis_ids": [
+            "GBA_2_OEDEMA"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a higher risk of peripheral oedema with Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "GENERAL_SAE",
+          "evidence_id": "KEYNOTE-671",
+          "analysis_ids": [
+            "GBA_2_GENERAL_SAE"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a higher risk of serious general disorders and administration site conditions with Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "IMMUNE_SEVERE",
+          "evidence_id": "KEYNOTE-671",
+          "analysis_ids": [
+            "GBA_2_IMMUNE_SEVERE"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The agency reported the severe event result but identified a disadvantage only for serious immune-mediated events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The comparator lacked neoadjuvant chemoradiotherapy.",
+          "Missing subgroup data precluded assessment of effect modification.",
+          "Post-recurrence treatment and patient reports were uncertain."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall survival (OS)",
+            "text": "The survival HR was 0.91 (95% CI 0.63 to 1.32). The G-BA found no significant difference and noted uncertainty about subsequent anticancer treatment.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Event-free survival (EFS)",
+            "text": "Failure of curative treatment matters to patients. The post hoc definition also counted incomplete resection and entry into adjuvant treatment without surgery. Unclear distinctions between local and radiological progression had little impact because only one local event occurred. Neither timing nor the proportion with an event differed significantly.",
+            "endpoint_codes": [
+              "EFS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  8,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Patient-reported outcomes",
+            "text": "Returns declined unevenly for EORTC QLQ-C30, QLQ-LC13 and EQ-5D VAS. Gaps of 8 to 20 weeks between measurements across treatment phases prevented interpretation of symptoms, health status and quality of life.",
+            "endpoint_codes": [
+              "SYMPTOMS",
+              "LC13",
+              "EQ_5D_VAS",
+              "HRQOL"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "Serious events, grade 3 or higher events and treatment discontinuations due to toxicity showed no significant differences. The discontinuation risk ratio was 1.56 (95% CI 0.998 to 2.43, p = 0.0505).",
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Immune-mediated and other specific harms",
+            "text": "Serious immune-mediated events occurred in nine versus two participants. The G-BA also found more peripheral oedema and serious general or administration site disorders. It did not identify a separate disadvantage for grade 3 or higher immune-mediated events.",
+            "endpoint_codes": [
+              "IMMUNE_SAE",
+              "OEDEMA",
+              "GENERAL_SAE",
+              "IMMUNE_SEVERE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Individualisation of chemotherapy",
+            "text": "The G-BA accepted histology-based cisplatin combinations despite limited choice and the absence of concurrent chemoradiotherapy for patients such as those with Pancoast tumours. Missing analyses in this population prevented assessment of effect modification.",
+            "endpoint_codes": [],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Patientenindividuelle Therapie unter Auswahl von  präoperativer (neoadjuvanter) systemischer Chemotherapie unter Auswahl von - Cisplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) und - Carboplatin in Kombination mit einem Drittgenerationszytostatikum (Vinorelbin oder Gemcitabin oder Docetaxel oder Paclitaxel oder Pemetrexed) und  simultaner Strahlenchemotherapie mit Platin-basierter (Cisplatin oder Carboplatin) Kombinationschemotherapie. unter Berücksichtigung des Tumorstadiums, der Tumorhistologie, dem Vorliegen eines Pancoast-Tumors und der Erreichbarkeit einer R0-Resektion, sowie der Voraussetzungen für einen Einsatz von Carboplatin. Gefolgt von adjuvanter Behandlung: Best-Supportive-Care",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "KEYNOTE-671",
+      "role": "Pivotal randomised trial",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "Adults with resectable non-small cell lung cancer at high risk of recurrence receiving neoadjuvant and adjuvant therapy",
+        "eligibility": "Previously untreated AJCC eighth edition stages II, IIIA and IIIB (T3–4N2 only). Gemcitabine for squamous and pemetrexed for non-squamous disease. Postoperative radiation allowed when needed.",
+        "interventions": [
+          "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab"
+        ],
+        "trial_control_arms": [
+          "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "source": "publication",
+            "locator": "Title or abstract, trial design"
+          }
+        ],
+        "timing": "Ongoing since April 2018. Analyses on 29 July 2022 and 10 July 2023.",
+        "randomised_n": 797,
+        "allocation": "397 vs 400. PD-L1 <1% in 289 participants and ≥1% in 508.",
+        "data_cutoffs": [
+          "2022-07-29",
+          "2023-07-10"
+        ],
+        "analysis_set": "Submitted overall, unsuitable for PD-L1 ≥1%. The consultation supplied the relevant PD-L1 <1% population.",
+        "hierarchy_note": "The German description does not specify the primary endpoint hierarchy.",
+        "design_note": "Unspecified design characteristics are not detailed in the G-BA study description."
+      },
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074923/",
+        "doi": "10.1056/nejmoa2302983",
+        "extraction_basis": "Primary paper, full text and abstract",
+        "pmid": "37272513"
+      },
+      "primary_endpoints": [
+        "EFS",
+        "OS"
+      ],
+      "secondary_endpoints": [
+        "MPR",
+        "PCR"
+      ],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB15_OS_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074923/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Results, Figure 2",
+              "population": "Resectable NSCLC, randomised participants at first interim analysis",
+              "intervention": "Perioperative pembrolizumab with neoadjuvant chemotherapy",
+              "comparator": "Perioperative placebo with neoadjuvant chemotherapy",
+              "measurement": "24-month overall survival, interim threshold not crossed",
+              "status": "reported",
+              "data_cutoff": "2022-07-29",
+              "data": {
+                "intervention": {
+                  "n": 397,
+                  "percent": 80.9,
+                  "ci95": [
+                    76.2,
+                    84.7
+                  ]
+                },
+                "comparator": {
+                  "n": 400,
+                  "percent": 77.6,
+                  "ci95": [
+                    72.5,
+                    81.9
+                  ]
+                },
+                "effect": {
+                  "measure": "P value",
+                  "p_value": 0.02124,
+                  "p_operator": "="
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, Figure 2"
+                }
+              ]
+            },
+            {
+              "id": "GBA_2_OS",
+              "source": "decision",
+              "locator": "Page 5, Overall survival",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "Time to death from randomisation. One patient per arm withdrew consent before death and remained included. Cox stratification unclear.",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Time to event",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "n.e. [41,4; n.b.] 52 (37,7)c",
+                  "n": 138,
+                  "events": 52,
+                  "percent": 37.7,
+                  "median": null,
+                  "median_status": "not_reached",
+                  "unit": "months",
+                  "median_ci95": [
+                    41.4,
+                    null
+                  ],
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "text": "47,5 [36,9; 53,7] 61 (40,4)c",
+                  "n": 151,
+                  "events": 61,
+                  "percent": 40.4,
+                  "median": 47.5,
+                  "unit": "months",
+                  "median_ci95": [
+                    36.9,
+                    53.7
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,91 [0,63; 1,32] 0,618",
+                  "estimate": 0.91,
+                  "ci95": [
+                    0.63,
+                    1.32
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.618
+                },
+                "source_cells": [
+                  "138",
+                  "n.e. [41,4; n.b.] 52 (37,7)c",
+                  "151",
+                  "47,5 [36,9; 53,7] 61 (40,4)c",
+                  "0,91 [0,63; 1,32] 0,618"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "EFS",
+          "label": "Post hoc adapted event-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB15_EFS_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074923/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Resectable NSCLC, randomised participants at first interim analysis",
+              "intervention": "Perioperative pembrolizumab with neoadjuvant chemotherapy",
+              "comparator": "Perioperative placebo with neoadjuvant chemotherapy",
+              "measurement": "24-month event-free survival",
+              "status": "reported",
+              "data_cutoff": "2022-07-29",
+              "data": {
+                "intervention": {
+                  "n": 397,
+                  "percent": 62.4
+                },
+                "comparator": {
+                  "n": 400,
+                  "percent": 40.6
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.46,
+                    0.72
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.58
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ]
+            },
+            {
+              "id": "GBA_2_EFS",
+              "source": "decision",
+              "locator": "Page 6, Post hoc adapted event-free survival",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "Time to first failure of curative treatment and proportion with a qualifying event. Includes failure of complete resection and transition to adjuvant treatment without surgery.",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Time to event",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "13,1 [8,3; 26,3] 85 (61,6)",
+                  "n": 138,
+                  "events": 85,
+                  "percent": 61.6,
+                  "median": 13.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    8.3,
+                    26.3
+                  ]
+                },
+                "comparator": {
+                  "text": "12,8 [9,4; 17,9] 107 (70,9)",
+                  "n": 151,
+                  "events": 107,
+                  "percent": 70.9,
+                  "median": 12.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    9.4,
+                    17.9
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "text": "0,81 [0,61; 1,08] 0,150",
+                  "estimate": 0.81,
+                  "ci95": [
+                    0.61,
+                    1.08
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.15
+                },
+                "risk_ratio": {
+                  "measure": "RR",
+                  "text": "0,87 [0,74; 1,03] 0,100",
+                  "estimate": 0.87,
+                  "ci95": [
+                    0.74,
+                    1.03
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.1
+                },
+                "source_cells": [
+                  "138",
+                  "13,1 [8,3; 26,3] 85 (61,6)",
+                  "151",
+                  "12,8 [9,4; 17,9] 107 (70,9)",
+                  "0,81 [0,61; 1,08] 0,150 RR [95 %-KI] p-Wert 0,87 [0,74; 1,03] 0,100"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=6"
+            },
+            {
+              "id": "GBA_2_EFS_component0",
+              "source": "decision",
+              "locator": "Page 6, Tod",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "Death. Component count only, with no separate treatment effect reported.",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "─ 18 (13,0)",
+                  "n": 138,
+                  "events": 18,
+                  "percent": 13.0
+                },
+                "comparator": {
+                  "text": "─ 13 (8,6)",
+                  "n": 151,
+                  "events": 13,
+                  "percent": 8.6
+                },
+                "source_cells": [
+                  "Tod",
+                  "138",
+                  "─ 18 (13,0)",
+                  "151",
+                  "─ 13 (8,6)",
+                  "─e"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=6"
+            },
+            {
+              "id": "GBA_2_EFS_component1",
+              "source": "decision",
+              "locator": "Page 6, lokaler Progress, der die geplante Operation verhindert",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "Local progression preventing surgery. Component count only, with no separate treatment effect reported.",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "─ 0 (0)",
+                  "n": 138,
+                  "events": 0,
+                  "percent": 0
+                },
+                "comparator": {
+                  "text": "─ 1 (0,7)",
+                  "n": 151,
+                  "events": 1,
+                  "percent": 0.7
+                },
+                "source_cells": [
+                  "lokaler Progress, der die geplante Operation verhindert",
+                  "138",
+                  "─ 0 (0)",
+                  "151",
+                  "─ 1 (0,7)",
+                  "─e"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=6"
+            },
+            {
+              "id": "GBA_2_EFS_component2",
+              "source": "decision",
+              "locator": "Page 6, keine R0- Operation",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "Failure to achieve R0 resection. Component count only, with no separate treatment effect reported.",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "─ 7 (5,1)",
+                  "n": 138,
+                  "events": 7,
+                  "percent": 5.1
+                },
+                "comparator": {
+                  "text": "─ 16 (10,6)",
+                  "n": 151,
+                  "events": 16,
+                  "percent": 10.6
+                },
+                "source_cells": [
+                  "keine R0- Operation",
+                  "138",
+                  "─ 7 (5,1)",
+                  "151",
+                  "─ 16 (10,6)",
+                  "─e"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=6"
+            },
+            {
+              "id": "GBA_2_EFS_component3",
+              "source": "decision",
+              "locator": "Page 6, keine Operationf",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "No operation before adjuvant treatment. Component count only, with no separate treatment effect reported.",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "─ 17 (12,3)",
+                  "n": 138,
+                  "events": 17,
+                  "percent": 12.3
+                },
+                "comparator": {
+                  "text": "─ 12 (7,9)",
+                  "n": 151,
+                  "events": 12,
+                  "percent": 7.9
+                },
+                "source_cells": [
+                  "keine Operationf",
+                  "138",
+                  "─ 17 (12,3)",
+                  "151",
+                  "─ 12 (7,9)",
+                  "─e"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=6"
+            },
+            {
+              "id": "GBA_2_EFS_component4",
+              "source": "decision",
+              "locator": "Page 6, Krankheits- progression gemäß RECIST 1.1",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "RECIST 1.1 progression preventing surgery. Component count only, with no separate treatment effect reported.",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "─ 6 (4,3)",
+                  "n": 138,
+                  "events": 6,
+                  "percent": 4.3
+                },
+                "comparator": {
+                  "text": "─ 6 (4,0)",
+                  "n": 151,
+                  "events": 6,
+                  "percent": 4.0
+                },
+                "source_cells": [
+                  "Krankheits- progression gemäß RECIST 1.1",
+                  "138",
+                  "─ 6 (4,3)",
+                  "151",
+                  "─ 6 (4,0)",
+                  "─e"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=6"
+            },
+            {
+              "id": "GBA_2_EFS_component5",
+              "source": "decision",
+              "locator": "Page 6, Rezidiv",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "Recurrence after complete resection. Component count only, with no separate treatment effect reported.",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "─ 35 (25,4)",
+                  "n": 138,
+                  "events": 35,
+                  "percent": 25.4
+                },
+                "comparator": {
+                  "text": "─ 49 (32,5)",
+                  "n": 151,
+                  "events": 49,
+                  "percent": 32.5
+                },
+                "source_cells": [
+                  "Rezidiv",
+                  "138",
+                  "─ 35 (25,4)",
+                  "151",
+                  "─ 49 (32,5)",
+                  "─e"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=6"
+            },
+            {
+              "id": "GBA_2_EFS_component6",
+              "source": "decision",
+              "locator": "Page 6, nicht resezierbar",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "Unresectable disease. Component count only, with no separate treatment effect reported.",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "─ 2 (1,4)",
+                  "n": 138,
+                  "events": 2,
+                  "percent": 1.4
+                },
+                "comparator": {
+                  "text": "─ 10 (6,6)",
+                  "n": 151,
+                  "events": 10,
+                  "percent": 6.6
+                },
+                "source_cells": [
+                  "nicht resezierbar",
+                  "138",
+                  "─ 2 (1,4)",
+                  "151",
+                  "─ 10 (6,6)",
+                  "─e"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Post hoc adapted event-free survival",
+          "definition": "Time to first failure of curative treatment and proportion with a qualifying event. Includes failure of complete resection and transition to adjuvant treatment without surgery."
+        },
+        {
+          "code": "SYMPTOMS",
+          "label": "EORTC QLQ-C30 symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_2_SYMPTOMS",
+              "source": "decision",
+              "locator": "Page 7, EORTC QLQ-C30 symptoms",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "EORTC QLQ-C30 symptoms",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Evidence gap",
+              "status": "unusable",
+              "data": null,
+              "gap_reason": "Differentially declining returns and 8–20 week measurement gaps made repeated-measures analyses uninterpretable.",
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "EORTC QLQ-C30 symptoms",
+          "definition": "EORTC QLQ-C30 symptoms"
+        },
+        {
+          "code": "LC13",
+          "label": "EORTC QLQ-LC13 lung cancer symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_2_LC13",
+              "source": "decision",
+              "locator": "Page 7, EORTC QLQ-LC13 lung cancer symptoms",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "EORTC QLQ-LC13 lung cancer symptoms",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Evidence gap",
+              "status": "unusable",
+              "data": null,
+              "gap_reason": "Differentially declining returns and 8–20 week measurement gaps made repeated-measures analyses uninterpretable.",
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "EORTC QLQ-LC13 lung cancer symptoms",
+          "definition": "EORTC QLQ-LC13 lung cancer symptoms"
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "EQ-5D VAS health status",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_2_EQ_5D_VAS",
+              "source": "decision",
+              "locator": "Page 7, EQ-5D VAS health status",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "EQ-5D VAS health status",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Evidence gap",
+              "status": "unusable",
+              "data": null,
+              "gap_reason": "Differentially declining returns and 8–20 week measurement gaps made repeated-measures analyses uninterpretable.",
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "HRQOL",
+          "label": "EORTC QLQ-C30 quality of life",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_2_HRQOL",
+              "source": "decision",
+              "locator": "Page 7, EORTC QLQ-C30 quality of life",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "EORTC QLQ-C30 quality of life",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Evidence gap",
+              "status": "unusable",
+              "data": null,
+              "gap_reason": "Differentially declining returns and 8–20 week measurement gaps made repeated-measures analyses uninterpretable.",
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_2_AE",
+              "source": "decision",
+              "locator": "Page 7, Unerwünschte Ereignisse (ergänzend dargestellt)",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "Participants with at least one event. Any adverse event. IQWiG used asymptotic confidence intervals and the unconditional exact CSZ test where applicable.",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "137 (99,3)",
+                  "n": 138,
+                  "events": 137,
+                  "percent": 99.3
+                },
+                "comparator": {
+                  "text": "148 (98,0)",
+                  "n": 151,
+                  "events": 148,
+                  "percent": 98.0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "─",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                },
+                "source_cells": [
+                  "138",
+                  "137 (99,3)",
+                  "151",
+                  "148 (98,0)",
+                  "─"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_2_SAE",
+              "source": "decision",
+              "locator": "Page 7, Schwerwiegende unerwünschte Ereignisse (SUE)",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "Participants with at least one event. Serious adverse events. IQWiG used asymptotic confidence intervals and the unconditional exact CSZ test where applicable.",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "58 (42,0)",
+                  "n": 138,
+                  "events": 58,
+                  "percent": 42.0
+                },
+                "comparator": {
+                  "text": "48 (31,8)",
+                  "n": 151,
+                  "events": 48,
+                  "percent": 31.8
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "1,32 [0,97; 1,79] 0,074",
+                  "estimate": 1.32,
+                  "ci95": [
+                    0.97,
+                    1.79
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.074
+                },
+                "source_cells": [
+                  "138",
+                  "58 (42,0)",
+                  "151",
+                  "48 (31,8)",
+                  "1,32 [0,97; 1,79] 0,074"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_2_SEVERE_AE",
+              "source": "decision",
+              "locator": "Page 8, Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "Participants with at least one event. Severe adverse events (CTCAE grade ≥3). IQWiG used asymptotic confidence intervals and the unconditional exact CSZ test where applicable.",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "89 (64,5)",
+                  "n": 138,
+                  "events": 89,
+                  "percent": 64.5
+                },
+                "comparator": {
+                  "text": "87 (57,6)",
+                  "n": 151,
+                  "events": 87,
+                  "percent": 57.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "1,12 [0,93; 1,35] 0,256",
+                  "estimate": 1.12,
+                  "ci95": [
+                    0.93,
+                    1.35
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.256
+                },
+                "source_cells": [
+                  "138",
+                  "89 (64,5)",
+                  "151",
+                  "87 (57,6)",
+                  "1,12 [0,93; 1,35] 0,256"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_2_AE_STOP",
+              "source": "decision",
+              "locator": "Page 8, Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "Participants with at least one event. Treatment discontinuation due to an adverse event. IQWiG used asymptotic confidence intervals and the unconditional exact CSZ test where applicable.",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "37 (26,8)",
+                  "n": 138,
+                  "events": 37,
+                  "percent": 26.8
+                },
+                "comparator": {
+                  "text": "26 (17,2)",
+                  "n": 151,
+                  "events": 26,
+                  "percent": 17.2
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "1,56 [0,998; 2,43] 0,0505",
+                  "estimate": 1.56,
+                  "ci95": [
+                    0.998,
+                    2.43
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0505
+                },
+                "source_cells": [
+                  "138",
+                  "37 (26,8)",
+                  "151",
+                  "26 (17,2)",
+                  "1,56 [0,998; 2,43] 0,0505"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "code": "IMMUNE_SAE",
+          "label": "Serious immune-mediated events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_2_IMMUNE_SAE",
+              "source": "decision",
+              "locator": "Page 8, immunvermittelte SUE (PT-Sammlung)i",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "Risk of at least one event. Serious immune-mediated events. ",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "9 (6,5)",
+                  "n": 138,
+                  "events": 9,
+                  "percent": 6.5
+                },
+                "comparator": {
+                  "text": "2 (1,3)",
+                  "n": 151,
+                  "events": 2,
+                  "percent": 1.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "4,92 [1,08; 22,39] 0,022",
+                  "estimate": 4.92,
+                  "ci95": [
+                    1.08,
+                    22.39
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.022
+                },
+                "source_cells": [
+                  "138",
+                  "9 (6,5)",
+                  "151",
+                  "2 (1,3)",
+                  "4,92 [1,08; 22,39] 0,022"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "immunvermittelte SUE (PT-Sammlung)i",
+          "definition": "Risk of at least one event. Serious immune-mediated events. "
+        },
+        {
+          "code": "OEDEMA",
+          "label": "Peripheral oedema",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_2_OEDEMA",
+              "source": "decision",
+              "locator": "Page 8, Ödem peripher (PT; UE)",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "Risk of at least one event. Peripheral oedema. ",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "19 (13,8)",
+                  "n": 138,
+                  "events": 19,
+                  "percent": 13.8
+                },
+                "comparator": {
+                  "text": "7 (4,6)",
+                  "n": 151,
+                  "events": 7,
+                  "percent": 4.6
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "2,97 [1,29; 6,85] 0,007",
+                  "estimate": 2.97,
+                  "ci95": [
+                    1.29,
+                    6.85
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.007
+                },
+                "source_cells": [
+                  "138",
+                  "19 (13,8)",
+                  "151",
+                  "7 (4,6)",
+                  "2,97 [1,29; 6,85] 0,007"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Ödem peripher (PT; UE)",
+          "definition": "Risk of at least one event. Peripheral oedema. "
+        },
+        {
+          "code": "GENERAL_SAE",
+          "label": "Serious general disorders and administration site conditions",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_2_GENERAL_SAE",
+              "source": "decision",
+              "locator": "Page 8, Allgemeine Erkrankungen und Beschwerden am Verabreichungsort (SOC, SUE)",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "Risk of at least one event. Serious general disorders and administration site conditions. ",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "11 (8,0)",
+                  "n": 138,
+                  "events": 11,
+                  "percent": 8.0
+                },
+                "comparator": {
+                  "text": "2 (1,3)",
+                  "n": 151,
+                  "events": 2,
+                  "percent": 1.3
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "6,02 [1,36; 26,67] 0,007",
+                  "estimate": 6.02,
+                  "ci95": [
+                    1.36,
+                    26.67
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.007
+                },
+                "source_cells": [
+                  "138",
+                  "11 (8,0)",
+                  "151",
+                  "2 (1,3)",
+                  "6,02 [1,36; 26,67] 0,007"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Allgemeine Erkrankungen und Beschwerden am Verabreichungsort (SOC, SUE)",
+          "definition": "Risk of at least one event. Serious general disorders and administration site conditions. "
+        },
+        {
+          "code": "IMMUNE_SEVERE",
+          "label": "Severe immune-mediated events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_2_IMMUNE_SEVERE",
+              "source": "decision",
+              "locator": "Page 8, Severe immune-mediated events",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "population": "KEYNOTE-671 tumour PD-L1 <1%, 138 vs 151",
+              "measurement": "CTCAE grade ≥3, assumed to follow the original predefined preferred-term list.",
+              "data_cutoff": null,
+              "intervention": "Neoadjuvant pembrolizumab with platinum chemotherapy followed by adjuvant pembrolizumab",
+              "comparator": "Neoadjuvant cisplatin with gemcitabine or pemetrexed followed by adjuvant placebo",
+              "analysis_type": "Event risk",
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "text": "8 (5,8)",
+                  "n": 138,
+                  "events": 8,
+                  "percent": 5.8
+                },
+                "comparator": {
+                  "text": "3 (2,0)",
+                  "n": 151,
+                  "events": 3,
+                  "percent": 2.0
+                },
+                "effect": {
+                  "measure": "RR",
+                  "text": "2,92 [0,79; 10,78] 0,096",
+                  "estimate": 2.92,
+                  "ci95": [
+                    0.79,
+                    10.78
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.096
+                },
+                "source_cells": [
+                  "138",
+                  "8 (5,8)",
+                  "151",
+                  "3 (2,0)",
+                  "2,92 [0,79; 10,78] 0,096"
+                ]
+              },
+              "cutoff_note": "The reasons list 29 July 2022 and 10 July 2023 without linking the submitted subset table to a unique cutoff.",
+              "group_ids": [
+                "DE-GBA-2024-05-01-D-1059-02"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Severe immune-mediated events",
+          "definition": "CTCAE grade ≥3, assumed to follow the original predefined preferred-term list."
+        },
+        {
+          "code": "MPR",
+          "label": "Major pathological response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB15_MPR_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074923/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Resectable NSCLC, randomised participants at first interim analysis",
+              "intervention": "Perioperative pembrolizumab with neoadjuvant chemotherapy",
+              "comparator": "Perioperative placebo with neoadjuvant chemotherapy",
+              "measurement": "Major pathological response",
+              "status": "reported",
+              "data_cutoff": "2022-07-29",
+              "data": {
+                "intervention": {
+                  "percent": 30.2
+                },
+                "comparator": {
+                  "percent": 11
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    13.9,
+                    24.7
+                  ],
+                  "p_value": 0.0001,
+                  "p_operator": "<",
+                  "estimate": 19.2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Major pathological response",
+          "definition": "Major pathological response"
+        },
+        {
+          "code": "PCR",
+          "label": "Pathological complete response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB15_PCR_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074923/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Resectable NSCLC, randomised participants at first interim analysis",
+              "intervention": "Perioperative pembrolizumab with neoadjuvant chemotherapy",
+              "comparator": "Perioperative placebo with neoadjuvant chemotherapy",
+              "measurement": "Pathological complete response",
+              "status": "reported",
+              "data_cutoff": "2022-07-29",
+              "data": {
+                "intervention": {
+                  "percent": 18.1
+                },
+                "comparator": {
+                  "percent": 4
+                },
+                "effect": {
+                  "measure": "Difference in percentage points",
+                  "ci95": [
+                    10.1,
+                    18.7
+                  ],
+                  "p_value": 0.0001,
+                  "p_operator": "<",
+                  "estimate": 14.2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Pathological complete response",
+          "definition": "Pathological complete response"
+        },
+        {
+          "code": "TRAE",
+          "label": "Treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB15_TRAE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074923/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 2, grade 3–5 for severe events and discontinuation of all treatment",
+              "population": "Safety population",
+              "intervention": "Perioperative pembrolizumab with neoadjuvant chemotherapy",
+              "comparator": "Perioperative placebo with neoadjuvant chemotherapy",
+              "measurement": "Treatment-related adverse events",
+              "status": "reported",
+              "data_cutoff": "2022-07-29",
+              "data": {
+                "intervention": {
+                  "n": 396,
+                  "events": 383,
+                  "percent": 96.7
+                },
+                "comparator": {
+                  "n": 399,
+                  "events": 379,
+                  "percent": 95
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2, grade 3–5 for severe events and discontinuation of all treatment"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Treatment-related adverse events",
+          "definition": "Treatment-related adverse events"
+        },
+        {
+          "code": "SEVERE_TRAE",
+          "label": "Severe treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB15_SEVERE_TRAE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074923/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 2, grade 3–5 for severe events and discontinuation of all treatment",
+              "population": "Safety population",
+              "intervention": "Perioperative pembrolizumab with neoadjuvant chemotherapy",
+              "comparator": "Perioperative placebo with neoadjuvant chemotherapy",
+              "measurement": "Severe treatment-related adverse events",
+              "status": "reported",
+              "data_cutoff": "2022-07-29",
+              "data": {
+                "intervention": {
+                  "n": 396,
+                  "events": 178,
+                  "percent": 44.9
+                },
+                "comparator": {
+                  "n": 399,
+                  "events": 149,
+                  "percent": 37.3
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2, grade 3–5 for severe events and discontinuation of all treatment"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Severe treatment-related adverse events",
+          "definition": "Severe treatment-related adverse events"
+        },
+        {
+          "code": "SERIOUS_TRAE",
+          "label": "Serious treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB15_SERIOUS_TRAE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074923/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 2, grade 3–5 for severe events and discontinuation of all treatment",
+              "population": "Safety population",
+              "intervention": "Perioperative pembrolizumab with neoadjuvant chemotherapy",
+              "comparator": "Perioperative placebo with neoadjuvant chemotherapy",
+              "measurement": "Serious treatment-related adverse events",
+              "status": "reported",
+              "data_cutoff": "2022-07-29",
+              "data": {
+                "intervention": {
+                  "n": 396,
+                  "events": 70,
+                  "percent": 17.7
+                },
+                "comparator": {
+                  "n": 399,
+                  "events": 57,
+                  "percent": 14.3
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2, grade 3–5 for severe events and discontinuation of all treatment"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Serious treatment-related adverse events",
+          "definition": "Serious treatment-related adverse events"
+        },
+        {
+          "code": "TRAE_STOP",
+          "label": "Discontinuation due to treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB15_TRAE_STOP_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074923/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 2, grade 3–5 for severe events and discontinuation of all treatment",
+              "population": "Safety population",
+              "intervention": "Perioperative pembrolizumab with neoadjuvant chemotherapy",
+              "comparator": "Perioperative placebo with neoadjuvant chemotherapy",
+              "measurement": "Discontinuation due to treatment-related adverse events",
+              "status": "reported",
+              "data_cutoff": "2022-07-29",
+              "data": {
+                "intervention": {
+                  "n": 396,
+                  "events": 50,
+                  "percent": 12.6
+                },
+                "comparator": {
+                  "n": 399,
+                  "events": 21,
+                  "percent": 5.3
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2, grade 3–5 for severe events and discontinuation of all treatment"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Discontinuation due to treatment-related adverse events",
+          "definition": "Discontinuation due to treatment-related adverse events"
+        },
+        {
+          "code": "TRAE_FATAL",
+          "label": "Fatal treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB15_TRAE_FATAL_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074923/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Table 2, grade 3–5 for severe events and discontinuation of all treatment",
+              "population": "Safety population",
+              "intervention": "Perioperative pembrolizumab with neoadjuvant chemotherapy",
+              "comparator": "Perioperative placebo with neoadjuvant chemotherapy",
+              "measurement": "Fatal treatment-related adverse events",
+              "status": "reported",
+              "data_cutoff": "2022-07-29",
+              "data": {
+                "intervention": {
+                  "n": 396,
+                  "events": 4,
+                  "percent": 1
+                },
+                "comparator": {
+                  "n": 399,
+                  "events": 3,
+                  "percent": 0.8
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Table 2, grade 3–5 for severe events and discontinuation of all treatment"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Fatal treatment-related adverse events",
+          "definition": "Fatal treatment-related adverse events"
+        }
+      ],
+      "registry_id": "NCT03425643",
+      "primary_endpoint_source": "publication",
+      "group_ids": [
+        "DE-GBA-2024-05-01-D-1059-01",
+        "DE-GBA-2024-05-01-D-1059-02"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2024-09-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab + Cisplatin + Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Neoadjuvante Behandlung: Pembrolizumab + Platin-basierte Chemotherapie Pembrolizumab + Cisplatin + Gemcitabin",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 20701.6,
+                "context_de": "Neoadjuvante Behandlung: Pembrolizumab + Platin-basierte Chemotherapie Pembrolizumab + Cisplatin + Gemcitabin"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 456.12,
+                "context_de": "Neoadjuvante Behandlung: Pembrolizumab + Platin-basierte Chemotherapie Pembrolizumab + Cisplatin + Gemcitabin"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 1435.68,
+                "context_de": "Neoadjuvante Behandlung: Pembrolizumab + Platin-basierte Chemotherapie Pembrolizumab + Cisplatin + Gemcitabin"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "amount": 22593.4
+          },
+          {
+            "name": "Pembrolizumab + Cisplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab + Cisplatin + Pemetrexed",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 20701.6,
+                "context_de": "Pembrolizumab + Cisplatin + Pemetrexed"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 456.12,
+                "context_de": "Pembrolizumab + Cisplatin + Pemetrexed"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      10
+                    ]
+                  }
+                ],
+                "amount": 4313.76,
+                "context_de": "Pembrolizumab + Cisplatin + Pemetrexed"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "amount": 25471.48
+          },
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ],
+            "context_de": "Adjuvante Behandlung: Pembrolizumab (Monotherapie)",
+            "period": "Adjuvant",
+            "low": 67280.2,
+            "high": 72455.6
+          },
+          {
+            "name": "Best-Supportive-Care",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "period": "Adjuvant"
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Nivolumab + Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "context_de": "Patientenpopulation a) Neoadjuvante Behandlung: Nivolumab + Platin-basierte Chemotherapie Nivolumab + Carboplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Nivolumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 13139.19,
+                "context_de": "Patientenpopulation a) Neoadjuvante Behandlung: Nivolumab + Platin-basierte Chemotherapie Nivolumab + Carboplatin + Paclitaxel"
+              },
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "low": 1088.28,
+                "high": 1295.7,
+                "context_de": "Patientenpopulation a) Neoadjuvante Behandlung: Nivolumab + Platin-basierte Chemotherapie Nivolumab + Carboplatin + Paclitaxel"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "low": 2867.07,
+                "high": 3210.09,
+                "context_de": "Patientenpopulation a) Neoadjuvante Behandlung: Nivolumab + Platin-basierte Chemotherapie Nivolumab + Carboplatin + Paclitaxel"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "low": 17094.54,
+            "high": 17644.98
+          },
+          {
+            "name": "Nivolumab + Cisplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "context_de": "Nivolumab + Cisplatin + Pemetrexed",
+            "components": [
+              {
+                "name": "Nivolumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 13139.19,
+                "context_de": "Nivolumab + Cisplatin + Pemetrexed"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 342.09,
+                "context_de": "Nivolumab + Cisplatin + Pemetrexed"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 3235.32,
+                "context_de": "Nivolumab + Cisplatin + Pemetrexed"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "amount": 16716.6
+          },
+          {
+            "name": "Nivolumab + Cisplatin + Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "context_de": "Nivolumab + Cisplatin + Gemcitabin",
+            "components": [
+              {
+                "name": "Nivolumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 13139.19,
+                "context_de": "Nivolumab + Cisplatin + Gemcitabin"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "amount": 342.09,
+                "context_de": "Nivolumab + Cisplatin + Gemcitabin"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      11
+                    ]
+                  }
+                ],
+                "low": 1076.76,
+                "high": 1389.0,
+                "context_de": "Nivolumab + Cisplatin + Gemcitabin"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "low": 14558.04,
+            "high": 14870.28
+          },
+          {
+            "name": "Best-Supportive-Care",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "context_de": "Adjuvante Behandlung:",
+            "period": "Adjuvant"
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2024-05-01-D-1059-01"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2024-09-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab + Cisplatin + Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "context_de": "Neoadjuvante Behandlung: Pembrolizumab + Platin-basierte Chemotherapie Pembrolizumab + Cisplatin + Gemcitabin",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 20701.6,
+                "context_de": "Neoadjuvante Behandlung: Pembrolizumab + Platin-basierte Chemotherapie Pembrolizumab + Cisplatin + Gemcitabin"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 456.12,
+                "context_de": "Neoadjuvante Behandlung: Pembrolizumab + Platin-basierte Chemotherapie Pembrolizumab + Cisplatin + Gemcitabin"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 1435.68,
+                "context_de": "Neoadjuvante Behandlung: Pembrolizumab + Platin-basierte Chemotherapie Pembrolizumab + Cisplatin + Gemcitabin"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "amount": 22593.4
+          },
+          {
+            "name": "Pembrolizumab + Cisplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "context_de": "Pembrolizumab + Cisplatin + Pemetrexed",
+            "components": [
+              {
+                "name": "Pembrolizumab",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 20701.6,
+                "context_de": "Pembrolizumab + Cisplatin + Pemetrexed"
+              },
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 456.12,
+                "context_de": "Pembrolizumab + Cisplatin + Pemetrexed"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 4313.76,
+                "context_de": "Pembrolizumab + Cisplatin + Pemetrexed"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "amount": 25471.48
+          },
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "context_de": "Adjuvante Behandlung: Pembrolizumab (Monotherapie)",
+            "period": "Adjuvant",
+            "low": 67280.2,
+            "high": 72455.6
+          },
+          {
+            "name": "Best-Supportive-Care",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "period": "Adjuvant"
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Cisplatin + Vinorelbin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "context_de": "Patientenpopulation b) Neoadjuvante Behandlung: Patientenindividuelle Therapie unter Auswahl von präoperativer (neoadjuvanter) systemischer Chemotherapie unter Auswahl von Cisplatin + Vinorelbin",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 390.84,
+                "context_de": "Patientenpopulation b) Neoadjuvante Behandlung: Patientenindividuelle Therapie unter Auswahl von präoperativer (neoadjuvanter) systemischer Chemotherapie unter Auswahl von Cisplatin + Vinorelbin"
+              },
+              {
+                "name": "Vinorelbin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 1077.12,
+                "context_de": "Patientenpopulation b) Neoadjuvante Behandlung: Patientenindividuelle Therapie unter Auswahl von präoperativer (neoadjuvanter) systemischer Chemotherapie unter Auswahl von Cisplatin + Vinorelbin"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "amount": 1467.96
+          },
+          {
+            "name": "Cisplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ],
+            "context_de": "Cisplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 210.82,
+                "context_de": "Cisplatin + Paclitaxel"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      15
+                    ]
+                  }
+                ],
+                "amount": 1911.38,
+                "context_de": "Cisplatin + Paclitaxel"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "amount": 2122.2
+          },
+          {
+            "name": "Cisplatin + Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15,
+                  16
+                ]
+              }
+            ],
+            "context_de": "Cisplatin + Gemcitabin",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 342.09,
+                "high": 390.84,
+                "context_de": "Cisplatin + Gemcitabin"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 1389.0,
+                "context_de": "Cisplatin + Gemcitabin"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "low": 1731.09,
+            "high": 1779.84
+          },
+          {
+            "name": "Cisplatin + Docetaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "context_de": "Cisplatin + Docetaxel",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 390.84,
+                "context_de": "Cisplatin + Docetaxel"
+              },
+              {
+                "name": "Docetaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 1469.52,
+                "context_de": "Cisplatin + Docetaxel"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "amount": 1860.36
+          },
+          {
+            "name": "Cisplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "context_de": "Cisplatin + Pemetrexed",
+            "components": [
+              {
+                "name": "Cisplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 342.09,
+                "context_de": "Cisplatin + Pemetrexed"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 3235.32,
+                "context_de": "Cisplatin + Pemetrexed"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "amount": 3577.41
+          },
+          {
+            "name": "Carboplatin + Vinorelbin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "note": "The G-BA could not quantify this cost.",
+            "context_de": "Carboplatin + Vinorelbin",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "note": "The G-BA could not quantify this cost.",
+                "context_de": "Carboplatin + Vinorelbin"
+              },
+              {
+                "name": "Vinorelbin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "note": "The G-BA could not quantify this cost.",
+                "context_de": "Carboplatin + Vinorelbin"
+              }
+            ],
+            "period": "Neoadjuvant"
+          },
+          {
+            "name": "Carboplatin + Paclitaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "context_de": "Carboplatin + Paclitaxel",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 1088.28,
+                "context_de": "Carboplatin + Paclitaxel"
+              },
+              {
+                "name": "Paclitaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 2867.07,
+                "context_de": "Carboplatin + Paclitaxel"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "amount": 3955.35
+          },
+          {
+            "name": "Carboplatin + Gemcitabin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "context_de": "Carboplatin + Gemcitabin",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 1182.93,
+                "context_de": "Carboplatin + Gemcitabin"
+              },
+              {
+                "name": "Gemcitabin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 1076.76,
+                "context_de": "Carboplatin + Gemcitabin"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "amount": 2259.69
+          },
+          {
+            "name": "Carboplatin + Docetaxel",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "context_de": "Carboplatin + Docetaxel",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 1295.7,
+                "context_de": "Carboplatin + Docetaxel"
+              },
+              {
+                "name": "Docetaxel",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 1469.52,
+                "context_de": "Carboplatin + Docetaxel"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "amount": 2765.22
+          },
+          {
+            "name": "Carboplatin + Pemetrexed",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "context_de": "Carboplatin + Pemetrexed",
+            "components": [
+              {
+                "name": "Carboplatin",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 1727.6,
+                "context_de": "Carboplatin + Pemetrexed"
+              },
+              {
+                "name": "Pemetrexed",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "amount": 4313.76,
+                "context_de": "Carboplatin + Pemetrexed"
+              }
+            ],
+            "period": "Neoadjuvant",
+            "amount": 6041.36
+          },
+          {
+            "name": "Strahlentherapie + Chemotherapie",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  16
+                ]
+              }
+            ],
+            "note": "The G-BA could not quantify this cost.",
+            "context_de": "simultane Strahlenchemotherapie",
+            "components": [
+              {
+                "name": "Strahlentherapie",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "low": 3430.39,
+                "high": 4003.24,
+                "context_de": "simultane Strahlenchemotherapie"
+              },
+              {
+                "name": "Chemotherapie",
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      16
+                    ]
+                  }
+                ],
+                "note": "The G-BA could not quantify this cost.",
+                "context_de": "simultane Strahlenchemotherapie"
+              }
+            ],
+            "period": "Neoadjuvant"
+          },
+          {
+            "name": "Best-Supportive-Care",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  17
+                ]
+              }
+            ],
+            "note": "Costs vary by patient.",
+            "context_de": "Adjuvante Behandlung:",
+            "period": "Adjuvant"
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            15,
+            16,
+            17
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded. Totals follow the printed amounts.",
+      "group_id": "DE-GBA-2024-05-01-D-1059-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2024-05-01-D-1059-R01"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1082/",
+      "sha256": "c4a67123ca2953033204ba19a28e5a4a51d198bd23549d6354265bd6bf8bd035"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6864/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_BAnz.pdf",
+      "sha256": "2e93eb5a4a20a7c1aa6daa00e2f11bc4b091c3fd20678a4727b960a6adc31194",
+      "pages": 22
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10895/2024-10-17_AM-RL-XII_Pembrolizumab_D-1059_TrG.pdf",
+      "sha256": "fdb3d3960b3e6d0619db99f58052c6798403a66baa12be374d247a96df500821",
+      "pages": 41
+    },
+    "publication": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074923/",
+      "sha256": "c8344af589358559ac0d2be5e7ae4f4908c5b6fba143f30673d8a0622324aa93",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

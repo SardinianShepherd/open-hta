@@ -1,0 +1,2118 @@
+{
+  "record_id": "DE-GBA-2025-05-01-D-1193",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Hetronifly",
+    "indication": "Adults receiving first-line treatment for extensive-stage small cell lung cancer.",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 1,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Serplulimab",
+    "metadata_source": "procedure",
+    "brand": "Hetronifly",
+    "active_substance_de": "Serplulimab",
+    "company": "Accord Healthcare GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Hetronifly in Kombination mit Carboplatin und Etoposid ist für die Erstlinienbehandlung erwachsener Patienten mit kleinzelligem Bronchialkarzinom im fortgeschrittenen Stadium (ES-SCLC) indiziert.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2025-02-03",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Small cell lung cancer",
+    "regimen": "Serplulimab with carboplatin and etoposide",
+    "biomarker": null,
+    "stage": "Extensive stage",
+    "prior_therapy_condition": "First line",
+    "population": "Adults receiving first-line treatment for extensive-stage small cell lung cancer."
+  },
+  "assessment": {
+    "scope": "initial_assessment",
+    "scope_label": "Initial assessment",
+    "assessment_pathway": "orphan_drug",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-05-01-D-1193",
+    "procedure_start": "2025-05-01",
+    "decision_date": "2025-10-16",
+    "decision_url": "https://www.g-ba.de/beschluesse/7474/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit ruling for the population in scope.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults receiving first-line treatment for extensive-stage small cell lung cancer.",
+    "group_ids": [
+      "DE-GBA-2025-05-01-D-1193-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2025-05-01-D-1193-01",
+      "label": "a",
+      "population": "Adults receiving first-line treatment for extensive-stage small cell lung cancer.",
+      "population_de": "Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 3210,
+        "high": 7719,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [],
+      "pivotal_trial_ids": [
+        "ASTRUM-005",
+        "IMpower133"
+      ],
+      "additional_evidence_ids": [
+        "BUCHER-ES-SCLC"
+      ],
+      "lead_trial_basis": "The G-BA used a Bucher comparison of ASTRUM-005 and IMpower133 through a shared chemotherapy control to reflect German care.",
+      "hta_conclusion": {
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "rating_de": "Anhaltspunkt für einen nicht-quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": null
+      },
+      "decision_basis": "The G-BA found a hint of non-quantifiable added benefit under the orphan drug rules. The adjusted indirect comparison with atezolizumab, each agent added to carboplatin and etoposide, showed no relevant survival or safety difference. Uncertainty in the indirect evidence prevented quantification.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "OS",
+          "evidence_id": "BUCHER-ES-SCLC",
+          "analysis_ids": [
+            "GBA_BUCHER_ES_SCLC_OS_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no statistically significant survival difference between the two immunochemotherapy regimens.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                6
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "BUCHER-ES-SCLC",
+          "analysis_ids": [
+            "GBA_BUCHER_ES_SCLC_EQ_5D_VAS_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The EQ-5D VAS evidence did not meet the reliability requirements for adjusted indirect comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "BUCHER-ES-SCLC",
+          "analysis_ids": [
+            "GBA_BUCHER_ES_SCLC_HRQOL_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Collection and analysis strategies differed between trials.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "BUCHER-ES-SCLC",
+          "analysis_ids": [
+            "GBA_BUCHER_ES_SCLC_SEVERE_AE_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Unequal treatment durations and different post-treatment observation windows made a risk ratio inappropriate.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "BUCHER-ES-SCLC",
+          "analysis_ids": [
+            "GBA_BUCHER_ES_SCLC_SAE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "BUCHER-ES-SCLC",
+          "analysis_ids": [
+            "GBA_BUCHER_ES_SCLC_AE_STOP_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Markedly different placebo-arm rates and competing reasons for discontinuation made the significant comparison unreliable.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "status": "unusable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "Orphan authorisation established added benefit by law. No reliable advantage could be quantified."
+        ],
+        "limitations": [
+          "Indirect evidence carried substantial uncertainty.",
+          "Limits to safety follow-up and incompatible patient-reported assessments prevented several comparisons."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Indirect comparison through chemotherapy",
+            "text": "Both phase III trials added an immunotherapy to carboplatin and etoposide. The G-BA considered the populations sufficiently similar despite differences in ancestry and smoking history. It chose cutoffs with comparable follow-up. The indirect design limited certainty to a hint.",
+            "endpoint_codes": [
+              "OS",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4,
+                  6,
+                  5,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall survival (OS)",
+            "text": "The indirect hazard ratio for serplulimab versus atezolizumab was 0.78 (95% CI 0.58 to 1.04). The G-BA found no statistically significant difference. It used the second ASTRUM-005 cutoff and pooled IMpower133 global and Chinese data.",
+            "endpoint_codes": [
+              "OS"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Patient-reported outcomes",
+            "text": "EQ-5D VAS results lacked sufficient reliability for indirect comparison. The trials collected and analysed EORTC QLQ-C30 data differently, leaving no usable quality-of-life comparison.",
+            "endpoint_codes": [
+              "EQ_5D_VAS",
+              "HRQOL"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4,
+                  6,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "The G-BA found no significant difference in serious adverse events. For grade 3 or 4 events, treatment duration differed across ASTRUM-005 arms and follow-up extended to 90 days after treatment in ASTRUM-005 versus 30 days in IMpower133. This made the submitted risk ratio unsuitable.",
+            "endpoint_codes": [
+              "SAE",
+              "SEVERE_AE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Treatment discontinuation due to adverse events",
+            "text": "The manufacturer reported an indirect HR of 0.24 (95% CI 0.08 to 0.69) using only the global IMpower133 cohort because no Chinese control participant had an event. Active-arm rates were similar across trials but control rates differed substantially. Other discontinuation reasons competed with toxicity, so the G-BA did not rely on this result.",
+            "endpoint_codes": [
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          4
+        ]
+      },
+      "comparator_gap": {
+        "reason": "No appropriate comparator is designated for this ruling.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "ASTRUM-005",
+      "role": "Pivotal registration study",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "Adults receiving first-line treatment for extensive-stage small cell lung cancer.",
+        "eligibility": "Previously untreated extensive-stage small cell lung cancer",
+        "interventions": [
+          "Serplulimab plus carboplatin and etoposide"
+        ],
+        "trial_control_arms": [
+          "Placebo plus carboplatin and etoposide"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "status": "Completed",
+        "allocation": "2:1 randomisation to serplulimab (389) or placebo (196), both with chemotherapy.",
+        "cutoffs": [
+          "2021-10-22",
+          "2022-06-13",
+          "2024-05-07"
+        ],
+        "hierarchy_note": "The G-BA does not specify the primary endpoint in its description of the study."
+      },
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9516323/",
+        "doi": "10.1001/jama.2022.16464",
+        "extraction_basis": "Primary paper, full text and abstract",
+        "pmid": "36166026"
+      },
+      "primary_endpoints": [
+        "OS"
+      ],
+      "secondary_endpoints": [],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB27_OS_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9516323/",
+              "role": "primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "All randomised and treated participants with extensive-stage small-cell lung cancer",
+              "intervention": "Serplulimab + carboplatin + etoposide",
+              "comparator": "Placebo + carboplatin + etoposide",
+              "measurement": "Interim analysis of median overall survival",
+              "status": "reported",
+              "data_cutoff": "2021-10-22",
+              "data": {
+                "intervention": {
+                  "n": 389,
+                  "median": 15.4,
+                  "unit": "months",
+                  "median_ci95": [
+                    13.3,
+                    null
+                  ]
+                },
+                "comparator": {
+                  "n": 196,
+                  "median": 10.9,
+                  "unit": "months",
+                  "median_ci95": [
+                    10,
+                    14.3
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.49,
+                    0.82
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<",
+                  "estimate": 0.63
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ]
+            },
+            {
+              "population": "ASTRUM-005 randomised population",
+              "data_cutoff": "2022-06-13",
+              "intervention": "Serplulimab plus carboplatin and etoposide",
+              "comparator": "Placebo plus carboplatin and etoposide",
+              "analysis_type": "direct_input",
+              "id": "GBA_ASTRUM_005_OS_1",
+              "source": "decision",
+              "source_endpoint": "Gesamtüberleben",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                }
+              ],
+              "locator": "Decision p. 3, Gesamtüberleben",
+              "measurement": "Kaplan–Meier medians, Brookmeyer–Crowley intervals and Cox model stratified by PD-L1, brain metastases and age. Stratified log-rank test.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-01-D-1193-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 389,
+                  "events": 223,
+                  "percent": 57.3,
+                  "median": 15.8,
+                  "unit": "months",
+                  "median_ci95": [
+                    14.1,
+                    17.6
+                  ]
+                },
+                "comparator": {
+                  "n": 196,
+                  "events": 140,
+                  "percent": 71.4,
+                  "median": 11.1,
+                  "unit": "months",
+                  "median_ci95": [
+                    9.96,
+                    12.4
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.62,
+                  "ci95": [
+                    0.5,
+                    0.76
+                  ],
+                  "p_value": 0.001,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB27_SEVERE_AE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9516323/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, Adverse Events and abstract",
+              "population": "Safety population",
+              "intervention": "Serplulimab + carboplatin + etoposide",
+              "comparator": "Placebo + carboplatin + etoposide",
+              "measurement": "Grade ≥3 treatment-emergent events",
+              "status": "reported",
+              "data_cutoff": "2021-10-22",
+              "data": {
+                "intervention": {
+                  "n": 389,
+                  "percent": 82.5
+                },
+                "comparator": {
+                  "n": 196,
+                  "percent": 80.1
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, Adverse Events and abstract"
+                }
+              ]
+            },
+            {
+              "population": "ASTRUM-005 safety population",
+              "data_cutoff": "2022-06-13",
+              "intervention": "Serplulimab plus carboplatin and etoposide",
+              "comparator": "Placebo plus carboplatin and etoposide",
+              "analysis_type": "direct_input",
+              "id": "GBA_ASTRUM_005_SEVERE_AE_1",
+              "source": "decision",
+              "source_endpoint": "Schwere unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Schwere unerwünschte Ereignisse",
+              "measurement": "CTCAE grade 3 or 4.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-01-D-1193-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 389,
+                  "events": 289,
+                  "percent": 74.3
+                },
+                "comparator": {
+                  "n": 196,
+                  "events": 138,
+                  "percent": 70.4
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 1.06,
+                  "ci95": [
+                    0.95,
+                    1.18
+                  ],
+                  "p_value": 0.33,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "ASTRUM-005 safety population",
+              "data_cutoff": "2022-06-13",
+              "intervention": "Serplulimab plus carboplatin and etoposide",
+              "comparator": "Placebo plus carboplatin and etoposide",
+              "analysis_type": "direct_input",
+              "id": "GBA_ASTRUM_005_SAE_1",
+              "source": "decision",
+              "source_endpoint": "Schwerwiegende unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Schwerwiegende unerwünschte Ereignisse",
+              "measurement": "Time to first serious event, unstratified Cox model.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-01-D-1193-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 389,
+                  "events": 146,
+                  "percent": 37.5
+                },
+                "comparator": {
+                  "n": 196,
+                  "events": 71,
+                  "percent": 36.2
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.89,
+                  "ci95": [
+                    0.66,
+                    1.18
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB27_AE_STOP_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9516323/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, Adverse Events and abstract",
+              "population": "Safety population",
+              "intervention": "Serplulimab + carboplatin + etoposide",
+              "comparator": "Placebo + carboplatin + etoposide",
+              "measurement": "Treatment-emergent events leading to discontinuation",
+              "status": "reported",
+              "data_cutoff": "2021-10-22",
+              "data": {
+                "intervention": {
+                  "n": 389,
+                  "percent": 8
+                },
+                "comparator": {
+                  "n": 196,
+                  "percent": 7.7
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, Adverse Events and abstract"
+                }
+              ]
+            },
+            {
+              "population": "ASTRUM-005 safety population",
+              "data_cutoff": "2022-06-13",
+              "intervention": "Serplulimab plus carboplatin and etoposide",
+              "comparator": "Placebo plus carboplatin and etoposide",
+              "analysis_type": "direct_input",
+              "id": "GBA_ASTRUM_005_AE_STOP_1",
+              "source": "decision",
+              "source_endpoint": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "measurement": "Time to stopping at least one component, subject to competing discontinuation reasons.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-01-D-1193-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 389,
+                  "events": 38,
+                  "percent": 9.8
+                },
+                "comparator": {
+                  "n": 196,
+                  "events": 18,
+                  "percent": 9.2
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.81,
+                  "ci95": [
+                    0.46,
+                    1.43
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB27_PFS_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9516323/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "All randomised and treated participants with extensive-stage small-cell lung cancer",
+              "intervention": "Serplulimab + carboplatin + etoposide",
+              "comparator": "Placebo + carboplatin + etoposide",
+              "measurement": "Median PFS by independent radiology review",
+              "status": "reported",
+              "data_cutoff": "2021-10-22",
+              "data": {
+                "intervention": {
+                  "n": 389,
+                  "median": 5.7,
+                  "unit": "months",
+                  "median_ci95": [
+                    5.5,
+                    6.9
+                  ]
+                },
+                "comparator": {
+                  "n": 196,
+                  "median": 4.3,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.2,
+                    4.5
+                  ]
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.38,
+                    0.59
+                  ],
+                  "estimate": 0.48
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "ORR",
+          "label": "Objective response rate",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB27_ORR_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9516323/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Results, secondary outcomes and Table 2",
+              "population": "All randomised and treated participants with extensive-stage small-cell lung cancer",
+              "intervention": "Serplulimab + carboplatin + etoposide",
+              "comparator": "Placebo + carboplatin + etoposide",
+              "measurement": "Objective response by independent review per RECIST 1.1",
+              "status": "reported",
+              "data_cutoff": "2021-10-22",
+              "data": {
+                "intervention": {
+                  "n": 389,
+                  "percent": 80.2,
+                  "ci95": [
+                    75.9,
+                    84.1
+                  ]
+                },
+                "comparator": {
+                  "n": 196,
+                  "percent": 70.4,
+                  "ci95": [
+                    63.5,
+                    76.7
+                  ]
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, secondary outcomes and Table 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "DOR",
+          "label": "Duration of response",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB27_DOR_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9516323/",
+              "role": "secondary",
+              "analysis_type": "overall",
+              "locator": "Results, secondary outcomes",
+              "population": "Complete or partial responders",
+              "intervention": "Serplulimab + carboplatin + etoposide",
+              "comparator": "Placebo + carboplatin + etoposide",
+              "measurement": "Median duration of response by independent review",
+              "status": "reported",
+              "data_cutoff": "2021-10-22",
+              "data": {
+                "intervention": {
+                  "median": 5.6,
+                  "unit": "months",
+                  "median_ci95": [
+                    4.2,
+                    6.8
+                  ]
+                },
+                "comparator": {
+                  "median": 3.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    2.9,
+                    4.2
+                  ]
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, secondary outcomes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB27_AE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9516323/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, Adverse Events and abstract",
+              "population": "Safety population",
+              "intervention": "Serplulimab + carboplatin + etoposide",
+              "comparator": "Placebo + carboplatin + etoposide",
+              "measurement": "Any treatment-emergent adverse events",
+              "status": "reported",
+              "data_cutoff": "2021-10-22",
+              "data": {
+                "intervention": {
+                  "n": 389,
+                  "percent": 95.6
+                },
+                "comparator": {
+                  "n": 196,
+                  "percent": 97.4
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, Adverse Events and abstract"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_TRAE",
+          "label": "Severe treatment-related adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB27_SEVERE_TRAE_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9516323/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, Adverse Events and abstract",
+              "population": "Safety population",
+              "intervention": "Serplulimab + carboplatin + etoposide",
+              "comparator": "Placebo + carboplatin + etoposide",
+              "measurement": "Grade ≥3 treatment-related events",
+              "status": "reported",
+              "data_cutoff": "2021-10-22",
+              "data": {
+                "intervention": {
+                  "n": 389,
+                  "events": 129,
+                  "percent": 33.2
+                },
+                "comparator": {
+                  "n": 196,
+                  "events": 54,
+                  "percent": 27.6
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, Adverse Events and abstract"
+                }
+              ]
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Severe treatment-related adverse events",
+          "definition": "Grade ≥3 treatment-related events"
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "PUB27_AE_FATAL_1",
+              "source": "publication",
+              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9516323/",
+              "role": "safety",
+              "analysis_type": "overall",
+              "locator": "Results, Adverse Events and abstract",
+              "population": "Safety population",
+              "intervention": "Serplulimab + carboplatin + etoposide",
+              "comparator": "Placebo + carboplatin + etoposide",
+              "measurement": "Fatal treatment-emergent adverse events",
+              "status": "reported",
+              "data_cutoff": "2021-10-22",
+              "data": {
+                "intervention": {
+                  "n": 389,
+                  "events": 30,
+                  "percent": 7.7
+                },
+                "comparator": {
+                  "n": 196,
+                  "events": 20,
+                  "percent": 10.2
+                }
+              },
+              "references": [
+                {
+                  "source": "publication",
+                  "locator": "Results, Adverse Events and abstract"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2025-05-01-D-1193-01"
+      ],
+      "registry_id": "NCT04063163",
+      "primary_endpoint_source": "publication"
+    },
+    {
+      "trial_id": "IMpower133",
+      "role": "Randomised comparator trial",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "Adults receiving first-line treatment for extensive-stage small cell lung cancer.",
+        "eligibility": "Previously untreated extensive-stage small cell lung cancer",
+        "interventions": [
+          "Atezolizumab plus carboplatin and etoposide"
+        ],
+        "trial_control_arms": [
+          "Placebo plus carboplatin and etoposide"
+        ],
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "status": "Completed",
+        "allocation": "Global cohort, 201 vs 202. China extension, 57 vs 53.",
+        "cutoffs": [
+          "2018-04-24",
+          "2019-01-24",
+          "2018-10-29",
+          "2019-07-31"
+        ],
+        "hierarchy_note": "The G-BA does not specify the primary endpoint in its description of the study."
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/30280641/",
+        "doi": "10.1056/nejmoa1809064",
+        "extraction_basis": "Primary paper, indexed abstract via Europe PMC",
+        "pmid": "30280641"
+      },
+      "primary_endpoints": [
+        "OS",
+        "PFS"
+      ],
+      "secondary_endpoints": [],
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB27B_OS_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/30280641/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Intention-to-treat population with extensive-stage small-cell lung cancer",
+              "intervention": "Atezolizumab + carboplatin + etoposide",
+              "comparator": "Placebo + carboplatin + etoposide",
+              "measurement": "Median overall survival",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 201,
+                  "median": 12.3,
+                  "unit": "months"
+                },
+                "comparator": {
+                  "n": 202,
+                  "median": 10.3,
+                  "unit": "months"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.54,
+                    0.91
+                  ],
+                  "p_value": 0.007,
+                  "p_operator": "=",
+                  "estimate": 0.7
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            },
+            {
+              "population": "IMpower133 pooled global and China cohorts",
+              "data_cutoff": null,
+              "intervention": "Atezolizumab plus carboplatin and etoposide",
+              "comparator": "Placebo plus carboplatin and etoposide",
+              "analysis_type": "direct_input",
+              "cutoff_note": "Global analysis on 24 January 2019 for survival or 24 April 2018 for harms, and China analysis on 31 July 2019.",
+              "id": "GBA_IMpower133_OS_1",
+              "source": "decision",
+              "source_endpoint": "Gesamtüberleben",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    4,
+                    5
+                  ]
+                }
+              ],
+              "locator": "Decision p. 3, Gesamtüberleben",
+              "measurement": "Fixed-effect pooling of Cox models stratified by sex, and in the global cohort also by baseline ECOG performance status. Stratified log-rank test.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-01-D-1193-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 258,
+                  "events": 183,
+                  "percent": 70.9,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reported"
+                },
+                "comparator": {
+                  "n": 255,
+                  "events": 201,
+                  "percent": 78.8,
+                  "median": null,
+                  "unit": "months",
+                  "median_status": "not_reported"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.79,
+                  "ci95": [
+                    0.65,
+                    0.97
+                  ],
+                  "p_value": 0.03,
+                  "p_operator": "<"
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "IMpower133 pooled safety population",
+              "data_cutoff": null,
+              "intervention": "Atezolizumab plus carboplatin and etoposide",
+              "comparator": "Placebo plus carboplatin and etoposide",
+              "analysis_type": "direct_input",
+              "cutoff_note": "Global analysis on 24 January 2019 for survival or 24 April 2018 for harms, and China analysis on 31 July 2019.",
+              "id": "GBA_IMpower133_SEVERE_AE_1",
+              "source": "decision",
+              "source_endpoint": "Schwere unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Schwere unerwünschte Ereignisse",
+              "measurement": "CTCAE grade 3 or 4.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-01-D-1193-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 255,
+                  "events": 182,
+                  "percent": 71.4
+                },
+                "comparator": {
+                  "n": 248,
+                  "events": 179,
+                  "percent": 72.2
+                },
+                "effect": {
+                  "measure": "RR",
+                  "estimate": 0.99,
+                  "ci95": [
+                    0.89,
+                    1.1
+                  ],
+                  "p_value": 0.84,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "IMpower133 pooled safety population",
+              "data_cutoff": null,
+              "intervention": "Atezolizumab plus carboplatin and etoposide",
+              "comparator": "Placebo plus carboplatin and etoposide",
+              "analysis_type": "direct_input",
+              "cutoff_note": "Global analysis on 24 January 2019 for survival or 24 April 2018 for harms, and China analysis on 31 July 2019.",
+              "id": "GBA_IMpower133_SAE_1",
+              "source": "decision",
+              "source_endpoint": "Schwerwiegende unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Schwerwiegende unerwünschte Ereignisse",
+              "measurement": "Time to first serious event, unstratified Cox model.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-01-D-1193-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 255,
+                  "events": 95,
+                  "percent": 37.3
+                },
+                "comparator": {
+                  "n": 248,
+                  "events": 82,
+                  "percent": 33.1
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 1.16,
+                  "ci95": [
+                    0.86,
+                    1.56
+                  ]
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "IMpower133 pooled safety population",
+              "data_cutoff": null,
+              "intervention": "Atezolizumab plus carboplatin and etoposide",
+              "comparator": "Placebo plus carboplatin and etoposide",
+              "analysis_type": "direct_input",
+              "cutoff_note": "Global analysis on 24 January 2019 for survival or 24 April 2018 for harms, and China analysis on 31 July 2019.",
+              "id": "GBA_IMpower133_AE_STOP_1",
+              "source": "decision",
+              "source_endpoint": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    5,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "measurement": "Time to stopping at least one component, subject to competing discontinuation reasons.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-01-D-1193-01"
+              ],
+              "data": {
+                "intervention": {
+                  "n": 255,
+                  "events": 29,
+                  "percent": 11.4
+                },
+                "comparator": {
+                  "n": 248,
+                  "events": 6,
+                  "percent": 2.4
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": null,
+                  "estimate_status": "not_estimable",
+                  "note": "No placebo events in China. The pooled hazard ratio could not be estimated."
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "PFS",
+          "label": "Progression-free survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "PUB27B_PFS_1",
+              "source": "publication2",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/30280641/",
+              "role": "co_primary",
+              "analysis_type": "overall",
+              "locator": "Abstract, Methods and Results",
+              "population": "Intention-to-treat population with extensive-stage small-cell lung cancer",
+              "intervention": "Atezolizumab + carboplatin + etoposide",
+              "comparator": "Placebo + carboplatin + etoposide",
+              "measurement": "Median investigator-assessed progression-free survival",
+              "status": "reported",
+              "data_cutoff": null,
+              "data": {
+                "intervention": {
+                  "n": 201,
+                  "median": 5.2,
+                  "unit": "months"
+                },
+                "comparator": {
+                  "n": 202,
+                  "median": 4.3,
+                  "unit": "months"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "ci95": [
+                    0.62,
+                    0.96
+                  ],
+                  "p_value": 0.02,
+                  "p_operator": "=",
+                  "estimate": 0.77
+                }
+              },
+              "references": [
+                {
+                  "source": "publication2",
+                  "locator": "Abstract, Methods and Results"
+                }
+              ],
+              "cutoff_note": "The indexed abstract does not identify an exact data cutoff."
+            }
+          ]
+        }
+      ],
+      "group_ids": [
+        "DE-GBA-2025-05-01-D-1193-01"
+      ],
+      "registry_id": "NCT02763579",
+      "primary_endpoint_source": "publication2",
+      "paper_gap": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification."
+    }
+  ],
+  "additional_evidence": [
+    {
+      "evidence_id": "BUCHER-ES-SCLC",
+      "group_ids": [
+        "DE-GBA-2025-05-01-D-1193-01"
+      ],
+      "type": "Bucher adjusted indirect comparison",
+      "question": "How do serplulimab and atezolizumab compare when added to carboplatin and etoposide?",
+      "population": "Adults receiving first-line treatment for extensive-stage small cell lung cancer.",
+      "intervention": "Serplulimab plus carboplatin and etoposide",
+      "comparator": "Atezolizumab plus carboplatin and etoposide",
+      "methodology": "Common chemotherapy comparator. The G-BA aligned follow-up and pooled the IMpower133 global and China cohorts where possible. It used global data alone for discontinuations.",
+      "contributing_studies": [
+        "ASTRUM-005",
+        "IMpower133"
+      ],
+      "gba_acceptance": "Accepted for mortality and serious adverse events. Other endpoints lacked usable or sufficiently reliable estimates.",
+      "endpoints": [
+        {
+          "code": "OS",
+          "label": "Overall survival",
+          "section": "clinical",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for extensive-stage small cell lung cancer.",
+              "data_cutoff": null,
+              "intervention": "Serplulimab plus carboplatin and etoposide",
+              "comparator": "Atezolizumab plus carboplatin and etoposide",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "ASTRUM-005 13 June 2022. IMpower133 global cohort 24 January 2019 for survival and 24 April 2018 for safety, plus China 31 July 2019 except for discontinuations.",
+              "input_analysis_ids": [
+                "GBA_ASTRUM_005_OS_1",
+                "GBA_IMpower133_OS_1"
+              ],
+              "id": "GBA_BUCHER_ES_SCLC_OS_1",
+              "source": "decision",
+              "source_endpoint": "Gesamtüberleben",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    4,
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "locator": "Decision p. 3, Gesamtüberleben",
+              "measurement": "Bucher comparison calculated by the G-BA using matched follow-up.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-01-D-1193-01"
+              ],
+              "data": {
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.78,
+                  "ci95": [
+                    0.58,
+                    1.04
+                  ],
+                  "p_value": 0.1,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf#page=3"
+            }
+          ]
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for extensive-stage small cell lung cancer.",
+              "data_cutoff": null,
+              "intervention": "Serplulimab plus carboplatin and etoposide",
+              "comparator": "Atezolizumab plus carboplatin and etoposide",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "ASTRUM-005 13 June 2022. IMpower133 global cohort 24 January 2019 for survival and 24 April 2018 for safety, plus China 31 July 2019 except for discontinuations.",
+              "id": "GBA_BUCHER_ES_SCLC_EQ_5D_VAS_1",
+              "source": "decision",
+              "source_endpoint": "Allgemeiner Gesundheitszustand mittels EQ-5D-VAS",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, Allgemeiner Gesundheitszustand mittels EQ-5D-VAS",
+              "measurement": "General health assessed with the EQ-5D visual analogue scale.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2025-05-01-D-1193-01"
+              ],
+              "data": null,
+              "gap_reason": "The EQ-5D VAS evidence did not meet the reliability requirements for adjusted indirect comparison.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "HRQOL",
+          "label": "Health-related quality of life",
+          "section": "pro",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for extensive-stage small cell lung cancer.",
+              "data_cutoff": null,
+              "intervention": "Serplulimab plus carboplatin and etoposide",
+              "comparator": "Atezolizumab plus carboplatin and etoposide",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "ASTRUM-005 13 June 2022. IMpower133 global cohort 24 January 2019 for survival and 24 April 2018 for safety, plus China 31 July 2019 except for discontinuations.",
+              "id": "GBA_BUCHER_ES_SCLC_HRQOL_1",
+              "source": "decision",
+              "source_endpoint": "EORTC QLQ-C30",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "locator": "Decision p. 4, EORTC QLQ-C30",
+              "measurement": "EORTC QLQ-C30 quality of life.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2025-05-01-D-1193-01"
+              ],
+              "data": null,
+              "gap_reason": "Collection and analysis strategies differed between trials.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for extensive-stage small cell lung cancer.",
+              "data_cutoff": null,
+              "intervention": "Serplulimab plus carboplatin and etoposide",
+              "comparator": "Atezolizumab plus carboplatin and etoposide",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "ASTRUM-005 13 June 2022. IMpower133 global cohort 24 January 2019 for survival and 24 April 2018 for safety, plus China 31 July 2019 except for discontinuations.",
+              "input_analysis_ids": [
+                "GBA_ASTRUM_005_SEVERE_AE_1",
+                "GBA_IMpower133_SEVERE_AE_1"
+              ],
+              "id": "GBA_BUCHER_ES_SCLC_SEVERE_AE_1",
+              "source": "decision",
+              "source_endpoint": "Schwere unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Schwere unerwünschte Ereignisse",
+              "measurement": "CTCAE grade 3 or 4, risk ratio.",
+              "status": "unusable",
+              "group_ids": [
+                "DE-GBA-2025-05-01-D-1193-01"
+              ],
+              "data": null,
+              "gap_reason": "Unequal treatment durations and different post-treatment observation windows made a risk ratio inappropriate.",
+              "source_url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for extensive-stage small cell lung cancer.",
+              "data_cutoff": null,
+              "intervention": "Serplulimab plus carboplatin and etoposide",
+              "comparator": "Atezolizumab plus carboplatin and etoposide",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "ASTRUM-005 13 June 2022. IMpower133 global cohort 24 January 2019 for survival and 24 April 2018 for safety, plus China 31 July 2019 except for discontinuations.",
+              "input_analysis_ids": [
+                "GBA_ASTRUM_005_SAE_1",
+                "GBA_IMpower133_SAE_1"
+              ],
+              "id": "GBA_BUCHER_ES_SCLC_SAE_1",
+              "source": "decision",
+              "source_endpoint": "Schwerwiegende unerwünschte Ereignisse",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "locator": "Decision p. 5, Schwerwiegende unerwünschte Ereignisse",
+              "measurement": "Bucher comparison calculated by the G-BA for time to first serious adverse event.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-01-D-1193-01"
+              ],
+              "data": {
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.76,
+                  "ci95": [
+                    0.5,
+                    1.15
+                  ],
+                  "p_value": 0.2,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "population": "Adults receiving first-line treatment for extensive-stage small cell lung cancer.",
+              "data_cutoff": null,
+              "intervention": "Serplulimab plus carboplatin and etoposide",
+              "comparator": "Atezolizumab plus carboplatin and etoposide",
+              "analysis_type": "adjusted_indirect",
+              "cutoff_note": "ASTRUM-005 13 June 2022. IMpower133 global cohort 24 January 2019 for survival and 24 April 2018 for safety, plus China 31 July 2019 except for discontinuations.",
+              "input_analysis_ids": [
+                "GBA_ASTRUM_005_AE_STOP_1"
+              ],
+              "input_gap": "The pooled IMpower133 counts are contextual only. The global-only hazard ratio used by the manufacturer is not printed in the decision.",
+              "id": "GBA_BUCHER_ES_SCLC_AE_STOP_1",
+              "source": "decision",
+              "source_endpoint": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "source": "reasons",
+                  "pdf_pages": [
+                    6
+                  ]
+                }
+              ],
+              "locator": "Decision p. 6, Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+              "measurement": "Manufacturer’s Bucher comparison of discontinuation of any component. The IMpower133 input was the global cohort alone. Its HR is not printed separately.",
+              "status": "reported",
+              "group_ids": [
+                "DE-GBA-2025-05-01-D-1193-01"
+              ],
+              "data": {
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.24,
+                  "ci95": [
+                    0.08,
+                    0.69
+                  ],
+                  "p_value": 0.01,
+                  "p_operator": "="
+                }
+              },
+              "source_url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf#page=6"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2025-08-15",
+      "intervention": {
+        "options": [
+          {
+            "name": "Serplulimab + Carboplatin + Etoposid",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ],
+            "components": [
+              {
+                "name": "Serplulimab",
+                "amount": 92126.74,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Carboplatin",
+                "amount": 5620.68,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Etoposid",
+                "low": 2991.22,
+                "high": 5365.12,
+                "references": [
+                  {
+                    "source": "decision",
+                    "pdf_pages": [
+                      8
+                    ]
+                  }
+                ]
+              }
+            ],
+            "low": 100738.64,
+            "high": 103112.54
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": []
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Regimen totals are as printed. Separately listed ancillary services are excluded.",
+      "comparator_gap": {
+        "reason": "No appropriate comparator is designated for this ruling.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2025-05-01-D-1193-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2025-05-01-D-1193-CL01",
+      "level": 2,
+      "category": "source_discrepancy",
+      "action": "warning",
+      "issue": "Intervention named for IMpower133",
+      "note": "The introductory legend on decision page 3 repeats serplulimab for IMpower133. Its detailed rows and the written reasons identify atezolizumab. Footnote r on page 7 also mentions IMpower244.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "field_paths": [
+        "/pivotal_trials/1/design/interventions",
+        "/additional_evidence/0/comparator"
+      ],
+      "handling": "Follow the trial-specific rows and reasons. Use atezolizumab in IMpower133 and only its global cohort for the indirect discontinuation result."
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2025-05-01-D-1193-CL01"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2025-05-01-D-1193-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main article was extracted. Full tables, methods and any unreported cutoffs require verification.",
+        "field_paths": [
+          "/pivotal_trials/1/paper_gap"
+        ],
+        "id": "DE-GBA-2025-05-01-D-1193-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1206/",
+      "sha256": "f6c902ca3e6fb3c5d88775cf046722642907da71d41c6a267409e1e1d59928fe"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf",
+      "sha256": "ee841b418e8f1046eb23d5c5ed5932e44b41fcf1d3e93c54d51e571db2a0e791",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11976/2025-10-16_AM-RL-XII_Serplulimab_D-1193_TrG.pdf",
+      "sha256": "b9200d078cb56a4480bd2590208d847c229c511f48beae55356432d4b2c54122",
+      "pages": 15
+    },
+    "assessment_amendment": {
+      "url": "https://www.g-ba.de/downloads/92-975-8969/2025-10-16_Amendment-G-BA_Serplulimab_D-1193.pdf",
+      "sha256": "3db1a9916bf074030301c371cfc28d443a568fe35d23bdb84eaabcc3cf99e2fe",
+      "pages": 16
+    },
+    "publication": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9516323/",
+      "sha256": "c3551982f166bc054753afcd95b1c0abc0e2d350031e3be0f7e30241dfb45013",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    },
+    "publication2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30280641/",
+      "sha256": "86311bc9668cd70247bbce59d43a78c05986a6de240e6afb9d43a3691bb381d1",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

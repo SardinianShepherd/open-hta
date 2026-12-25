@@ -1,0 +1,3991 @@
+{
+  "record_id": "DE-GBA-2022-08-01-D-846",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Keytruda",
+    "indication": "Patients aged 12 years or older receiving adjuvant treatment after complete resection of stage IIB or IIC melanoma, or ages 12–17 after complete resection of stage III melanoma",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Pembrolizumab",
+    "metadata_source": "procedure",
+    "brand": "Keytruda",
+    "active_substance_de": "Pembrolizumab",
+    "company": "MSD Sharp & Dohme GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Keytruda ist als Monotherapie zur adjuvanten Behandlung des Melanoms in den Tumorstadien IIB, IIC oder III nach vollständiger Resektion bei Kindern und Jugendlichen ab 12 Jahren und Erwachsenen angezeigt.",
+    "decision_scope_de": "Keytruda ist als Monotherapie zur adjuvanten Behandlung des Melanoms in den Tumorstadien IIB oder IIC nach vollständiger Resektion bei Kindern und Jugendlichen ab 12 Jahren und Erwachsenen sowie im Tumorstadium III nach vollständiger Resektion bei Kindern und Jugendlichen ab 12 Jahren angezeigt.",
+    "authorisation_date": "2022-06-22",
+    "indication_extension_date": "2022-06-22",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Melanoma",
+    "regimen": "Pembrolizumab as adjuvant monotherapy",
+    "biomarker": null,
+    "stage": "Completely resected disease, aged at least 12 years",
+    "prior_therapy_condition": null,
+    "population": "Patients aged 12 years or older receiving adjuvant treatment after complete resection of stage IIB or IIC melanoma, or ages 12–17 after complete resection of stage III melanoma"
+  },
+  "assessment": {
+    "scope": "indication_extension",
+    "scope_label": "New indication",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-08-01-D-846",
+    "procedure_start": "2022-08-01",
+    "decision_date": "2023-01-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/5826/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [
+      "Tumour stage and age"
+    ],
+    "segmentation_rationale": "The G-BA issued separate rulings according to tumour stage and age.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Patients aged 12 years or older receiving adjuvant treatment after complete resection of stage IIB or IIC melanoma, or ages 12–17 after complete resection of stage III melanoma",
+    "group_ids": [
+      "DE-GBA-2022-08-01-D-846-01",
+      "DE-GBA-2022-08-01-D-846-02"
+    ],
+    "number_of_groups": 2,
+    "split_by_agency": true
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2022-08-01-D-846-01",
+      "label": "a",
+      "population": "Patients aged 12 years or older receiving adjuvant treatment after complete resection of stage IIB or IIC melanoma",
+      "population_de": "Erwachsene und Kinder und Jugendliche ab 12 Jahren mit Melanom im Tumorstadium IIB oder IIC nach vollständiger Resektion; adjuvante Behandlung",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1620,
+        "high": 2310,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Beobachtendes Abwarten",
+          "name_de": "Beobachtendes Abwarten",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "KEYNOTE-716"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA accepted placebo with surveillance in KEYNOTE-716 as watchful waiting. Clinicians considered the disease course and standard of care sufficiently similar to assess adolescents and adults together.",
+      "hta_conclusion": {
+        "extent": "non_quantifiable",
+        "certainty_grade": "indication",
+        "rating_de": "Hinweis auf einen nicht quantifizierbaren Zusatznutzen",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Watchful waiting"
+      },
+      "decision_basis": "The G-BA found an indication of non-quantifiable added benefit. Reducing recurrence after potentially curative surgery outweighed severe events and treatment discontinuation, but follow-up covered only part of the high-risk period.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "DEATH",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_DEATH_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in all-cause mortality.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "REC",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_REC_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "Fewer recurrences after surgery favoured pembrolizumab. Follow-up did not cover the full high-risk period.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "LOCAL",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_LOCAL_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Descriptive component. The decision gives no separate effect estimate.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "REGIONAL",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_REGIONAL_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Descriptive component. The decision gives no separate effect estimate.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "LOCO",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_LOCO_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Descriptive component. The decision gives no separate effect estimate.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DIST",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_DIST_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Descriptive component. The decision gives no separate effect estimate.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "BOTH",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_BOTH_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Descriptive component. The decision gives no separate effect estimate.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DEATH_REC",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_DEATH_REC_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Descriptive component. The decision gives no separate effect estimate.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RFS",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_RFS_1"
+          ],
+          "tag": "Favourable",
+          "agency_reason": "Fewer recurrences after surgery favoured pembrolizumab. Follow-up did not cover the full high-risk period.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "favourable",
+          "rating_impact": "supports"
+        },
+        {
+          "endpoint_code": "FATIGUE",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_FATIGUE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "Statistical difference without established clinical importance. The standardised confidence interval overlapped the range −0.2 to 0.2.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "NAUSEA_VOMIT",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_NAUSEA_VOMIT_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in nausea and vomiting.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PAIN",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_PAIN_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "Statistical difference without established clinical importance. The standardised confidence interval overlapped the range −0.2 to 0.2.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DYSPNOEA",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_DYSPNOEA_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "Statistical difference without established clinical importance. The standardised confidence interval overlapped the range −0.2 to 0.2.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "INSOMNIA",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_INSOMNIA_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in insomnia.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "APPETITE",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_APPETITE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "Statistical difference without established clinical importance. The standardised confidence interval overlapped the range −0.2 to 0.2.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "CONSTIPATION",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_CONSTIPATION_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in constipation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "DIARRHOEA",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_DIARRHOEA_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "Statistical difference without established clinical importance. The standardised confidence interval overlapped the range −0.2 to 0.2.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_EQ_5D_VAS_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "Statistical difference without established clinical importance. The standardised confidence interval overlapped the range −0.2 to 0.2.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_HRQOL_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "Statistical difference without established clinical importance. The standardised confidence interval overlapped the range −0.2 to 0.2.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PHYSICAL",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_PHYSICAL_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in physical functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "ROLE",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_ROLE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "Statistical difference without established clinical importance. The standardised confidence interval overlapped the range −0.2 to 0.2.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EMOTIONAL",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_EMOTIONAL_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in emotional functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "COGNITIVE",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_COGNITIVE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in cognitive functioning.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SOCIAL",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_SOCIAL_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "Statistical difference without established clinical importance. The standardised confidence interval overlapped the range −0.2 to 0.2.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA presented any adverse event for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_SAE_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in serious adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_SEVERE_AE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_AE_STOP_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for treatment discontinuation due to adverse events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "IM_SAE",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_IM_SAE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for serious immune-mediated events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "IM_SEVERE",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_IM_SEVERE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe immune-mediated events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "G_ENDO",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_G_ENDO_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe endocrine disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "G_GI",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_G_GI_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe gastrointestinal disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "G_LIVER",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_G_LIVER_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe hepatobiliary disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "G_SKIN",
+          "evidence_id": "KEYNOTE-716",
+          "analysis_ids": [
+            "GBA_KEYNOTE-716_G_SKIN_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a disadvantage for severe skin and subcutaneous tissue disorders.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [
+          "REC",
+          "RFS"
+        ],
+        "limitations": [
+          "Only two participants were adolescents.",
+          "Median follow-up of about 27 months fell short of the three-year high-risk period.",
+          "Falling questionnaire returns and potential unblinding from characteristic adverse events increased uncertainty."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Overall mortality",
+            "text": "The trial had no planned survival analysis at this cut-off. The G-BA used deaths from patient disposition records. The difference between 25 and 30 deaths was not statistically significant.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "DEATH"
+            ]
+          },
+          {
+            "topic": "Recurrence and recurrence-free survival (RFS)",
+            "text": "A recurrence marks failure of the attempt to cure the melanoma. Recurrence or death occurred in 19.5% versus 28.4%, and RFS also favoured pembrolizumab. The G-BA judged the risk of bias low. Median follow-up of about 27 months did not cover the three years of highest recurrence risk, making the size of the benefit uncertain.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  12,
+                  13
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "REC",
+              "LOCAL",
+              "REGIONAL",
+              "LOCO",
+              "DIST",
+              "BOTH",
+              "DEATH_REC",
+              "RFS"
+            ]
+          },
+          {
+            "topic": "Symptoms and health status",
+            "text": "Fatigue, pain, breathlessness, appetite loss, diarrhoea and EQ-5D health status showed statistically significant differences favouring placebo. The standardised confidence intervals overlapped the range of negligible effects. The G-BA found no clinically relevant difference.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "FATIGUE",
+              "NAUSEA_VOMIT",
+              "PAIN",
+              "DYSPNOEA",
+              "INSOMNIA",
+              "APPETITE",
+              "CONSTIPATION",
+              "DIARRHOEA",
+              "EQ_5D_VAS"
+            ]
+          },
+          {
+            "topic": "Health-related quality of life",
+            "text": "Global health, role and social functioning differed statistically without clear clinical importance. Other functions showed no significant difference. Questionnaire completion declined over time.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  13
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "HRQOL",
+              "PHYSICAL",
+              "ROLE",
+              "EMOTIONAL",
+              "COGNITIVE",
+              "SOCIAL"
+            ]
+          },
+          {
+            "topic": "Severe adverse events and discontinuations",
+            "text": "Grade 3 or higher events were more frequent with pembrolizumab, particularly above age 65. Treatment discontinuation due to adverse events occurred in 17.2% versus 4.5%. The G-BA found no significant difference in serious adverse events overall.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ]
+          },
+          {
+            "topic": "Immune-mediated and other specific harms",
+            "text": "Both serious and severe immune-mediated events occurred more often with pembrolizumab. Severe endocrine, gastrointestinal, hepatobiliary and skin disorders also counted against it. Recognisable effects may have revealed treatment allocation.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ],
+            "endpoint_codes": [
+              "IM_SAE",
+              "IM_SEVERE",
+              "G_ENDO",
+              "G_GI",
+              "G_LIVER",
+              "G_SKIN"
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "- Beobachtendes Abwarten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "group_id": "DE-GBA-2022-08-01-D-846-02",
+      "label": "b",
+      "population": "Adolescents aged 12–17 receiving adjuvant treatment after complete resection of stage III melanoma",
+      "population_de": "Kinder und Jugendliche ab 12 Jahren mit Melanom im Tumorstadium III nach vollständiger Resektion; adjuvante Behandlung",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1,
+        "high": 4,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Therapie nach ärztlicher Maßgabe",
+          "name_de": "Therapie nach ärztlicher Maßgabe",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/1/comparator_cost/options/0"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "No applicable comparison.",
+      "hta_conclusion": {
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Treatment at physician discretion"
+      },
+      "decision_basis": "Added benefit was not established. KEYNOTE-716 enrolled patients with stage IIB or IIC only. The manufacturer submitted no comparative evidence for adolescents with stage III melanoma.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "endpoint_assessments": [],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "KEYNOTE-716 enrolled patients with stage IIB or IIC only. The manufacturer submitted no comparative evidence for adolescents with stage III melanoma."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Evidence in stage III",
+            "text": "KEYNOTE-716 enrolled patients with stage IIB or IIC only. The manufacturer submitted no comparative evidence for adolescents with stage III melanoma.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ],
+            "endpoint_codes": []
+          }
+        ],
+        "overview_paragraphs": [
+          1
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Therapie nach ärztlicher Maßgabe",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "evidence_gap": {
+        "reason": "No applicable comparison.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "KEYNOTE-716",
+      "role": "Direct comparison in stage IIB or IIC, part 1 only",
+      "design": {
+        "phase": "III",
+        "randomised": true,
+        "masking": "Double-blind",
+        "population": "Patients aged 12 years or older receiving adjuvant treatment after complete resection of stage IIB or IIC melanoma",
+        "eligibility": "Complete resection within 12 weeks before randomisation. Adult ECOG performance status 0 or 1 or adolescent Lansky or Karnofsky score ≥50. Only one patient per arm was younger than 18.",
+        "interventions": [
+          "Pembrolizumab"
+        ],
+        "trial_control_arms": [
+          "Placebo with surveillance"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "allocation": "1:1 stratified by AJCC 8th edition T classification, with a separate stratum for ages 12–17.",
+        "timing": "Ongoing since September 2018. Part 1 involved 17 three-week cycles and follow-up. After recurrence patients could receive pembrolizumab in part 2. Third interim analysis on 4 January 2022.",
+        "randomised_n": 976,
+        "randomised_by_arm": [
+          {
+            "arm": "Pembrolizumab",
+            "n": 487
+          },
+          {
+            "arm": "Placebo with surveillance",
+            "n": 489
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/35367007/",
+        "doi": "10.1016/s0140-6736(22)00562-1",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "35367007",
+        "registry": "https://clinicaltrials.gov/study/NCT03553836"
+      },
+      "primary_endpoints": [
+        "RFS"
+      ],
+      "secondary_endpoints": [
+        "DEATH",
+        "HRQOL",
+        "AE"
+      ],
+      "endpoints": [
+        {
+          "code": "DEATH",
+          "label": "All-cause mortality",
+          "section": "clinical",
+          "source_term": "Gesamtmortalität",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_DEATH_1",
+              "source": "decision",
+              "locator": "Gesamtmortalität, p. 4,9",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Deaths reported in patient flow data, relative risk calculated by IQWiG.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 487,
+                  "text": "25 (5,1)",
+                  "events": 25,
+                  "percent": 5.1
+                },
+                "comparator": {
+                  "n": 489,
+                  "text": "30 (6,1)",
+                  "events": 30,
+                  "percent": 6.1
+                },
+                "effect": {
+                  "text": "0,84 [0,50; 1,40] 0,533",
+                  "measure": "RR",
+                  "estimate": 0.84,
+                  "ci95": [
+                    0.5,
+                    1.4
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.533
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Deaths reported in patient flow data, relative risk calculated by IQWiG."
+        },
+        {
+          "code": "REC",
+          "label": "Recurrence rate",
+          "section": "clinical",
+          "source_term": "Rezidivrated",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_REC_1",
+              "source": "decision",
+              "locator": "Rezidivrated, p. [4, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Proportion with first recurrence or death.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 487,
+                  "text": "95 (19,5)",
+                  "events": 95,
+                  "percent": 19.5
+                },
+                "comparator": {
+                  "n": 489,
+                  "text": "139 (28,4)",
+                  "events": 139,
+                  "percent": 28.4
+                },
+                "effect": {
+                  "text": "0,69 [0,55; 0,86] 0,001",
+                  "measure": "RR",
+                  "estimate": 0.69,
+                  "ci95": [
+                    0.55,
+                    0.86
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Proportion with first recurrence or death."
+        },
+        {
+          "code": "LOCAL",
+          "label": "Local recurrence",
+          "section": "clinical",
+          "source_term": "lokales Rezidiv",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_LOCAL_1",
+              "source": "decision",
+              "locator": "lokales Rezidiv, p. [4, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Local recurrence as the first event contributing to the composite, excluding subsequent events.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 487,
+                  "text": "24 (4,9)",
+                  "events": 24,
+                  "percent": 4.9
+                },
+                "comparator": {
+                  "n": 489,
+                  "text": "26 (5,3)",
+                  "events": 26,
+                  "percent": 5.3
+                },
+                "effect": {
+                  "text": "-",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Local recurrence as the first event contributing to the composite, excluding subsequent events."
+        },
+        {
+          "code": "REGIONAL",
+          "label": "Regional recurrence",
+          "section": "clinical",
+          "source_term": "regionäres Rezidiv",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_REGIONAL_1",
+              "source": "decision",
+              "locator": "regionäres Rezidiv, p. [4, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Regional recurrence as the first event contributing to the composite, excluding subsequent events.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 487,
+                  "text": "15 (3,1)",
+                  "events": 15,
+                  "percent": 3.1
+                },
+                "comparator": {
+                  "n": 489,
+                  "text": "24 (4,9)",
+                  "events": 24,
+                  "percent": 4.9
+                },
+                "effect": {
+                  "text": "-",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Regional recurrence as the first event contributing to the composite, excluding subsequent events."
+        },
+        {
+          "code": "LOCO",
+          "label": "Locoregional recurrence",
+          "section": "clinical",
+          "source_term": "lokoregionäres Rezidiv",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_LOCO_1",
+              "source": "decision",
+              "locator": "lokoregionäres Rezidiv, p. [4, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Locoregional recurrence as the first event contributing to the composite, excluding subsequent events.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 487,
+                  "text": "7 (1,4)",
+                  "events": 7,
+                  "percent": 1.4
+                },
+                "comparator": {
+                  "n": 489,
+                  "text": "6 (1,2)",
+                  "events": 6,
+                  "percent": 1.2
+                },
+                "effect": {
+                  "text": "-",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Locoregional recurrence as the first event contributing to the composite, excluding subsequent events."
+        },
+        {
+          "code": "DIST",
+          "label": "Distant metastases",
+          "section": "clinical",
+          "source_term": "Fernmetasta- sierung",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_DIST_1",
+              "source": "decision",
+              "locator": "Fernmetasta- sierung, p. [4, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Distant metastases as the first event contributing to the composite, excluding subsequent events.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 487,
+                  "text": "41 (8,4)",
+                  "events": 41,
+                  "percent": 8.4
+                },
+                "comparator": {
+                  "n": 489,
+                  "text": "71 (14,5)",
+                  "events": 71,
+                  "percent": 14.5
+                },
+                "effect": {
+                  "text": "-",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Distant metastases as the first event contributing to the composite, excluding subsequent events."
+        },
+        {
+          "code": "BOTH",
+          "label": "Locoregional and distant recurrence within 30 days",
+          "section": "clinical",
+          "source_term": "loko-regionäres Rezidiv und Fernmetasta- sierunge",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_BOTH_1",
+              "source": "decision",
+              "locator": "loko-regionäres Rezidiv und Fernmetasta- sierunge, p. [4, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Locoregional and distant recurrence within 30 days as the first event contributing to the composite, excluding subsequent events.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 487,
+                  "text": "4 (0,8)",
+                  "events": 4,
+                  "percent": 0.8
+                },
+                "comparator": {
+                  "n": 489,
+                  "text": "6 (1,2)",
+                  "events": 6,
+                  "percent": 1.2
+                },
+                "effect": {
+                  "text": "-",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Locoregional and distant recurrence within 30 days as the first event contributing to the composite, excluding subsequent events."
+        },
+        {
+          "code": "DEATH_REC",
+          "label": "Death before recurrence",
+          "section": "clinical",
+          "source_term": "Tod ohne Rezidiv",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_DEATH_REC_1",
+              "source": "decision",
+              "locator": "Tod ohne Rezidiv, p. [5, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Death before recurrence as the first event contributing to the composite, excluding subsequent events.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 487,
+                  "text": "4 (0,8)",
+                  "events": 4,
+                  "percent": 0.8
+                },
+                "comparator": {
+                  "n": 489,
+                  "text": "6 (1,2)",
+                  "events": 6,
+                  "percent": 1.2
+                },
+                "effect": {
+                  "text": "-",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Death before recurrence as the first event contributing to the composite, excluding subsequent events."
+        },
+        {
+          "code": "RFS",
+          "label": "Recurrence-free survival",
+          "section": "clinical",
+          "source_term": "Rezidivfreies Überleben",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "First melanoma recurrence or death, first interim analysis",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo",
+              "population": "All randomized patients",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 487,
+                  "events": 54,
+                  "percent": 11,
+                  "median": "not reached"
+                },
+                "comparator": {
+                  "n": 489,
+                  "events": 82,
+                  "percent": 17,
+                  "median": "not reached"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.65,
+                  "ci95": [
+                    0.46,
+                    0.92
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.0066
+                }
+              },
+              "id": "PUB-112-112-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35367007/",
+              "status": "reported",
+              "data_cutoff": "2020-12-04",
+              "cutoff_note": "First interim analysis."
+            },
+            {
+              "role": "primary",
+              "measurement": "First melanoma recurrence or death, second interim analysis",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo",
+              "population": "All randomized patients",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 487,
+                  "events": 72,
+                  "percent": 15,
+                  "median": "not reached"
+                },
+                "comparator": {
+                  "n": 489,
+                  "events": 115,
+                  "percent": 24,
+                  "median": "not reached"
+                },
+                "effect": {
+                  "measure": "HR",
+                  "estimate": 0.61,
+                  "ci95": [
+                    0.45,
+                    0.82
+                  ]
+                }
+              },
+              "id": "PUB-112-112-02",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35367007/",
+              "status": "reported",
+              "data_cutoff": "2021-06-21",
+              "cutoff_note": "Second interim analysis."
+            },
+            {
+              "id": "GBA_KEYNOTE-716_RFS_1",
+              "source": "decision",
+              "locator": "Rezidivfreies Überleben, p. [5, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Time to first recurrence or death.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 487,
+                  "text": "37,2 [n. b.; n. b.] 95 (19,5)",
+                  "events": 95,
+                  "percent": 19.5,
+                  "median": 37.2,
+                  "unit": "months",
+                  "median_ci95": [
+                    null,
+                    null
+                  ],
+                  "median_ci95_lower_status": "not_estimable",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "comparator": {
+                  "n": 489,
+                  "text": "n. e. [n. b.; n. b.] 139 (28,4)",
+                  "events": 139,
+                  "percent": 28.4,
+                  "median": null,
+                  "unit": "months",
+                  "median_ci95": [
+                    null,
+                    null
+                  ],
+                  "median_status": "not_reached",
+                  "median_ci95_lower_status": "not_estimable",
+                  "median_ci95_upper_status": "not_estimable"
+                },
+                "effect": {
+                  "text": "0,64 [0,50; 0,84] < 0,001",
+                  "measure": "HR",
+                  "estimate": 0.64,
+                  "ci95": [
+                    0.5,
+                    0.84
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Time to first recurrence or death."
+        },
+        {
+          "code": "FATIGUE",
+          "label": "Fatigue",
+          "section": "pro",
+          "source_term": "Fatigue",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_FATIGUE_1",
+              "source": "decision",
+              "locator": "Fatigue, p. [5, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 430,
+                  "text": "12,58 (16,51)",
+                  "baseline_mean": 12.58,
+                  "baseline_sd": 16.51,
+                  "change": 7.67,
+                  "change_se": 0.7
+                },
+                "comparator": {
+                  "n": 449,
+                  "text": "14,40 (18,92)",
+                  "baseline_mean": 14.4,
+                  "baseline_sd": 18.92,
+                  "change": 4.3,
+                  "change_se": 0.69
+                },
+                "effect": {
+                  "text": "3,37 [1,46; 5,27] < 0,001 SMD: 0,18 [0,08; 0,29]",
+                  "measure": "MD",
+                  "estimate": 3.37,
+                  "ci95": [
+                    1.46,
+                    5.27
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001,
+                  "smd": {
+                    "estimate": 0.18,
+                    "ci95": [
+                      0.08,
+                      0.29
+                    ]
+                  }
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts."
+        },
+        {
+          "code": "NAUSEA_VOMIT",
+          "label": "Nausea and vomiting",
+          "section": "pro",
+          "source_term": "Übelkeit und Erbrechen",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_NAUSEA_VOMIT_1",
+              "source": "decision",
+              "locator": "Übelkeit und Erbrechen, p. [5, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 430,
+                  "text": "1,12 (5,75)",
+                  "baseline_mean": 1.12,
+                  "baseline_sd": 5.75,
+                  "change": 1.97,
+                  "change_se": 0.3
+                },
+                "comparator": {
+                  "n": 449,
+                  "text": "1,22 (5,26)",
+                  "baseline_mean": 1.22,
+                  "baseline_sd": 5.26,
+                  "change": 1.58,
+                  "change_se": 0.3
+                },
+                "effect": {
+                  "text": "0,40 [-0,42; 1,21] 0,339",
+                  "measure": "MD",
+                  "estimate": 0.4,
+                  "ci95": [
+                    -0.42,
+                    1.21
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.339
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts."
+        },
+        {
+          "code": "PAIN",
+          "label": "Pain",
+          "section": "pro",
+          "source_term": "Schmerzen",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_PAIN_1",
+              "source": "decision",
+              "locator": "Schmerzen, p. [5, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 430,
+                  "text": "11,05 (18,39)",
+                  "baseline_mean": 11.05,
+                  "baseline_sd": 18.39,
+                  "change": 4.48,
+                  "change_se": 0.66
+                },
+                "comparator": {
+                  "n": 449,
+                  "text": "12,58 (19,18)",
+                  "baseline_mean": 12.58,
+                  "baseline_sd": 19.18,
+                  "change": 1.83,
+                  "change_se": 0.65
+                },
+                "effect": {
+                  "text": "2,65 [0,86; 4,44] 0,004 SMD: 0,15 [0,05; 0,24]",
+                  "measure": "MD",
+                  "estimate": 2.65,
+                  "ci95": [
+                    0.86,
+                    4.44
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.004,
+                  "smd": {
+                    "estimate": 0.15,
+                    "ci95": [
+                      0.05,
+                      0.24
+                    ]
+                  }
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts."
+        },
+        {
+          "code": "DYSPNOEA",
+          "label": "Dyspnoea",
+          "section": "pro",
+          "source_term": "Dyspnoe",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_DYSPNOEA_1",
+              "source": "decision",
+              "locator": "Dyspnoe, p. [6, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 430,
+                  "text": "7,21 (15,84)",
+                  "baseline_mean": 7.21,
+                  "baseline_sd": 15.84,
+                  "change": 4.81,
+                  "change_se": 0.62
+                },
+                "comparator": {
+                  "n": 449,
+                  "text": "5,86 (14,18)",
+                  "baseline_mean": 5.86,
+                  "baseline_sd": 14.18,
+                  "change": 2.94,
+                  "change_se": 0.61
+                },
+                "effect": {
+                  "text": "1,87 [0,19; 3,56] 0,030 SMD: 0,11 [0,01; 0,21]",
+                  "measure": "MD",
+                  "estimate": 1.87,
+                  "ci95": [
+                    0.19,
+                    3.56
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.03,
+                  "smd": {
+                    "estimate": 0.11,
+                    "ci95": [
+                      0.01,
+                      0.21
+                    ]
+                  }
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts."
+        },
+        {
+          "code": "INSOMNIA",
+          "label": "Insomnia",
+          "section": "pro",
+          "source_term": "Schlaflosigkeit",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_INSOMNIA_1",
+              "source": "decision",
+              "locator": "Schlaflosigkeit, p. [6, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 430,
+                  "text": "17,60 (25,20)",
+                  "baseline_mean": 17.6,
+                  "baseline_sd": 25.2,
+                  "change": 1.92,
+                  "change_se": 0.8
+                },
+                "comparator": {
+                  "n": 449,
+                  "text": "17,52 (23,99)",
+                  "baseline_mean": 17.52,
+                  "baseline_sd": 23.99,
+                  "change": 1.38,
+                  "change_se": 0.79
+                },
+                "effect": {
+                  "text": "0,54 [−1,63; 2,71] 0,627",
+                  "measure": "MD",
+                  "estimate": 0.54,
+                  "ci95": [
+                    -1.63,
+                    2.71
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.627
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts."
+        },
+        {
+          "code": "APPETITE",
+          "label": "Appetite loss",
+          "section": "pro",
+          "source_term": "Appetitverlust",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_APPETITE_1",
+              "source": "decision",
+              "locator": "Appetitverlust, p. [6, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 430,
+                  "text": "3,10 (10,21)",
+                  "baseline_mean": 3.1,
+                  "baseline_sd": 10.21,
+                  "change": 2.97,
+                  "change_se": 0.52
+                },
+                "comparator": {
+                  "n": 449,
+                  "text": "5,12 (15,14)",
+                  "baseline_mean": 5.12,
+                  "baseline_sd": 15.14,
+                  "change": 1.54,
+                  "change_se": 0.51
+                },
+                "effect": {
+                  "text": "1,44 [0,03; 2,85] 0,045 SMD: 0,10 [0,00; 0,19]",
+                  "measure": "MD",
+                  "estimate": 1.44,
+                  "ci95": [
+                    0.03,
+                    2.85
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.045,
+                  "smd": {
+                    "estimate": 0.1,
+                    "ci95": [
+                      0.0,
+                      0.19
+                    ]
+                  }
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts."
+        },
+        {
+          "code": "CONSTIPATION",
+          "label": "Constipation",
+          "section": "pro",
+          "source_term": "Verstopfung",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_CONSTIPATION_1",
+              "source": "decision",
+              "locator": "Verstopfung, p. [6, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 430,
+                  "text": "6,98 (17,12)",
+                  "baseline_mean": 6.98,
+                  "baseline_sd": 17.12,
+                  "change": 0.99,
+                  "change_se": 0.57
+                },
+                "comparator": {
+                  "n": 449,
+                  "text": "7,72 (18,09)",
+                  "baseline_mean": 7.72,
+                  "baseline_sd": 18.09,
+                  "change": 1.16,
+                  "change_se": 0.56
+                },
+                "effect": {
+                  "text": "−0,17 [−1,71; 1,36] 0,824",
+                  "measure": "MD",
+                  "estimate": -0.17,
+                  "ci95": [
+                    -1.71,
+                    1.36
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.824
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts."
+        },
+        {
+          "code": "DIARRHOEA",
+          "label": "Diarrhoea",
+          "section": "pro",
+          "source_term": "Diarrhö",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_DIARRHOEA_1",
+              "source": "decision",
+              "locator": "Diarrhö, p. [6, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 430,
+                  "text": "6,51 (15,73)",
+                  "baseline_mean": 6.51,
+                  "baseline_sd": 15.73,
+                  "change": 1.62,
+                  "change_se": 0.52
+                },
+                "comparator": {
+                  "n": 449,
+                  "text": "5,49 (14,24)",
+                  "baseline_mean": 5.49,
+                  "baseline_sd": 14.24,
+                  "change": -0.31,
+                  "change_se": 0.51
+                },
+                "effect": {
+                  "text": "1,92 [0,51; 3,34] 0,008 SMD: 0,12 [0,03; 0,21]",
+                  "measure": "MD",
+                  "estimate": 1.92,
+                  "ci95": [
+                    0.51,
+                    3.34
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.008,
+                  "smd": {
+                    "estimate": 0.12,
+                    "ci95": [
+                      0.03,
+                      0.21
+                    ]
+                  }
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Mean change in QLQ-C30 symptom score, lower is better. Analysis denominators can differ from baseline counts."
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "source_term": "Gesundheitszustand (EQ-5D VAS)",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_EQ_5D_VAS_1",
+              "source": "decision",
+              "locator": "Gesundheitszustand (EQ-5D VAS), p. [6, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in EQ-5D VAS, higher is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 437,
+                  "text": "84,41 (12,72)",
+                  "baseline_mean": 84.41,
+                  "baseline_sd": 12.72,
+                  "change": -2.29,
+                  "change_se": 0.46
+                },
+                "comparator": {
+                  "n": 458,
+                  "text": "84,97 (12,79)",
+                  "baseline_mean": 84.97,
+                  "baseline_sd": 12.79,
+                  "change": -0.84,
+                  "change_se": 0.45
+                },
+                "effect": {
+                  "text": "−1,45 [−2,69; −0,21] 0,022 SMD: −0,12 [−0,22; −0,02]",
+                  "measure": "MD",
+                  "estimate": -1.45,
+                  "ci95": [
+                    -2.69,
+                    -0.21
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.022,
+                  "smd": {
+                    "estimate": -0.12,
+                    "ci95": [
+                      -0.22,
+                      -0.02
+                    ]
+                  }
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=6"
+            }
+          ]
+        },
+        {
+          "code": "HRQOL",
+          "label": "Global health status and quality of life",
+          "section": "pro",
+          "source_term": "globaler Gesundheits- zustand",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_HRQOL_1",
+              "source": "decision",
+              "locator": "globaler Gesundheits- zustand, p. [7, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in QLQ-C30 quality of life scale, higher is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 430,
+                  "text": "81,80 (16,28)",
+                  "baseline_mean": 81.8,
+                  "baseline_sd": 16.28,
+                  "change": -4.53,
+                  "change_se": 0.54
+                },
+                "comparator": {
+                  "n": 449,
+                  "text": "81,16 (16,00)",
+                  "baseline_mean": 81.16,
+                  "baseline_sd": 16.0,
+                  "change": -2.07,
+                  "change_se": 0.53
+                },
+                "effect": {
+                  "text": "−2,46 [−3,93; −0,98] 0,001 SMD: −0,16 [−0,26; −0,07]",
+                  "measure": "MD",
+                  "estimate": -2.46,
+                  "ci95": [
+                    -3.93,
+                    -0.98
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.001,
+                  "smd": {
+                    "estimate": -0.16,
+                    "ci95": [
+                      -0.26,
+                      -0.07
+                    ]
+                  }
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=7"
+            }
+          ]
+        },
+        {
+          "code": "PHYSICAL",
+          "label": "Physical functioning",
+          "section": "pro",
+          "source_term": "körperliche Funktion",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_PHYSICAL_1",
+              "source": "decision",
+              "locator": "körperliche Funktion, p. [7, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in QLQ-C30 quality of life scale, higher is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 430,
+                  "text": "92,05 (12,49)",
+                  "baseline_mean": 92.05,
+                  "baseline_sd": 12.49,
+                  "change": -2.89,
+                  "change_se": 0.47
+                },
+                "comparator": {
+                  "n": 449,
+                  "text": "91,83 (13,77)",
+                  "baseline_mean": 91.83,
+                  "baseline_sd": 13.77,
+                  "change": -1.99,
+                  "change_se": 0.46
+                },
+                "effect": {
+                  "text": "−0,90 [−2,18; 0,38] 0,169",
+                  "measure": "MD",
+                  "estimate": -0.9,
+                  "ci95": [
+                    -2.18,
+                    0.38
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.169
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Mean change in QLQ-C30 quality of life scale, higher is better. Analysis denominators can differ from baseline counts."
+        },
+        {
+          "code": "ROLE",
+          "label": "Role functioning",
+          "section": "pro",
+          "source_term": "Rollenfunktion",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_ROLE_1",
+              "source": "decision",
+              "locator": "Rollenfunktion, p. [7, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in QLQ-C30 quality of life scale, higher is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 430,
+                  "text": "90,23 (19,25)",
+                  "baseline_mean": 90.23,
+                  "baseline_sd": 19.25,
+                  "change": -2.9,
+                  "change_se": 0.66
+                },
+                "comparator": {
+                  "n": 449,
+                  "text": "89,01 (20,91)",
+                  "baseline_mean": 89.01,
+                  "baseline_sd": 20.91,
+                  "change": -0.24,
+                  "change_se": 0.65
+                },
+                "effect": {
+                  "text": "−2,67 [−4,46; −0,87] 0,004 SMD: −0,15 [−0,25; −0,05]",
+                  "measure": "MD",
+                  "estimate": -2.67,
+                  "ci95": [
+                    -4.46,
+                    -0.87
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.004,
+                  "smd": {
+                    "estimate": -0.15,
+                    "ci95": [
+                      -0.25,
+                      -0.05
+                    ]
+                  }
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Mean change in QLQ-C30 quality of life scale, higher is better. Analysis denominators can differ from baseline counts."
+        },
+        {
+          "code": "EMOTIONAL",
+          "label": "Emotional functioning",
+          "section": "pro",
+          "source_term": "emotionale Funktion",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_EMOTIONAL_1",
+              "source": "decision",
+              "locator": "emotionale Funktion, p. [7, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in QLQ-C30 quality of life scale, higher is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 430,
+                  "text": "84,86 (17,71)",
+                  "baseline_mean": 84.86,
+                  "baseline_sd": 17.71,
+                  "change": 0.02,
+                  "change_se": 0.58
+                },
+                "comparator": {
+                  "n": 449,
+                  "text": "84,73 (17,09)",
+                  "baseline_mean": 84.73,
+                  "baseline_sd": 17.09,
+                  "change": 1.18,
+                  "change_se": 0.57
+                },
+                "effect": {
+                  "text": "−1,15 [−2,72; 0,41] 0,149",
+                  "measure": "MD",
+                  "estimate": -1.15,
+                  "ci95": [
+                    -2.72,
+                    0.41
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.149
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Mean change in QLQ-C30 quality of life scale, higher is better. Analysis denominators can differ from baseline counts."
+        },
+        {
+          "code": "COGNITIVE",
+          "label": "Cognitive functioning",
+          "section": "pro",
+          "source_term": "kognitive Funktion",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_COGNITIVE_1",
+              "source": "decision",
+              "locator": "kognitive Funktion, p. [7, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in QLQ-C30 quality of life scale, higher is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 430,
+                  "text": "92,79 (13,11)",
+                  "baseline_mean": 92.79,
+                  "baseline_sd": 13.11,
+                  "change": -3.97,
+                  "change_se": 0.54
+                },
+                "comparator": {
+                  "n": 449,
+                  "text": "92,02 (14,48)",
+                  "baseline_mean": 92.02,
+                  "baseline_sd": 14.48,
+                  "change": -3.02,
+                  "change_se": 0.53
+                },
+                "effect": {
+                  "text": "−0,96 [−2,41; 0,49] 0,195",
+                  "measure": "MD",
+                  "estimate": -0.96,
+                  "ci95": [
+                    -2.41,
+                    0.49
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.195
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Mean change in QLQ-C30 quality of life scale, higher is better. Analysis denominators can differ from baseline counts."
+        },
+        {
+          "code": "SOCIAL",
+          "label": "Social functioning",
+          "section": "pro",
+          "source_term": "soziale Funktion",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_SOCIAL_1",
+              "source": "decision",
+              "locator": "soziale Funktion, p. [7, 9]",
+              "population": "KEYNOTE-716 part 1",
+              "analysis_type": "direct_comparison",
+              "measurement": "Mean change in QLQ-C30 quality of life scale, higher is better. Analysis denominators can differ from baseline counts.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    7,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 430,
+                  "text": "91,82 (15,72)",
+                  "baseline_mean": 91.82,
+                  "baseline_sd": 15.72,
+                  "change": -1.6,
+                  "change_se": 0.6
+                },
+                "comparator": {
+                  "n": 449,
+                  "text": "90,05 (19,16)",
+                  "baseline_mean": 90.05,
+                  "baseline_sd": 19.16,
+                  "change": 0.84,
+                  "change_se": 0.59
+                },
+                "effect": {
+                  "text": "−2,44 [−4,06; −0,82] 0,003 SMD: −0,15 [−0,25; −0,05]",
+                  "measure": "MD",
+                  "estimate": -2.44,
+                  "ci95": [
+                    -4.06,
+                    -0.82
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.003,
+                  "smd": {
+                    "estimate": -0.15,
+                    "ci95": [
+                      -0.25,
+                      -0.05
+                    ]
+                  }
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=7"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Mean change in QLQ-C30 quality of life scale, higher is better. Analysis denominators can differ from baseline counts."
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "source_term": "Unerwünschte Ereignisse gesamt",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_AE_1",
+              "source": "decision",
+              "locator": "Unerwünschte Ereignisse gesamt, p. [8, 9]",
+              "population": "KEYNOTE-716 part 1 safety population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Patients with at least one any adverse event. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 483,
+                  "text": "462 (95,7)",
+                  "events": 462,
+                  "percent": 95.7
+                },
+                "comparator": {
+                  "n": 486,
+                  "text": "445 (91,6)",
+                  "events": 445,
+                  "percent": 91.6
+                },
+                "effect": {
+                  "text": "-",
+                  "measure": "RR",
+                  "estimate": null,
+                  "estimate_status": "not_reported"
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "source_term": "Schwerwiegende unerwünschte Ereignisse",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_SAE_1",
+              "source": "decision",
+              "locator": "Schwerwiegende unerwünschte Ereignisse, p. [8, 9]",
+              "population": "KEYNOTE-716 part 1 safety population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Patients with at least one serious adverse events. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 483,
+                  "text": "103 (21,3)",
+                  "events": 103,
+                  "percent": 21.3
+                },
+                "comparator": {
+                  "n": 486,
+                  "text": "94 (19,3)",
+                  "events": 94,
+                  "percent": 19.3
+                },
+                "effect": {
+                  "text": "1,10 [0,86; 1,42] 0,533",
+                  "measure": "RR",
+                  "estimate": 1.1,
+                  "ci95": [
+                    0.86,
+                    1.42
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.533
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "source_term": "Schwere unerwünschte Ereignisse",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Grade 3–4 treatment-related adverse events",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo",
+              "population": "All treated patients",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 483,
+                  "events": 78,
+                  "percent": 16
+                },
+                "comparator": {
+                  "n": 486,
+                  "events": 21,
+                  "percent": 4
+                }
+              },
+              "id": "PUB-112-112-03",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35367007/",
+              "status": "reported",
+              "data_cutoff": "2020-12-04",
+              "cutoff_note": "First interim analysis."
+            },
+            {
+              "id": "GBA_KEYNOTE-716_SEVERE_AE_1",
+              "source": "decision",
+              "locator": "Schwere unerwünschte Ereignisse, p. [8, 9]",
+              "population": "KEYNOTE-716 part 1 safety population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Patients with at least one severe adverse events. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 483,
+                  "text": "137 (28,4)",
+                  "events": 137,
+                  "percent": 28.4
+                },
+                "comparator": {
+                  "n": 486,
+                  "text": "97 (20,0)",
+                  "events": 97,
+                  "percent": 20.0
+                },
+                "effect": {
+                  "text": "1,42 [1,13; 1,78] 0,002",
+                  "measure": "RR",
+                  "estimate": 1.42,
+                  "ci95": [
+                    1.13,
+                    1.78
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.002
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "source_term": "Abbruch wegen UE",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_AE_STOP_1",
+              "source": "decision",
+              "locator": "Abbruch wegen UE, p. [8, 9]",
+              "population": "KEYNOTE-716 part 1 safety population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Patients with at least one treatment discontinuation due to adverse events. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 483,
+                  "text": "83 (17,2)",
+                  "events": 83,
+                  "percent": 17.2
+                },
+                "comparator": {
+                  "n": 486,
+                  "text": "22 (4,5)",
+                  "events": 22,
+                  "percent": 4.5
+                },
+                "effect": {
+                  "text": "3,80 [2,41; 5,97] < 0,001",
+                  "measure": "RR",
+                  "estimate": 3.8,
+                  "ci95": [
+                    2.41,
+                    5.97
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=8"
+            }
+          ]
+        },
+        {
+          "code": "IM_SAE",
+          "label": "Serious immune-mediated events",
+          "section": "safety",
+          "source_term": "Immun- vermittelte SUEj, k",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_IM_SAE_1",
+              "source": "decision",
+              "locator": "Immun- vermittelte SUEj, k, p. [8, 9]",
+              "population": "KEYNOTE-716 part 1 safety population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Patients with at least one serious immune-mediated events. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 483,
+                  "text": "36 (7,5)",
+                  "events": 36,
+                  "percent": 7.5
+                },
+                "comparator": {
+                  "n": 486,
+                  "text": "4 (0,8)",
+                  "events": 4,
+                  "percent": 0.8
+                },
+                "effect": {
+                  "text": "9,06 [3,25; 25,25] < 0,001",
+                  "measure": "RR",
+                  "estimate": 9.06,
+                  "ci95": [
+                    3.25,
+                    25.25
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Patients with at least one serious immune-mediated events. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list."
+        },
+        {
+          "code": "IM_SEVERE",
+          "label": "Severe immune-mediated events",
+          "section": "safety",
+          "source_term": "Immun- vermittelte schwere UE j, k",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_IM_SEVERE_1",
+              "source": "decision",
+              "locator": "Immun- vermittelte schwere UE j, k, p. [8, 9]",
+              "population": "KEYNOTE-716 part 1 safety population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Patients with at least one severe immune-mediated events. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 483,
+                  "text": "51 (10,6)",
+                  "events": 51,
+                  "percent": 10.6
+                },
+                "comparator": {
+                  "n": 486,
+                  "text": "6 (1,2)",
+                  "events": 6,
+                  "percent": 1.2
+                },
+                "effect": {
+                  "text": "8,55 [3,71; 19,74] < 0,001",
+                  "measure": "RR",
+                  "estimate": 8.55,
+                  "ci95": [
+                    3.71,
+                    19.74
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Patients with at least one severe immune-mediated events. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list."
+        },
+        {
+          "code": "G_ENDO",
+          "label": "Severe endocrine disorders",
+          "section": "safety",
+          "source_term": "Endokrine Erkrankungen (SOC, schwere UEj)",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_G_ENDO_1",
+              "source": "decision",
+              "locator": "Endokrine Erkrankungen (SOC, schwere UEj), p. [8, 9]",
+              "population": "KEYNOTE-716 part 1 safety population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Patients with at least one severe endocrine disorders. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 483,
+                  "text": "10 (2,1)",
+                  "events": 10,
+                  "percent": 2.1
+                },
+                "comparator": {
+                  "n": 486,
+                  "text": "0 (0)",
+                  "events": 0,
+                  "percent": 0.0
+                },
+                "effect": {
+                  "text": "21,13 [1,24; 359,58] 0,001",
+                  "measure": "RR",
+                  "estimate": 21.13,
+                  "ci95": [
+                    1.24,
+                    359.58
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Patients with at least one severe endocrine disorders. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list."
+        },
+        {
+          "code": "G_GI",
+          "label": "Severe gastrointestinal disorders",
+          "section": "safety",
+          "source_term": "Erkrankungen des Gastrointesti- naltrakts (SOC, schwere UEj)",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_G_GI_1",
+              "source": "decision",
+              "locator": "Erkrankungen des Gastrointesti- naltrakts (SOC, schwere UEj), p. [8, 9]",
+              "population": "KEYNOTE-716 part 1 safety population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Patients with at least one severe gastrointestinal disorders. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 483,
+                  "text": "23 (4,8)",
+                  "events": 23,
+                  "percent": 4.8
+                },
+                "comparator": {
+                  "n": 486,
+                  "text": "1 (0,2)",
+                  "events": 1,
+                  "percent": 0.2
+                },
+                "effect": {
+                  "text": "23,14 [3,14; 170,69] < 0,001",
+                  "measure": "RR",
+                  "estimate": 23.14,
+                  "ci95": [
+                    3.14,
+                    170.69
+                  ],
+                  "p_operator": "<",
+                  "p_value": 0.001
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Patients with at least one severe gastrointestinal disorders. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list."
+        },
+        {
+          "code": "G_LIVER",
+          "label": "Severe hepatobiliary disorders",
+          "section": "safety",
+          "source_term": "Leber- und Gallener- krankungen (SOC, schwere UEj)",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_G_LIVER_1",
+              "source": "decision",
+              "locator": "Leber- und Gallener- krankungen (SOC, schwere UEj), p. [8, 9]",
+              "population": "KEYNOTE-716 part 1 safety population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Patients with at least one severe hepatobiliary disorders. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    8,
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 483,
+                  "text": "11 (2,3)",
+                  "events": 11,
+                  "percent": 2.3
+                },
+                "comparator": {
+                  "n": 486,
+                  "text": "2 (0,4)",
+                  "events": 2,
+                  "percent": 0.4
+                },
+                "effect": {
+                  "text": "5,53 [1,23; 24,84] 0,012",
+                  "measure": "RR",
+                  "estimate": 5.53,
+                  "ci95": [
+                    1.23,
+                    24.84
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.012
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=8"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Patients with at least one severe hepatobiliary disorders. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list."
+        },
+        {
+          "code": "G_SKIN",
+          "label": "Severe skin and subcutaneous tissue disorders",
+          "section": "safety",
+          "source_term": "Erkrankungen der Haut und des Unterhaut- zellgewebes (SOC, schwere UEj)",
+          "analyses": [
+            {
+              "id": "GBA_KEYNOTE-716_G_SKIN_1",
+              "source": "decision",
+              "locator": "Erkrankungen der Haut und des Unterhaut- zellgewebes (SOC, schwere UEj), p. [9]",
+              "population": "KEYNOTE-716 part 1 safety population",
+              "analysis_type": "direct_comparison",
+              "measurement": "Patients with at least one severe skin and subcutaneous tissue disorders. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list.",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo with surveillance",
+              "data_cutoff": "2022-01-04",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    9
+                  ]
+                }
+              ],
+              "status": "reported",
+              "data": {
+                "intervention": {
+                  "n": 483,
+                  "text": "15 (3,1)",
+                  "events": 15,
+                  "percent": 3.1
+                },
+                "comparator": {
+                  "n": 486,
+                  "text": "3 (0,6)",
+                  "events": 3,
+                  "percent": 0.6
+                },
+                "effect": {
+                  "text": "5,03 [1,47; 17,27] 0,004",
+                  "measure": "RR",
+                  "estimate": 5.03,
+                  "ci95": [
+                    1.47,
+                    17.27
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.004
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2022-08-01-D-846-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf#page=9"
+            }
+          ],
+          "code_status": "provisional",
+          "definition": "Patients with at least one severe skin and subcutaneous tissue disorders. Progression and recurrence excluded. Severe events are CTCAE grade ≥3. Immune-mediated events use the sponsor’s MedDRA list."
+        },
+        {
+          "code": "AE_FATAL",
+          "label": "Fatal adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "role": "safety",
+              "measurement": "Fatal adverse events, first interim analysis",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo",
+              "population": "All treated patients",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 483,
+                  "events": 0
+                },
+                "comparator": {
+                  "n": 486,
+                  "events": 4
+                }
+              },
+              "id": "PUB-112-112-04",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35367007/",
+              "status": "reported",
+              "data_cutoff": "2020-12-04",
+              "cutoff_note": "First interim analysis."
+            },
+            {
+              "role": "safety",
+              "measurement": "Deaths attributed to study treatment through second interim analysis (the additional fatal event with pembrolizumab was COVID-19-related pneumonia and was not attributed to study treatment)",
+              "intervention": "Pembrolizumab",
+              "comparator": "Placebo",
+              "population": "All treated patients",
+              "locator": "Abstract, findings",
+              "data": {
+                "intervention": {
+                  "n": 483,
+                  "events": 0
+                },
+                "comparator": {
+                  "n": 486,
+                  "events": 0
+                }
+              },
+              "id": "PUB-112-112-05",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35367007/",
+              "status": "reported",
+              "data_cutoff": "2021-06-21",
+              "cutoff_note": "Second interim analysis."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03553836",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2022-08-01-D-846-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-01-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "low": 45686.14,
+            "high": 91372.28
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Beobachtendes Abwarten",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "note": "The G-BA could not quantify this cost."
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2022-08-01-D-846-01"
+    },
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2023-01-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Pembrolizumab",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ],
+            "low": 45686.14,
+            "high": 91372.28
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Therapie nach ärztlicher Maßgabe",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ],
+            "note": "The G-BA gives no price because dabrafenib plus trametinib and nivolumab were unlicensed in the assessed indication."
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2022-08-01-D-846-02"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2022-08-01-D-846-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2022-08-01-D-846-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/856/",
+      "sha256": "49f8020b3788b7348ebc4ff37be29fe15ae6f36eb3a7a6559d813d0db4d48734"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5826/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_BAnz.pdf",
+      "sha256": "7de01f9811bbbfd718b2f455c1df05a279048d91aeb1662ea3f55259647dd6a7",
+      "pages": 13
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9202/2023-01-19_AM-RL-XII_Pembrolizumab-Melanom_D-846_TrG.pdf",
+      "sha256": "c82b142e3fd81760cb50926b12b35cc4856b60cf0797006bc85763721afab6d8",
+      "pages": 22
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35367007/",
+      "sha256": "553f12e57e26dc16a340ef0551812c057e04cea28f9152fc039d9d2925bf02ce",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}

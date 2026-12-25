@@ -1,0 +1,2989 @@
+{
+  "record_id": "DE-GBA-2023-12-01-D-993",
+  "schema_version": "gba-3.4-example",
+  "method_revision": "3.4-proposed",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": null,
+  "source_policy": "gba_and_main_trial_paper",
+  "summary": {
+    "product": "Onpattro",
+    "indication": "Adults with hereditary transthyretin amyloidosis and stage 1 or 2 polyneuropathy.",
+    "patient_groups": 1,
+    "added_benefit": "less_benefit",
+    "certainty": "indication",
+    "source_inconsistencies": 3,
+    "review_flags": 2
+  },
+  "product": {
+    "active_substance": "Patisiran",
+    "metadata_source": "procedure",
+    "brand": "Onpattro",
+    "active_substance_de": "Patisiran",
+    "company": "Alnylam Germany GmbH"
+  },
+  "indication": {
+    "approved_wording_de": "Onpattro wird zur Behandlung der hereditären Transthyretin-Amyloidose (hATTR- Amyloidose) bei erwachsenen Patienten mit Polyneuropathie der Stadien 1 oder 2 angewendet.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2018-08-27",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "disease": "Hereditary transthyretin amyloidosis with polyneuropathy",
+    "regimen": "Patisiran",
+    "biomarker": null,
+    "stage": "Stage 1 or 2 polyneuropathy",
+    "prior_therapy_condition": null,
+    "population": "Adults with hereditary transthyretin amyloidosis and stage 1 or 2 polyneuropathy."
+  },
+  "assessment": {
+    "scope": "reassessment",
+    "scope_label": "Reassessment",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "amendments": [],
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-12-01-D-993",
+    "procedure_start": "2023-12-01",
+    "decision_date": "2024-05-16",
+    "decision_url": "https://www.g-ba.de/beschluesse/6609/"
+  },
+  "eligibility": {
+    "generic": null,
+    "biosimilar": null,
+    "snapshot": null
+  },
+  "population_segmentation": {
+    "segmentation_criteria": [],
+    "segmentation_rationale": "The G-BA issued one benefit ruling for the population in scope.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "target_population": "Adults with hereditary transthyretin amyloidosis and stage 1 or 2 polyneuropathy.",
+    "group_ids": [
+      "DE-GBA-2023-12-01-D-993-01"
+    ],
+    "number_of_groups": 1,
+    "split_by_agency": false
+  },
+  "patient_groups": [
+    {
+      "group_id": "DE-GBA-2023-12-01-D-993-01",
+      "label": "a",
+      "population": "Adults with hereditary transthyretin amyloidosis and stage 1 or 2 polyneuropathy.",
+      "population_de": "Erwachsene mit hereditärer Transthyretin-Amyloidose (hATTR-Amyloidose) mit Polyneuropathie der Stadien 1 oder 2",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "amount": 360,
+        "approximate": true,
+        "note": "Estimated number of people covered by German statutory health insurance (GKV). The G-BA noted uncertainty in the population estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      "agency_comparators": [
+        {
+          "name": "Tafamidis (nur bei hATTR-PN Stadium 1)",
+          "name_de": "Tafamidis (nur bei hATTR-PN Stadium 1)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/0"
+          ]
+        },
+        {
+          "name": "Vutrisiran",
+          "name_de": "Vutrisiran",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "cost_paths": [
+            "/economic_evidence/0/comparator_cost/options/1"
+          ]
+        }
+      ],
+      "pivotal_trial_ids": [
+        "HELIOS-A"
+      ],
+      "additional_evidence_ids": [],
+      "lead_trial_basis": "The G-BA used only the 18-month randomised comparison in HELIOS-A. Tafamidis was an alternative for stage 1 disease only.",
+      "hta_conclusion": {
+        "extent": "less_benefit",
+        "certainty_grade": "indication",
+        "rating_de": "Hinweis auf einen geringeren Nutzen",
+        "source_page": 2,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "comparator": "Vutrisiran"
+      },
+      "decision_basis": "The G-BA found an indication of lesser benefit for patisiran than for vutrisiran. It found no relevant differences in mortality or morbidity, but serious and severe adverse events were more frequent with patisiran. The safety evidence was sufficiently reliable for an indication despite open treatment allocation.",
+      "results_summary_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_assessments": [
+        {
+          "endpoint_code": "MORTALITY",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_MORTALITY_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant mortality difference.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "NORFOLK",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_NORFOLK_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA treated this validated instrument as a measure of symptoms and daily activities and found no significant difference.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "NORFOLK_LARGE",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_NORFOLK_LARGE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The domain contributes to the overall morbidity assessment. No separate judgement was made.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "NORFOLK_ADL",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_NORFOLK_ADL_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The domain contributes to the overall morbidity assessment. No separate judgement was made.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "NORFOLK_SYM",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_NORFOLK_SYM_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The domain contributes to the overall morbidity assessment. No separate judgement was made.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "NORFOLK_SMALL",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_NORFOLK_SMALL_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The domain contributes to the overall morbidity assessment. No separate judgement was made.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "NORFOLK_AUTO",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_NORFOLK_AUTO_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The domain contributes to the overall morbidity assessment. No separate judgement was made.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "WALK10",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_WALK10_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in mean walking speed.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "EQ_5D_VAS",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_EQ_5D_VAS_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "No significant difference in health status.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "RODS",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_RODS_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Supplementary only. The scale was not validated for this disease. No significant difference was found.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "MNIS7",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_MNIS7_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Supplementary only. Validation and weighting of the components were insufficient. No significant difference was found.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "HOSP",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_HOSP_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "The G-BA found no significant difference in all-cause hospitalisations.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FAP",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_FAP_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Walking ability was relevant, but changes in a clinic score might not correspond to daily mobility. The G-BA retained only descriptive counts.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "FAP",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_FAP_2"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The submitted relative risk of improvement was not meaningfully interpretable across different baseline levels.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "PND",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_PND_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "Walking ability was relevant, but changes in a clinic score might not correspond to daily mobility. The G-BA retained only descriptive counts.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "PND",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_PND_2"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The submitted relative risk of improvement was not meaningfully interpretable across different baseline levels.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HRQOL",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_HRQOL_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "The study did not collect a suitable quality-of-life measure. Norfolk QoL-DN was classified under morbidity.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "status": "unavailable",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_AE_1"
+          ],
+          "tag": "No rating impact",
+          "agency_reason": "The G-BA reported total adverse events for context only.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "supplementary",
+          "agency_direction": "not_stated",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "SAE",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_SAE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "More serious events with patisiran contributed to the lesser benefit finding.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "SEVERE_AE",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_SEVERE_AE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "More severe events with patisiran contributed to the lesser benefit finding.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "AE_STOP",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_AE_STOP_1"
+          ],
+          "tag": "No difference",
+          "agency_reason": "There was no significant difference in discontinuations.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "no_difference",
+          "rating_impact": "no_impact"
+        },
+        {
+          "endpoint_code": "INFUSION_REACTION",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_INFUSION_REACTION_1"
+          ],
+          "tag": "Not usable",
+          "agency_reason": "Only the patisiran arm received infusions. The G-BA rejected the separate comparison but included serious reactions in total serious events.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "rejected",
+          "agency_direction": "not_stated",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "INJURY_SEVERE",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_INJURY_SEVERE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a significant disadvantage for patisiran in this specific event category.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "INFECTION_SAE",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_INFECTION_SAE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a significant disadvantage for patisiran in this specific event category.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "HF_SAE",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_HF_SAE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a significant disadvantage for patisiran in this specific event category.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "GI_SAE",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_GI_SAE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a significant disadvantage for patisiran in this specific event category.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        },
+        {
+          "endpoint_code": "GENERAL_SAE",
+          "evidence_id": "HELIOS-A",
+          "analysis_ids": [
+            "GBA_HELIOS_A_GENERAL_SAE_1"
+          ],
+          "tag": "Negative",
+          "agency_reason": "The G-BA identified a significant disadvantage for patisiran in this specific event category.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "status": "assessed",
+          "agency_direction": "unfavourable",
+          "rating_impact": "not_stated"
+        }
+      ],
+      "agency_critique": {
+        "decision_drivers": [],
+        "limitations": [
+          "The open design increased bias for individual outcomes.",
+          "Patients with cardiac impairment above NYHA class II were excluded.",
+          "No suitable measure of health-related quality of life was collected."
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "decision_rationale": [
+          {
+            "topic": "Mortality and hospitalisation",
+            "text": "Three of 42 patients receiving patisiran and two of 122 receiving vutrisiran died. The G-BA found no significant differences in mortality or all-cause admission.",
+            "endpoint_codes": [
+              "MORTALITY",
+              "HOSP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Neuropathy symptoms and daily functioning",
+            "text": "The G-BA found no significant difference in Norfolk QoL-DN scores, walking speed or EQ-5D VAS. Norfolk QoL-DN measures symptoms and daily activities, leaving no suitable assessment of health-related quality of life.",
+            "endpoint_codes": [
+              "NORFOLK",
+              "NORFOLK_LARGE",
+              "NORFOLK_ADL",
+              "NORFOLK_SYM",
+              "NORFOLK_SMALL",
+              "NORFOLK_AUTO",
+              "WALK10",
+              "EQ_5D_VAS",
+              "HRQOL"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Validity of disability measures",
+            "text": "The G-BA questioned the validation and weighting of mNIS+7 and the applicability of R-ODS. Neither score differed significantly. Changes in PND score or FAP stage may mean different things depending on baseline disability, so the G-BA considered the distributions descriptively.",
+            "endpoint_codes": [
+              "MNIS7",
+              "RODS",
+              "PND",
+              "FAP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Overall safety",
+            "text": "The reported relative risks were 1.63 for serious events and 2.45 for severe events. The G-BA found no significant difference in discontinuations. Severity grading used a general definition comparable to CTCAE grade 3 or higher. Applicability to patients with NYHA class III or IV cardiac disease remains uncertain.",
+            "endpoint_codes": [
+              "AE",
+              "SAE",
+              "SEVERE_AE",
+              "AE_STOP"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "topic": "Specific safety concerns",
+            "text": "Patisiran increased serious infections, heart failure, gastrointestinal disorders, general disorders and administration site conditions. Severe injuries and procedural complications were also more common. Infusion reactions could only be recorded with intravenous patisiran, precluding a separate comparison.",
+            "endpoint_codes": [
+              "INFUSION_REACTION",
+              "INJURY_SEVERE",
+              "INFECTION_SAE",
+              "HF_SAE",
+              "GI_SAE",
+              "GENERAL_SAE"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "overview_paragraphs": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "comparator_specification": {
+        "wording_de": "Tafamidis (nur bei hATTR-PN Stadium 1) oder Vutrisiran",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "pivotal_trials": [
+    {
+      "trial_id": "HELIOS-A",
+      "role": "The G-BA used only the 18-month randomised comparison in HELIOS-A. Tafamidis was an alternative for stage 1 disease only.",
+      "design": {
+        "phase": 3,
+        "randomised": true,
+        "masking": "Open-label",
+        "population": "Adults with hereditary transthyretin amyloidosis and stage 1 or 2 polyneuropathy.",
+        "eligibility": "NIS 5–130, PND ≤IIIb, Karnofsky score ≥60%. No prior or planned liver transplant or NYHA class above II.",
+        "interventions": [
+          "Patisiran"
+        ],
+        "trial_control_arms": [
+          "Vutrisiran"
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "allocation": "3:1 to vutrisiran or patisiran",
+        "regimen": "Intravenous patisiran every three weeks versus subcutaneous vutrisiran every three months. Symptomatic treatments permitted.",
+        "timing": "The 42-month extension and subsequent year of observation lacked a valid comparator.",
+        "methods": "MMRM for month 18 change, adjusting for baseline, treatment, visit, genotype, age at onset, baseline NIS and treatment by visit. IQWiG used unconditional exact tests for binary outcomes.",
+        "randomised_n": 164,
+        "randomised_by_arm": [
+          {
+            "arm": "Patisiran",
+            "n": 42
+          },
+          {
+            "arm": "Vutrisiran",
+            "n": 122
+          }
+        ]
+      },
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/35875890/",
+        "doi": "10.1080/13506129.2022.2091985",
+        "extraction_basis": "Main article abstract only",
+        "pmid": "35875890",
+        "registry": "https://clinicaltrials.gov/study/NCT03759379"
+      },
+      "primary_endpoints": [
+        "Change in modified Neuropathy Impairment Score +7"
+      ],
+      "secondary_endpoints": [
+        "Morbidity",
+        "Adverse events"
+      ],
+      "endpoints": [
+        {
+          "code": "MORTALITY",
+          "label": "All-cause mortality",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_MORTALITY_1",
+              "source": "decision",
+              "locator": "All-cause mortality, decision p. 3 (table row 3.2.8)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Deaths through week 84",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Event risk",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 42,
+                  "text": "3 (7,1)",
+                  "events": 3,
+                  "percent": 7.1
+                },
+                "comparator": {
+                  "n": 122,
+                  "text": "2 (1,6)",
+                  "events": 2,
+                  "percent": 1.6
+                },
+                "effect": {
+                  "text": "4,36 [0,75; 25,19]c; 0,078",
+                  "measure": "RR",
+                  "estimate": 4.36,
+                  "ci95": [
+                    0.75,
+                    25.19
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.078
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=3"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Gesamtmortalität",
+          "definition": "Deaths through week 84"
+        },
+        {
+          "code": "NORFOLK",
+          "label": "Norfolk QoL-DN, total score",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_NORFOLK_1",
+              "source": "decision",
+              "locator": "Norfolk QoL-DN, total score, decision p. 3 (table row 3.3.10)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Least-squares mean change at month 18 in total score. Lower scores indicate fewer symptoms.",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    3,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Mean change from baseline",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 38,
+                  "text": "47,3 (29,9)",
+                  "baseline_mean": 47.3,
+                  "baseline_sd": 29.9,
+                  "change": 3.6,
+                  "change_se": 2.9
+                },
+                "comparator": {
+                  "n": 113,
+                  "text": "47,1 (26,3)",
+                  "baseline_mean": 47.1,
+                  "baseline_sd": 26.3,
+                  "change": 0.9,
+                  "change_se": 1.7
+                },
+                "effect": {
+                  "text": "2,7 [−3,7; 9,2]; 0,401",
+                  "measure": "MD",
+                  "estimate": 2.7,
+                  "ci95": [
+                    -3.7,
+                    9.2
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.401
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=3"
+            }
+          ],
+          "instrument": "Norfolk QoL-DN",
+          "code_status": "provisional",
+          "source_term": "Norfolk QoL-DN Gesamtwertg",
+          "definition": "Least-squares mean change at month 18 in total score. Lower scores indicate fewer symptoms."
+        },
+        {
+          "code": "NORFOLK_LARGE",
+          "label": "Norfolk QoL-DN, physical function and large fibres",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_NORFOLK_LARGE_1",
+              "source": "decision",
+              "locator": "Norfolk QoL-DN, physical function and large fibres, decision p. 4 (table row 4.1.1)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Least-squares mean change at month 18 in physical function and large fibres. Lower scores indicate fewer symptoms.",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Mean change from baseline",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 38,
+                  "text": "23,0 (14,9)",
+                  "baseline_mean": 23.0,
+                  "baseline_sd": 14.9,
+                  "change": 2.1,
+                  "change_se": 1.6
+                },
+                "comparator": {
+                  "n": 113,
+                  "text": "23,1 (13,8)",
+                  "baseline_mean": 23.1,
+                  "baseline_sd": 13.8,
+                  "change": -0.3,
+                  "change_se": 0.9
+                },
+                "effect": {
+                  "text": "2,4 [−1,1; 5,9]",
+                  "measure": "MD",
+                  "estimate": 2.4,
+                  "ci95": [
+                    -1.1,
+                    5.9
+                  ]
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=4"
+            }
+          ],
+          "instrument": "Norfolk QoL-DN",
+          "code_status": "provisional",
+          "source_term": "Physische Funktionen / große Nervenfasern",
+          "definition": "Least-squares mean change at month 18 in physical function and large fibres. Lower scores indicate fewer symptoms."
+        },
+        {
+          "code": "NORFOLK_ADL",
+          "label": "Norfolk QoL-DN, activities of daily living",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_NORFOLK_ADL_1",
+              "source": "decision",
+              "locator": "Norfolk QoL-DN, activities of daily living, decision p. 4 (table row 4.1.2)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Least-squares mean change at month 18 in activities of daily living. Lower scores indicate fewer symptoms.",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Mean change from baseline",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 38,
+                  "text": "5,0 (5,6)",
+                  "baseline_mean": 5.0,
+                  "baseline_sd": 5.6,
+                  "change": 0.5,
+                  "change_se": 0.6
+                },
+                "comparator": {
+                  "n": 113,
+                  "text": "5,7 (5,7)",
+                  "baseline_mean": 5.7,
+                  "baseline_sd": 5.7,
+                  "change": 1.2,
+                  "change_se": 0.4
+                },
+                "effect": {
+                  "text": "−0,7 [−2,0; 0,7]",
+                  "measure": "MD",
+                  "estimate": -0.7,
+                  "ci95": [
+                    -2.0,
+                    0.7
+                  ]
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=4"
+            }
+          ],
+          "instrument": "Norfolk QoL-DN",
+          "code_status": "provisional",
+          "source_term": "Alltagsaktivitäten",
+          "definition": "Least-squares mean change at month 18 in activities of daily living. Lower scores indicate fewer symptoms."
+        },
+        {
+          "code": "NORFOLK_SYM",
+          "label": "Norfolk QoL-DN, symptoms",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_NORFOLK_SYM_1",
+              "source": "decision",
+              "locator": "Norfolk QoL-DN, symptoms, decision p. 4 (table row 4.1.3)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Least-squares mean change at month 18 in symptoms. Lower scores indicate fewer symptoms.",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Mean change from baseline",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 38,
+                  "text": "11,2 (7,3)",
+                  "baseline_mean": 11.2,
+                  "baseline_sd": 7.3,
+                  "change": 0.4,
+                  "change_se": 0.8
+                },
+                "comparator": {
+                  "n": 112,
+                  "text": "11,0 (6,1)",
+                  "baseline_mean": 11.0,
+                  "baseline_sd": 6.1,
+                  "change": -0.4,
+                  "change_se": 0.5
+                },
+                "effect": {
+                  "text": "0,7 [−1,0; 2,5]",
+                  "measure": "MD",
+                  "estimate": 0.7,
+                  "ci95": [
+                    -1.0,
+                    2.5
+                  ]
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=4"
+            }
+          ],
+          "instrument": "Norfolk QoL-DN",
+          "code_status": "provisional",
+          "source_term": "Symptome",
+          "definition": "Least-squares mean change at month 18 in symptoms. Lower scores indicate fewer symptoms."
+        },
+        {
+          "code": "NORFOLK_SMALL",
+          "label": "Norfolk QoL-DN, small fibres",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_NORFOLK_SMALL_1",
+              "source": "decision",
+              "locator": "Norfolk QoL-DN, small fibres, decision p. 4 (table row 4.1.4)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Least-squares mean change at month 18 in small fibres. Lower scores indicate fewer symptoms.",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Mean change from baseline",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 38,
+                  "text": "5,1 (4,5)",
+                  "baseline_mean": 5.1,
+                  "baseline_sd": 4.5,
+                  "change": 0.8,
+                  "change_se": 0.5
+                },
+                "comparator": {
+                  "n": 113,
+                  "text": "4,6 (4,2)",
+                  "baseline_mean": 4.6,
+                  "baseline_sd": 4.2,
+                  "change": 0.9,
+                  "change_se": 0.3
+                },
+                "effect": {
+                  "text": "0,0 [−1,1; 1,1]",
+                  "measure": "MD",
+                  "estimate": 0.0,
+                  "ci95": [
+                    -1.1,
+                    1.1
+                  ]
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=4"
+            }
+          ],
+          "instrument": "Norfolk QoL-DN",
+          "code_status": "provisional",
+          "source_term": "Kleine Nervenfasern",
+          "definition": "Least-squares mean change at month 18 in small fibres. Lower scores indicate fewer symptoms."
+        },
+        {
+          "code": "NORFOLK_AUTO",
+          "label": "Norfolk QoL-DN, autonomic function",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_NORFOLK_AUTO_1",
+              "source": "decision",
+              "locator": "Norfolk QoL-DN, autonomic function, decision p. 4 (table row 4.1.5)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Least-squares mean change at month 18 in autonomic function. Lower scores indicate fewer symptoms.",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Mean change from baseline",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 38,
+                  "text": "3,0 (2,8)",
+                  "baseline_mean": 3.0,
+                  "baseline_sd": 2.8,
+                  "change": -0.2,
+                  "change_se": 0.3
+                },
+                "comparator": {
+                  "n": 113,
+                  "text": "2,7 (2,9)",
+                  "baseline_mean": 2.7,
+                  "baseline_sd": 2.9,
+                  "change": -0.5,
+                  "change_se": 0.2
+                },
+                "effect": {
+                  "text": "0,3 [-0,4; 0,9]",
+                  "measure": "MD",
+                  "estimate": 0.3,
+                  "ci95": [
+                    -0.4,
+                    0.9
+                  ]
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=4"
+            }
+          ],
+          "instrument": "Norfolk QoL-DN",
+          "code_status": "provisional",
+          "source_term": "Autonome Funktionen",
+          "definition": "Least-squares mean change at month 18 in autonomic function. Lower scores indicate fewer symptoms."
+        },
+        {
+          "code": "WALK10",
+          "label": "Ten-metre walk test",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_WALK10_1",
+              "source": "decision",
+              "locator": "Ten-metre walk test, decision p. 4 (table row 4.1.6)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Least-squares mean change at month 18, m/s",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Mean change from baseline",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 38,
+                  "text": "1,01 (0,40)",
+                  "baseline_mean": 1.01,
+                  "baseline_sd": 0.4,
+                  "change": -0.07,
+                  "change_se": 0.04
+                },
+                "comparator": {
+                  "n": 113,
+                  "text": "1,01 (0,39)",
+                  "baseline_mean": 1.01,
+                  "baseline_sd": 0.39,
+                  "change": -0.03,
+                  "change_se": 0.03
+                },
+                "effect": {
+                  "text": "−0,04 [−0,14; 0,06]; 0,441",
+                  "measure": "MD",
+                  "estimate": -0.04,
+                  "ci95": [
+                    -0.14,
+                    0.06
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.441
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "10-MWT [m/s]",
+          "definition": "Least-squares mean change at month 18, m/s"
+        },
+        {
+          "code": "EQ_5D_VAS",
+          "label": "Health status (EQ-5D VAS)",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_EQ_5D_VAS_1",
+              "source": "decision",
+              "locator": "Health status (EQ-5D VAS), decision p. 4 (table row 4.1.7)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Least-squares mean change at month 18, 0–100 points",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Mean change from baseline",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 37,
+                  "text": "63,0 (16,1)",
+                  "baseline_mean": 63.0,
+                  "baseline_sd": 16.1,
+                  "change": -5.3,
+                  "change_se": 2.3
+                },
+                "comparator": {
+                  "n": 112,
+                  "text": "64,5 (18,5)",
+                  "baseline_mean": 64.5,
+                  "baseline_sd": 18.5,
+                  "change": -0.5,
+                  "change_se": 1.3
+                },
+                "effect": {
+                  "text": "−4,8 [−9,9; 0,3]; 0,067",
+                  "measure": "MD",
+                  "estimate": -4.8,
+                  "ci95": [
+                    -9.9,
+                    0.3
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.067
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "RODS",
+          "label": "Rasch-built Overall Disability Scale",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_RODS_1",
+              "source": "decision",
+              "locator": "Rasch-built Overall Disability Scale, decision p. 4 (table row 4.1.8)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Least-squares mean change at month 18, 0–48 points, higher scores better",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Mean change from baseline",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 38,
+                  "text": "34,0 (10,4)",
+                  "baseline_mean": 34.0,
+                  "baseline_sd": 10.4,
+                  "change": -2.1,
+                  "change_se": 0.9
+                },
+                "comparator": {
+                  "n": 114,
+                  "text": "34,1 (11,0)",
+                  "baseline_mean": 34.1,
+                  "baseline_sd": 11.0,
+                  "change": -1.8,
+                  "change_se": 0.5
+                },
+                "effect": {
+                  "text": "−0,2 [−2,2; 1,7]; 0,809",
+                  "measure": "MD",
+                  "estimate": -0.2,
+                  "ci95": [
+                    -2.2,
+                    1.7
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.809
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "R-ODSh (ergänzend dargestellt)",
+          "definition": "Least-squares mean change at month 18, 0–48 points, higher scores better"
+        },
+        {
+          "code": "MNIS7",
+          "label": "Modified Neuropathy Impairment Score +7",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_MNIS7_1",
+              "source": "decision",
+              "locator": "Modified Neuropathy Impairment Score +7, decision p. 4 (table row 4.1.9)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Least-squares mean change at month 18, 0–304 points, lower scores better",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Mean change from baseline",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 36,
+                  "text": "57,7 (33,7)",
+                  "baseline_mean": 57.7,
+                  "baseline_sd": 33.7,
+                  "change": 1.4,
+                  "change_se": 2.8
+                },
+                "comparator": {
+                  "n": 115,
+                  "text": "60,6 (36,0)",
+                  "baseline_mean": 60.6,
+                  "baseline_sd": 36.0,
+                  "change": 0.7,
+                  "change_se": 1.6
+                },
+                "effect": {
+                  "text": "0,77 [−5,44; 6,98]; 0,808",
+                  "measure": "MD",
+                  "estimate": 0.77,
+                  "ci95": [
+                    -5.44,
+                    6.98
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.808
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "mNIS +7 Gesamtwertg (ergänzend dargestellt)",
+          "definition": "Least-squares mean change at month 18, 0–304 points, lower scores better"
+        },
+        {
+          "code": "HOSP",
+          "label": "Hospitalisation for any cause",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_HOSP_1",
+              "source": "decision",
+              "locator": "Hospitalisation for any cause, decision p. 4 (table row 4.1.18)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Vutrisiran (printed heading, N conflicts with allocation)",
+              "comparator": "Patisiran (printed heading, N conflicts with allocation)",
+              "measurement": "Hospitalisation during randomised treatment. Columns transcribed in the order printed on page 4, where headings conflict with arm sizes.",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Event risk",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 42,
+                  "text": "17 (40,5)",
+                  "events": 17,
+                  "percent": 40.5
+                },
+                "comparator": {
+                  "n": 122,
+                  "text": "31 (25,4)",
+                  "events": 31,
+                  "percent": 25.4
+                },
+                "effect": {
+                  "text": "1,59 [0,99; 2,57]; 0,067",
+                  "measure": "RR",
+                  "estimate": 1.59,
+                  "ci95": [
+                    0.99,
+                    2.57
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.067
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=4"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Hospitalisierungen aufgrund jeglicher Ursachea",
+          "definition": "Hospitalisation during randomised treatment. Columns transcribed in the order printed on page 4, where headings conflict with arm sizes."
+        },
+        {
+          "code": "FAP",
+          "label": "Familial amyloid polyneuropathy stage",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_FAP_1",
+              "source": "decision",
+              "locator": "Familial amyloid polyneuropathy stage, decision p. 5 (table row 5.1.6)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Lower, unchanged, higher or missing stage or score at 18 months versus baseline",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Descriptive comparison",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 42,
+                  "improved": {
+                    "events": 1,
+                    "percent": 2.4
+                  },
+                  "stable": {
+                    "events": 36,
+                    "percent": 85.7
+                  },
+                  "worse": {
+                    "events": 1,
+                    "percent": 2.4
+                  },
+                  "missing": {
+                    "events": 4,
+                    "percent": 9.5
+                  }
+                },
+                "comparator": {
+                  "n": 122,
+                  "improved": {
+                    "events": 5,
+                    "percent": 4.1
+                  },
+                  "stable": {
+                    "events": 101,
+                    "percent": 82.8
+                  },
+                  "worse": {
+                    "events": 9,
+                    "percent": 7.4
+                  },
+                  "missing": {
+                    "events": 7,
+                    "percent": 5.7
+                  }
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=5"
+            },
+            {
+              "id": "GBA_HELIOS_A_FAP_2",
+              "source": "decision",
+              "locator": "Familial amyloid polyneuropathy stage, decision p. 5",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Relative risk of improvement",
+              "data_cutoff": null,
+              "status": "rejected",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Assessment of available evidence",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": null,
+              "gap_reason": "The submitted relative risk of improvement was not meaningfully interpretable across different baseline levels.",
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "FAP",
+          "definition": "Lower, unchanged, higher or missing stage or score at 18 months versus baseline"
+        },
+        {
+          "code": "PND",
+          "label": "Polyneuropathy disability score",
+          "section": "clinical",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_PND_1",
+              "source": "decision",
+              "locator": "Polyneuropathy disability score, decision p. 5 (table row 5.1.7)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Lower, unchanged, higher or missing stage or score at 18 months versus baseline",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Descriptive comparison",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 42,
+                  "improved": {
+                    "events": 1,
+                    "percent": 2.4
+                  },
+                  "stable": {
+                    "events": 30,
+                    "percent": 71.4
+                  },
+                  "worse": {
+                    "events": 7,
+                    "percent": 16.7
+                  },
+                  "missing": {
+                    "events": 4,
+                    "percent": 9.5
+                  }
+                },
+                "comparator": {
+                  "n": 122,
+                  "improved": {
+                    "events": 13,
+                    "percent": 10.7
+                  },
+                  "stable": {
+                    "events": 82,
+                    "percent": 67.2
+                  },
+                  "worse": {
+                    "events": 20,
+                    "percent": 16.4
+                  },
+                  "missing": {
+                    "events": 7,
+                    "percent": 5.7
+                  }
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=5"
+            },
+            {
+              "id": "GBA_HELIOS_A_PND_2",
+              "source": "decision",
+              "locator": "Polyneuropathy disability score, decision p. 5",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Relative risk of improvement",
+              "data_cutoff": null,
+              "status": "rejected",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Assessment of available evidence",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": null,
+              "gap_reason": "The submitted relative risk of improvement was not meaningfully interpretable across different baseline levels.",
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "PND",
+          "definition": "Lower, unchanged, higher or missing stage or score at 18 months versus baseline"
+        },
+        {
+          "code": "HRQOL",
+          "label": "Health-related quality of life",
+          "section": "pro",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_HRQOL_1",
+              "source": "decision",
+              "locator": "Health-related quality of life, decision p. 4",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Health-related quality of life",
+              "data_cutoff": null,
+              "status": "unavailable",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    4
+                  ]
+                }
+              ],
+              "analysis_type": "Assessment of available evidence",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": null,
+              "gap_reason": "The study did not collect a suitable quality-of-life measure. Norfolk QoL-DN was classified under morbidity.",
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=4"
+            }
+          ]
+        },
+        {
+          "code": "AE",
+          "label": "Any adverse event",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_AE_1",
+              "source": "decision",
+              "locator": "Any adverse event, decision p. 5 (table row 5.2.8)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Any adverse event excluding events labelled amyloid or progression.",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Event risk",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 42,
+                  "printed_event_cell": "119 (97,5)",
+                  "note": "The decision contains apparent row shifts. No corrected event count was assumed."
+                },
+                "comparator": {
+                  "n": 122,
+                  "text": "119 (97,5)",
+                  "events": 119,
+                  "percent": 97.5
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SAE",
+          "label": "Serious adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_SAE_1",
+              "source": "decision",
+              "locator": "Serious adverse events, decision p. 5 (table row 5.2.9)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Serious adverse events excluding events labelled amyloid or progression.",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Event risk",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 42,
+                  "printed_event_cell": "41 (97,6)",
+                  "note": "The decision contains apparent row shifts. No corrected event count was assumed."
+                },
+                "comparator": {
+                  "n": 122,
+                  "text": "32 (26,2)",
+                  "events": 32,
+                  "percent": 26.2
+                },
+                "effect": {
+                  "text": "1,63 [1,03; 2,59] 0,045",
+                  "measure": "RR",
+                  "estimate": 1.63,
+                  "ci95": [
+                    1.03,
+                    2.59
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.045
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "SEVERE_AE",
+          "label": "Severe adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_SEVERE_AE_1",
+              "source": "decision",
+              "locator": "Severe adverse events, decision p. 5 (table row 5.2.10)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Severe adverse events excluding events labelled amyloid or progression. Severity used the broad definition equivalent to CTCAE grade ≥3.",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Event risk",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 42,
+                  "printed_event_cell": "18 (42,9)",
+                  "note": "The decision contains apparent row shifts. No corrected event count was assumed."
+                },
+                "comparator": {
+                  "n": 122,
+                  "text": "19 (15,6)",
+                  "events": 19,
+                  "percent": 15.6
+                },
+                "effect": {
+                  "text": "2,45 [1,39; 4,30] 0,002",
+                  "measure": "RR",
+                  "estimate": 2.45,
+                  "ci95": [
+                    1.39,
+                    4.3
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.002
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "AE_STOP",
+          "label": "Treatment discontinuation due to adverse events",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_AE_STOP_1",
+              "source": "decision",
+              "locator": "Treatment discontinuation due to adverse events, decision p. 5 (table row 5.2.11)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Treatment discontinuation due to adverse events.",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Event risk",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 42,
+                  "printed_event_cell": "16 (38,1)",
+                  "note": "The decision contains apparent row shifts. No corrected event count was assumed."
+                },
+                "comparator": {
+                  "n": 122,
+                  "text": "3 (2,5)",
+                  "events": 3,
+                  "percent": 2.5
+                },
+                "effect": {
+                  "text": "2,91 [0,61; 13,84] 0,174",
+                  "measure": "RR",
+                  "estimate": 2.91,
+                  "ci95": [
+                    0.61,
+                    13.84
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.174
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=5"
+            }
+          ]
+        },
+        {
+          "code": "INFUSION_REACTION",
+          "label": "Infusion-related reaction",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_INFUSION_REACTION_1",
+              "source": "decision",
+              "locator": "Infusion-related reaction, decision p. 5",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Infusion-related reaction",
+              "data_cutoff": null,
+              "status": "rejected",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Assessment of available evidence",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": null,
+              "gap_reason": "Only the patisiran arm received infusions. The G-BA rejected the separate comparison but included serious reactions in total serious events.",
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Infusion-related reaction",
+          "definition": "Infusion-related reaction"
+        },
+        {
+          "code": "INJURY_SEVERE",
+          "label": "Severe injury, poisoning and procedural complications",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_INJURY_SEVERE_1",
+              "source": "decision",
+              "locator": "Severe injury, poisoning and procedural complications, decision p. 5 (table row 5.2.13)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Severe injury, poisoning and procedural complications through week 84",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Event risk",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 42,
+                  "text": "3 (7,1)",
+                  "events": 3,
+                  "percent": 7.1
+                },
+                "comparator": {
+                  "n": 122,
+                  "text": "1 (0,8)",
+                  "events": 1,
+                  "percent": 0.8
+                },
+                "effect": {
+                  "text": "8,71 [0,93; 81,52] 0,031o",
+                  "measure": "RR",
+                  "estimate": 8.71,
+                  "ci95": [
+                    0.93,
+                    81.52
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.031
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Verletzung, Vergiftung und durch Eingriffe bedingte Komplikationen (SOC, schweres UEl)n",
+          "definition": "Severe injury, poisoning and procedural complications through week 84"
+        },
+        {
+          "code": "INFECTION_SAE",
+          "label": "Serious infections and infestations",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_INFECTION_SAE_1",
+              "source": "decision",
+              "locator": "Serious infections and infestations, decision p. 5 (table row 5.2.14)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Serious infections and infestations through week 84",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Event risk",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 42,
+                  "text": "8 (19,0)",
+                  "events": 8,
+                  "percent": 19.0
+                },
+                "comparator": {
+                  "n": 122,
+                  "text": "9 (7,4)",
+                  "events": 9,
+                  "percent": 7.4
+                },
+                "effect": {
+                  "text": "2,58 [1,07; 6,26] 0,034",
+                  "measure": "RR",
+                  "estimate": 2.58,
+                  "ci95": [
+                    1.07,
+                    6.26
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.034
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Infektionen und parasitäre Erkrankungen (SOC, SUE)",
+          "definition": "Serious infections and infestations through week 84"
+        },
+        {
+          "code": "HF_SAE",
+          "label": "Serious heart failure (narrow SMQ)",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_HF_SAE_1",
+              "source": "decision",
+              "locator": "Serious heart failure (narrow SMQ), decision p. 5 (table row 5.2.15)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Serious heart failure (narrow SMQ) through week 84",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Event risk",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 42,
+                  "text": "5 (11,9)",
+                  "events": 5,
+                  "percent": 11.9
+                },
+                "comparator": {
+                  "n": 122,
+                  "text": "1 (0,8)",
+                  "events": 1,
+                  "percent": 0.8
+                },
+                "effect": {
+                  "text": "3,63 [1,02; 12,89] 0,036",
+                  "measure": "RR",
+                  "estimate": 3.63,
+                  "ci95": [
+                    1.02,
+                    12.89
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.036
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Herzinsuffizienz (SMQ enger Umfang, SUE)",
+          "definition": "Serious heart failure (narrow SMQ) through week 84"
+        },
+        {
+          "code": "GI_SAE",
+          "label": "Serious gastrointestinal disorders",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_GI_SAE_1",
+              "source": "decision",
+              "locator": "Serious gastrointestinal disorders, decision p. 5 (table row 5.2.16)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Serious gastrointestinal disorders through week 84",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    5,
+                    6
+                  ]
+                }
+              ],
+              "analysis_type": "Event risk",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 42,
+                  "text": "3 (7,1)",
+                  "events": 3,
+                  "percent": 7.1
+                },
+                "comparator": {
+                  "n": 122,
+                  "text": "1 (0,8)",
+                  "events": 1,
+                  "percent": 0.8
+                },
+                "effect": {
+                  "text": "8,71 [0,93; 81,52] 0,031",
+                  "measure": "RR",
+                  "estimate": 8.71,
+                  "ci95": [
+                    0.93,
+                    81.52
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.031
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=5"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Erkrankungen des Gastrointestinaltrakts (SOC, SUE)s",
+          "definition": "Serious gastrointestinal disorders through week 84"
+        },
+        {
+          "code": "GENERAL_SAE",
+          "label": "Serious general disorders and administration site conditions",
+          "section": "safety",
+          "analyses": [
+            {
+              "id": "GBA_HELIOS_A_GENERAL_SAE_1",
+              "source": "decision",
+              "locator": "Serious general disorders and administration site conditions, decision p. 6 (table row 6.1.1)",
+              "population": "Randomised 18-month HELIOS-A comparison",
+              "intervention": "Patisiran",
+              "comparator": "Vutrisiran",
+              "measurement": "Serious general disorders and administration site conditions through week 84",
+              "data_cutoff": null,
+              "status": "reported",
+              "references": [
+                {
+                  "source": "decision",
+                  "pdf_pages": [
+                    6,
+                    5
+                  ]
+                }
+              ],
+              "analysis_type": "Event risk",
+              "cutoff_note": "The decision reports the 18-month randomised phase through week 84 without an exact cutoff date.",
+              "data": {
+                "intervention": {
+                  "n": 42,
+                  "text": "4 (9,5)",
+                  "events": 4,
+                  "percent": 9.5
+                },
+                "comparator": {
+                  "n": 122,
+                  "text": "1 (0,8)",
+                  "events": 1,
+                  "percent": 0.8
+                },
+                "effect": {
+                  "text": "11,62 [1,34; 101,06] 0,008",
+                  "measure": "RR",
+                  "estimate": 11.62,
+                  "ci95": [
+                    1.34,
+                    101.06
+                  ],
+                  "p_operator": "=",
+                  "p_value": 0.008
+                }
+              },
+              "group_ids": [
+                "DE-GBA-2023-12-01-D-993-01"
+              ],
+              "source_url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf#page=6"
+            }
+          ],
+          "code_status": "provisional",
+          "source_term": "Allgemeine Erkrankungen und Beschwerden am Verabreichungsort (SOC, SUE)t",
+          "definition": "Serious general disorders and administration site conditions through week 84"
+        },
+        {
+          "code": "MNIS",
+          "label": "Modified Neuropathy Impairment Score +7",
+          "section": "clinical",
+          "code_status": "provisional",
+          "source_term": "Modified Neuropathy Impairment Score +7",
+          "definition": "Month 9 change from baseline, P value only",
+          "analyses": [
+            {
+              "role": "primary",
+              "measurement": "Month 9 change from baseline, P value only",
+              "intervention": "Vutrisiran",
+              "comparator": "External placebo from APOLLO",
+              "population": "Enrolled patients, external comparison",
+              "locator": "Abstract, results",
+              "data": {
+                "intervention": {
+                  "n": 122
+                },
+                "comparator": {
+                  "n": 77
+                },
+                "effect": {
+                  "p_operator": "=",
+                  "p_value": 3.54e-12
+                }
+              },
+              "id": "PUB-74-74-01",
+              "source": "publication",
+              "source_url": "https://pubmed.ncbi.nlm.nih.gov/35875890/",
+              "status": "reported",
+              "data_cutoff": null,
+              "cutoff_note": "The indexed abstract does not give a calendar cutoff."
+            }
+          ]
+        }
+      ],
+      "registry_id": "NCT03759379",
+      "paper_gap": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+      "group_ids": [
+        "DE-GBA-2023-12-01-D-993-01"
+      ]
+    }
+  ],
+  "additional_evidence": [],
+  "economic_evidence": [
+    {
+      "unit": "per_patient_per_year",
+      "currency": "EUR",
+      "price_date": "2024-05-01",
+      "intervention": {
+        "options": [
+          {
+            "name": "Patisiran",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "amount": 435300.5
+          }
+        ]
+      },
+      "comparator_cost": {
+        "options": [
+          {
+            "name": "Tafamidis",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "amount": 150075.47
+          },
+          {
+            "name": "Vutrisiran",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ],
+            "amount": 300961.08
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "note": "After statutory discounts. Separately listed ancillary services are excluded.",
+      "group_id": "DE-GBA-2023-12-01-D-993-01"
+    }
+  ],
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "issue": "Inconsistent patisiran event counts",
+      "note": "Page 5 prints 119 events among 42 patisiran recipients, followed by 41, 18 and 16 in the serious, severe and discontinuation rows. Several counts conflict with the reported risks, including the heart failure row.",
+      "handling": "Preserved the suspect patisiran aggregate cells as printed text, the separate heart failure row and all reported risk ratios. No inferred correction was applied.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "id": "DE-GBA-2023-12-01-D-993-CL01",
+      "action": "warning",
+      "category": "source_discrepancy",
+      "field_paths": [
+        "/pivotal_trials",
+        "/patient_groups"
+      ]
+    },
+    {
+      "issue": "Treatment order in HELIOS-A",
+      "note": "The hospitalisation header reverses the treatment names despite unchanged denominators of 42 and 122. Footnotes d, g and h also refer to the original vutrisiran-first trial orientation.",
+      "handling": "Retained the printed hospitalisation labels with the conflict identified. Other outcomes follow their respective headers. The G-BA reports no significant admission difference.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "id": "DE-GBA-2023-12-01-D-993-CL02",
+      "action": "warning",
+      "category": "source_discrepancy",
+      "field_paths": [
+        "/pivotal_trials",
+        "/patient_groups"
+      ]
+    },
+    {
+      "issue": "Exact tests and confidence intervals",
+      "note": "The asymptotic intervals for severe injury and serious gastrointestinal disorders cross one despite exact P values of 0.031.",
+      "handling": "Retained both statistics and the agency judgement. Footnotes b and o explain the different methods.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "id": "DE-GBA-2023-12-01-D-993-CL03",
+      "action": "warning",
+      "category": "source_discrepancy",
+      "field_paths": [
+        "/pivotal_trials",
+        "/patient_groups"
+      ]
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "released": false,
+    "human_source_verification": "pending",
+    "independent_ai_review": "completed",
+    "warning_ids": [
+      "DE-GBA-2023-12-01-D-993-CL01",
+      "DE-GBA-2023-12-01-D-993-CL02",
+      "DE-GBA-2023-12-01-D-993-CL03"
+    ],
+    "review_flags": [
+      {
+        "reason": "No administrative eligibility snapshot was supplied. Generic and biosimilar status and the snapshot date remain unknown.",
+        "field_paths": [
+          "/eligibility/generic",
+          "/eligibility/biosimilar",
+          "/eligibility/snapshot"
+        ],
+        "id": "DE-GBA-2023-12-01-D-993-R01"
+      },
+      {
+        "reason": "Only the indexed abstract of the main report was verified. Results and analysis details absent from the abstract require full-text review.",
+        "field_paths": [
+          "/pivotal_trials/0/paper_gap"
+        ],
+        "id": "DE-GBA-2023-12-01-D-993-R02"
+      }
+    ]
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1021/",
+      "sha256": "38b819f8006c7ff9b375a585563fe22a372addaf15f40f70c662e77ff82da9bf"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6609/2024-05-16_AM-RL-XII_Patisiran_D-993_BAnz.pdf",
+      "sha256": "a6652eaceca54d8feafb3cb8bf9efcd0ca69c534fbef9095cad911d9e727651f",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10496/2024-05-16_AM-RL-XII_Patisiran_D-993_TrG.pdf",
+      "sha256": "b62a5d9fb528e9c6f6be7e1fe8dc336f53609fd827ba5a7ccc4b1275fac70123",
+      "pages": 21
+    },
+    "publication": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35875890/",
+      "sha256": "1b5c1a105e9060978619db3ea3d469210157f08fed8a9b7c3ce2f21b2bb10136",
+      "sha256_scope": "Archived article text or indexed abstract as specified in the trial links"
+    }
+  }
+}
