@@ -2,6 +2,7 @@
 import argparse
 import json
 import shutil
+import zipfile
 from pathlib import Path
 
 from playwright.sync_api import expect, sync_playwright
@@ -36,6 +37,16 @@ def check(page, url, data):
     page.select_option('#field', 'indication')
     page.fill('#term', 'melanoma')
     expect(page.locator('.result[href*="D-995"]')).to_be_visible()
+    # Filters only affect the results on screen. The archive always covers the full index.
+    with page.expect_download(timeout=60000) as download:
+        page.click('#database')
+    assert download.value.suggested_filename == 'Open-HTA-database.zip'
+    with zipfile.ZipFile(download.value.path()) as archive:
+        paths = ['LICENSE', 'data/index.json', 'data/scope.csv'] + [item['path'] for item in data]
+        assert sorted(archive.namelist()) == sorted(paths)
+        for path in paths:
+            assert archive.read(path) == (ROOT / path).read_bytes(), path
+    expect(page.locator('#term')).to_have_value('melanoma')
     page.fill('#term', 'no-such-indication-01234')
     page.click('[data-clear]')
 
@@ -64,6 +75,8 @@ def check(page, url, data):
     expect(page.locator('#term')).to_have_value('D-1287')
 
     page.set_viewport_size({'width': 360, 'height': 844})
+    expect(page.locator('#database')).to_be_visible()
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     page.fill('#term', 'D-987')
     page.click('.result')
     expect(page.locator('#population option')).to_have_count(8)

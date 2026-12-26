@@ -10,6 +10,10 @@ Choose an assessment and, when applicable, a patient group. The five tabs show t
 
 The assessments are research drafts. Check the linked G-BA documents before relying on a finding.
 
+## Download the database
+
+Choose **Download full database** above the results in the [live visualizer](https://sardinianshepherd.github.io/open-hta/) or the offline viewer. The ZIP includes every published assessment regardless of the current filters. It preserves the paths in `data/index.json` and includes the licence and `data/scope.csv`. The scope file also lists procedures without a published assessment. Use the index for the records available in the download.
+
 ## Run locally
 
 From the repository root, run `python -m http.server 8000 --bind 127.0.0.1` and open [the library](http://127.0.0.1:8000/). The site uses relative paths and runs in the browser. The initial search uses [catalogue.json](catalogue.json). Opening a result fetches its individual JSON file.
@@ -23,7 +27,7 @@ python visualizer/build.py --offline visualizer/Open-HTA.zip
 python visualizer/build.py --check
 ```
 
-Commit the refreshed `visualizer/catalogue.json` and `visualizer/Open-HTA.zip` with the dataset change. The builder checks record IDs, file hashes and unique procedure IDs. It uses only the Python standard library and leaves the source assessments untouched.
+Commit the refreshed `visualizer/catalogue.json`, `visualizer/Open-HTA-database.zip` and `visualizer/Open-HTA.zip` with the dataset change. The builder checks record IDs, file hashes and unique procedure IDs. The check also compares each archived file with the repository. It uses only the Python standard library and leaves the source assessments untouched.
 
 ## GitHub Pages
 
@@ -31,7 +35,7 @@ To host the interactive library, a repository administrator can open **Settings 
 
 ## Use offline
 
-Run `python visualizer/build.py --check --offline Open-HTA.html`. Open the resulting file in a recent browser with support for gzip decompression streams. It contains a snapshot of the catalogue and all assessment JSONs. Links to external source documents still require an internet connection.
+Run `python visualizer/build.py --check --offline Open-HTA.html`. Open the resulting file in a recent browser with support for `deflate-raw` decompression streams. It contains a snapshot of the catalogue and the same downloadable database ZIP. Links to external source documents still require an internet connection.
 
 ## Test the viewer
 

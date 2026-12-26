@@ -2,7 +2,7 @@
 
 A free, open-source repository of health technology assessments (HTAs) and reimbursement decisions across Europe for every Tx area and country. Biosimilars and generics are not included.
 
-[**Browse assessments**](https://github.com/SardinianShepherd/open-hta-assessments/blob/main/docs/assessments.md) · [Read an example](https://github.com/SardinianShepherd/open-hta-assessments/blob/main/docs/zynyz-example.md) · [Download the dataset](https://github.com/SardinianShepherd/open-hta-assessments/archive/refs/heads/main.zip) · [JSON index](https://raw.githubusercontent.com/SardinianShepherd/open-hta-assessments/main/data/index.json)
+[**Open the visualizer**](https://sardinianshepherd.github.io/open-hta/) · [Download the dataset](https://github.com/SardinianShepherd/open-hta-assessments/archive/refs/heads/main.zip) · [JSON index](https://raw.githubusercontent.com/SardinianShepherd/open-hta-assessments/main/data/index.json)
 
 ## About
 

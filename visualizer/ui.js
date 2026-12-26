@@ -47,10 +47,20 @@ function outcome(values) {
  const mixed = names.length>1, type=mixed?'mixed':values[0]
  return `<span class="outcome ${esc(type)}">${mixed?'Varies by group':esc(names[0])}</span>`
 }
+// In the standalone viewer the download and individual records share one local ZIP.
+if (window.archive) {
+ const raw=atob(window.archive.encoded)
+ const bytes=new Uint8Array(raw.length)
+ for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i)
+ window.archive.zip=new Blob([bytes],{type:'application/zip'})
+ delete window.archive.encoded
+ $('database').href=URL.createObjectURL(window.archive.zip)
+}
 async function getText(path) {
  if (window.archive) {
-   const bytes = Uint8Array.from(atob(window.archive[path]),c=>c.charCodeAt(0))
-   return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text()
+   if(path==='visualizer/catalogue.json')return JSON.stringify(window.archive.catalogue)
+   const entry=window.archive.zip.slice(...window.archive.ranges[path])
+   return new Response(entry.stream().pipeThrough(new DecompressionStream('deflate-raw'))).text()
  }
  const response=await fetch(path)
  if(!response.ok) throw Error('Could not fetch '+path)
